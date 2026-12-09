@@ -1,0 +1,37 @@
+name: Update Real-time Trends Every 10 Mins
+
+on:
+  schedule:
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Setup Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install requests beautifulsoup4 google-genai
+
+      - name: Run collector
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python collector.py
+
+      - name: Commit and push trends.json
+        run: |
+          git config --local user.email "bot@trendradar.kr"
+          git config --local user.name "TrendRadar Bot"
+          git add trends.json
+          git diff --staged --quiet || git commit -m "Update trends data"
+          git push
