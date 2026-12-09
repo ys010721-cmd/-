@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 17:54:42",
+  "updated_at": "2026-12-09 18:49:03",
   "trends": [
     {
       "id": 1,
@@ -353,7 +353,7 @@
     },
     {
       "id": 15,
-      "keyword": "투표지는 무방비 보관…계약",
+      "keyword": "형사미성년자 기준 14세→",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9OUExTX05tWDFHMl9acGlMMmo4TUliLXBydjVnX1YwRDRmRGtZZzNmejAwLXZ0cDJxZUJ4RnlVSnlmNkJVa29oMnhyLS1nUFcwSlBlMkxiNV90RGstS2JZT1pObjJZcHRlc1ZuYUVCOFZibkNp?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DTEREZTR4c3ZQWWt0TURGUG53eDV4Q0hrSVFwMHBlUHZvN05UY3hKRHhVdFVPZ00xanBEcU56SjVMMGNYZWcxcXg2YnA3dFd4VEg1V2Q5SXdyQnFZN1ZON2MxV3B6am15VjUzdg?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "투표지는 무방비 보관…계약 땐 담합·독점 꼼수 묵인한 선관위",
+          "title": "형사미성년자 기준 14세→13세로…'가석방 없는 무기형'도 도입",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9OUExTX05tWDFHMl9acGlMMmo4TUliLXBydjVnX1YwRDRmRGtZZzNmejAwLXZ0cDJxZUJ4RnlVSnlmNkJVa29oMnhyLS1nUFcwSlBlMkxiNV90RGstS2JZT1pObjJZcHRlc1ZuYUVCOFZibkNp?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DTEREZTR4c3ZQWWt0TURGUG53eDV4Q0hrSVFwMHBlUHZvN05UY3hKRHhVdFVPZ00xanBEcU56SjVMMGNYZWcxcXg2YnA3dFd4VEg1V2Q5SXdyQnFZN1ZON2MxV3B6am15VjUzdg?oc=5"
         }
       ]
     }
