@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-09 16:22:54",
+  "updated_at": "2026-12-09 17:54:42",
   "trends": [
     {
       "id": 1,
-      "keyword": "한국어린이집총연합회",
+      "keyword": "미국 금리",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EC%96%B4%EB%A6%B0%EC%9D%B4%EC%A7%91%EC%B4%9D%EC%97%B0%ED%95%A9%ED%9A%8C"
+          "url": "https://www.google.com/search?q=%EB%AF%B8%EA%B5%AD%20%EA%B8%88%EB%A6%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "한국어린이집총연합회",
+          "title": "미국 금리",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EC%96%B4%EB%A6%B0%EC%9D%B4%EC%A7%91%EC%B4%9D%EC%97%B0%ED%95%A9%ED%9A%8C"
+          "url": "https://www.google.com/search?q=%EB%AF%B8%EA%B5%AD%20%EA%B8%88%EB%A6%AC"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "보안",
+      "keyword": "강정안",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%B3%B4%EC%95%88"
+          "url": "https://www.google.com/search?q=%EA%B0%95%EC%A0%95%EC%95%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "보안",
+          "title": "강정안",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%B3%B4%EC%95%88"
+          "url": "https://www.google.com/search?q=%EA%B0%95%EC%A0%95%EC%95%88"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "논문",
+      "keyword": "김사경",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%85%BC%EB%AC%B8"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%82%AC%EA%B2%BD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "논문",
+          "title": "김사경",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%85%BC%EB%AC%B8"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%82%AC%EA%B2%BD"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "암호학",
+      "keyword": "한국어린이집총연합회",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%95%94%ED%98%B8%ED%95%99"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EC%96%B4%EB%A6%B0%EC%9D%B4%EC%A7%91%EC%B4%9D%EC%97%B0%ED%95%A9%ED%9A%8C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "암호학",
+          "title": "한국어린이집총연합회",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%95%94%ED%98%B8%ED%95%99"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EC%96%B4%EB%A6%B0%EC%9D%B4%EC%A7%91%EC%B4%9D%EC%97%B0%ED%95%A9%ED%9A%8C"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "오윤아",
+      "keyword": "보안",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%98%A4%EC%9C%A4%EC%95%84"
+          "url": "https://www.google.com/search?q=%EB%B3%B4%EC%95%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "오윤아",
+          "title": "보안",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%98%A4%EC%9C%A4%EC%95%84"
+          "url": "https://www.google.com/search?q=%EB%B3%B4%EC%95%88"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "조승우",
+      "keyword": "김승혜",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%A1%B0%EC%8A%B9%EC%9A%B0"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%8A%B9%ED%98%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "조승우",
+          "title": "김승혜",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%A1%B0%EC%8A%B9%EC%9A%B0"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%8A%B9%ED%98%9C"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "인수 합병",
+      "keyword": "암호학",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%9D%B8%EC%88%98%20%ED%95%A9%EB%B3%91"
+          "url": "https://www.google.com/search?q=%EC%95%94%ED%98%B8%ED%95%99"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "인수 합병",
+          "title": "암호학",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%9D%B8%EC%88%98%20%ED%95%A9%EB%B3%91"
+          "url": "https://www.google.com/search?q=%EC%95%94%ED%98%B8%ED%95%99"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "기소",
+      "keyword": "오윤아",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EA%B8%B0%EC%86%8C"
+          "url": "https://www.google.com/search?q=%EC%98%A4%EC%9C%A4%EC%95%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "기소",
+          "title": "오윤아",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EA%B8%B0%EC%86%8C"
+          "url": "https://www.google.com/search?q=%EC%98%A4%EC%9C%A4%EC%95%84"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "수원시",
+      "keyword": "조승우",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%88%98%EC%9B%90%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EC%A1%B0%EC%8A%B9%EC%9A%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "수원시",
+          "title": "조승우",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%88%98%EC%9B%90%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EC%A1%B0%EC%8A%B9%EC%9A%B0"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "에릭센",
+      "keyword": "기소",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%97%90%EB%A6%AD%EC%84%BC"
+          "url": "https://www.google.com/search?q=%EA%B8%B0%EC%86%8C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "에릭센",
+          "title": "기소",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%97%90%EB%A6%AD%EC%84%BC"
+          "url": "https://www.google.com/search?q=%EA%B8%B0%EC%86%8C"
         }
       ]
     },
@@ -278,7 +278,7 @@
     },
     {
       "id": 12,
-      "keyword": "“인생은 연기”라지만, 공",
+      "keyword": "조국혁신당 청년위 “신뢰 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SdmVHRGZxdzJLb1RkMW1PMGpmbmlLeHdFWHJfN183WE5mWVNGWmxOQndtcTBpcmFGbThwTmFZSzBWRk1yN1phUjBhTDRuSEtyMUo3UDZfcnN5dw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1mRXVuNzZKQmdlWWR4aTd3cDFZX2dxTXRIaEIwMThtenVaNXFNc1pSQkVwS1o0V3pRNC14b2Fic0NYYzRCQ2ZsTC1OYlJYQ0Y5ZEpzN0F0M3hHRmtuQUdtYV9hb3liN3dSam5PeWZfS1pBbTlDc0FF0gFmQVVfeXFMTUZULWhaYzgxT0lHdjFMLUZCSFpYb1haRTJUUFhUdnB4S1hkczBNbnoycXpqRVlnXzk5LUVfVWFGVGZhT21fUG1xOHIzSno1UlVJenRmWkVGWEh0YWdzcWFMYmdRVHhB?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "“인생은 연기”라지만, 공직은 무대가 아니다",
+          "title": "조국혁신당 청년위 “신뢰 무너진 한준호, 이제 그만 멈추라”",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SdmVHRGZxdzJLb1RkMW1PMGpmbmlLeHdFWHJfN183WE5mWVNGWmxOQndtcTBpcmFGbThwTmFZSzBWRk1yN1phUjBhTDRuSEtyMUo3UDZfcnN5dw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1mRXVuNzZKQmdlWWR4aTd3cDFZX2dxTXRIaEIwMThtenVaNXFNc1pSQkVwS1o0V3pRNC14b2Fic0NYYzRCQ2ZsTC1OYlJYQ0Y5ZEpzN0F0M3hHRmtuQUdtYV9hb3liN3dSam5PeWZfS1pBbTlDc0FF0gFmQVVfeXFMTUZULWhaYzgxT0lHdjFMLUZCSFpYb1haRTJUUFhUdnB4S1hkczBNbnoycXpqRVlnXzk5LUVfVWFGVGZhT21fUG1xOHIzSno1UlVJenRmWkVGWEh0YWdzcWFMYmdRVHhB?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "[속보]‘총파업 D-1’ ",
+      "keyword": "코레일 노사, 잠정 합의안",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAyTzNJZnZ1LTNpNHpQMUpwcHNVanlUNFhLLXl1OEtUSGhaalpvT2NFTGt1OHBSNjdlMEp4TTlqNDdXYUxySGJVekx1dVluZk13cUxFaWJra1h6QQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaldBTWJ4RmtIWnNibGN6bHB6V0l5ejFlWEhwMVl0eFB4cHdDM1NXRlFRb2Jpc3F3OGRPZnl3Zm1aUmZQeGFvZkRZUkNkOFpoQ3J4ci1yV2hPT3FsWXhhaFdNbHFfOHBmd0VMcXlpYXVfb2hQa09KWjVJYlhFN280VWpGdldUY0FHTDVLVUV0LWcwTjlMUllr?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "[속보]‘총파업 D-1’ 철도 노사, 본교섭 재개…막판 줄다리기",
+          "title": "코레일 노사, 잠정 합의안 도출...10일 파업 유보",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAyTzNJZnZ1LTNpNHpQMUpwcHNVanlUNFhLLXl1OEtUSGhaalpvT2NFTGt1OHBSNjdlMEp4TTlqNDdXYUxySGJVekx1dVluZk13cUxFaWJra1h6QQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaldBTWJ4RmtIWnNibGN6bHB6V0l5ejFlWEhwMVl0eFB4cHdDM1NXRlFRb2Jpc3F3OGRPZnl3Zm1aUmZQeGFvZkRZUkNkOFpoQ3J4ci1yV2hPT3FsWXhhaFdNbHFfOHBmd0VMcXlpYXVfb2hQa09KWjVJYlhFN280VWpGdldUY0FHTDVLVUV0LWcwTjlMUllr?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "투표지는 무방비 보관…계약",
+      "keyword": "‘제2우주센터’ 고흥 확정",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9OUExTX05tWDFHMl9acGlMMmo4TUliLXBydjVnX1YwRDRmRGtZZzNmejAwLXZ0cDJxZUJ4RnlVSnlmNkJVa29oMnhyLS1nUFcwSlBlMkxiNV90RGstS2JZT1pObjJZcHRlc1ZuYUVCOFZibkNp?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9nVHhPUU5pR2t6Tk83QW54OWhYSzUzQ1VJYjVfc2VIcmduNzJQRXEtQ1lVNWhfWW1YZS1tWlNTeXdIeHFSd29Ia19GZmdUdFA4OFBNVEViclcwS0xabWFqWmkxcFdpWVJPZTNaVGw3YzBsUQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "투표지는 무방비 보관…계약 땐 담합·독점 꼼수 묵인한 선관위",
+          "title": "‘제2우주센터’ 고흥 확정…재사용 로켓 발사장 들어선다",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9OUExTX05tWDFHMl9acGlMMmo4TUliLXBydjVnX1YwRDRmRGtZZzNmejAwLXZ0cDJxZUJ4RnlVSnlmNkJVa29oMnhyLS1nUFcwSlBlMkxiNV90RGstS2JZT1pObjJZcHRlc1ZuYUVCOFZibkNp?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9nVHhPUU5pR2t6Tk83QW54OWhYSzUzQ1VJYjVfc2VIcmduNzJQRXEtQ1lVNWhfWW1YZS1tWlNTeXdIeHFSd29Ia19GZmdUdFA4OFBNVEViclcwS0xabWFqWmkxcFdpWVJPZTNaVGw3YzBsUQ?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "형사미성년자 기준 14세→",
+      "keyword": "투표지는 무방비 보관…계약",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DTEREZTR4c3ZQWWt0TURGUG53eDV4Q0hrSVFwMHBlUHZvN05UY3hKRHhVdFVPZ00xanBEcU56SjVMMGNYZWcxcXg2YnA3dFd4VEg1V2Q5SXdyQnFZN1ZON2MxV3B6am15VjUzdg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9OUExTX05tWDFHMl9acGlMMmo4TUliLXBydjVnX1YwRDRmRGtZZzNmejAwLXZ0cDJxZUJ4RnlVSnlmNkJVa29oMnhyLS1nUFcwSlBlMkxiNV90RGstS2JZT1pObjJZcHRlc1ZuYUVCOFZibkNp?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "형사미성년자 기준 14세→13세로…'가석방 없는 무기형'도 도입",
+          "title": "투표지는 무방비 보관…계약 땐 담합·독점 꼼수 묵인한 선관위",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DTEREZTR4c3ZQWWt0TURGUG53eDV4Q0hrSVFwMHBlUHZvN05UY3hKRHhVdFVPZ00xanBEcU56SjVMMGNYZWcxcXg2YnA3dFd4VEg1V2Q5SXdyQnFZN1ZON2MxV3B6am15VjUzdg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9OUExTX05tWDFHMl9acGlMMmo4TUliLXBydjVnX1YwRDRmRGtZZzNmejAwLXZ0cDJxZUJ4RnlVSnlmNkJVa29oMnhyLS1nUFcwSlBlMkxiNV90RGstS2JZT1pObjJZcHRlc1ZuYUVCOFZibkNp?oc=5"
         }
       ]
     }
