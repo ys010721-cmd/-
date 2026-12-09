@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-09 19:57:59",
+  "updated_at": "2026-12-09 20:59:59",
   "trends": [
     {
       "id": 1,
-      "keyword": "금리",
+      "keyword": "arsenal vs rea",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EA%B8%88%EB%A6%AC"
+          "url": "https://www.google.com/search?q=arsenal%20vs%20real%20madrid"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "금리",
+          "title": "arsenal vs real madrid",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EA%B8%88%EB%A6%AC"
+          "url": "https://www.google.com/search?q=arsenal%20vs%20real%20madrid"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "강정안",
+      "keyword": "크리스티안 에릭센",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EA%B0%95%EC%A0%95%EC%95%88"
+          "url": "https://www.google.com/search?q=%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%8B%B0%EC%95%88%20%EC%97%90%EB%A6%AD%EC%84%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "강정안",
+          "title": "크리스티안 에릭센",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EA%B0%95%EC%A0%95%EC%95%88"
+          "url": "https://www.google.com/search?q=%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%8B%B0%EC%95%88%20%EC%97%90%EB%A6%AD%EC%84%BC"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "김사경",
+      "keyword": "아스널 대 레알 마드리드",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%82%AC%EA%B2%BD"
+          "url": "https://www.google.com/search?q=%EC%95%84%EC%8A%A4%EB%84%90%20%EB%8C%80%20%EB%A0%88%EC%95%8C%20%EB%A7%88%EB%93%9C%EB%A6%AC%EB%93%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "김사경",
+          "title": "아스널 대 레알 마드리드",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%82%AC%EA%B2%BD"
+          "url": "https://www.google.com/search?q=%EC%95%84%EC%8A%A4%EB%84%90%20%EB%8C%80%20%EB%A0%88%EC%95%8C%20%EB%A7%88%EB%93%9C%EB%A6%AC%EB%93%9C"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "한국어린이집총연합회",
+      "keyword": "에인트호번 대 아틀레티코",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EC%96%B4%EB%A6%B0%EC%9D%B4%EC%A7%91%EC%B4%9D%EC%97%B0%ED%95%A9%ED%9A%8C"
+          "url": "https://www.google.com/search?q=%EC%97%90%EC%9D%B8%ED%8A%B8%ED%98%B8%EB%B2%88%20%EB%8C%80%20%EC%95%84%ED%8B%80%EB%A0%88%ED%8B%B0%EC%BD%94"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "한국어린이집총연합회",
+          "title": "에인트호번 대 아틀레티코",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EC%96%B4%EB%A6%B0%EC%9D%B4%EC%A7%91%EC%B4%9D%EC%97%B0%ED%95%A9%ED%9A%8C"
+          "url": "https://www.google.com/search?q=%EC%97%90%EC%9D%B8%ED%8A%B8%ED%98%B8%EB%B2%88%20%EB%8C%80%20%EC%95%84%ED%8B%80%EB%A0%88%ED%8B%B0%EC%BD%94"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "보안",
+      "keyword": "리버풀 대 포르투",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%B3%B4%EC%95%88"
+          "url": "https://www.google.com/search?q=%EB%A6%AC%EB%B2%84%ED%92%80%20%EB%8C%80%20%ED%8F%AC%EB%A5%B4%ED%88%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "보안",
+          "title": "리버풀 대 포르투",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%B3%B4%EC%95%88"
+          "url": "https://www.google.com/search?q=%EB%A6%AC%EB%B2%84%ED%92%80%20%EB%8C%80%20%ED%8F%AC%EB%A5%B4%ED%88%AC"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "김승혜",
+      "keyword": "테니스",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%8A%B9%ED%98%9C"
+          "url": "https://www.google.com/search?q=%ED%85%8C%EB%8B%88%EC%8A%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "김승혜",
+          "title": "테니스",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%8A%B9%ED%98%9C"
+          "url": "https://www.google.com/search?q=%ED%85%8C%EB%8B%88%EC%8A%A4"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "암호학",
+      "keyword": "금리",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%95%94%ED%98%B8%ED%95%99"
+          "url": "https://www.google.com/search?q=%EA%B8%88%EB%A6%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "암호학",
+          "title": "금리",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%95%94%ED%98%B8%ED%95%99"
+          "url": "https://www.google.com/search?q=%EA%B8%88%EB%A6%AC"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "오윤아",
+      "keyword": "betis vs como",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%98%A4%EC%9C%A4%EC%95%84"
+          "url": "https://www.google.com/search?q=betis%20vs%20como"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "오윤아",
+          "title": "betis vs como",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%98%A4%EC%9C%A4%EC%95%84"
+          "url": "https://www.google.com/search?q=betis%20vs%20como"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "선박",
+      "keyword": "박지원",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%84%A0%EB%B0%95"
+          "url": "https://www.google.com/search?q=%EB%B0%95%EC%A7%80%EC%9B%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "선박",
+          "title": "박지원",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%84%A0%EB%B0%95"
+          "url": "https://www.google.com/search?q=%EB%B0%95%EC%A7%80%EC%9B%90"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "조승우",
+      "keyword": "강정안",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%A1%B0%EC%8A%B9%EC%9A%B0"
+          "url": "https://www.google.com/search?q=%EA%B0%95%EC%A0%95%EC%95%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "조승우",
+          "title": "강정안",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%A1%B0%EC%8A%B9%EC%9A%B0"
+          "url": "https://www.google.com/search?q=%EA%B0%95%EC%A0%95%EC%95%88"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "한준호 ‘신뢰도 나락’…과",
+      "keyword": "민주 “당당하게 조희대 탄",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBUZnNEVnc3Wklra0NaZTl3bVV3aVV3dTZIMDNmSXRMX0dBUzdQQkFxSGpQZEdaaWtlWmxHeC1USlVNZ2J4WjBHZkZTUUZIX2oybEhYVWJFZzNBb0liUUJPSEJPbkl0M3RuRkE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBYZzdWTk0tbXZycHlWZDFfTmZqaXlraTFIM1F3U3BPOHU1MFNNcWxPMEJXd0ZOaFdlZDgxRnNYY2VlTUVWRktfZ0FxeG1NM0NwSFFUdk5jUFpKT2Jia09Pejk2eEJubDFCYzVTMjFZYU55TjJl?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "한준호 ‘신뢰도 나락’…과장·거짓·편법 논란 속 자격 입증할 수 있을까",
+          "title": "민주 “당당하게 조희대 탄핵 개시”…국힘, 탁상 내리치며 격렬 반발",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBUZnNEVnc3Wklra0NaZTl3bVV3aVV3dTZIMDNmSXRMX0dBUzdQQkFxSGpQZEdaaWtlWmxHeC1USlVNZ2J4WjBHZkZTUUZIX2oybEhYVWJFZzNBb0liUUJPSEJPbkl0M3RuRkE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBYZzdWTk0tbXZycHlWZDFfTmZqaXlraTFIM1F3U3BPOHU1MFNNcWxPMEJXd0ZOaFdlZDgxRnNYY2VlTUVWRktfZ0FxeG1NM0NwSFFUdk5jUFpKT2Jia09Pejk2eEJubDFCYzVTMjFZYU55TjJl?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "[한국은 지금] 범여권 5",
+      "keyword": "조국혁신당 청년위 “신뢰 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1rd1FKQjROR0VncFlxLVZDZXRtQXNTMlp6VW5lUHh1Tng4ZzFHNUJOR2ZxX01wUHFYR2ZaeVVhWHVMZHhGVVVVUDZuTGRPVm9nenNub0FGMk1wZGZUYnQ1NVpRTFJfSEtzMURKd0RsR3VjUHfSAXZBVV95cUxQd29feG5nblU1bkVMdDRvcGg0dlVVRzUwT2E4RGZsV2RiUHJMYzdyTU1kbHJhSU1acGVoRm4ya3ZoZ2pwcnVQZl9jX3pRQy1aT0JOblJIa3p5WGc2Sm1QeHF4Q2J6MFliN3dnNE9xNU9tMmp5d3FB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1mRXVuNzZKQmdlWWR4aTd3cDFZX2dxTXRIaEIwMThtenVaNXFNc1pSQkVwS1o0V3pRNC14b2Fic0NYYzRCQ2ZsTC1OYlJYQ0Y5ZEpzN0F0M3hHRmtuQUdtYV9hb3liN3dSam5PeWZfS1pBbTlDc0FF0gFmQVVfeXFMTUZULWhaYzgxT0lHdjFMLUZCSFpYb1haRTJUUFhUdnB4S1hkczBNbnoycXpqRVlnXzk5LUVfVWFGVGZhT21fUG1xOHIzSno1UlVJenRmWkVGWEh0YWdzcWFMYmdRVHhB?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "[한국은 지금] 범여권 5개 정당, 대법원장 탄핵소추안 국회 제출, 10일 표결 예정",
+          "title": "조국혁신당 청년위 “신뢰 무너진 한준호, 이제 그만 멈추라”",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1rd1FKQjROR0VncFlxLVZDZXRtQXNTMlp6VW5lUHh1Tng4ZzFHNUJOR2ZxX01wUHFYR2ZaeVVhWHVMZHhGVVVVUDZuTGRPVm9nenNub0FGMk1wZGZUYnQ1NVpRTFJfSEtzMURKd0RsR3VjUHfSAXZBVV95cUxQd29feG5nblU1bkVMdDRvcGg0dlVVRzUwT2E4RGZsV2RiUHJMYzdyTU1kbHJhSU1acGVoRm4ya3ZoZ2pwcnVQZl9jX3pRQy1aT0JOblJIa3p5WGc2Sm1QeHF4Q2J6MFliN3dnNE9xNU9tMmp5d3FB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1mRXVuNzZKQmdlWWR4aTd3cDFZX2dxTXRIaEIwMThtenVaNXFNc1pSQkVwS1o0V3pRNC14b2Fic0NYYzRCQ2ZsTC1OYlJYQ0Y5ZEpzN0F0M3hHRmtuQUdtYV9hb3liN3dSam5PeWZfS1pBbTlDc0FF0gFmQVVfeXFMTUZULWhaYzgxT0lHdjFMLUZCSFpYb1haRTJUUFhUdnB4S1hkczBNbnoycXpqRVlnXzk5LUVfVWFGVGZhT21fUG1xOHIzSno1UlVJenRmWkVGWEh0YWdzcWFMYmdRVHhB?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "[속보]‘총파업 D-1’ ",
+      "keyword": "철도노조, 파업 9시간 앞",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAyTzNJZnZ1LTNpNHpQMUpwcHNVanlUNFhLLXl1OEtUSGhaalpvT2NFTGt1OHBSNjdlMEp4TTlqNDdXYUxySGJVekx1dVluZk13cUxFaWJra1h6QQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96ZnB0cnN6OXpUUFdlSEdwLXYydkhmNDNQLWhSYm15bG5iV1NBSlVRRmhSY213cTRwX3h1QWFtcHk2NFhrMTBtVy12QmhueHVrSGZDWC1YY3ljUQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "[속보]‘총파업 D-1’ 철도 노사, 본교섭 재개…막판 줄다리기",
+          "title": "철도노조, 파업 9시간 앞두고 잠정합의…오늘 열차 '정상 운행'",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAyTzNJZnZ1LTNpNHpQMUpwcHNVanlUNFhLLXl1OEtUSGhaalpvT2NFTGt1OHBSNjdlMEp4TTlqNDdXYUxySGJVekx1dVluZk13cUxFaWJra1h6QQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96ZnB0cnN6OXpUUFdlSEdwLXYydkhmNDNQLWhSYm15bG5iV1NBSlVRRmhSY213cTRwX3h1QWFtcHk2NFhrMTBtVy12QmhueHVrSGZDWC1YY3ljUQ?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "‘제2우주센터’ 고흥 확정",
+      "keyword": "형사미성년자 기준 14세→",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9nVHhPUU5pR2t6Tk83QW54OWhYSzUzQ1VJYjVfc2VIcmduNzJQRXEtQ1lVNWhfWW1YZS1tWlNTeXdIeHFSd29Ia19GZmdUdFA4OFBNVEViclcwS0xabWFqWmkxcFdpWVJPZTNaVGw3YzBsUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DTEREZTR4c3ZQWWt0TURGUG53eDV4Q0hrSVFwMHBlUHZvN05UY3hKRHhVdFVPZ00xanBEcU56SjVMMGNYZWcxcXg2YnA3dFd4VEg1V2Q5SXdyQnFZN1ZON2MxV3B6am15VjUzdg?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "‘제2우주센터’ 고흥 확정…재사용 로켓 발사장 들어선다",
+          "title": "형사미성년자 기준 14세→13세로…'가석방 없는 무기형'도 도입",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9nVHhPUU5pR2t6Tk83QW54OWhYSzUzQ1VJYjVfc2VIcmduNzJQRXEtQ1lVNWhfWW1YZS1tWlNTeXdIeHFSd29Ia19GZmdUdFA4OFBNVEViclcwS0xabWFqWmkxcFdpWVJPZTNaVGw3YzBsUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DTEREZTR4c3ZQWWt0TURGUG53eDV4Q0hrSVFwMHBlUHZvN05UY3hKRHhVdFVPZ00xanBEcU56SjVMMGNYZWcxcXg2YnA3dFd4VEg1V2Q5SXdyQnFZN1ZON2MxV3B6am15VjUzdg?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "형사미성년자 기준 14세→",
+      "keyword": "‘제2우주센터’ 고흥 확정",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DTEREZTR4c3ZQWWt0TURGUG53eDV4Q0hrSVFwMHBlUHZvN05UY3hKRHhVdFVPZ00xanBEcU56SjVMMGNYZWcxcXg2YnA3dFd4VEg1V2Q5SXdyQnFZN1ZON2MxV3B6am15VjUzdg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9nVHhPUU5pR2t6Tk83QW54OWhYSzUzQ1VJYjVfc2VIcmduNzJQRXEtQ1lVNWhfWW1YZS1tWlNTeXdIeHFSd29Ia19GZmdUdFA4OFBNVEViclcwS0xabWFqWmkxcFdpWVJPZTNaVGw3YzBsUQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "형사미성년자 기준 14세→13세로…'가석방 없는 무기형'도 도입",
+          "title": "‘제2우주센터’ 고흥 확정…재사용 로켓 발사장 들어선다",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DTEREZTR4c3ZQWWt0TURGUG53eDV4Q0hrSVFwMHBlUHZvN05UY3hKRHhVdFVPZ00xanBEcU56SjVMMGNYZWcxcXg2YnA3dFd4VEg1V2Q5SXdyQnFZN1ZON2MxV3B6am15VjUzdg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9nVHhPUU5pR2t6Tk83QW54OWhYSzUzQ1VJYjVfc2VIcmduNzJQRXEtQ1lVNWhfWW1YZS1tWlNTeXdIeHFSd29Ia19GZmdUdFA4OFBNVEViclcwS0xabWFqWmkxcFdpWVJPZTNaVGw3YzBsUQ?oc=5"
         }
       ]
     }
