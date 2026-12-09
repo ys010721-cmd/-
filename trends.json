@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-09 14:55:55",
+  "updated_at": "2026-12-09 15:10:09",
   "trends": [
     {
       "id": 1,
       "keyword": "보안",
-      "category": "이슈",
+      "category": "실시간",
       "status": "hot",
       "scores": {
-        "google": 96
+        "google": 97
       },
       "badges": [
         {
@@ -29,10 +29,10 @@
     {
       "id": 2,
       "keyword": "논문",
-      "category": "이슈",
+      "category": "실시간",
       "status": "hot",
       "scores": {
-        "google": 92
+        "google": 94
       },
       "badges": [
         {
@@ -54,10 +54,10 @@
     {
       "id": 3,
       "keyword": "암호학",
-      "category": "이슈",
+      "category": "실시간",
       "status": "hot",
       "scores": {
-        "google": 88
+        "google": 91
       },
       "badges": [
         {
@@ -79,10 +79,10 @@
     {
       "id": 4,
       "keyword": "오윤아",
-      "category": "이슈",
+      "category": "실시간",
       "status": "hot",
       "scores": {
-        "google": 84
+        "google": 88
       },
       "badges": [
         {
@@ -103,33 +103,83 @@
     },
     {
       "id": 5,
-      "keyword": "인수 합병",
-      "category": "이슈",
+      "keyword": "조승우",
+      "category": "실시간",
       "status": "hot",
       "scores": {
-        "google": 80
+        "google": 85
       },
       "badges": [
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%9D%B8%EC%88%98%20%ED%95%A9%EB%B3%91"
+          "url": "https://www.google.com/search?q=%EC%A1%B0%EC%8A%B9%EC%9A%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "인수 합병",
+          "title": "조승우",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%9D%B8%EC%88%98%20%ED%95%A9%EB%B3%91"
+          "url": "https://www.google.com/search?q=%EC%A1%B0%EC%8A%B9%EC%9A%B0"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "조승우",
-      "category": "이슈",
+      "keyword": "기소",
+      "category": "실시간",
+      "status": "hot",
+      "scores": {
+        "google": 82
+      },
+      "badges": [
+        {
+          "site": "google",
+          "label": "구글 실시간 6위",
+          "url": "https://www.google.com/search?q=%EA%B8%B0%EC%86%8C"
+        }
+      ],
+      "posts": [
+        {
+          "site": "google",
+          "board": "구글 실시간 6위",
+          "title": "기소",
+          "meta": "구글 실시간 6위",
+          "url": "https://www.google.com/search?q=%EA%B8%B0%EC%86%8C"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "keyword": "수원시",
+      "category": "실시간",
+      "status": "hot",
+      "scores": {
+        "google": 79
+      },
+      "badges": [
+        {
+          "site": "google",
+          "label": "구글 실시간 7위",
+          "url": "https://www.google.com/search?q=%EC%88%98%EC%9B%90%EC%8B%9C"
+        }
+      ],
+      "posts": [
+        {
+          "site": "google",
+          "board": "구글 실시간 7위",
+          "title": "수원시",
+          "meta": "구글 실시간 7위",
+          "url": "https://www.google.com/search?q=%EC%88%98%EC%9B%90%EC%8B%9C"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "keyword": "에릭센",
+      "category": "실시간",
       "status": "hot",
       "scores": {
         "google": 76
@@ -137,167 +187,192 @@
       "badges": [
         {
           "site": "google",
-          "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%A1%B0%EC%8A%B9%EC%9A%B0"
-        }
-      ],
-      "posts": [
-        {
-          "site": "google",
-          "board": "구글 실시간 6위",
-          "title": "조승우",
-          "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%A1%B0%EC%8A%B9%EC%9A%B0"
-        }
-      ]
-    },
-    {
-      "id": 7,
-      "keyword": "기소",
-      "category": "이슈",
-      "status": "hot",
-      "scores": {
-        "google": 72
-      },
-      "badges": [
-        {
-          "site": "google",
-          "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B8%B0%EC%86%8C"
-        }
-      ],
-      "posts": [
-        {
-          "site": "google",
-          "board": "구글 실시간 7위",
-          "title": "기소",
-          "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B8%B0%EC%86%8C"
-        }
-      ]
-    },
-    {
-      "id": 8,
-      "keyword": "수원시",
-      "category": "이슈",
-      "status": "hot",
-      "scores": {
-        "google": 68
-      },
-      "badges": [
-        {
-          "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%88%98%EC%9B%90%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EC%97%90%EB%A6%AD%EC%84%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "수원시",
+          "title": "에릭센",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%88%98%EC%9B%90%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EC%97%90%EB%A6%AD%EC%84%BC"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "에릭센",
-      "category": "이슈",
+      "keyword": "공공기관",
+      "category": "실시간",
       "status": "hot",
       "scores": {
-        "google": 64
+        "google": 73
       },
       "badges": [
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%97%90%EB%A6%AD%EC%84%BC"
+          "url": "https://www.google.com/search?q=%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "에릭센",
+          "title": "공공기관",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%97%90%EB%A6%AD%EC%84%BC"
+          "url": "https://www.google.com/search?q=%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "공공기관",
-      "category": "이슈",
+      "keyword": "김주형",
+      "category": "실시간",
       "status": "hot",
       "scores": {
-        "google": 60
+        "google": 70
       },
       "badges": [
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%A3%BC%ED%98%95"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "공공기관",
+          "title": "김주형",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%A3%BC%ED%98%95"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "AI 가수가 판쳐도 절",
-      "category": "이슈",
+      "keyword": "민주 “당당하게 조희대 탄",
+      "category": "실시간",
       "status": "hot",
       "scores": {
-        "dc": 56
+        "naver": 67
       },
       "badges": [
         {
-          "site": "dc",
-          "label": "실베 1위",
-          "url": "https://gall.dcinside.com/javascript:;"
+          "site": "naver",
+          "label": "네이버·뉴스 1위",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBYZzdWTk0tbXZycHlWZDFfTmZqaXlraTFIM1F3U3BPOHU1MFNNcWxPMEJXd0ZOaFdlZDgxRnNYY2VlTUVWRktfZ0FxeG1NM0NwSFFUdk5jUFpKT2Jia09Pejk2eEJubDFCYzVTMjFZYU55TjJl?oc=5"
         }
       ],
       "posts": [
         {
-          "site": "dc",
-          "board": "실베 1위",
-          "title": "AI 가수가 판쳐도 절대 대체 못 할 것 같은 라이브 장인은?",
-          "meta": "실베 1위",
-          "url": "https://gall.dcinside.com/javascript:;"
+          "site": "naver",
+          "board": "네이버·뉴스 1위",
+          "title": "민주 “당당하게 조희대 탄핵 개시”…국힘, 탁상 내리치며 격렬 반발",
+          "meta": "네이버·뉴스 1위",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBYZzdWTk0tbXZycHlWZDFfTmZqaXlraTFIM1F3U3BPOHU1MFNNcWxPMEJXd0ZOaFdlZDgxRnNYY2VlTUVWRktfZ0FxeG1NM0NwSFFUdk5jUFpKT2Jia09Pejk2eEJubDFCYzVTMjFZYU55TjJl?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "실시간베스트 갤러리 이",
-      "category": "이슈",
+      "keyword": "청와대 “한준호 의혹, 청",
+      "category": "실시간",
       "status": "hot",
       "scores": {
-        "dc": 52
+        "naver": 64
       },
       "badges": [
         {
-          "site": "dc",
-          "label": "실베 2위",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=30638&_dcbest=1&page=1"
+          "site": "naver",
+          "label": "네이버·뉴스 2위",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50MFRmMEs3OV9SS0lXMS1XVkFERzhWZVh4UlJFdHRWWHBhUEViZ21SZ1E0Z1lCZGw5MzhVV0dwQ0FBNnZIald6NlFnRE9Ub3JwN0U4bjVOU0JLVW8?oc=5"
         }
       ],
       "posts": [
         {
-          "site": "dc",
-          "board": "실베 2위",
-          "title": "실시간베스트 갤러리 이용 안내",
-          "meta": "실베 2위",
-          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=30638&_dcbest=1&page=1"
+          "site": "naver",
+          "board": "네이버·뉴스 2위",
+          "title": "청와대 “한준호 의혹, 청문회서 설명할 사안…조희대 탄핵은 국회 권한”",
+          "meta": "네이버·뉴스 2위",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50MFRmMEs3OV9SS0lXMS1XVkFERzhWZVh4UlJFdHRWWHBhUEViZ21SZ1E0Z1lCZGw5MzhVV0dwQ0FBNnZIald6NlFnRE9Ub3JwN0U4bjVOU0JLVW8?oc=5"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "keyword": "[속보]‘총파업 D-1’ ",
+      "category": "실시간",
+      "status": "hot",
+      "scores": {
+        "naver": 61
+      },
+      "badges": [
+        {
+          "site": "naver",
+          "label": "네이버·뉴스 3위",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAyTzNJZnZ1LTNpNHpQMUpwcHNVanlUNFhLLXl1OEtUSGhaalpvT2NFTGt1OHBSNjdlMEp4TTlqNDdXYUxySGJVekx1dVluZk13cUxFaWJra1h6QQ?oc=5"
+        }
+      ],
+      "posts": [
+        {
+          "site": "naver",
+          "board": "네이버·뉴스 3위",
+          "title": "[속보]‘총파업 D-1’ 철도 노사, 본교섭 재개…막판 줄다리기",
+          "meta": "네이버·뉴스 3위",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAyTzNJZnZ1LTNpNHpQMUpwcHNVanlUNFhLLXl1OEtUSGhaalpvT2NFTGt1OHBSNjdlMEp4TTlqNDdXYUxySGJVekx1dVluZk13cUxFaWJra1h6QQ?oc=5"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "keyword": "투표지는 무방비 보관…계약",
+      "category": "실시간",
+      "status": "hot",
+      "scores": {
+        "naver": 58
+      },
+      "badges": [
+        {
+          "site": "naver",
+          "label": "네이버·뉴스 4위",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9OUExTX05tWDFHMl9acGlMMmo4TUliLXBydjVnX1YwRDRmRGtZZzNmejAwLXZ0cDJxZUJ4RnlVSnlmNkJVa29oMnhyLS1nUFcwSlBlMkxiNV90RGstS2JZT1pObjJZcHRlc1ZuYUVCOFZibkNp?oc=5"
+        }
+      ],
+      "posts": [
+        {
+          "site": "naver",
+          "board": "네이버·뉴스 4위",
+          "title": "투표지는 무방비 보관…계약 땐 담합·독점 꼼수 묵인한 선관위",
+          "meta": "네이버·뉴스 4위",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9OUExTX05tWDFHMl9acGlMMmo4TUliLXBydjVnX1YwRDRmRGtZZzNmejAwLXZ0cDJxZUJ4RnlVSnlmNkJVa29oMnhyLS1nUFcwSlBlMkxiNV90RGstS2JZT1pObjJZcHRlc1ZuYUVCOFZibkNp?oc=5"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "keyword": "형사미성년자 기준 14세→",
+      "category": "실시간",
+      "status": "hot",
+      "scores": {
+        "naver": 55
+      },
+      "badges": [
+        {
+          "site": "naver",
+          "label": "네이버·뉴스 5위",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DTEREZTR4c3ZQWWt0TURGUG53eDV4Q0hrSVFwMHBlUHZvN05UY3hKRHhVdFVPZ00xanBEcU56SjVMMGNYZWcxcXg2YnA3dFd4VEg1V2Q5SXdyQnFZN1ZON2MxV3B6am15VjUzdg?oc=5"
+        }
+      ],
+      "posts": [
+        {
+          "site": "naver",
+          "board": "네이버·뉴스 5위",
+          "title": "형사미성년자 기준 14세→13세로…'가석방 없는 무기형'도 도입",
+          "meta": "네이버·뉴스 5위",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DTEREZTR4c3ZQWWt0TURGUG53eDV4Q0hrSVFwMHBlUHZvN05UY3hKRHhVdFVPZ00xanBEcU56SjVMMGNYZWcxcXg2YnA3dFd4VEg1V2Q5SXdyQnFZN1ZON2MxV3B6am15VjUzdg?oc=5"
         }
       ]
     }
