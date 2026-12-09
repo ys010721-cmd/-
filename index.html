@@ -1,0 +1,13 @@
+// index.html 내부 초기화 스크립트 교체
+async function loadLiveTrends() {
+  try {
+    const res = await fetch('./trends.json?t=' + Date.now());
+    const data = await res.json();
+    TREND_DATA = data.trends;
+    document.getElementById('updateTime').textContent = `${data.updated_at} 기준 · 10분마다 자동 갱신`;
+    renderList();
+  } catch (e) {
+    console.log('초기 샘플 데이터로 표시 중');
+    renderList();
+  }
+}
