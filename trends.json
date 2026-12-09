@@ -1,0 +1,305 @@
+{
+  "updated_at": "2026-12-09 14:55:55",
+  "trends": [
+    {
+      "id": 1,
+      "keyword": "보안",
+      "category": "이슈",
+      "status": "hot",
+      "scores": {
+        "google": 96
+      },
+      "badges": [
+        {
+          "site": "google",
+          "label": "구글 실시간 1위",
+          "url": "https://www.google.com/search?q=%EB%B3%B4%EC%95%88"
+        }
+      ],
+      "posts": [
+        {
+          "site": "google",
+          "board": "구글 실시간 1위",
+          "title": "보안",
+          "meta": "구글 실시간 1위",
+          "url": "https://www.google.com/search?q=%EB%B3%B4%EC%95%88"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "keyword": "논문",
+      "category": "이슈",
+      "status": "hot",
+      "scores": {
+        "google": 92
+      },
+      "badges": [
+        {
+          "site": "google",
+          "label": "구글 실시간 2위",
+          "url": "https://www.google.com/search?q=%EB%85%BC%EB%AC%B8"
+        }
+      ],
+      "posts": [
+        {
+          "site": "google",
+          "board": "구글 실시간 2위",
+          "title": "논문",
+          "meta": "구글 실시간 2위",
+          "url": "https://www.google.com/search?q=%EB%85%BC%EB%AC%B8"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "keyword": "암호학",
+      "category": "이슈",
+      "status": "hot",
+      "scores": {
+        "google": 88
+      },
+      "badges": [
+        {
+          "site": "google",
+          "label": "구글 실시간 3위",
+          "url": "https://www.google.com/search?q=%EC%95%94%ED%98%B8%ED%95%99"
+        }
+      ],
+      "posts": [
+        {
+          "site": "google",
+          "board": "구글 실시간 3위",
+          "title": "암호학",
+          "meta": "구글 실시간 3위",
+          "url": "https://www.google.com/search?q=%EC%95%94%ED%98%B8%ED%95%99"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "keyword": "오윤아",
+      "category": "이슈",
+      "status": "hot",
+      "scores": {
+        "google": 84
+      },
+      "badges": [
+        {
+          "site": "google",
+          "label": "구글 실시간 4위",
+          "url": "https://www.google.com/search?q=%EC%98%A4%EC%9C%A4%EC%95%84"
+        }
+      ],
+      "posts": [
+        {
+          "site": "google",
+          "board": "구글 실시간 4위",
+          "title": "오윤아",
+          "meta": "구글 실시간 4위",
+          "url": "https://www.google.com/search?q=%EC%98%A4%EC%9C%A4%EC%95%84"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "keyword": "인수 합병",
+      "category": "이슈",
+      "status": "hot",
+      "scores": {
+        "google": 80
+      },
+      "badges": [
+        {
+          "site": "google",
+          "label": "구글 실시간 5위",
+          "url": "https://www.google.com/search?q=%EC%9D%B8%EC%88%98%20%ED%95%A9%EB%B3%91"
+        }
+      ],
+      "posts": [
+        {
+          "site": "google",
+          "board": "구글 실시간 5위",
+          "title": "인수 합병",
+          "meta": "구글 실시간 5위",
+          "url": "https://www.google.com/search?q=%EC%9D%B8%EC%88%98%20%ED%95%A9%EB%B3%91"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "keyword": "조승우",
+      "category": "이슈",
+      "status": "hot",
+      "scores": {
+        "google": 76
+      },
+      "badges": [
+        {
+          "site": "google",
+          "label": "구글 실시간 6위",
+          "url": "https://www.google.com/search?q=%EC%A1%B0%EC%8A%B9%EC%9A%B0"
+        }
+      ],
+      "posts": [
+        {
+          "site": "google",
+          "board": "구글 실시간 6위",
+          "title": "조승우",
+          "meta": "구글 실시간 6위",
+          "url": "https://www.google.com/search?q=%EC%A1%B0%EC%8A%B9%EC%9A%B0"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "keyword": "기소",
+      "category": "이슈",
+      "status": "hot",
+      "scores": {
+        "google": 72
+      },
+      "badges": [
+        {
+          "site": "google",
+          "label": "구글 실시간 7위",
+          "url": "https://www.google.com/search?q=%EA%B8%B0%EC%86%8C"
+        }
+      ],
+      "posts": [
+        {
+          "site": "google",
+          "board": "구글 실시간 7위",
+          "title": "기소",
+          "meta": "구글 실시간 7위",
+          "url": "https://www.google.com/search?q=%EA%B8%B0%EC%86%8C"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "keyword": "수원시",
+      "category": "이슈",
+      "status": "hot",
+      "scores": {
+        "google": 68
+      },
+      "badges": [
+        {
+          "site": "google",
+          "label": "구글 실시간 8위",
+          "url": "https://www.google.com/search?q=%EC%88%98%EC%9B%90%EC%8B%9C"
+        }
+      ],
+      "posts": [
+        {
+          "site": "google",
+          "board": "구글 실시간 8위",
+          "title": "수원시",
+          "meta": "구글 실시간 8위",
+          "url": "https://www.google.com/search?q=%EC%88%98%EC%9B%90%EC%8B%9C"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "keyword": "에릭센",
+      "category": "이슈",
+      "status": "hot",
+      "scores": {
+        "google": 64
+      },
+      "badges": [
+        {
+          "site": "google",
+          "label": "구글 실시간 9위",
+          "url": "https://www.google.com/search?q=%EC%97%90%EB%A6%AD%EC%84%BC"
+        }
+      ],
+      "posts": [
+        {
+          "site": "google",
+          "board": "구글 실시간 9위",
+          "title": "에릭센",
+          "meta": "구글 실시간 9위",
+          "url": "https://www.google.com/search?q=%EC%97%90%EB%A6%AD%EC%84%BC"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "keyword": "공공기관",
+      "category": "이슈",
+      "status": "hot",
+      "scores": {
+        "google": 60
+      },
+      "badges": [
+        {
+          "site": "google",
+          "label": "구글 실시간 10위",
+          "url": "https://www.google.com/search?q=%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80"
+        }
+      ],
+      "posts": [
+        {
+          "site": "google",
+          "board": "구글 실시간 10위",
+          "title": "공공기관",
+          "meta": "구글 실시간 10위",
+          "url": "https://www.google.com/search?q=%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "keyword": "AI 가수가 판쳐도 절",
+      "category": "이슈",
+      "status": "hot",
+      "scores": {
+        "dc": 56
+      },
+      "badges": [
+        {
+          "site": "dc",
+          "label": "실베 1위",
+          "url": "https://gall.dcinside.com/javascript:;"
+        }
+      ],
+      "posts": [
+        {
+          "site": "dc",
+          "board": "실베 1위",
+          "title": "AI 가수가 판쳐도 절대 대체 못 할 것 같은 라이브 장인은?",
+          "meta": "실베 1위",
+          "url": "https://gall.dcinside.com/javascript:;"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "keyword": "실시간베스트 갤러리 이",
+      "category": "이슈",
+      "status": "hot",
+      "scores": {
+        "dc": 52
+      },
+      "badges": [
+        {
+          "site": "dc",
+          "label": "실베 2위",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=30638&_dcbest=1&page=1"
+        }
+      ],
+      "posts": [
+        {
+          "site": "dc",
+          "board": "실베 2위",
+          "title": "실시간베스트 갤러리 이용 안내",
+          "meta": "실베 2위",
+          "url": "https://gall.dcinside.com/board/view/?id=dcbest&no=30638&_dcbest=1&page=1"
+        }
+      ]
+    }
+  ]
+}
