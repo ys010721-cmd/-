@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-09 22:05:14",
+  "updated_at": "2026-12-09 23:14:49",
   "trends": [
     {
       "id": 1,
-      "keyword": "이민정",
+      "keyword": "주차",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EB%AF%BC%EC%A0%95"
+          "url": "https://www.google.com/search?q=%EC%A3%BC%EC%B0%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "이민정",
+          "title": "주차",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EB%AF%BC%EC%A0%95"
+          "url": "https://www.google.com/search?q=%EC%A3%BC%EC%B0%A8"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "강진광주고속도로",
+      "keyword": "송혜교",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EA%B0%95%EC%A7%84%EA%B4%91%EC%A3%BC%EA%B3%A0%EC%86%8D%EB%8F%84%EB%A1%9C"
+          "url": "https://www.google.com/search?q=%EC%86%A1%ED%98%9C%EA%B5%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "강진광주고속도로",
+          "title": "송혜교",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EA%B0%95%EC%A7%84%EA%B4%91%EC%A3%BC%EA%B3%A0%EC%86%8D%EB%8F%84%EB%A1%9C"
+          "url": "https://www.google.com/search?q=%EC%86%A1%ED%98%9C%EA%B5%90"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "арсенал – реал",
+      "keyword": "soxl",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%D0%B0%D1%80%D1%81%D0%B5%D0%BD%D0%B0%D0%BB%20%E2%80%93%20%D1%80%D0%B5%D0%B0%D0%BB%20%D0%BC%D0%B0%D0%B4%D1%80%D0%B8%D0%B4"
+          "url": "https://www.google.com/search?q=soxl"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "арсенал – реал мадрид",
+          "title": "soxl",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%D0%B0%D1%80%D1%81%D0%B5%D0%BD%D0%B0%D0%BB%20%E2%80%93%20%D1%80%D0%B5%D0%B0%D0%BB%20%D0%BC%D0%B0%D0%B4%D1%80%D0%B8%D0%B4"
+          "url": "https://www.google.com/search?q=soxl"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "uefa champions",
+      "keyword": "mu",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=uefa%20champions%20league"
+          "url": "https://www.google.com/search?q=mu"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "uefa champions league",
+          "title": "mu",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=uefa%20champions%20league"
+          "url": "https://www.google.com/search?q=mu"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "챔피언스리그 경기",
+      "keyword": "skhy",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%B1%94%ED%94%BC%EC%96%B8%EC%8A%A4%EB%A6%AC%EA%B7%B8%20%EA%B2%BD%EA%B8%B0"
+          "url": "https://www.google.com/search?q=skhy"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "챔피언스리그 경기",
+          "title": "skhy",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%B1%94%ED%94%BC%EC%96%B8%EC%8A%A4%EB%A6%AC%EA%B7%B8%20%EA%B2%BD%EA%B8%B0"
+          "url": "https://www.google.com/search?q=skhy"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "อาร์เซนอล พบ เ",
+      "keyword": "논술",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%E0%B8%AD%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B9%80%E0%B8%8B%E0%B8%99%E0%B8%AD%E0%B8%A5%20%E0%B8%9E%E0%B8%9A%20%E0%B9%80%E0%B8%A3%E0%B8%AD%E0%B8%B1%E0%B8%A5%E0%B8%A1%E0%B8%B2%E0%B8%94%E0%B8%A3%E0%B8%B4%E0%B8%94"
+          "url": "https://www.google.com/search?q=%EB%85%BC%EC%88%A0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "อาร์เซนอล พบ เรอัลมาดริด",
+          "title": "논술",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%E0%B8%AD%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B9%80%E0%B8%8B%E0%B8%99%E0%B8%AD%E0%B8%A5%20%E0%B8%9E%E0%B8%9A%20%E0%B9%80%E0%B8%A3%E0%B8%AD%E0%B8%B1%E0%B8%A5%E0%B8%A1%E0%B8%B2%E0%B8%94%E0%B8%A3%E0%B8%B4%E0%B8%94"
+          "url": "https://www.google.com/search?q=%EB%85%BC%EC%88%A0"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "arsenal đấu vớ",
+      "keyword": "날씨",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=arsenal%20%C4%91%E1%BA%A5u%20v%E1%BB%9Bi%20real%20madrid"
+          "url": "https://www.google.com/search?q=%EB%82%A0%EC%94%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "arsenal đấu với real madrid",
+          "title": "날씨",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=arsenal%20%C4%91%E1%BA%A5u%20v%E1%BB%9Bi%20real%20madrid"
+          "url": "https://www.google.com/search?q=%EB%82%A0%EC%94%A8"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "챔스",
+      "keyword": "weather",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%B1%94%EC%8A%A4"
+          "url": "https://www.google.com/search?q=weather"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "챔스",
+          "title": "weather",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%B1%94%EC%8A%A4"
+          "url": "https://www.google.com/search?q=weather"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "real madrid",
+      "keyword": "혈당",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=real%20madrid"
+          "url": "https://www.google.com/search?q=%ED%98%88%EB%8B%B9"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "real madrid",
+          "title": "혈당",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=real%20madrid"
+          "url": "https://www.google.com/search?q=%ED%98%88%EB%8B%B9"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "arsenal vs rea",
+      "keyword": "광역철도",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=arsenal%20vs%20real%20madrid"
+          "url": "https://www.google.com/search?q=%EA%B4%91%EC%97%AD%EC%B2%A0%EB%8F%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "arsenal vs real madrid",
+          "title": "광역철도",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=arsenal%20vs%20real%20madrid"
+          "url": "https://www.google.com/search?q=%EA%B4%91%EC%97%AD%EC%B2%A0%EB%8F%84"
         }
       ]
     },
@@ -278,7 +278,7 @@
     },
     {
       "id": 12,
-      "keyword": "[사설] 공무원 해고사유인",
+      "keyword": "‘이력 부풀리기’ 의혹 한",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQemZKdmVnd19vQ2tCSWw0Skd4bFpGWHlVdXllaHZ2akZEVnNxWFMxNXhuSTJBLVNHaGtnMVlSRXIzeVpNUmVPcHQ1VDlWaE8xMERvLURpdUZUWHctZ3M1Y2wzY2RmdWxaUDNNY3FMY3FLeWpMZVkwYU9yX0lidXdLV2VDVTJaUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DYkdFU3RPZS11UkhkWURnNlZmZGxyMF9jWWFicTY3R28ycl9WTG5famdzVm9rSlFkdklKRUZfN3lTZGowWXZvS3NzS1NqY0tlUTM5ZTRMb2dLUQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "[사설] 공무원 해고사유인 허위 학력 기재, 장관이면 괜찮은 건가",
+          "title": "‘이력 부풀리기’ 의혹 한준호, 오늘 인사청문회…잇단 의혹 해소될까",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQemZKdmVnd19vQ2tCSWw0Skd4bFpGWHlVdXllaHZ2akZEVnNxWFMxNXhuSTJBLVNHaGtnMVlSRXIzeVpNUmVPcHQ1VDlWaE8xMERvLURpdUZUWHctZ3M1Y2wzY2RmdWxaUDNNY3FMY3FLeWpMZVkwYU9yX0lidXdLV2VDVTJaUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DYkdFU3RPZS11UkhkWURnNlZmZGxyMF9jWWFicTY3R28ycl9WTG5famdzVm9rSlFkdklKRUZfN3lTZGowWXZvS3NzS1NqY0tlUTM5ZTRMb2dLUQ?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "촉법소년 연령 하향, 가석",
+      "keyword": "형사미성년자 기준 14세→",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1IbkV3eG13andFREoyb2xMc1lQdWs2RmpjNkxDSUFjSktCOW1aNHB1YWZIal9fTllFODE2ODhBMU1tZENIbVR0MnBzWXpFZmRpbDBkVUU1NTZBZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DTEREZTR4c3ZQWWt0TURGUG53eDV4Q0hrSVFwMHBlUHZvN05UY3hKRHhVdFVPZ00xanBEcU56SjVMMGNYZWcxcXg2YnA3dFd4VEg1V2Q5SXdyQnFZN1ZON2MxV3B6am15VjUzdg?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "촉법소년 연령 하향, 가석방 없는 무기형 추진···‘엄벌주의’로 지지율 올리나",
+          "title": "형사미성년자 기준 14세→13세로…'가석방 없는 무기형'도 도입",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1IbkV3eG13andFREoyb2xMc1lQdWs2RmpjNkxDSUFjSktCOW1aNHB1YWZIal9fTllFODE2ODhBMU1tZENIbVR0MnBzWXpFZmRpbDBkVUU1NTZBZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DTEREZTR4c3ZQWWt0TURGUG53eDV4Q0hrSVFwMHBlUHZvN05UY3hKRHhVdFVPZ00xanBEcU56SjVMMGNYZWcxcXg2YnA3dFd4VEg1V2Q5SXdyQnFZN1ZON2MxV3B6am15VjUzdg?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "철도노조, 파업 9시간 앞",
+      "keyword": "강원 최대 75.5㎝ '눈",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,16 +338,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96ZnB0cnN6OXpUUFdlSEdwLXYydkhmNDNQLWhSYm15bG5iV1NBSlVRRmhSY213cTRwX3h1QWFtcHk2NFhrMTBtVy12QmhueHVrSGZDWC1YY3ljUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wWDR0TEZ3UjVKYVVwMTM2VmdMS3ZzTUkyajVWbnQ3ZG11UUNJQ0drRlBLcHd0Q3BWUlJzeU1HVmpoTW1xbkVnSXhjQVpvUWNuYUh2MWRsSmtHYkRw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "철도노조, 파업 9시간 앞두고 잠정합의…오늘 열차 '정상 운행'",
+          "title": "강원 최대 75.5㎝ '눈벼락' 산지에 20㎝ 더…경북도 '대설특보'",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96ZnB0cnN6OXpUUFdlSEdwLXYydkhmNDNQLWhSYm15bG5iV1NBSlVRRmhSY213cTRwX3h1QWFtcHk2NFhrMTBtVy12QmhueHVrSGZDWC1YY3ljUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wWDR0TEZ3UjVKYVVwMTM2VmdMS3ZzTUkyajVWbnQ3ZG11UUNJQ0drRlBLcHd0Q3BWUlJzeU1HVmpoTW1xbkVnSXhjQVpvUWNuYUh2MWRsSmtHYkRw?oc=5"
         }
       ]
     },
