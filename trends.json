@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-09 18:49:03",
+  "updated_at": "2026-12-09 19:57:59",
   "trends": [
     {
       "id": 1,
-      "keyword": "미국 금리",
+      "keyword": "금리",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,16 +13,16 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%AF%B8%EA%B5%AD%20%EA%B8%88%EB%A6%AC"
+          "url": "https://www.google.com/search?q=%EA%B8%88%EB%A6%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "미국 금리",
+          "title": "금리",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%AF%B8%EA%B5%AD%20%EA%B8%88%EB%A6%AC"
+          "url": "https://www.google.com/search?q=%EA%B8%88%EB%A6%AC"
         }
       ]
     },
@@ -203,7 +203,7 @@
     },
     {
       "id": 9,
-      "keyword": "조승우",
+      "keyword": "선박",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%A1%B0%EC%8A%B9%EC%9A%B0"
+          "url": "https://www.google.com/search?q=%EC%84%A0%EB%B0%95"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "조승우",
+          "title": "선박",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%A1%B0%EC%8A%B9%EC%9A%B0"
+          "url": "https://www.google.com/search?q=%EC%84%A0%EB%B0%95"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "기소",
+      "keyword": "조승우",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EA%B8%B0%EC%86%8C"
+          "url": "https://www.google.com/search?q=%EC%A1%B0%EC%8A%B9%EC%9A%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "기소",
+          "title": "조승우",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EA%B8%B0%EC%86%8C"
+          "url": "https://www.google.com/search?q=%EC%A1%B0%EC%8A%B9%EC%9A%B0"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "민주 “당당하게 조희대 탄",
+      "keyword": "한준호 ‘신뢰도 나락’…과",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBYZzdWTk0tbXZycHlWZDFfTmZqaXlraTFIM1F3U3BPOHU1MFNNcWxPMEJXd0ZOaFdlZDgxRnNYY2VlTUVWRktfZ0FxeG1NM0NwSFFUdk5jUFpKT2Jia09Pejk2eEJubDFCYzVTMjFZYU55TjJl?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBUZnNEVnc3Wklra0NaZTl3bVV3aVV3dTZIMDNmSXRMX0dBUzdQQkFxSGpQZEdaaWtlWmxHeC1USlVNZ2J4WjBHZkZTUUZIX2oybEhYVWJFZzNBb0liUUJPSEJPbkl0M3RuRkE?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "민주 “당당하게 조희대 탄핵 개시”…국힘, 탁상 내리치며 격렬 반발",
+          "title": "한준호 ‘신뢰도 나락’…과장·거짓·편법 논란 속 자격 입증할 수 있을까",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBYZzdWTk0tbXZycHlWZDFfTmZqaXlraTFIM1F3U3BPOHU1MFNNcWxPMEJXd0ZOaFdlZDgxRnNYY2VlTUVWRktfZ0FxeG1NM0NwSFFUdk5jUFpKT2Jia09Pejk2eEJubDFCYzVTMjFZYU55TjJl?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBUZnNEVnc3Wklra0NaZTl3bVV3aVV3dTZIMDNmSXRMX0dBUzdQQkFxSGpQZEdaaWtlWmxHeC1USlVNZ2J4WjBHZkZTUUZIX2oybEhYVWJFZzNBb0liUUJPSEJPbkl0M3RuRkE?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "조국혁신당 청년위 “신뢰 ",
+      "keyword": "[한국은 지금] 범여권 5",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1mRXVuNzZKQmdlWWR4aTd3cDFZX2dxTXRIaEIwMThtenVaNXFNc1pSQkVwS1o0V3pRNC14b2Fic0NYYzRCQ2ZsTC1OYlJYQ0Y5ZEpzN0F0M3hHRmtuQUdtYV9hb3liN3dSam5PeWZfS1pBbTlDc0FF0gFmQVVfeXFMTUZULWhaYzgxT0lHdjFMLUZCSFpYb1haRTJUUFhUdnB4S1hkczBNbnoycXpqRVlnXzk5LUVfVWFGVGZhT21fUG1xOHIzSno1UlVJenRmWkVGWEh0YWdzcWFMYmdRVHhB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1rd1FKQjROR0VncFlxLVZDZXRtQXNTMlp6VW5lUHh1Tng4ZzFHNUJOR2ZxX01wUHFYR2ZaeVVhWHVMZHhGVVVVUDZuTGRPVm9nenNub0FGMk1wZGZUYnQ1NVpRTFJfSEtzMURKd0RsR3VjUHfSAXZBVV95cUxQd29feG5nblU1bkVMdDRvcGg0dlVVRzUwT2E4RGZsV2RiUHJMYzdyTU1kbHJhSU1acGVoRm4ya3ZoZ2pwcnVQZl9jX3pRQy1aT0JOblJIa3p5WGc2Sm1QeHF4Q2J6MFliN3dnNE9xNU9tMmp5d3FB?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "조국혁신당 청년위 “신뢰 무너진 한준호, 이제 그만 멈추라”",
+          "title": "[한국은 지금] 범여권 5개 정당, 대법원장 탄핵소추안 국회 제출, 10일 표결 예정",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1mRXVuNzZKQmdlWWR4aTd3cDFZX2dxTXRIaEIwMThtenVaNXFNc1pSQkVwS1o0V3pRNC14b2Fic0NYYzRCQ2ZsTC1OYlJYQ0Y5ZEpzN0F0M3hHRmtuQUdtYV9hb3liN3dSam5PeWZfS1pBbTlDc0FF0gFmQVVfeXFMTUZULWhaYzgxT0lHdjFMLUZCSFpYb1haRTJUUFhUdnB4S1hkczBNbnoycXpqRVlnXzk5LUVfVWFGVGZhT21fUG1xOHIzSno1UlVJenRmWkVGWEh0YWdzcWFMYmdRVHhB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1rd1FKQjROR0VncFlxLVZDZXRtQXNTMlp6VW5lUHh1Tng4ZzFHNUJOR2ZxX01wUHFYR2ZaeVVhWHVMZHhGVVVVUDZuTGRPVm9nenNub0FGMk1wZGZUYnQ1NVpRTFJfSEtzMURKd0RsR3VjUHfSAXZBVV95cUxQd29feG5nblU1bkVMdDRvcGg0dlVVRzUwT2E4RGZsV2RiUHJMYzdyTU1kbHJhSU1acGVoRm4ya3ZoZ2pwcnVQZl9jX3pRQy1aT0JOblJIa3p5WGc2Sm1QeHF4Q2J6MFliN3dnNE9xNU9tMmp5d3FB?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "코레일 노사, 잠정 합의안",
+      "keyword": "[속보]‘총파업 D-1’ ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,16 +313,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaldBTWJ4RmtIWnNibGN6bHB6V0l5ejFlWEhwMVl0eFB4cHdDM1NXRlFRb2Jpc3F3OGRPZnl3Zm1aUmZQeGFvZkRZUkNkOFpoQ3J4ci1yV2hPT3FsWXhhaFdNbHFfOHBmd0VMcXlpYXVfb2hQa09KWjVJYlhFN280VWpGdldUY0FHTDVLVUV0LWcwTjlMUllr?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAyTzNJZnZ1LTNpNHpQMUpwcHNVanlUNFhLLXl1OEtUSGhaalpvT2NFTGt1OHBSNjdlMEp4TTlqNDdXYUxySGJVekx1dVluZk13cUxFaWJra1h6QQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "코레일 노사, 잠정 합의안 도출...10일 파업 유보",
+          "title": "[속보]‘총파업 D-1’ 철도 노사, 본교섭 재개…막판 줄다리기",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaldBTWJ4RmtIWnNibGN6bHB6V0l5ejFlWEhwMVl0eFB4cHdDM1NXRlFRb2Jpc3F3OGRPZnl3Zm1aUmZQeGFvZkRZUkNkOFpoQ3J4ci1yV2hPT3FsWXhhaFdNbHFfOHBmd0VMcXlpYXVfb2hQa09KWjVJYlhFN280VWpGdldUY0FHTDVLVUV0LWcwTjlMUllr?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAyTzNJZnZ1LTNpNHpQMUpwcHNVanlUNFhLLXl1OEtUSGhaalpvT2NFTGt1OHBSNjdlMEp4TTlqNDdXYUxySGJVekx1dVluZk13cUxFaWJra1h6QQ?oc=5"
         }
       ]
     },
