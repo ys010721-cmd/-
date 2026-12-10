@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-09 23:14:49",
+  "updated_at": "2026-12-10 00:23:40",
   "trends": [
     {
       "id": 1,
-      "keyword": "주차",
+      "keyword": "김세의",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%A3%BC%EC%B0%A8"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%84%B8%EC%9D%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "주차",
+          "title": "김세의",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%A3%BC%EC%B0%A8"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%84%B8%EC%9D%98"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "송혜교",
+      "keyword": "온누리상품권",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%86%A1%ED%98%9C%EA%B5%90"
+          "url": "https://www.google.com/search?q=%EC%98%A8%EB%88%84%EB%A6%AC%EC%83%81%ED%92%88%EA%B6%8C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "송혜교",
+          "title": "온누리상품권",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%86%A1%ED%98%9C%EA%B5%90"
+          "url": "https://www.google.com/search?q=%EC%98%A8%EB%88%84%EB%A6%AC%EC%83%81%ED%92%88%EA%B6%8C"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "soxl",
+      "keyword": "마라톤",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=soxl"
+          "url": "https://www.google.com/search?q=%EB%A7%88%EB%9D%BC%ED%86%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "soxl",
+          "title": "마라톤",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=soxl"
+          "url": "https://www.google.com/search?q=%EB%A7%88%EB%9D%BC%ED%86%A4"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "mu",
+      "keyword": "에릭 센",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=mu"
+          "url": "https://www.google.com/search?q=%EC%97%90%EB%A6%AD%20%EC%84%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "mu",
+          "title": "에릭 센",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=mu"
+          "url": "https://www.google.com/search?q=%EC%97%90%EB%A6%AD%20%EC%84%BC"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "skhy",
+      "keyword": "이혼",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=skhy"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%ED%98%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "skhy",
+          "title": "이혼",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=skhy"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%ED%98%BC"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "논술",
+      "keyword": "동복댐",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%85%BC%EC%88%A0"
+          "url": "https://www.google.com/search?q=%EB%8F%99%EB%B3%B5%EB%8C%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "논술",
+          "title": "동복댐",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%85%BC%EC%88%A0"
+          "url": "https://www.google.com/search?q=%EB%8F%99%EB%B3%B5%EB%8C%90"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "날씨",
+      "keyword": "브로드컴 주가",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%82%A0%EC%94%A8"
+          "url": "https://www.google.com/search?q=%EB%B8%8C%EB%A1%9C%EB%93%9C%EC%BB%B4%20%EC%A3%BC%EA%B0%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "날씨",
+          "title": "브로드컴 주가",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%82%A0%EC%94%A8"
+          "url": "https://www.google.com/search?q=%EB%B8%8C%EB%A1%9C%EB%93%9C%EC%BB%B4%20%EC%A3%BC%EA%B0%80"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "weather",
+      "keyword": "일기예보",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=weather"
+          "url": "https://www.google.com/search?q=%EC%9D%BC%EA%B8%B0%EC%98%88%EB%B3%B4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "weather",
+          "title": "일기예보",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=weather"
+          "url": "https://www.google.com/search?q=%EC%9D%BC%EA%B8%B0%EC%98%88%EB%B3%B4"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "혈당",
+      "keyword": "kia 타이거즈",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%ED%98%88%EB%8B%B9"
+          "url": "https://www.google.com/search?q=kia%20%ED%83%80%EC%9D%B4%EA%B1%B0%EC%A6%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "혈당",
+          "title": "kia 타이거즈",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%ED%98%88%EB%8B%B9"
+          "url": "https://www.google.com/search?q=kia%20%ED%83%80%EC%9D%B4%EA%B1%B0%EC%A6%88"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "광역철도",
+      "keyword": "정명훈",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EA%B4%91%EC%97%AD%EC%B2%A0%EB%8F%84"
+          "url": "https://www.google.com/search?q=%EC%A0%95%EB%AA%85%ED%9B%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "광역철도",
+          "title": "정명훈",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EA%B4%91%EC%97%AD%EC%B2%A0%EB%8F%84"
+          "url": "https://www.google.com/search?q=%EC%A0%95%EB%AA%85%ED%9B%88"
         }
       ]
     },
@@ -278,7 +278,7 @@
     },
     {
       "id": 12,
-      "keyword": "‘이력 부풀리기’ 의혹 한",
+      "keyword": "촉법소년 연령 하향, 가석",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DYkdFU3RPZS11UkhkWURnNlZmZGxyMF9jWWFicTY3R28ycl9WTG5famdzVm9rSlFkdklKRUZfN3lTZGowWXZvS3NzS1NqY0tlUTM5ZTRMb2dLUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1IbkV3eG13andFREoyb2xMc1lQdWs2RmpjNkxDSUFjSktCOW1aNHB1YWZIal9fTllFODE2ODhBMU1tZENIbVR0MnBzWXpFZmRpbDBkVUU1NTZBZw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "‘이력 부풀리기’ 의혹 한준호, 오늘 인사청문회…잇단 의혹 해소될까",
+          "title": "촉법소년 연령 하향, 가석방 없는 무기형 추진···‘엄벌주의’로 지지율 올리나",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DYkdFU3RPZS11UkhkWURnNlZmZGxyMF9jWWFicTY3R28ycl9WTG5famdzVm9rSlFkdklKRUZfN3lTZGowWXZvS3NzS1NqY0tlUTM5ZTRMb2dLUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1IbkV3eG13andFREoyb2xMc1lQdWs2RmpjNkxDSUFjSktCOW1aNHB1YWZIal9fTllFODE2ODhBMU1tZENIbVR0MnBzWXpFZmRpbDBkVUU1NTZBZw?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "형사미성년자 기준 14세→",
+      "keyword": "한준호의 허위 이력·인종 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DTEREZTR4c3ZQWWt0TURGUG53eDV4Q0hrSVFwMHBlUHZvN05UY3hKRHhVdFVPZ00xanBEcU56SjVMMGNYZWcxcXg2YnA3dFd4VEg1V2Q5SXdyQnFZN1ZON2MxV3B6am15VjUzdg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQc3J0QkNuZFI3SE1NVjhBLU9RekdUaG5Kd0NaUnFCLUNFaDRqRmZZZmZQeWJpRjFmMnVkVWZ3UUh0VEItV0lqVFA5Zy1FNDhJRk5ZOFB3WUM4MFJxaUJtamprMW91eUVkNmdtUWZoVDRsZmkyM2ZEektPSnVsX1ZjUFYxTnlwSWRJbVNya3pIX1gzeTlGazNVY3IweEFhZw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "형사미성년자 기준 14세→13세로…'가석방 없는 무기형'도 도입",
+          "title": "한준호의 허위 이력·인종 차별... 유럽선 장관·의원 다 날아갔다",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DTEREZTR4c3ZQWWt0TURGUG53eDV4Q0hrSVFwMHBlUHZvN05UY3hKRHhVdFVPZ00xanBEcU56SjVMMGNYZWcxcXg2YnA3dFd4VEg1V2Q5SXdyQnFZN1ZON2MxV3B6am15VjUzdg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQc3J0QkNuZFI3SE1NVjhBLU9RekdUaG5Kd0NaUnFCLUNFaDRqRmZZZmZQeWJpRjFmMnVkVWZ3UUh0VEItV0lqVFA5Zy1FNDhJRk5ZOFB3WUM4MFJxaUJtamprMW91eUVkNmdtUWZoVDRsZmkyM2ZEektPSnVsX1ZjUFYxTnlwSWRJbVNya3pIX1gzeTlGazNVY3IweEFhZw?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "강원 최대 75.5㎝ '눈",
+      "keyword": "“출근길 우산 챙기세요”…",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wWDR0TEZ3UjVKYVVwMTM2VmdMS3ZzTUkyajVWbnQ3ZG11UUNJQ0drRlBLcHd0Q3BWUlJzeU1HVmpoTW1xbkVnSXhjQVpvUWNuYUh2MWRsSmtHYkRw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xaHpTakxQRFp4MVdJZllkc2F0NFRHSnFEMTRlME90Q2JLTU9YSjEteWZsX3pPVDJ0OUN4dFQ3c3JFRVJ5a0xrX3UwcUFVckVWRUNuMUR1MHVnQQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "강원 최대 75.5㎝ '눈벼락' 산지에 20㎝ 더…경북도 '대설특보'",
+          "title": "“출근길 우산 챙기세요”…전국 흐리고 비나 눈",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wWDR0TEZ3UjVKYVVwMTM2VmdMS3ZzTUkyajVWbnQ3ZG11UUNJQ0drRlBLcHd0Q3BWUlJzeU1HVmpoTW1xbkVnSXhjQVpvUWNuYUh2MWRsSmtHYkRw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xaHpTakxQRFp4MVdJZllkc2F0NFRHSnFEMTRlME90Q2JLTU9YSjEteWZsX3pPVDJ0OUN4dFQ3c3JFRVJ5a0xrX3UwcUFVckVWRUNuMUR1MHVnQQ?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "‘제2우주센터’ 고흥 확정",
+      "keyword": "아시안 혐오 타파 앞장서는",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9nVHhPUU5pR2t6Tk83QW54OWhYSzUzQ1VJYjVfc2VIcmduNzJQRXEtQ1lVNWhfWW1YZS1tWlNTeXdIeHFSd29Ia19GZmdUdFA4OFBNVEViclcwS0xabWFqWmkxcFdpWVJPZTNaVGw3YzBsUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWjhqYlk0WlV0cjZtTUN2cUs5OGxEN29JWkVjNlVMSmxWVXVhTkxZRGtVMkxaM2Y5UTdoblNtU3dJc3RPWjBKckpOMlU2WnY5eDdlYlR2YXhfZ3Fpal9TcWkzYUNMY29XRUVJZUFqZ2ZPUEYyMkxfN0QzUGdLQmp5Mk9LN2s?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "‘제2우주센터’ 고흥 확정…재사용 로켓 발사장 들어선다",
+          "title": "아시안 혐오 타파 앞장서는 한국계… 125달러 ‘추모 갈비 오찬’ 완판",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9nVHhPUU5pR2t6Tk83QW54OWhYSzUzQ1VJYjVfc2VIcmduNzJQRXEtQ1lVNWhfWW1YZS1tWlNTeXdIeHFSd29Ia19GZmdUdFA4OFBNVEViclcwS0xabWFqWmkxcFdpWVJPZTNaVGw3YzBsUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWjhqYlk0WlV0cjZtTUN2cUs5OGxEN29JWkVjNlVMSmxWVXVhTkxZRGtVMkxaM2Y5UTdoblNtU3dJc3RPWjBKckpOMlU2WnY5eDdlYlR2YXhfZ3Fpal9TcWkzYUNMY29XRUVJZUFqZ2ZPUEYyMkxfN0QzUGdLQmp5Mk9LN2s?oc=5"
         }
       ]
     }
