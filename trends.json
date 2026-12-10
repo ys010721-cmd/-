@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-10 14:44:49",
+  "updated_at": "2026-12-10 16:21:13",
   "trends": [
     {
       "id": 1,
-      "keyword": "보그",
+      "keyword": "avgo",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%B3%B4%EA%B7%B8"
+          "url": "https://www.google.com/search?q=avgo"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "보그",
+          "title": "avgo",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%B3%B4%EA%B7%B8"
+          "url": "https://www.google.com/search?q=avgo"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "우마무스메",
+      "keyword": "남영호",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%9A%B0%EB%A7%88%EB%AC%B4%EC%8A%A4%EB%A9%94"
+          "url": "https://www.google.com/search?q=%EB%82%A8%EC%98%81%ED%98%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "우마무스메",
+          "title": "남영호",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%9A%B0%EB%A7%88%EB%AC%B4%EC%8A%A4%EB%A9%94"
+          "url": "https://www.google.com/search?q=%EB%82%A8%EC%98%81%ED%98%B8"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "한지현",
+      "keyword": "대한광통신",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EC%A7%80%ED%98%84"
+          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EA%B4%91%ED%86%B5%EC%8B%A0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "한지현",
+          "title": "대한광통신",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EC%A7%80%ED%98%84"
+          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EA%B4%91%ED%86%B5%EC%8B%A0"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "이윤석",
+      "keyword": "보그",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%9C%A4%EC%84%9D"
+          "url": "https://www.google.com/search?q=%EB%B3%B4%EA%B7%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "이윤석",
+          "title": "보그",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%9C%A4%EC%84%9D"
+          "url": "https://www.google.com/search?q=%EB%B3%B4%EA%B7%B8"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "임호선",
+      "keyword": "우마무스메",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%9E%84%ED%98%B8%EC%84%A0"
+          "url": "https://www.google.com/search?q=%EC%9A%B0%EB%A7%88%EB%AC%B4%EC%8A%A4%EB%A9%94"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "임호선",
+          "title": "우마무스메",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%9E%84%ED%98%B8%EC%84%A0"
+          "url": "https://www.google.com/search?q=%EC%9A%B0%EB%A7%88%EB%AC%B4%EC%8A%A4%EB%A9%94"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "손태진",
+      "keyword": "한지현",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%86%90%ED%83%9C%EC%A7%84"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EC%A7%80%ED%98%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "손태진",
+          "title": "한지현",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%86%90%ED%83%9C%EC%A7%84"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EC%A7%80%ED%98%84"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "슈화",
+      "keyword": "이윤석",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%8A%88%ED%99%94"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%9C%A4%EC%84%9D"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "슈화",
+          "title": "이윤석",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%8A%88%ED%99%94"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%9C%A4%EC%84%9D"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "xsmb",
+      "keyword": "임호선",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=xsmb"
+          "url": "https://www.google.com/search?q=%EC%9E%84%ED%98%B8%EC%84%A0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "xsmb",
+          "title": "임호선",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=xsmb"
+          "url": "https://www.google.com/search?q=%EC%9E%84%ED%98%B8%EC%84%A0"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "피클 pc 버전",
+      "keyword": "손태진",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%ED%94%BC%ED%81%B4%20pc%20%EB%B2%84%EC%A0%84"
+          "url": "https://www.google.com/search?q=%EC%86%90%ED%83%9C%EC%A7%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "피클 pc 버전",
+          "title": "손태진",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%ED%94%BC%ED%81%B4%20pc%20%EB%B2%84%EC%A0%84"
+          "url": "https://www.google.com/search?q=%EC%86%90%ED%83%9C%EC%A7%84"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "케이시 델라 로사",
+      "keyword": "슈화",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,141 +238,141 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%BC%80%EC%9D%B4%EC%8B%9C%20%EB%8D%B8%EB%9D%BC%20%EB%A1%9C%EC%82%AC"
+          "url": "https://www.google.com/search?q=%EC%8A%88%ED%99%94"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "케이시 델라 로사",
+          "title": "슈화",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%BC%80%EC%9D%B4%EC%8B%9C%20%EB%8D%B8%EB%9D%BC%20%EB%A1%9C%EC%82%AC"
+          "url": "https://www.google.com/search?q=%EC%8A%88%ED%99%94"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "사상 첫 대법원장 탄핵안 ",
+      "keyword": "ëë¤ì±í",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "naver": 67
+        "x": 67
       },
       "badges": [
         {
-          "site": "naver",
-          "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB0MXduR0pmTi1vdE43aDVqa3FPQTBCQm01OHkzSE9RVENnZXFVdXJSSHRNWWNnLUlMaWltNzJUQjd6OW5OcGFJYjF5SEtIVk9OaWJPTXRqSFp2RkxVT09aVDBKaGtXalh4N184NEhyYzdxVjJR?oc=5"
+          "site": "x",
+          "label": "X 트렌드 1위",
+          "url": "https://x.com/search?q=%C3%AB%C2%9E%C2%9C%C3%AB%C2%8D%C2%A4%C3%AC%C2%B1%C2%84%C3%AD%C2%8C"
         }
       ],
       "posts": [
         {
-          "site": "naver",
-          "board": "네이버·뉴스 1위",
-          "title": "사상 첫 대법원장 탄핵안 통과…“역사적 사명감” “역사의 죄인”",
-          "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB0MXduR0pmTi1vdE43aDVqa3FPQTBCQm01OHkzSE9RVENnZXFVdXJSSHRNWWNnLUlMaWltNzJUQjd6OW5OcGFJYjF5SEtIVk9OaWJPTXRqSFp2RkxVT09aVDBKaGtXalh4N184NEhyYzdxVjJR?oc=5"
+          "site": "x",
+          "board": "X 트렌드 1위",
+          "title": "ëë¤ì±í",
+          "meta": "X 트렌드 1위",
+          "url": "https://x.com/search?q=%C3%AB%C2%9E%C2%9C%C3%AB%C2%8D%C2%A4%C3%AC%C2%B1%C2%84%C3%AD%C2%8C"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "골수 기증했다는 한준호, ",
+      "keyword": "ê¼¬ë¤ 1805",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "naver": 64
+        "x": 64
       },
       "badges": [
         {
-          "site": "naver",
-          "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5PdWJhMjNyd2dUVEZCWExvd1pfSDJSWm45cmVGSWdMOGxfYTVIQi1yU0FNMWUzWkN3ZllnUUJuWlBNbG9OLXJ5Tm93dVQ2ZjdTa25aNEotMW4tOERHX2NGdnJEOGI0bG1sdTN0cjA2eWxwY3FEX2hN0gFmQVVfeXFMUHBodFVWazEzbTFQS2k3TXdRQXVqT3JnZm8yXzdBMzhSUUcwdERGcHVMbTV4cktJeWo4NDBUTVhBWEEyQTBocE5YNlh4aE1pMHM5MXY0dk9jcG1XYTBrbzhnd3ZyUUJ3?oc=5"
+          "site": "x",
+          "label": "X 트렌드 2위",
+          "url": "https://x.com/search?q=%C3%AA%C2%BC%C2%AC%C3%AB%C2%93%C2%A4%201805"
         }
       ],
       "posts": [
         {
-          "site": "naver",
-          "board": "네이버·뉴스 2위",
-          "title": "골수 기증했다는 한준호, 기록 들이대자 “헌혈이었다…죄송”",
-          "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5PdWJhMjNyd2dUVEZCWExvd1pfSDJSWm45cmVGSWdMOGxfYTVIQi1yU0FNMWUzWkN3ZllnUUJuWlBNbG9OLXJ5Tm93dVQ2ZjdTa25aNEotMW4tOERHX2NGdnJEOGI0bG1sdTN0cjA2eWxwY3FEX2hN0gFmQVVfeXFMUHBodFVWazEzbTFQS2k3TXdRQXVqT3JnZm8yXzdBMzhSUUcwdERGcHVMbTV4cktJeWo4NDBUTVhBWEEyQTBocE5YNlh4aE1pMHM5MXY0dk9jcG1XYTBrbzhnd3ZyUUJ3?oc=5"
+          "site": "x",
+          "board": "X 트렌드 2위",
+          "title": "ê¼¬ë¤ 1805",
+          "meta": "X 트렌드 2위",
+          "url": "https://x.com/search?q=%C3%AA%C2%BC%C2%AC%C3%AB%C2%93%C2%A4%201805"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "주사액에 락스 섞은 방사선",
+      "keyword": "ëë¤í¸ì¹",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "naver": 61
+        "x": 61
       },
       "badges": [
         {
-          "site": "naver",
-          "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9xbjFDTlQ3bzF5QndlNHIxTXRGQy1yMWpCWDZZT05nVHpTN1JFSTJ6UWt5VnRzemNFVEpJZUJRdF8zLUlILWtwZjhlanBuMy1GdXl6NnVTeldMOFNmRHRXZGVsaVJjNFI5RWNIOUFaQmlUdjczeXU00gF3QVVfeXFMT1ZNT01jc0pCQWRwUnlMRHZnUnNhY1NmUWhPa1pRd3lIM0J6RGYtNzR4NXVlalB0LS03ZzBGOGFKTGp0b3RwVDdIM1QtOG1wcHJISnZvdVptMTU4MlByY1lFdk9ZWnZkSWNWcXhDd2JyN1RXMWFxQVk?oc=5"
+          "site": "x",
+          "label": "X 트렌드 3위",
+          "url": "https://x.com/search?q=%C3%AB%C2%9E%C2%9C%C3%AB%C2%8D%C2%A4%C3%AD%C2%8A%C2%B8%C3%AC%C2%B9%C2%9C"
         }
       ],
       "posts": [
         {
-          "site": "naver",
-          "board": "네이버·뉴스 3위",
-          "title": "주사액에 락스 섞은 방사선사 구속‥\"도주 우려\"",
-          "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9xbjFDTlQ3bzF5QndlNHIxTXRGQy1yMWpCWDZZT05nVHpTN1JFSTJ6UWt5VnRzemNFVEpJZUJRdF8zLUlILWtwZjhlanBuMy1GdXl6NnVTeldMOFNmRHRXZGVsaVJjNFI5RWNIOUFaQmlUdjczeXU00gF3QVVfeXFMT1ZNT01jc0pCQWRwUnlMRHZnUnNhY1NmUWhPa1pRd3lIM0J6RGYtNzR4NXVlalB0LS03ZzBGOGFKTGp0b3RwVDdIM1QtOG1wcHJISnZvdVptMTU4MlByY1lFdk9ZWnZkSWNWcXhDd2JyN1RXMWFxQVk?oc=5"
+          "site": "x",
+          "board": "X 트렌드 3위",
+          "title": "ëë¤í¸ì¹",
+          "meta": "X 트렌드 3위",
+          "url": "https://x.com/search?q=%C3%AB%C2%9E%C2%9C%C3%AB%C2%8D%C2%A4%C3%AD%C2%8A%C2%B8%C3%AC%C2%B9%C2%9C"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "국회 정문 앞 ‘분신 추정",
+      "keyword": "ì°½ê¸°í¸ìì",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "naver": 58
+        "x": 58
       },
       "badges": [
         {
-          "site": "naver",
-          "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9yNkNtdmVjb2NHclBacHBtV3VheXlzNW11VGZWWnFuSllPZi1LWV9VRmZZLUxoNzhEU3JuOFBpQ3NQYWZEaEdNcE9PMHkzS1JGN21oTkZvNl9lOElSUHM3TWgzTUlYTE9xVUxrQWVMVTd2UQ?oc=5"
+          "site": "x",
+          "label": "X 트렌드 4위",
+          "url": "https://x.com/search?q=%C3%AC%C2%B0%C2%BD%C3%AA%C2%B8%C2%B0%C3%AD%C2%8A%C2%B8%C3%AC%C2%9C%C2%88%C3%AC%C2%8A%C2%A4"
         }
       ],
       "posts": [
         {
-          "site": "naver",
-          "board": "네이버·뉴스 4위",
-          "title": "국회 정문 앞 ‘분신 추정’ 50대, 윤석열 탄핵 반대 활동해와",
-          "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9yNkNtdmVjb2NHclBacHBtV3VheXlzNW11VGZWWnFuSllPZi1LWV9VRmZZLUxoNzhEU3JuOFBpQ3NQYWZEaEdNcE9PMHkzS1JGN21oTkZvNl9lOElSUHM3TWgzTUlYTE9xVUxrQWVMVTd2UQ?oc=5"
+          "site": "x",
+          "board": "X 트렌드 4위",
+          "title": "ì°½ê¸°í¸ìì¤",
+          "meta": "X 트렌드 4위",
+          "url": "https://x.com/search?q=%C3%AC%C2%B0%C2%BD%C3%AA%C2%B8%C2%B0%C3%AD%C2%8A%C2%B8%C3%AC%C2%9C%C2%88%C3%AC%C2%8A%C2%A4"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "눈비 그친 주말 영하권 추",
+      "keyword": "ë³¼ì¼ì´ë¸",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "naver": 55
+        "x": 55
       },
       "badges": [
         {
-          "site": "naver",
-          "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5IWWVMbHdfd3ZDZXIzU0I0V01fY05lTW11VGFCZjUwanVUSmZkNmN1WVE1em5RcWRKenRENkdPM0pSVkpZNUUxQW04eTNQdG9vMUFQTnpVN2NFdw?oc=5"
+          "site": "x",
+          "label": "X 트렌드 5위",
+          "url": "https://x.com/search?q=%C3%AB%C2%B3%C2%BC%C3%AC%C2%BC%C2%80%C3%AC%C2%9D%C2%B4%C3%AB%C2%85%C2%B8"
         }
       ],
       "posts": [
         {
-          "site": "naver",
-          "board": "네이버·뉴스 5위",
-          "title": "눈비 그친 주말 영하권 추위…아침 빙판길 주의",
-          "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5IWWVMbHdfd3ZDZXIzU0I0V01fY05lTW11VGFCZjUwanVUSmZkNmN1WVE1em5RcWRKenRENkdPM0pSVkpZNUUxQW04eTNQdG9vMUFQTnpVN2NFdw?oc=5"
+          "site": "x",
+          "board": "X 트렌드 5위",
+          "title": "ë³¼ì¼ì´ë¸",
+          "meta": "X 트렌드 5위",
+          "url": "https://x.com/search?q=%C3%AB%C2%B3%C2%BC%C3%AC%C2%BC%C2%80%C3%AC%C2%9D%C2%B4%C3%AB%C2%85%C2%B8"
         }
       ]
     }
