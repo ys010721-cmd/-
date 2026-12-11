@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-11 06:51:59",
+  "updated_at": "2026-12-11 08:48:56",
   "trends": [
     {
       "id": 1,
-      "keyword": "카를로스 테베스",
+      "keyword": "대한민국",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%B9%B4%EB%A5%BC%EB%A1%9C%EC%8A%A4%20%ED%85%8C%EB%B2%A0%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "카를로스 테베스",
+          "title": "대한민국",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%B9%B4%EB%A5%BC%EB%A1%9C%EC%8A%A4%20%ED%85%8C%EB%B2%A0%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "수사",
+      "keyword": "거점국립대학교",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%88%98%EC%82%AC"
+          "url": "https://www.google.com/search?q=%EA%B1%B0%EC%A0%90%EA%B5%AD%EB%A6%BD%EB%8C%80%ED%95%99%EA%B5%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "수사",
+          "title": "거점국립대학교",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%88%98%EC%82%AC"
+          "url": "https://www.google.com/search?q=%EA%B1%B0%EC%A0%90%EA%B5%AD%EB%A6%BD%EB%8C%80%ED%95%99%EA%B5%90"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "마이클 조던",
+      "keyword": "충주시",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%A7%88%EC%9D%B4%ED%81%B4%20%EC%A1%B0%EB%8D%98"
+          "url": "https://www.google.com/search?q=%EC%B6%A9%EC%A3%BC%EC%8B%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "마이클 조던",
+          "title": "충주시",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%A7%88%EC%9D%B4%ED%81%B4%20%EC%A1%B0%EB%8D%98"
+          "url": "https://www.google.com/search?q=%EC%B6%A9%EC%A3%BC%EC%8B%9C"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "인권",
+      "keyword": "치이 카와",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%9D%B8%EA%B6%8C"
+          "url": "https://www.google.com/search?q=%EC%B9%98%EC%9D%B4%20%EC%B9%B4%EC%99%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "인권",
+          "title": "치이 카와",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%9D%B8%EA%B6%8C"
+          "url": "https://www.google.com/search?q=%EC%B9%98%EC%9D%B4%20%EC%B9%B4%EC%99%80"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "권역 응급 의료 센터",
+      "keyword": "홍지윤",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B6%8C%EC%97%AD%20%EC%9D%91%EA%B8%89%20%EC%9D%98%EB%A3%8C%20%EC%84%BC%ED%84%B0"
+          "url": "https://www.google.com/search?q=%ED%99%8D%EC%A7%80%EC%9C%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "권역 응급 의료 센터",
+          "title": "홍지윤",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B6%8C%EC%97%AD%20%EC%9D%91%EA%B8%89%20%EC%9D%98%EB%A3%8C%20%EC%84%BC%ED%84%B0"
+          "url": "https://www.google.com/search?q=%ED%99%8D%EC%A7%80%EC%9C%A4"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "헤비급",
+      "keyword": "호랑이",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%ED%97%A4%EB%B9%84%EA%B8%89"
+          "url": "https://www.google.com/search?q=%ED%98%B8%EB%9E%91%EC%9D%B4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "헤비급",
+          "title": "호랑이",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%ED%97%A4%EB%B9%84%EA%B8%89"
+          "url": "https://www.google.com/search?q=%ED%98%B8%EB%9E%91%EC%9D%B4"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "전주시",
+      "keyword": "정점식",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%A0%84%EC%A3%BC%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EC%A0%95%EC%A0%90%EC%8B%9D"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "전주시",
+          "title": "정점식",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%A0%84%EC%A3%BC%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EC%A0%95%EC%A0%90%EC%8B%9D"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "미라",
+      "keyword": "nba",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%AF%B8%EB%9D%BC"
+          "url": "https://www.google.com/search?q=nba"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "미라",
+          "title": "nba",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%AF%B8%EB%9D%BC"
+          "url": "https://www.google.com/search?q=nba"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "묵인희",
+      "keyword": "네일",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%AC%B5%EC%9D%B8%ED%9D%AC"
+          "url": "https://www.google.com/search?q=%EB%84%A4%EC%9D%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "묵인희",
+          "title": "네일",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%AC%B5%EC%9D%B8%ED%9D%AC"
+          "url": "https://www.google.com/search?q=%EB%84%A4%EC%9D%BC"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "신분증",
+      "keyword": "안세영 경기",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%8B%A0%EB%B6%84%EC%A6%9D"
+          "url": "https://www.google.com/search?q=%EC%95%88%EC%84%B8%EC%98%81%20%EA%B2%BD%EA%B8%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "신분증",
+          "title": "안세영 경기",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%8B%A0%EB%B6%84%EC%A6%9D"
+          "url": "https://www.google.com/search?q=%EC%95%88%EC%84%B8%EC%98%81%20%EA%B2%BD%EA%B8%B0"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "‘조희대 탄핵’ 대법원, ",
+      "keyword": "與곽상언 \"탄핵은 대법원장",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0zZURwUzVPRlc1ZERuZkpGbWlsam5saGVmRkhXZklQWHY5NXdoV2ZmbWZ2dkF3bGRYalpFTUJLaGh5REh2b1JKMzhMNTFSSXlybUpva3hlQmFXdk5JU1ZWb0Zub242aFpnbWFWaTVHeHhidw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOEtuZ1k3S1J0THZRSDdVaE5xR0JxcU9fdGdLc2hwQTJxc0trMi02NXFOZlFBbXJvdlBid1h2Tkt5Vzg2blRxTXBoTmdtc2NObFN0dDNJZzJWV0tkOUlVUWdqR0JIQXRQSHlNRXh4cGphM2xVTXFOYlg1anM5WHZ4bzZVVlo5X1UxZ0F4SUpSeUM?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "‘조희대 탄핵’ 대법원, 천대엽 대행체제 가동…“비통하다” 술렁이는 사법부",
+          "title": "與곽상언 \"탄핵은 대법원장 목 따는 행위... 나는 반대표 던졌다\"",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0zZURwUzVPRlc1ZERuZkpGbWlsam5saGVmRkhXZklQWHY5NXdoV2ZmbWZ2dkF3bGRYalpFTUJLaGh5REh2b1JKMzhMNTFSSXlybUpva3hlQmFXdk5JU1ZWb0Zub242aFpnbWFWaTVHeHhidw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOEtuZ1k3S1J0THZRSDdVaE5xR0JxcU9fdGdLc2hwQTJxc0trMi02NXFOZlFBbXJvdlBid1h2Tkt5Vzg2blRxTXBoTmdtc2NObFN0dDNJZzJWV0tkOUlVUWdqR0JIQXRQSHlNRXh4cGphM2xVTXFOYlg1anM5WHZ4bzZVVlo5X1UxZ0F4SUpSeUM?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "국힘 주진우 “의무병 복무",
+      "keyword": "한준호, 민주 의원들에 문",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1pWTNweE5mcTcxU0l0ejc5QjNNUmZNNnZGSzFEcHlqU1lJTVNFSWFsME5CeGFhckhJcTUtalQzUW4yQnM1dlp2U1cxVVhCVlpnZGpkeFV6NjVnbXdPbUd3ei14bWZBX0E0cHhaMV9DMEcxaDky?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBMWi13NHpxMmtMSlc3TzZxbkVST2ZXc01vT1FybVMxajZuNkNiUWFlaTJYWWVtS2VPVnpIS29BYVIyVVptSTVlb1BSclJ6VjY2UHFpbkxQTVhKRFQ5WFR5T2QxUlJlNHF4amJJS21sSWV3NVQ4?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "국힘 주진우 “의무병 복무 한준호, 아나운서 땐 헌병대라고 해”",
+          "title": "한준호, 민주 의원들에 문자 “잘못된 부분 바로잡고, 책임 있게 소명”",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1pWTNweE5mcTcxU0l0ejc5QjNNUmZNNnZGSzFEcHlqU1lJTVNFSWFsME5CeGFhckhJcTUtalQzUW4yQnM1dlp2U1cxVVhCVlpnZGpkeFV6NjVnbXdPbUd3ei14bWZBX0E0cHhaMV9DMEcxaDky?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBMWi13NHpxMmtMSlc3TzZxbkVST2ZXc01vT1FybVMxajZuNkNiUWFlaTJYWWVtS2VPVnpIS29BYVIyVVptSTVlb1BSclJ6VjY2UHFpbkxQTVhKRFQ5WFR5T2QxUlJlNHF4amJJS21sSWV3NVQ4?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "이례적 ‘겨울 장마’ 일단",
+      "keyword": "서울 약수역 사거리서 승용",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMGc1djcwY01pOUV6aGEwUVBoanhrNU42NGQ4NFNUU3hmZkNuMFZIUENzTXNLZi1uWjcyOVlmdFFFajNpUnVWRTVFbFNGeW93RXU1VFhwUC03eEp4OXkxdlNMZlpjb3l4SmRFZXFaaWUxajBHcEFQMzdfZW5kMVdUdzJGTzAyYzlxLUJDa2lpZ0ExWjdPcXU0?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzSmpBdUFmM25aVVhSQmlTam5hMjJSR2dOLWZadUVjamJFbmZtenVRNkZSbnBua2ppRUJEZ1ZsQ2NpdnJQeVBTal93b1ptN0V4SzRyU3FaaVpiMGs?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "이례적 ‘겨울 장마’ 일단락...주말 강추위 뒤 또 눈·비",
+          "title": "서울 약수역 사거리서 승용차 돌진…보행자 3명 사상",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMGc1djcwY01pOUV6aGEwUVBoanhrNU42NGQ4NFNUU3hmZkNuMFZIUENzTXNLZi1uWjcyOVlmdFFFajNpUnVWRTVFbFNGeW93RXU1VFhwUC03eEp4OXkxdlNMZlpjb3l4SmRFZXFaaWUxajBHcEFQMzdfZW5kMVdUdzJGTzAyYzlxLUJDa2lpZ0ExWjdPcXU0?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzSmpBdUFmM25aVVhSQmlTam5hMjJSR2dOLWZadUVjamJFbmZtenVRNkZSbnBua2ppRUJEZ1ZsQ2NpdnJQeVBTal93b1ptN0V4SzRyU3FaaVpiMGs?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "이 대통령·민주 지지율, ",
+      "keyword": "강유정 \"교통법규 위반 송",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xckR3U3NKdUN2M1pRcURSdTNQQ0NKVUI2U2VfMDA5U2ZzeUVKM2dtaDJYYkRqLVgtS3NBaFB5bk5sNGR5ZURoZUxReTBvb1M3QWFSeEhMVVd2WDBLRXhMVUtIZzMtQUFMT1E?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1sTEZmWndYZzUtNTJmVFJwd3dHT1BGRDdyS29qTWowQ0RZbVNzSjlzN1ppejN1OHhiNnlMQWlyV0U3OE1XWXpjUVBBekw0SFdmNHhxQ1A4VXZHZVdKTFBVYXZBZTl0b3ltbzRuNWlMeHVxby1nUW5xUNIBeEFVX3lxTE5iQmFMNHdqdjIyM1JId2d0WEYzX3V3bVNGOUk5SC1NR1d0UDFoeVlJVjZ0akN3d0ljYzJ2NW1KV2pTQlNMSmhZMXhMRWFRbnk1VVJKTW40SDFTU1VEbVdVOVpEX096d2tlRUR6OTB6dHNsSVNYNGpDUA?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "이 대통령·민주 지지율, 현 정부 출범 후 ‘최저’ [갤럽]",
+          "title": "강유정 \"교통법규 위반 송구\"‥세금 체납엔 \"납부했지만 불찰\"",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xckR3U3NKdUN2M1pRcURSdTNQQ0NKVUI2U2VfMDA5U2ZzeUVKM2dtaDJYYkRqLVgtS3NBaFB5bk5sNGR5ZURoZUxReTBvb1M3QWFSeEhMVVd2WDBLRXhMVUtIZzMtQUFMT1E?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1sTEZmWndYZzUtNTJmVFJwd3dHT1BGRDdyS29qTWowQ0RZbVNzSjlzN1ppejN1OHhiNnlMQWlyV0U3OE1XWXpjUVBBekw0SFdmNHhxQ1A4VXZHZVdKTFBVYXZBZTl0b3ltbzRuNWlMeHVxby1nUW5xUNIBeEFVX3lxTE5iQmFMNHdqdjIyM1JId2d0WEYzX3V3bVNGOUk5SC1NR1d0UDFoeVlJVjZ0akN3d0ljYzJ2NW1KV2pTQlNMSmhZMXhMRWFRbnk1VVJKTW40SDFTU1VEbVdVOVpEX096d2tlRUR6OTB6dHNsSVNYNGpDUA?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "네타냐후, 실각 직후 ‘재",
+      "keyword": "이례적 ‘겨울 장마’ 일단",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBDVTRHWm5MRWF2dHU3SjhnWEZ1VHN1ZTAzVFRNYm81NnQ0YlQ5RndJbWM2Q2k2ellTTEJJQ2lhbENwZVVhVUJrek16YksyRTBnd0dObE1MV3BMTmFCQTVoSFdrdWxxSmRfOU9aWk94MkZpVTA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMGc1djcwY01pOUV6aGEwUVBoanhrNU42NGQ4NFNUU3hmZkNuMFZIUENzTXNLZi1uWjcyOVlmdFFFajNpUnVWRTVFbFNGeW93RXU1VFhwUC03eEp4OXkxdlNMZlpjb3l4SmRFZXFaaWUxajBHcEFQMzdfZW5kMVdUdzJGTzAyYzlxLUJDa2lpZ0ExWjdPcXU0?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "네타냐후, 실각 직후 ‘재집권 도전’ 선언…재판·고령 ‘암초’ 수두룩",
+          "title": "이례적 ‘겨울 장마’ 일단락...주말 강추위 뒤 또 눈·비",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBDVTRHWm5MRWF2dHU3SjhnWEZ1VHN1ZTAzVFRNYm81NnQ0YlQ5RndJbWM2Q2k2ellTTEJJQ2lhbENwZVVhVUJrek16YksyRTBnd0dObE1MV3BMTmFCQTVoSFdrdWxxSmRfOU9aWk94MkZpVTA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMGc1djcwY01pOUV6aGEwUVBoanhrNU42NGQ4NFNUU3hmZkNuMFZIUENzTXNLZi1uWjcyOVlmdFFFajNpUnVWRTVFbFNGeW93RXU1VFhwUC03eEp4OXkxdlNMZlpjb3l4SmRFZXFaaWUxajBHcEFQMzdfZW5kMVdUdzJGTzAyYzlxLUJDa2lpZ0ExWjdPcXU0?oc=5"
         }
       ]
     }
