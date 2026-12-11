@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-11 20:31:37",
+  "updated_at": "2026-12-11 21:40:58",
   "trends": [
     {
       "id": 1,
-      "keyword": "칸",
+      "keyword": "lpba 당구",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%B9%B8"
+          "url": "https://www.google.com/search?q=lpba%20%EB%8B%B9%EA%B5%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "칸",
+          "title": "lpba 당구",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%B9%B8"
+          "url": "https://www.google.com/search?q=lpba%20%EB%8B%B9%EA%B5%AC"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "강성태",
+      "keyword": "칸",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EA%B0%95%EC%84%B1%ED%83%9C"
+          "url": "https://www.google.com/search?q=%EC%B9%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "강성태",
+          "title": "칸",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EA%B0%95%EC%84%B1%ED%83%9C"
+          "url": "https://www.google.com/search?q=%EC%B9%B8"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "한국경제신문",
+      "keyword": "강성태",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EA%B2%BD%EC%A0%9C%EC%8B%A0%EB%AC%B8"
+          "url": "https://www.google.com/search?q=%EA%B0%95%EC%84%B1%ED%83%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "한국경제신문",
+          "title": "강성태",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EA%B2%BD%EC%A0%9C%EC%8B%A0%EB%AC%B8"
+          "url": "https://www.google.com/search?q=%EA%B0%95%EC%84%B1%ED%83%9C"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "청계천",
+      "keyword": "한국경제신문",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%B2%AD%EA%B3%84%EC%B2%9C"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EA%B2%BD%EC%A0%9C%EC%8B%A0%EB%AC%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "청계천",
+          "title": "한국경제신문",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%B2%AD%EA%B3%84%EC%B2%9C"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EA%B2%BD%EC%A0%9C%EC%8B%A0%EB%AC%B8"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "임금",
+      "keyword": "청계천",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%9E%84%EA%B8%88"
+          "url": "https://www.google.com/search?q=%EC%B2%AD%EA%B3%84%EC%B2%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "임금",
+          "title": "청계천",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%9E%84%EA%B8%88"
+          "url": "https://www.google.com/search?q=%EC%B2%AD%EA%B3%84%EC%B2%9C"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "바타",
+      "keyword": "임금",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%B0%94%ED%83%80"
+          "url": "https://www.google.com/search?q=%EC%9E%84%EA%B8%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "바타",
+          "title": "임금",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%B0%94%ED%83%80"
+          "url": "https://www.google.com/search?q=%EC%9E%84%EA%B8%88"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "제임스 매디슨",
+      "keyword": "바타",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%A0%9C%EC%9E%84%EC%8A%A4%20%EB%A7%A4%EB%94%94%EC%8A%A8"
+          "url": "https://www.google.com/search?q=%EB%B0%94%ED%83%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "제임스 매디슨",
+          "title": "바타",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%A0%9C%EC%9E%84%EC%8A%A4%20%EB%A7%A4%EB%94%94%EC%8A%A8"
+          "url": "https://www.google.com/search?q=%EB%B0%94%ED%83%80"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "류현진",
+      "keyword": "제임스 매디슨",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%A5%98%ED%98%84%EC%A7%84"
+          "url": "https://www.google.com/search?q=%EC%A0%9C%EC%9E%84%EC%8A%A4%20%EB%A7%A4%EB%94%94%EC%8A%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "류현진",
+          "title": "제임스 매디슨",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%A5%98%ED%98%84%EC%A7%84"
+          "url": "https://www.google.com/search?q=%EC%A0%9C%EC%9E%84%EC%8A%A4%20%EB%A7%A4%EB%94%94%EC%8A%A8"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "김호중",
+      "keyword": "류현진",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%ED%98%B8%EC%A4%91"
+          "url": "https://www.google.com/search?q=%EB%A5%98%ED%98%84%EC%A7%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "김호중",
+          "title": "류현진",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%ED%98%B8%EC%A4%91"
+          "url": "https://www.google.com/search?q=%EB%A5%98%ED%98%84%EC%A7%84"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "윤혜진",
+      "keyword": "김호중",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%9C%A4%ED%98%9C%EC%A7%84"
+          "url": "https://www.google.com/search?q=%EA%B9%80%ED%98%B8%EC%A4%91"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "윤혜진",
+          "title": "김호중",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%9C%A4%ED%98%9C%EC%A7%84"
+          "url": "https://www.google.com/search?q=%EA%B9%80%ED%98%B8%EC%A4%91"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "진보 시민단체도 “한준호 ",
+      "keyword": "한준호 부정 여론 커져도…",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,16 +263,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBReW42XzJQaVR5WVZVd1ZXMzUtb3IwWTZRU29lYi1ta3ZCV3BTTTk1eDBxVkJWdWZlRmpwbHFEYTNYM25OdkhJamh6NDdyQ3JSTU1SRFBCcmtDeFdERDBjY1RhaVhZeDc4ZDNxSkhTOWMxV0JTS1lN0gFmQVVfeXFMT1I2WTFESi0tT2xuVUw2cGZndUNCQks3OENhcWhBd1RjeXhCdmlfbW9yOXdBSnp4eGR4a3hXTnNDSTJUU2dBd01VbzVZNGNXcFJ6Ml9OeUI4ZXIxbTR6MXVENkc0OHRR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ucGJxZ0hVTktMM2s1ZVpWS1EwVWptLUxDUFE5ektEeGZfbV9kcEc2R3ZiN1lFN0hTT181QTRzN1docWtUYTMycldyS2xBajI3WlBKY2JGR2M2UUtFQlhFZmRnR2hycE9lRGZN?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "진보 시민단체도 “한준호 안돼”… 청문회 뒤 사퇴 요구 더 커졌다",
+          "title": "한준호 부정 여론 커져도…청와대 내부엔 ‘인선 강행’ 기류",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBReW42XzJQaVR5WVZVd1ZXMzUtb3IwWTZRU29lYi1ta3ZCV3BTTTk1eDBxVkJWdWZlRmpwbHFEYTNYM25OdkhJamh6NDdyQ3JSTU1SRFBCcmtDeFdERDBjY1RhaVhZeDc4ZDNxSkhTOWMxV0JTS1lN0gFmQVVfeXFMT1I2WTFESi0tT2xuVUw2cGZndUNCQks3OENhcWhBd1RjeXhCdmlfbW9yOXdBSnp4eGR4a3hXTnNDSTJUU2dBd01VbzVZNGNXcFJ6Ml9OeUI4ZXIxbTR6MXVENkc0OHRR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ucGJxZ0hVTktMM2s1ZVpWS1EwVWptLUxDUFE5ektEeGZfbV9kcEc2R3ZiN1lFN0hTT181QTRzN1docWtUYTMycldyS2xBajI3WlBKY2JGR2M2UUtFQlhFZmRnR2hycE9lRGZN?oc=5"
         }
       ]
     },
@@ -328,7 +328,7 @@
     },
     {
       "id": 14,
-      "keyword": "아이젠코트 총리 체제의 새",
+      "keyword": "李 국정 지지율 35%, ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9NTUQwbDFEQ1RueEFoNUkyd09rdXE4MjE3ZjBnUFEyYUVsYUk0Qk1CMWpwN2RYZ0xxLUFHV041ZnZHRTdRYUZCQUtSQ3pTRlM3bmFxYVRQck9vZjRDX0JnN0RiV3Ytd9IBaEFVX3lxTE82cjFvNkI3MkJtbWhVTkZkM1FreE9QZkpNUDJKTV9DS2ltX0hUU0V6cXVzQ2owbmNxTXp5TklhZWpQV3R2VlhVaEE0d2VBODkxbTlTLTBMb2JkLWt6bWxFV2RvaE9mSklq?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1OSklUV0o0Xzk5Zlc5TUtxQXBMX25EUmttM1laV2RlVDZKVkx5aXhUWGVTTnhnMkpZVVNpRW1UNTBDUjRhSU1kdnVaR1I5RFNYelh1dEVPWFhOalJ2N05rLTdPUTdLUjlaMjFNM0RoM1NxMDdPNmhJ0gFmQVVfeXFMT1huQzY0UWJDdXQ0VmZWdjZuTE9McXNHV1pVWHRYMTNvU09waDNNSGdjUVRGalVvbFZIZDEzcGgtZWxsN0xlcVVhaFBDcXdONU5teTdHdjZuYk9iX1VOY1R3YU1sMGhB?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "아이젠코트 총리 체제의 새 이스라엘 정부 출범",
+          "title": "李 국정 지지율 35%, 정부 출범 이후 최저치",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9NTUQwbDFEQ1RueEFoNUkyd09rdXE4MjE3ZjBnUFEyYUVsYUk0Qk1CMWpwN2RYZ0xxLUFHV041ZnZHRTdRYUZCQUtSQ3pTRlM3bmFxYVRQck9vZjRDX0JnN0RiV3Ytd9IBaEFVX3lxTE82cjFvNkI3MkJtbWhVTkZkM1FreE9QZkpNUDJKTV9DS2ltX0hUU0V6cXVzQ2owbmNxTXp5TklhZWpQV3R2VlhVaEE0d2VBODkxbTlTLTBMb2JkLWt6bWxFV2RvaE9mSklq?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1OSklUV0o0Xzk5Zlc5TUtxQXBMX25EUmttM1laV2RlVDZKVkx5aXhUWGVTTnhnMkpZVVNpRW1UNTBDUjRhSU1kdnVaR1I5RFNYelh1dEVPWFhOalJ2N05rLTdPUTdLUjlaMjFNM0RoM1NxMDdPNmhJ0gFmQVVfeXFMT1huQzY0UWJDdXQ0VmZWdjZuTE9McXNHV1pVWHRYMTNvU09waDNNSGdjUVRGalVvbFZIZDEzcGgtZWxsN0xlcVVhaFBDcXdONU5teTdHdjZuYk9iX1VOY1R3YU1sMGhB?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "李 국정 지지율 35%, ",
+      "keyword": "강금실 “취임땐 방미부터 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1OSklUV0o0Xzk5Zlc5TUtxQXBMX25EUmttM1laV2RlVDZKVkx5aXhUWGVTTnhnMkpZVVNpRW1UNTBDUjRhSU1kdnVaR1I5RFNYelh1dEVPWFhOalJ2N05rLTdPUTdLUjlaMjFNM0RoM1NxMDdPNmhJ0gFmQVVfeXFMT1huQzY0UWJDdXQ0VmZWdjZuTE9McXNHV1pVWHRYMTNvU09waDNNSGdjUVRGalVvbFZIZDEzcGgtZWxsN0xlcVVhaFBDcXdONU5teTdHdjZuYk9iX1VOY1R3YU1sMGhB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA5OTlGYTQ2SUpKNzByN1M1SlBnZWJUaFpOQU9ReGI1SlRGWmdEblg5WExWcTJ3b2JwajAzejVQX3F5OHl2QzRJR3lDTzBLLWtEcnZONGF3T2lkLVFrNW1vdWFDS0YtT2d2ME4wQk9FNy1LZEhKbE0w0gFmQVVfeXFMT3FIbFZfSjhacTZUMVFROHV3d3J5VUxTamEySVpOX2JocGt4eEtFNlJkckZPT1MyeV9xaUFOMmVhbHBwX0RJb05IOTZ6cDFPNmUyRFZYcUU2dmYxb00tZVkyLW05aTVn?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "李 국정 지지율 35%, 정부 출범 이후 최저치",
+          "title": "강금실 “취임땐 방미부터 추진”… 中핵잠 질문엔 “경제쪽을 해서”",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1OSklUV0o0Xzk5Zlc5TUtxQXBMX25EUmttM1laV2RlVDZKVkx5aXhUWGVTTnhnMkpZVVNpRW1UNTBDUjRhSU1kdnVaR1I5RFNYelh1dEVPWFhOalJ2N05rLTdPUTdLUjlaMjFNM0RoM1NxMDdPNmhJ0gFmQVVfeXFMT1huQzY0UWJDdXQ0VmZWdjZuTE9McXNHV1pVWHRYMTNvU09waDNNSGdjUVRGalVvbFZIZDEzcGgtZWxsN0xlcVVhaFBDcXdONU5teTdHdjZuYk9iX1VOY1R3YU1sMGhB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA5OTlGYTQ2SUpKNzByN1M1SlBnZWJUaFpOQU9ReGI1SlRGWmdEblg5WExWcTJ3b2JwajAzejVQX3F5OHl2QzRJR3lDTzBLLWtEcnZONGF3T2lkLVFrNW1vdWFDS0YtT2d2ME4wQk9FNy1LZEhKbE0w0gFmQVVfeXFMT3FIbFZfSjhacTZUMVFROHV3d3J5VUxTamEySVpOX2JocGt4eEtFNlJkckZPT1MyeV9xaUFOMmVhbHBwX0RJb05IOTZ6cDFPNmUyRFZYcUU2dmYxb00tZVkyLW05aTVn?oc=5"
         }
       ]
     }
