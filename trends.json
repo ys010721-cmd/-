@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-11 14:58:31",
+  "updated_at": "2026-12-11 16:27:56",
   "trends": [
     {
       "id": 1,
-      "keyword": "펍지 이스포츠",
+      "keyword": "한국경제신문",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%ED%8E%8D%EC%A7%80%20%EC%9D%B4%EC%8A%A4%ED%8F%AC%EC%B8%A0"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EA%B2%BD%EC%A0%9C%EC%8B%A0%EB%AC%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "펍지 이스포츠",
+          "title": "한국경제신문",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%ED%8E%8D%EC%A7%80%20%EC%9D%B4%EC%8A%A4%ED%8F%AC%EC%B8%A0"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EA%B2%BD%EC%A0%9C%EC%8B%A0%EB%AC%B8"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "펀치 원숭이",
+      "keyword": "청계천",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%ED%8E%80%EC%B9%98%20%EC%9B%90%EC%88%AD%EC%9D%B4"
+          "url": "https://www.google.com/search?q=%EC%B2%AD%EA%B3%84%EC%B2%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "펀치 원숭이",
+          "title": "청계천",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%ED%8E%80%EC%B9%98%20%EC%9B%90%EC%88%AD%EC%9D%B4"
+          "url": "https://www.google.com/search?q=%EC%B2%AD%EA%B3%84%EC%B2%9C"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "김금희",
+      "keyword": "임금",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EA%B8%88%ED%9D%AC"
+          "url": "https://www.google.com/search?q=%EC%9E%84%EA%B8%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "김금희",
+          "title": "임금",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EA%B8%88%ED%9D%AC"
+          "url": "https://www.google.com/search?q=%EC%9E%84%EA%B8%88"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "경유",
+      "keyword": "바타",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EA%B2%BD%EC%9C%A0"
+          "url": "https://www.google.com/search?q=%EB%B0%94%ED%83%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "경유",
+          "title": "바타",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EA%B2%BD%EC%9C%A0"
+          "url": "https://www.google.com/search?q=%EB%B0%94%ED%83%80"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "구속",
+      "keyword": "제임스 매디슨",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B5%AC%EC%86%8D"
+          "url": "https://www.google.com/search?q=%EC%A0%9C%EC%9E%84%EC%8A%A4%20%EB%A7%A4%EB%94%94%EC%8A%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "구속",
+          "title": "제임스 매디슨",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B5%AC%EC%86%8D"
+          "url": "https://www.google.com/search?q=%EC%A0%9C%EC%9E%84%EC%8A%A4%20%EB%A7%A4%EB%94%94%EC%8A%A8"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "전화",
+      "keyword": "류현진",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%A0%84%ED%99%94"
+          "url": "https://www.google.com/search?q=%EB%A5%98%ED%98%84%EC%A7%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "전화",
+          "title": "류현진",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%A0%84%ED%99%94"
+          "url": "https://www.google.com/search?q=%EB%A5%98%ED%98%84%EC%A7%84"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "유홍준",
+      "keyword": "김호중",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%9C%A0%ED%99%8D%EC%A4%80"
+          "url": "https://www.google.com/search?q=%EA%B9%80%ED%98%B8%EC%A4%91"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "유홍준",
+          "title": "김호중",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%9C%A0%ED%99%8D%EC%A4%80"
+          "url": "https://www.google.com/search?q=%EA%B9%80%ED%98%B8%EC%A4%91"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "개고기",
+      "keyword": "윤혜진",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EA%B0%9C%EA%B3%A0%EA%B8%B0"
+          "url": "https://www.google.com/search?q=%EC%9C%A4%ED%98%9C%EC%A7%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "개고기",
+          "title": "윤혜진",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EA%B0%9C%EA%B3%A0%EA%B8%B0"
+          "url": "https://www.google.com/search?q=%EC%9C%A4%ED%98%9C%EC%A7%84"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "은행",
+      "keyword": "펍지 이스포츠",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%9D%80%ED%96%89"
+          "url": "https://www.google.com/search?q=%ED%8E%8D%EC%A7%80%20%EC%9D%B4%EC%8A%A4%ED%8F%AC%EC%B8%A0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "은행",
+          "title": "펍지 이스포츠",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%9D%80%ED%96%89"
+          "url": "https://www.google.com/search?q=%ED%8E%8D%EC%A7%80%20%EC%9D%B4%EC%8A%A4%ED%8F%AC%EC%B8%A0"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "테라파워",
+      "keyword": "김금희",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%ED%85%8C%EB%9D%BC%ED%8C%8C%EC%9B%8C"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EA%B8%88%ED%9D%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "테라파워",
+          "title": "김금희",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%ED%85%8C%EB%9D%BC%ED%8C%8C%EC%9B%8C"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EA%B8%88%ED%9D%AC"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "전국법관대표회의, 21일 ",
+      "keyword": "한준호 부정 여론 커져도…",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tTkNTeENuTzd3RDJNc2tUVlZWcS1sdHhJclRNdUI5YjhoWS1kMDRHOFBGWVNkRG1fUV9UWGJiUmp0NkFma1BoaE5xVDcyZmlIZnd0V2xnS2xZdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ucGJxZ0hVTktMM2s1ZVpWS1EwVWptLUxDUFE5ektEeGZfbV9kcEc2R3ZiN1lFN0hTT181QTRzN1docWtUYTMycldyS2xBajI3WlBKY2JGR2M2UUtFQlhFZmRnR2hycE9lRGZN?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "전국법관대표회의, 21일 임시회의 소집…‘조희대 탄핵소추’ 입장 논의",
+          "title": "한준호 부정 여론 커져도…청와대 내부엔 ‘인선 강행’ 기류",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tTkNTeENuTzd3RDJNc2tUVlZWcS1sdHhJclRNdUI5YjhoWS1kMDRHOFBGWVNkRG1fUV9UWGJiUmp0NkFma1BoaE5xVDcyZmlIZnd0V2xnS2xZdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ucGJxZ0hVTktMM2s1ZVpWS1EwVWptLUxDUFE5ektEeGZfbV9kcEc2R3ZiN1lFN0hTT181QTRzN1docWtUYTMycldyS2xBajI3WlBKY2JGR2M2UUtFQlhFZmRnR2hycE9lRGZN?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "교통위반 38건 강유정 “",
+      "keyword": "전국법관대표회의, 21일 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA1ZVJoWS0tUzU4QXhPMUdoQ1V3Z29XdEZBYW9BRnhnakJCckRRSDVhaVE3RWZoc004cWlCbm9aUDBxMTRlSC0tT2ZSQTN1clVYbXJGSTA1M1l6RjVHcDRXV1djY2QxWi1oNXVBTkQ5anJDbmhNZkJv0gFmQVVfeXFMT1p6WS03X1BRSC1jbkRneFk5eWhkZkR1OWxvVUJ1OUxGZzFlUmNsTXN3eGJSd0EzSFl3RXM4clR3YmJiTk9KUDZ5VjB0MFdJX0hJNnNFeUExcnluQlpVOG5uMzRrenln?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tTkNTeENuTzd3RDJNc2tUVlZWcS1sdHhJclRNdUI5YjhoWS1kMDRHOFBGWVNkRG1fUV9UWGJiUmp0NkFma1BoaE5xVDcyZmlIZnd0V2xnS2xZdw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "교통위반 38건 강유정 “남편이 거의 운전”…배현진 “의사남편 진료시간대”",
+          "title": "전국법관대표회의, 21일 임시회의 소집…‘조희대 탄핵소추’ 입장 논의",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA1ZVJoWS0tUzU4QXhPMUdoQ1V3Z29XdEZBYW9BRnhnakJCckRRSDVhaVE3RWZoc004cWlCbm9aUDBxMTRlSC0tT2ZSQTN1clVYbXJGSTA1M1l6RjVHcDRXV1djY2QxWi1oNXVBTkQ5anJDbmhNZkJv0gFmQVVfeXFMT1p6WS03X1BRSC1jbkRneFk5eWhkZkR1OWxvVUJ1OUxGZzFlUmNsTXN3eGJSd0EzSFl3RXM4clR3YmJiTk9KUDZ5VjB0MFdJX0hJNnNFeUExcnluQlpVOG5uMzRrenln?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tTkNTeENuTzd3RDJNc2tUVlZWcS1sdHhJclRNdUI5YjhoWS1kMDRHOFBGWVNkRG1fUV9UWGJiUmp0NkFma1BoaE5xVDcyZmlIZnd0V2xnS2xZdw?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "[단독] \"4달 만에 수능",
+      "keyword": "교통위반 38건 강유정 “",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9NOWdvbnpYeWlTVmZiYzBrY2NFenUzSFBrczVFZ01raTBvdnJ4ekFOM0VxdXVhTUdaZ05xSEZUX01RTjVfN1hveVBsQVlEb2NBNGloNk13NUpvUmhSYllxT01lLU5HWENOMnc4RWpUZ0lscFU?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA1ZVJoWS0tUzU4QXhPMUdoQ1V3Z29XdEZBYW9BRnhnakJCckRRSDVhaVE3RWZoc004cWlCbm9aUDBxMTRlSC0tT2ZSQTN1clVYbXJGSTA1M1l6RjVHcDRXV1djY2QxWi1oNXVBTkQ5anJDbmhNZkJv0gFmQVVfeXFMT1p6WS03X1BRSC1jbkRneFk5eWhkZkR1OWxvVUJ1OUxGZzFlUmNsTXN3eGJSd0EzSFl3RXM4clR3YmJiTk9KUDZ5VjB0MFdJX0hJNnNFeUExcnluQlpVOG5uMzRrenln?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "[단독] \"4달 만에 수능 1등급\" 또 'AI 부정 논란'? 당사자 첫 인터뷰",
+          "title": "교통위반 38건 강유정 “남편이 거의 운전”…배현진 “의사남편 진료시간대”",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9NOWdvbnpYeWlTVmZiYzBrY2NFenUzSFBrczVFZ01raTBvdnJ4ekFOM0VxdXVhTUdaZ05xSEZUX01RTjVfN1hveVBsQVlEb2NBNGloNk13NUpvUmhSYllxT01lLU5HWENOMnc4RWpUZ0lscFU?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA1ZVJoWS0tUzU4QXhPMUdoQ1V3Z29XdEZBYW9BRnhnakJCckRRSDVhaVE3RWZoc004cWlCbm9aUDBxMTRlSC0tT2ZSQTN1clVYbXJGSTA1M1l6RjVHcDRXV1djY2QxWi1oNXVBTkQ5anJDbmhNZkJv0gFmQVVfeXFMT1p6WS03X1BRSC1jbkRneFk5eWhkZkR1OWxvVUJ1OUxGZzFlUmNsTXN3eGJSd0EzSFl3RXM4clR3YmJiTk9KUDZ5VjB0MFdJX0hJNnNFeUExcnluQlpVOG5uMzRrenln?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "전쟁에서 아들 잃은 이스라",
+      "keyword": "[단독] \"4달 만에 수능",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMnBqSzl1SmNfVXZjN3o2QkVqU3ZXeDVvRlRVNWpZZ010RXMzZUhocjJGMVE3QnRTX19yMU90YlNrNFUxaGZxS1RZWHBrQ01rd0VGUWY0UnBoX2VfVDRPaFd0WlFYbXlWcWhKZ3FOdGFFZzBpSWpSUkZ0eGNCOFJhSjQ4ZXZ6RWhZZHFBbldseXFSQmVBVzctNm1PRFM5Zw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9NOWdvbnpYeWlTVmZiYzBrY2NFenUzSFBrczVFZ01raTBvdnJ4ekFOM0VxdXVhTUdaZ05xSEZUX01RTjVfN1hveVBsQVlEb2NBNGloNk13NUpvUmhSYllxT01lLU5HWENOMnc4RWpUZ0lscFU?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "전쟁에서 아들 잃은 이스라엘 장군, 전쟁 끝낼 수 있을까...막 내린 네타냐후 시대",
+          "title": "[단독] \"4달 만에 수능 1등급\" 또 'AI 부정 논란'? 당사자 첫 인터뷰",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMnBqSzl1SmNfVXZjN3o2QkVqU3ZXeDVvRlRVNWpZZ010RXMzZUhocjJGMVE3QnRTX19yMU90YlNrNFUxaGZxS1RZWHBrQ01rd0VGUWY0UnBoX2VfVDRPaFd0WlFYbXlWcWhKZ3FOdGFFZzBpSWpSUkZ0eGNCOFJhSjQ4ZXZ6RWhZZHFBbldseXFSQmVBVzctNm1PRFM5Zw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9NOWdvbnpYeWlTVmZiYzBrY2NFenUzSFBrczVFZ01raTBvdnJ4ekFOM0VxdXVhTUdaZ05xSEZUX01RTjVfN1hveVBsQVlEb2NBNGloNk13NUpvUmhSYllxT01lLU5HWENOMnc4RWpUZ0lscFU?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "“장난”이라며 10대 여성",
+      "keyword": "상납금 미납 업주와 탈퇴 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZX2tLLU1NV29uR0NfcXZsbTYyVVJIOGNRTFJ6eGszRmVXUElnMG5WN3lKS2NMdVlvblNTSldxdDNqOGFvVXVBbXRRNVY2TzNSal9VcE9LTmNDdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLdU5SS0wyZ1pGSHowbVhubHpBeU5iR09xY1M4NzRIZ0lRU0w0MFkydnhjTXVqZW4zX2o4aXlQREJMak42b3RDa0tkMHdEQS1oa1VNVGRjR0xoUQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "“장난”이라며 10대 여성 다리 아래로 밀친 20대 남성 구속…법원 “도주 우려”",
+          "title": "상납금 미납 업주와 탈퇴 조직원 집단폭행…조폭 ‘장안파’ 일당 18명 검거",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ZX2tLLU1NV29uR0NfcXZsbTYyVVJIOGNRTFJ6eGszRmVXUElnMG5WN3lKS2NMdVlvblNTSldxdDNqOGFvVXVBbXRRNVY2TzNSal9VcE9LTmNDdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLdU5SS0wyZ1pGSHowbVhubHpBeU5iR09xY1M4NzRIZ0lRU0w0MFkydnhjTXVqZW4zX2o4aXlQREJMak42b3RDa0tkMHdEQS1oa1VNVGRjR0xoUQ?oc=5"
         }
       ]
     }
