@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-11 03:33:11",
+  "updated_at": "2026-12-11 05:15:21",
   "trends": [
     {
       "id": 1,
-      "keyword": "이승우",
+      "keyword": "묵인희",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%8A%B9%EC%9A%B0"
+          "url": "https://www.google.com/search?q=%EB%AC%B5%EC%9D%B8%ED%9D%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "이승우",
+          "title": "묵인희",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%8A%B9%EC%9A%B0"
+          "url": "https://www.google.com/search?q=%EB%AC%B5%EC%9D%B8%ED%9D%AC"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "대기 오염",
+      "keyword": "신분증",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B8%B0%20%EC%98%A4%EC%97%BC"
+          "url": "https://www.google.com/search?q=%EC%8B%A0%EB%B6%84%EC%A6%9D"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "대기 오염",
+          "title": "신분증",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B8%B0%20%EC%98%A4%EC%97%BC"
+          "url": "https://www.google.com/search?q=%EC%8B%A0%EB%B6%84%EC%A6%9D"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "사이드카",
+      "keyword": "김다현",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%82%AC%EC%9D%B4%EB%93%9C%EC%B9%B4"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EB%8B%A4%ED%98%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "사이드카",
+          "title": "김다현",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%82%AC%EC%9D%B4%EB%93%9C%EC%B9%B4"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EB%8B%A4%ED%98%84"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "조권",
+      "keyword": "메이플스토리",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%A1%B0%EA%B6%8C"
+          "url": "https://www.google.com/search?q=%EB%A9%94%EC%9D%B4%ED%94%8C%EC%8A%A4%ED%86%A0%EB%A6%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "조권",
+          "title": "메이플스토리",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%A1%B0%EA%B6%8C"
+          "url": "https://www.google.com/search?q=%EB%A9%94%EC%9D%B4%ED%94%8C%EC%8A%A4%ED%86%A0%EB%A6%AC"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "최정",
+      "keyword": "심진화",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%B5%9C%EC%A0%95"
+          "url": "https://www.google.com/search?q=%EC%8B%AC%EC%A7%84%ED%99%94"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "최정",
+          "title": "심진화",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%B5%9C%EC%A0%95"
+          "url": "https://www.google.com/search?q=%EC%8B%AC%EC%A7%84%ED%99%94"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "위성락",
+      "keyword": "일본 u-17 축구 국가대",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%9C%84%EC%84%B1%EB%9D%BD"
+          "url": "https://www.google.com/search?q=%EC%9D%BC%EB%B3%B8%20u-17%20%EC%B6%95%EA%B5%AC%20%EA%B5%AD%EA%B0%80%EB%8C%80%ED%91%9C%ED%8C%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "위성락",
+          "title": "일본 u-17 축구 국가대표팀",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%9C%84%EC%84%B1%EB%9D%BD"
+          "url": "https://www.google.com/search?q=%EC%9D%BC%EB%B3%B8%20u-17%20%EC%B6%95%EA%B5%AC%20%EA%B5%AD%EA%B0%80%EB%8C%80%ED%91%9C%ED%8C%80"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "폴란드",
+      "keyword": "치매",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%ED%8F%B4%EB%9E%80%EB%93%9C"
+          "url": "https://www.google.com/search?q=%EC%B9%98%EB%A7%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "폴란드",
+          "title": "치매",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%ED%8F%B4%EB%9E%80%EB%93%9C"
+          "url": "https://www.google.com/search?q=%EC%B9%98%EB%A7%A4"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "야구",
+      "keyword": "위쳐4",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%95%BC%EA%B5%AC"
+          "url": "https://www.google.com/search?q=%EC%9C%84%EC%B3%904"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "야구",
+          "title": "위쳐4",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%95%BC%EA%B5%AC"
+          "url": "https://www.google.com/search?q=%EC%9C%84%EC%B3%904"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "엔키화이트햇",
+      "keyword": "금융감독원",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%97%94%ED%82%A4%ED%99%94%EC%9D%B4%ED%8A%B8%ED%96%87"
+          "url": "https://www.google.com/search?q=%EA%B8%88%EC%9C%B5%EA%B0%90%EB%8F%85%EC%9B%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "엔키화이트햇",
+          "title": "금융감독원",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%97%94%ED%82%A4%ED%99%94%EC%9D%B4%ED%8A%B8%ED%96%87"
+          "url": "https://www.google.com/search?q=%EA%B8%88%EC%9C%B5%EA%B0%90%EB%8F%85%EC%9B%90"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "박지성",
+      "keyword": "자폭형 무인 항공기",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%B0%95%EC%A7%80%EC%84%B1"
+          "url": "https://www.google.com/search?q=%EC%9E%90%ED%8F%AD%ED%98%95%20%EB%AC%B4%EC%9D%B8%20%ED%95%AD%EA%B3%B5%EA%B8%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "박지성",
+          "title": "자폭형 무인 항공기",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%B0%95%EC%A7%80%EC%84%B1"
+          "url": "https://www.google.com/search?q=%EC%9E%90%ED%8F%AD%ED%98%95%20%EB%AC%B4%EC%9D%B8%20%ED%95%AD%EA%B3%B5%EA%B8%B0"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "민주 “조희대 탄핵안 역사",
+      "keyword": "국힘, 헌재 앞 의총 “조",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5aeE9FbDZDNXVtbDY2SDR2dVdzQlhqVXJhLVAtVFdCU1Bvam1OakdQN2dpSW5rbllkcVJXZkMwS1R2X2U2SHhsckdkVVJ2S2FHMnhKVTRhdFl1RVNFX1NwMGJkR2tmT3N5M09lWXd0eWlzQUZH?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9UNjllRlhVYXNlWGZxSFdVMVNaZF82dm0ydm85d3pFdFFneUVlSU5maktMUGlmbGpGN3BLMlgtT2tsRVlKLVB5T1RYZ3pIeUpONThZUmNOTmU2b1JBcTRUZHBBNVZ0LXFTcEwzZDFQQmdQOXBi?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "민주 “조희대 탄핵안 역사적 사명으로 의결”…역풍 우려 기류도",
+          "title": "국힘, 헌재 앞 의총 “조희대 탄핵안, 속전속결 각하 또는 기각해야”",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5aeE9FbDZDNXVtbDY2SDR2dVdzQlhqVXJhLVAtVFdCU1Bvam1OakdQN2dpSW5rbllkcVJXZkMwS1R2X2U2SHhsckdkVVJ2S2FHMnhKVTRhdFl1RVNFX1NwMGJkR2tmT3N5M09lWXd0eWlzQUZH?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9UNjllRlhVYXNlWGZxSFdVMVNaZF82dm0ydm85d3pFdFFneUVlSU5maktMUGlmbGpGN3BLMlgtT2tsRVlKLVB5T1RYZ3pIeUpONThZUmNOTmU2b1JBcTRUZHBBNVZ0LXFTcEwzZDFQQmdQOXBi?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "주요 일간지 ‘한준호 부적",
+      "keyword": "양부남 “원광보건대서 얼마",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9BeUdjTU9LLUFlWVI3WUo4S295bVR2OTVyekVLSzd3Q0NuN3IzUXFhVm5paE1valhWeVI2UC1oNE1BQTd0cXNTRkpXLXk2M0ZwOTVBZWVtd0NoLTJpeFRKb1BObVhpaDJLYmlNRlp0dnhiYWJT?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2OGNIZ0pWTEIyWlRpNmVJbmlYc2IwUzlOcHQwYTVDV1JUb2kyN1NIUHdTZDF6LVA0X0tGcFdJU3hnWWxjczdURWM2YXlvNGEzd1lPS1N6ZFVmVG9fcWVMemZsOENra2xlYlpEdWxTRk1xQVhr?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "주요 일간지 ‘한준호 부적격’ 한목소리…“청문회 본 청년들 어떻겠나”",
+          "title": "양부남 “원광보건대서 얼마나 영광스럽겠나”…한준호 두둔",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9BeUdjTU9LLUFlWVI3WUo4S295bVR2OTVyekVLSzd3Q0NuN3IzUXFhVm5paE1valhWeVI2UC1oNE1BQTd0cXNTRkpXLXk2M0ZwOTVBZWVtd0NoLTJpeFRKb1BObVhpaDJLYmlNRlp0dnhiYWJT?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2OGNIZ0pWTEIyWlRpNmVJbmlYc2IwUzlOcHQwYTVDV1JUb2kyN1NIUHdTZDF6LVA0X0tGcFdJU3hnWWxjczdURWM2YXlvNGEzd1lPS1N6ZFVmVG9fcWVMemZsOENra2xlYlpEdWxTRk1xQVhr?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "이 대통령 지지율 35%,",
+      "keyword": "이례적 ‘겨울 장마’ 일단",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OejFzUExWbkM2WmtGbjFNakkxSE4yeGRlNl85ek9jczQ2Uk44LWlyZzJwY1lOSEdEM014WUNoUXBZaVc5cHgzYWkyM0ZpQXZaSTB6ZVNtQU01Zw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMGc1djcwY01pOUV6aGEwUVBoanhrNU42NGQ4NFNUU3hmZkNuMFZIUENzTXNLZi1uWjcyOVlmdFFFajNpUnVWRTVFbFNGeW93RXU1VFhwUC03eEp4OXkxdlNMZlpjb3l4SmRFZXFaaWUxajBHcEFQMzdfZW5kMVdUdzJGTzAyYzlxLUJDa2lpZ0ExWjdPcXU0?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "이 대통령 지지율 35%, 취임 후 최저…‘한준호 임명’ 적합 17%·부적합 54%[한국갤럽]",
+          "title": "이례적 ‘겨울 장마’ 일단락...주말 강추위 뒤 또 눈·비",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OejFzUExWbkM2WmtGbjFNakkxSE4yeGRlNl85ek9jczQ2Uk44LWlyZzJwY1lOSEdEM014WUNoUXBZaVc5cHgzYWkyM0ZpQXZaSTB6ZVNtQU01Zw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMGc1djcwY01pOUV6aGEwUVBoanhrNU42NGQ4NFNUU3hmZkNuMFZIUENzTXNLZi1uWjcyOVlmdFFFajNpUnVWRTVFbFNGeW93RXU1VFhwUC03eEp4OXkxdlNMZlpjb3l4SmRFZXFaaWUxajBHcEFQMzdfZW5kMVdUdzJGTzAyYzlxLUJDa2lpZ0ExWjdPcXU0?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "정점식 “상임위 전면 보이",
+      "keyword": "이 대통령 지지율 35%,",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBId2tBV3J2M3dsV0dqSWpFMzVZRlRNRGhIZUw4TGxIWUtmMkoxZ2cyai1XRkNVbm5zbWxPYVpZODc1ckJoMVFYOHVpYTRGQ3pTSWk5LUxtcl95RmVKNVBPM0xwWGEyWTM1bzlNdjFjUXBEWHFXSDA00gFmQVVfeXFMTnprdnFGeEw2QmFRZzQ2WVhMMFhaR0RfOXlZVzNTZ2NKTUhoYVFNalplcDdkMTkzVEZpUTRJV21zNC1YMGtMUG9zOXFDM3Q5Q3VQelhVNU5RalhhdFZuc0JCcVRhamFn?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OejFzUExWbkM2WmtGbjFNakkxSE4yeGRlNl85ek9jczQ2Uk44LWlyZzJwY1lOSEdEM014WUNoUXBZaVc5cHgzYWkyM0ZpQXZaSTB6ZVNtQU01Zw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "정점식 “상임위 전면 보이콧…李대통령, 한준호 지명 철회하라”",
+          "title": "이 대통령 지지율 35%, 취임 후 최저…‘한준호 임명’ 적합 17%·부적합 54%[한국갤럽]",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBId2tBV3J2M3dsV0dqSWpFMzVZRlRNRGhIZUw4TGxIWUtmMkoxZ2cyai1XRkNVbm5zbWxPYVpZODc1ckJoMVFYOHVpYTRGQ3pTSWk5LUxtcl95RmVKNVBPM0xwWGEyWTM1bzlNdjFjUXBEWHFXSDA00gFmQVVfeXFMTnprdnFGeEw2QmFRZzQ2WVhMMFhaR0RfOXlZVzNTZ2NKTUhoYVFNalplcDdkMTkzVEZpUTRJV21zNC1YMGtMUG9zOXFDM3Q5Q3VQelhVNU5RalhhdFZuc0JCcVRhamFn?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OejFzUExWbkM2WmtGbjFNakkxSE4yeGRlNl85ek9jczQ2Uk44LWlyZzJwY1lOSEdEM014WUNoUXBZaVc5cHgzYWkyM0ZpQXZaSTB6ZVNtQU01Zw?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "이례적 ‘겨울 장마’ 일단",
+      "keyword": "경찰, 중수청에 고발된 한",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMGc1djcwY01pOUV6aGEwUVBoanhrNU42NGQ4NFNUU3hmZkNuMFZIUENzTXNLZi1uWjcyOVlmdFFFajNpUnVWRTVFbFNGeW93RXU1VFhwUC03eEp4OXkxdlNMZlpjb3l4SmRFZXFaaWUxajBHcEFQMzdfZW5kMVdUdzJGTzAyYzlxLUJDa2lpZ0ExWjdPcXU0?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zMHk3RFAxSGpIdVdKSFRMSGlmM251a1VaaG9EREtydXVsOXc0bmp2YkZldHhoM0tqREJrUWE2ZXVtVTFJTGtlaUpvaVdhRl84WjZzbncwUW5Pdw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "이례적 ‘겨울 장마’ 일단락...주말 강추위 뒤 또 눈·비",
+          "title": "경찰, 중수청에 고발된 한준호 후보자 사건···‘이해충돌’ 논란에 공수처가 나설까",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMGc1djcwY01pOUV6aGEwUVBoanhrNU42NGQ4NFNUU3hmZkNuMFZIUENzTXNLZi1uWjcyOVlmdFFFajNpUnVWRTVFbFNGeW93RXU1VFhwUC03eEp4OXkxdlNMZlpjb3l4SmRFZXFaaWUxajBHcEFQMzdfZW5kMVdUdzJGTzAyYzlxLUJDa2lpZ0ExWjdPcXU0?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zMHk3RFAxSGpIdVdKSFRMSGlmM251a1VaaG9EREtydXVsOXc0bmp2YkZldHhoM0tqREJrUWE2ZXVtVTFJTGtlaUpvaVdhRl84WjZzbncwUW5Pdw?oc=5"
         }
       ]
     }
