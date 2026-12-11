@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-11 11:56:01",
+  "updated_at": "2026-12-11 13:12:11",
   "trends": [
     {
       "id": 1,
-      "keyword": "강호동",
+      "keyword": "개고기",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EA%B0%95%ED%98%B8%EB%8F%99"
+          "url": "https://www.google.com/search?q=%EA%B0%9C%EA%B3%A0%EA%B8%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "강호동",
+          "title": "개고기",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EA%B0%95%ED%98%B8%EB%8F%99"
+          "url": "https://www.google.com/search?q=%EA%B0%9C%EA%B3%A0%EA%B8%B0"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "kbl",
+      "keyword": "은행",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=kbl"
+          "url": "https://www.google.com/search?q=%EC%9D%80%ED%96%89"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "kbl",
+          "title": "은행",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=kbl"
+          "url": "https://www.google.com/search?q=%EC%9D%80%ED%96%89"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "천천히 강렬하게",
+      "keyword": "테라파워",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%B2%9C%EC%B2%9C%ED%9E%88%20%EA%B0%95%EB%A0%AC%ED%95%98%EA%B2%8C"
+          "url": "https://www.google.com/search?q=%ED%85%8C%EB%9D%BC%ED%8C%8C%EC%9B%8C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "천천히 강렬하게",
+          "title": "테라파워",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%B2%9C%EC%B2%9C%ED%9E%88%20%EA%B0%95%EB%A0%AC%ED%95%98%EA%B2%8C"
+          "url": "https://www.google.com/search?q=%ED%85%8C%EB%9D%BC%ED%8C%8C%EC%9B%8C"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "차승원",
+      "keyword": "양자 컴퓨터",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%B0%A8%EC%8A%B9%EC%9B%90"
+          "url": "https://www.google.com/search?q=%EC%96%91%EC%9E%90%20%EC%BB%B4%ED%93%A8%ED%84%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "차승원",
+          "title": "양자 컴퓨터",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%B0%A8%EC%8A%B9%EC%9B%90"
+          "url": "https://www.google.com/search?q=%EC%96%91%EC%9E%90%20%EC%BB%B4%ED%93%A8%ED%84%B0"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "서울 sk 대 부산 kcc",
+      "keyword": "배그",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%84%9C%EC%9A%B8%20sk%20%EB%8C%80%20%EB%B6%80%EC%82%B0%20kcc"
+          "url": "https://www.google.com/search?q=%EB%B0%B0%EA%B7%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "서울 sk 대 부산 kcc",
+          "title": "배그",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%84%9C%EC%9A%B8%20sk%20%EB%8C%80%20%EB%B6%80%EC%82%B0%20kcc"
+          "url": "https://www.google.com/search?q=%EB%B0%B0%EA%B7%B8"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "birkenstock",
+      "keyword": "펀치",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=birkenstock"
+          "url": "https://www.google.com/search?q=%ED%8E%80%EC%B9%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "birkenstock",
+          "title": "펀치",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=birkenstock"
+          "url": "https://www.google.com/search?q=%ED%8E%80%EC%B9%98"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "삼성 갤럭시 폴드",
+      "keyword": "강호동",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1%20%EA%B0%A4%EB%9F%AD%EC%8B%9C%20%ED%8F%B4%EB%93%9C"
+          "url": "https://www.google.com/search?q=%EA%B0%95%ED%98%B8%EB%8F%99"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "삼성 갤럭시 폴드",
+          "title": "강호동",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1%20%EA%B0%A4%EB%9F%AD%EC%8B%9C%20%ED%8F%B4%EB%93%9C"
+          "url": "https://www.google.com/search?q=%EA%B0%95%ED%98%B8%EB%8F%99"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "박시후",
+      "keyword": "kbl",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%B0%95%EC%8B%9C%ED%9B%84"
+          "url": "https://www.google.com/search?q=kbl"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "박시후",
+          "title": "kbl",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%B0%95%EC%8B%9C%ED%9B%84"
+          "url": "https://www.google.com/search?q=kbl"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "문성고",
+      "keyword": "천천히 강렬하게",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%AC%B8%EC%84%B1%EA%B3%A0"
+          "url": "https://www.google.com/search?q=%EC%B2%9C%EC%B2%9C%ED%9E%88%20%EA%B0%95%EB%A0%AC%ED%95%98%EA%B2%8C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "문성고",
+          "title": "천천히 강렬하게",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%AC%B8%EC%84%B1%EA%B3%A0"
+          "url": "https://www.google.com/search?q=%EC%B2%9C%EC%B2%9C%ED%9E%88%20%EA%B0%95%EB%A0%AC%ED%95%98%EA%B2%8C"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "박상원",
+      "keyword": "차승원",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%B0%95%EC%83%81%EC%9B%90"
+          "url": "https://www.google.com/search?q=%EC%B0%A8%EC%8A%B9%EC%9B%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "박상원",
+          "title": "차승원",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%B0%95%EC%83%81%EC%9B%90"
+          "url": "https://www.google.com/search?q=%EC%B0%A8%EC%8A%B9%EC%9B%90"
         }
       ]
     },
@@ -278,7 +278,7 @@
     },
     {
       "id": 12,
-      "keyword": "한준호, 與의원들에 사과 ",
+      "keyword": "한준호 부정 여론 커져도…",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,16 +288,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPODZuR3NfOFhPazJjdXJBTkRubjl1a05iQlZyUGtnMnFoVW5fcTBJa0RKT0FzOHBiODJtRnVGNjMzZVRNT01GcHNkMF80S0o5YUNzekhkRGYtbVVscE9nZ1h5XzIwU0NWZzVSZXNmSWNlZWhsTnFxVW1OZWhCaXFmUWYwSG9WVzhrZ1RSV2FKaTQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ucGJxZ0hVTktMM2s1ZVpWS1EwVWptLUxDUFE5ektEeGZfbV9kcEc2R3ZiN1lFN0hTT181QTRzN1docWtUYTMycldyS2xBajI3WlBKY2JGR2M2UUtFQlhFZmRnR2hycE9lRGZN?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "한준호, 與의원들에 사과 문자... \"책임있게 소명\" 정면돌파 의지",
+          "title": "한준호 부정 여론 커져도…청와대 내부엔 ‘인선 강행’ 기류",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPODZuR3NfOFhPazJjdXJBTkRubjl1a05iQlZyUGtnMnFoVW5fcTBJa0RKT0FzOHBiODJtRnVGNjMzZVRNT01GcHNkMF80S0o5YUNzekhkRGYtbVVscE9nZ1h5XzIwU0NWZzVSZXNmSWNlZWhsTnFxVW1OZWhCaXFmUWYwSG9WVzhrZ1RSV2FKaTQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ucGJxZ0hVTktMM2s1ZVpWS1EwVWptLUxDUFE5ektEeGZfbV9kcEc2R3ZiN1lFN0hTT181QTRzN1docWtUYTMycldyS2xBajI3WlBKY2JGR2M2UUtFQlhFZmRnR2hycE9lRGZN?oc=5"
         }
       ]
     },
@@ -328,7 +328,7 @@
     },
     {
       "id": 14,
-      "keyword": "이재용 아들 이지호, 해외",
+      "keyword": "이재용 장남 이지호, UA",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9sOFlsQ0wyUWJyOHZ2aGxLSjIwTU9LMVFtbkJkcFhDT1dWU1lQN2l3WHNQZmZHTW5zNFN6UjFHTmRYbmk4Tm1vWG1qbjlHUjdQNElIeFFqWHZFTEd4b0tYMU4zdlgxLVZ4WkE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSzhrS1RpQ2praFp3eFBwQkRXdGhGVHBfZ29tWVFVTDN1YjNld3dTeHZUZXNmdkk3SHVBdEJvTnFuV3JwckNfOUhKb2RPX0FSUm5RLW94dzhTSk9CbHhWR0UwUXZXSnFvS3RMZURWOFBwdXpzZmVlcUUwZmdiQlVYdUdXMmNuTnZIT1Z2RkpZOA?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "이재용 아들 이지호, 해외 파병 자원…UAE서 통역장교로 복무한다",
+          "title": "이재용 장남 이지호, UAE 아크부대 해외 파병 자원",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9sOFlsQ0wyUWJyOHZ2aGxLSjIwTU9LMVFtbkJkcFhDT1dWU1lQN2l3WHNQZmZHTW5zNFN6UjFHTmRYbmk4Tm1vWG1qbjlHUjdQNElIeFFqWHZFTEd4b0tYMU4zdlgxLVZ4WkE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSzhrS1RpQ2praFp3eFBwQkRXdGhGVHBfZ29tWVFVTDN1YjNld3dTeHZUZXNmdkk3SHVBdEJvTnFuV3JwckNfOUhKb2RPX0FSUm5RLW94dzhTSk9CbHhWR0UwUXZXSnFvS3RMZURWOFBwdXpzZmVlcUUwZmdiQlVYdUdXMmNuTnZIT1Z2RkpZOA?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "이 대통령 “자력방위 하고",
+      "keyword": "‘19년 최장기 총리’ 네",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE44S3VXb1VOTkZCZm43cHcwekJLTlE5T2ptSUZEWVZ5d2NfZ2pZbXZWTUF5QlJyX2RDdGhoMjEwT3VSZDFhMkx5Um04ZlF0bFdNSXp5dWZoTVQzamp4TGFmcHpUbzFpaXhpUVE4?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LaTVuVG9lR0JSMEtmRXZ0NkpPWHdkYS14U1lwaVNpX2tGRmdFb2Z1U2trV3pLQ2VCem8teVowazJyRDd5Mk9iWjVCdW12RGU0U0NxeHNhWnl1Zw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "이 대통령 “자력방위 하고도 남아”…미 전략자산 보도 논란 겨냥",
+          "title": "‘19년 최장기 총리’ 네타냐후 실각 후 ‘아이젠코트호’의 과제는···“이스라엘 복구”",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE44S3VXb1VOTkZCZm43cHcwekJLTlE5T2ptSUZEWVZ5d2NfZ2pZbXZWTUF5QlJyX2RDdGhoMjEwT3VSZDFhMkx5Um04ZlF0bFdNSXp5dWZoTVQzamp4TGFmcHpUbzFpaXhpUVE4?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LaTVuVG9lR0JSMEtmRXZ0NkpPWHdkYS14U1lwaVNpX2tGRmdFb2Z1U2trV3pLQ2VCem8teVowazJyRDd5Mk9iWjVCdW12RGU0U0NxeHNhWnl1Zw?oc=5"
         }
       ]
     }
