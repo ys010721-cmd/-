@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-11 16:27:56",
+  "updated_at": "2026-12-11 17:58:17",
   "trends": [
     {
       "id": 1,
-      "keyword": "한국경제신문",
+      "keyword": "칸",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EA%B2%BD%EC%A0%9C%EC%8B%A0%EB%AC%B8"
+          "url": "https://www.google.com/search?q=%EC%B9%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "한국경제신문",
+          "title": "칸",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EA%B2%BD%EC%A0%9C%EC%8B%A0%EB%AC%B8"
+          "url": "https://www.google.com/search?q=%EC%B9%B8"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "청계천",
+      "keyword": "강성태",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%B2%AD%EA%B3%84%EC%B2%9C"
+          "url": "https://www.google.com/search?q=%EA%B0%95%EC%84%B1%ED%83%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "청계천",
+          "title": "강성태",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%B2%AD%EA%B3%84%EC%B2%9C"
+          "url": "https://www.google.com/search?q=%EA%B0%95%EC%84%B1%ED%83%9C"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "임금",
+      "keyword": "한국경제신문",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%9E%84%EA%B8%88"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EA%B2%BD%EC%A0%9C%EC%8B%A0%EB%AC%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "임금",
+          "title": "한국경제신문",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%9E%84%EA%B8%88"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EA%B2%BD%EC%A0%9C%EC%8B%A0%EB%AC%B8"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "바타",
+      "keyword": "청계천",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%B0%94%ED%83%80"
+          "url": "https://www.google.com/search?q=%EC%B2%AD%EA%B3%84%EC%B2%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "바타",
+          "title": "청계천",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%B0%94%ED%83%80"
+          "url": "https://www.google.com/search?q=%EC%B2%AD%EA%B3%84%EC%B2%9C"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "제임스 매디슨",
+      "keyword": "임금",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%A0%9C%EC%9E%84%EC%8A%A4%20%EB%A7%A4%EB%94%94%EC%8A%A8"
+          "url": "https://www.google.com/search?q=%EC%9E%84%EA%B8%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "제임스 매디슨",
+          "title": "임금",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%A0%9C%EC%9E%84%EC%8A%A4%20%EB%A7%A4%EB%94%94%EC%8A%A8"
+          "url": "https://www.google.com/search?q=%EC%9E%84%EA%B8%88"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "류현진",
+      "keyword": "바타",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%A5%98%ED%98%84%EC%A7%84"
+          "url": "https://www.google.com/search?q=%EB%B0%94%ED%83%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "류현진",
+          "title": "바타",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%A5%98%ED%98%84%EC%A7%84"
+          "url": "https://www.google.com/search?q=%EB%B0%94%ED%83%80"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "김호중",
+      "keyword": "제임스 매디슨",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%ED%98%B8%EC%A4%91"
+          "url": "https://www.google.com/search?q=%EC%A0%9C%EC%9E%84%EC%8A%A4%20%EB%A7%A4%EB%94%94%EC%8A%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "김호중",
+          "title": "제임스 매디슨",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%ED%98%B8%EC%A4%91"
+          "url": "https://www.google.com/search?q=%EC%A0%9C%EC%9E%84%EC%8A%A4%20%EB%A7%A4%EB%94%94%EC%8A%A8"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "윤혜진",
+      "keyword": "류현진",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%9C%A4%ED%98%9C%EC%A7%84"
+          "url": "https://www.google.com/search?q=%EB%A5%98%ED%98%84%EC%A7%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "윤혜진",
+          "title": "류현진",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%9C%A4%ED%98%9C%EC%A7%84"
+          "url": "https://www.google.com/search?q=%EB%A5%98%ED%98%84%EC%A7%84"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "펍지 이스포츠",
+      "keyword": "김호중",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%ED%8E%8D%EC%A7%80%20%EC%9D%B4%EC%8A%A4%ED%8F%AC%EC%B8%A0"
+          "url": "https://www.google.com/search?q=%EA%B9%80%ED%98%B8%EC%A4%91"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "펍지 이스포츠",
+          "title": "김호중",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%ED%8E%8D%EC%A7%80%20%EC%9D%B4%EC%8A%A4%ED%8F%AC%EC%B8%A0"
+          "url": "https://www.google.com/search?q=%EA%B9%80%ED%98%B8%EC%A4%91"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "김금희",
+      "keyword": "윤혜진",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EA%B8%88%ED%9D%AC"
+          "url": "https://www.google.com/search?q=%EC%9C%A4%ED%98%9C%EC%A7%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "김금희",
+          "title": "윤혜진",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EA%B8%88%ED%9D%AC"
+          "url": "https://www.google.com/search?q=%EC%9C%A4%ED%98%9C%EC%A7%84"
         }
       ]
     },
@@ -278,7 +278,7 @@
     },
     {
       "id": 12,
-      "keyword": "전국법관대표회의, 21일 ",
+      "keyword": "[사설] 헌재, 대법원장 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,16 +288,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tTkNTeENuTzd3RDJNc2tUVlZWcS1sdHhJclRNdUI5YjhoWS1kMDRHOFBGWVNkRG1fUV9UWGJiUmp0NkFma1BoaE5xVDcyZmlIZnd0V2xnS2xZdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbHNrMG85NGhFOGZOc1U1aUNVVEpScDg0VGdNTVp2QmMxZHdsVFdKOHZmVGh0NEtBazE0NmQzR2xaLW52YXNlczNhc2tsWGZPbjMtN1l1S0g3YV9ndDF5SElJczBjSm9UaksyWGlDdzJRTm5lVFVsYmd6Mm43UTJqbWlTemZ2dw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "전국법관대표회의, 21일 임시회의 소집…‘조희대 탄핵소추’ 입장 논의",
+          "title": "[사설] 헌재, 대법원장 탄핵 심판을 최단시일 내에 결론 내야 한다",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tTkNTeENuTzd3RDJNc2tUVlZWcS1sdHhJclRNdUI5YjhoWS1kMDRHOFBGWVNkRG1fUV9UWGJiUmp0NkFma1BoaE5xVDcyZmlIZnd0V2xnS2xZdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbHNrMG85NGhFOGZOc1U1aUNVVEpScDg0VGdNTVp2QmMxZHdsVFdKOHZmVGh0NEtBazE0NmQzR2xaLW52YXNlczNhc2tsWGZPbjMtN1l1S0g3YV9ndDF5SElJczBjSm9UaksyWGlDdzJRTm5lVFVsYmd6Mm43UTJqbWlTemZ2dw?oc=5"
         }
       ]
     },
@@ -328,7 +328,7 @@
     },
     {
       "id": 14,
-      "keyword": "[단독] \"4달 만에 수능",
+      "keyword": "전쟁에서 아들 잃은 이스라",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9NOWdvbnpYeWlTVmZiYzBrY2NFenUzSFBrczVFZ01raTBvdnJ4ekFOM0VxdXVhTUdaZ05xSEZUX01RTjVfN1hveVBsQVlEb2NBNGloNk13NUpvUmhSYllxT01lLU5HWENOMnc4RWpUZ0lscFU?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMnBqSzl1SmNfVXZjN3o2QkVqU3ZXeDVvRlRVNWpZZ010RXMzZUhocjJGMVE3QnRTX19yMU90YlNrNFUxaGZxS1RZWHBrQ01rd0VGUWY0UnBoX2VfVDRPaFd0WlFYbXlWcWhKZ3FOdGFFZzBpSWpSUkZ0eGNCOFJhSjQ4ZXZ6RWhZZHFBbldseXFSQmVBVzctNm1PRFM5Zw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "[단독] \"4달 만에 수능 1등급\" 또 'AI 부정 논란'? 당사자 첫 인터뷰",
+          "title": "전쟁에서 아들 잃은 이스라엘 장군, 전쟁 끝낼 수 있을까...막 내린 네타냐후 시대",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9NOWdvbnpYeWlTVmZiYzBrY2NFenUzSFBrczVFZ01raTBvdnJ4ekFOM0VxdXVhTUdaZ05xSEZUX01RTjVfN1hveVBsQVlEb2NBNGloNk13NUpvUmhSYllxT01lLU5HWENOMnc4RWpUZ0lscFU?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMnBqSzl1SmNfVXZjN3o2QkVqU3ZXeDVvRlRVNWpZZ010RXMzZUhocjJGMVE3QnRTX19yMU90YlNrNFUxaGZxS1RZWHBrQ01rd0VGUWY0UnBoX2VfVDRPaFd0WlFYbXlWcWhKZ3FOdGFFZzBpSWpSUkZ0eGNCOFJhSjQ4ZXZ6RWhZZHFBbldseXFSQmVBVzctNm1PRFM5Zw?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "상납금 미납 업주와 탈퇴 ",
+      "keyword": "아침 기온 ‘뚝’ 영하권 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLdU5SS0wyZ1pGSHowbVhubHpBeU5iR09xY1M4NzRIZ0lRU0w0MFkydnhjTXVqZW4zX2o4aXlQREJMak42b3RDa0tkMHdEQS1oa1VNVGRjR0xoUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yTF9rQk1HTHhXM3BqWDhvdmREOXZZdWR1amNQUnpOeEx6U1QtTTQ4cHc3allrc0R1RG9vZ1VBUXhmcUZjTVZXYnhMWklJUy1GdVBWTjBCemtpOEU?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "상납금 미납 업주와 탈퇴 조직원 집단폭행…조폭 ‘장안파’ 일당 18명 검거",
+          "title": "아침 기온 ‘뚝’ 영하권 추위…곳곳 안개·살얼음·빙판길",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLdU5SS0wyZ1pGSHowbVhubHpBeU5iR09xY1M4NzRIZ0lRU0w0MFkydnhjTXVqZW4zX2o4aXlQREJMak42b3RDa0tkMHdEQS1oa1VNVGRjR0xoUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yTF9rQk1HTHhXM3BqWDhvdmREOXZZdWR1amNQUnpOeEx6U1QtTTQ4cHc3allrc0R1RG9vZ1VBUXhmcUZjTVZXYnhMWklJUy1GdVBWTjBCemtpOEU?oc=5"
         }
       ]
     }
