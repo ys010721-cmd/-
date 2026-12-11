@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-11 01:59:27",
+  "updated_at": "2026-12-11 03:33:11",
   "trends": [
     {
       "id": 1,
-      "keyword": "야구",
+      "keyword": "이승우",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%95%BC%EA%B5%AC"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%8A%B9%EC%9A%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "야구",
+          "title": "이승우",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%95%BC%EA%B5%AC"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%8A%B9%EC%9A%B0"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "엔키화이트햇",
+      "keyword": "대기 오염",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%97%94%ED%82%A4%ED%99%94%EC%9D%B4%ED%8A%B8%ED%96%87"
+          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B8%B0%20%EC%98%A4%EC%97%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "엔키화이트햇",
+          "title": "대기 오염",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%97%94%ED%82%A4%ED%99%94%EC%9D%B4%ED%8A%B8%ED%96%87"
+          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B8%B0%20%EC%98%A4%EC%97%BC"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "제이비어 브런슨",
+      "keyword": "사이드카",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%A0%9C%EC%9D%B4%EB%B9%84%EC%96%B4%20%EB%B8%8C%EB%9F%B0%EC%8A%A8"
+          "url": "https://www.google.com/search?q=%EC%82%AC%EC%9D%B4%EB%93%9C%EC%B9%B4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "제이비어 브런슨",
+          "title": "사이드카",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%A0%9C%EC%9D%B4%EB%B9%84%EC%96%B4%20%EB%B8%8C%EB%9F%B0%EC%8A%A8"
+          "url": "https://www.google.com/search?q=%EC%82%AC%EC%9D%B4%EB%93%9C%EC%B9%B4"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "메타뮤즈",
+      "keyword": "조권",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%A9%94%ED%83%80%EB%AE%A4%EC%A6%88"
+          "url": "https://www.google.com/search?q=%EC%A1%B0%EA%B6%8C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "메타뮤즈",
+          "title": "조권",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%A9%94%ED%83%80%EB%AE%A4%EC%A6%88"
+          "url": "https://www.google.com/search?q=%EC%A1%B0%EA%B6%8C"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "필라데피아 대 디트로이트",
+      "keyword": "최정",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%ED%95%84%EB%9D%BC%EB%8D%B0%ED%94%BC%EC%95%84%20%EB%8C%80%20%EB%94%94%ED%8A%B8%EB%A1%9C%EC%9D%B4%ED%8A%B8"
+          "url": "https://www.google.com/search?q=%EC%B5%9C%EC%A0%95"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "필라데피아 대 디트로이트",
+          "title": "최정",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%ED%95%84%EB%9D%BC%EB%8D%B0%ED%94%BC%EC%95%84%20%EB%8C%80%20%EB%94%94%ED%8A%B8%EB%A1%9C%EC%9D%B4%ED%8A%B8"
+          "url": "https://www.google.com/search?q=%EC%B5%9C%EC%A0%95"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "twitch",
+      "keyword": "위성락",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=twitch"
+          "url": "https://www.google.com/search?q=%EC%9C%84%EC%84%B1%EB%9D%BD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "twitch",
+          "title": "위성락",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=twitch"
+          "url": "https://www.google.com/search?q=%EC%9C%84%EC%84%B1%EB%9D%BD"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "자동차산업",
+      "keyword": "폴란드",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%9E%90%EB%8F%99%EC%B0%A8%EC%82%B0%EC%97%85"
+          "url": "https://www.google.com/search?q=%ED%8F%B4%EB%9E%80%EB%93%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "자동차산업",
+          "title": "폴란드",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%9E%90%EB%8F%99%EC%B0%A8%EC%82%B0%EC%97%85"
+          "url": "https://www.google.com/search?q=%ED%8F%B4%EB%9E%80%EB%93%9C"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "베트남",
+      "keyword": "야구",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%B2%A0%ED%8A%B8%EB%82%A8"
+          "url": "https://www.google.com/search?q=%EC%95%BC%EA%B5%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "베트남",
+          "title": "야구",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%B2%A0%ED%8A%B8%EB%82%A8"
+          "url": "https://www.google.com/search?q=%EC%95%BC%EA%B5%AC"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "나솔",
+      "keyword": "엔키화이트햇",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%82%98%EC%86%94"
+          "url": "https://www.google.com/search?q=%EC%97%94%ED%82%A4%ED%99%94%EC%9D%B4%ED%8A%B8%ED%96%87"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "나솔",
+          "title": "엔키화이트햇",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%82%98%EC%86%94"
+          "url": "https://www.google.com/search?q=%EC%97%94%ED%82%A4%ED%99%94%EC%9D%B4%ED%8A%B8%ED%96%87"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "cve-2026-14274",
+      "keyword": "박지성",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=cve-2026-142748"
+          "url": "https://www.google.com/search?q=%EB%B0%95%EC%A7%80%EC%84%B1"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "cve-2026-142748",
+          "title": "박지성",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=cve-2026-142748"
+          "url": "https://www.google.com/search?q=%EB%B0%95%EC%A7%80%EC%84%B1"
         }
       ]
     },
@@ -278,7 +278,7 @@
     },
     {
       "id": 12,
-      "keyword": "주진우 “의무병 복무한 한",
+      "keyword": "주요 일간지 ‘한준호 부적",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,16 +288,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MVmF3MjZjdHAxWkhBUDJVTGQyR2MwR2VMMnVuZWF1d0M4Z2U0V2VhYjQ5QkdyamhoaXVOZzQ1dzBYcmtaWXRzMkwyQ3pXTTN6bDZaZk9GTWR5QQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9BeUdjTU9LLUFlWVI3WUo4S295bVR2OTVyekVLSzd3Q0NuN3IzUXFhVm5paE1valhWeVI2UC1oNE1BQTd0cXNTRkpXLXk2M0ZwOTVBZWVtd0NoLTJpeFRKb1BObVhpaDJLYmlNRlp0dnhiYWJT?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "주진우 “의무병 복무한 한준호, 아나운서 땐 헌병대라고 해...청년들 납득하겠나”",
+          "title": "주요 일간지 ‘한준호 부적격’ 한목소리…“청문회 본 청년들 어떻겠나”",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MVmF3MjZjdHAxWkhBUDJVTGQyR2MwR2VMMnVuZWF1d0M4Z2U0V2VhYjQ5QkdyamhoaXVOZzQ1dzBYcmtaWXRzMkwyQ3pXTTN6bDZaZk9GTWR5QQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9BeUdjTU9LLUFlWVI3WUo4S295bVR2OTVyekVLSzd3Q0NuN3IzUXFhVm5paE1valhWeVI2UC1oNE1BQTd0cXNTRkpXLXk2M0ZwOTVBZWVtd0NoLTJpeFRKb1BObVhpaDJLYmlNRlp0dnhiYWJT?oc=5"
         }
       ]
     },
@@ -328,7 +328,7 @@
     },
     {
       "id": 14,
-      "keyword": "방미 위성락 “미국과 핵잠",
+      "keyword": "정점식 “상임위 전면 보이",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9WQWNPaVhCZU9MclZxWTF5RXJxNDRxeFdyRENwS05SVjRpeEY5SmdoTnBlcXRnSGczbVFidXdrczVmTTcwRC1GcjNUalBlUHBrcmthVGVtd1RuaVE3QmxyOHlsWXpYdEpDWTBaYzFMNA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBId2tBV3J2M3dsV0dqSWpFMzVZRlRNRGhIZUw4TGxIWUtmMkoxZ2cyai1XRkNVbm5zbWxPYVpZODc1ckJoMVFYOHVpYTRGQ3pTSWk5LUxtcl95RmVKNVBPM0xwWGEyWTM1bzlNdjFjUXBEWHFXSDA00gFmQVVfeXFMTnprdnFGeEw2QmFRZzQ2WVhMMFhaR0RfOXlZVzNTZ2NKTUhoYVFNalplcDdkMTkzVEZpUTRJV21zNC1YMGtMUG9zOXFDM3Q5Q3VQelhVNU5RalhhdFZuc0JCcVRhamFn?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "방미 위성락 “미국과 핵잠·농축·재처리 협의 신속 재개 합의”",
+          "title": "정점식 “상임위 전면 보이콧…李대통령, 한준호 지명 철회하라”",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9WQWNPaVhCZU9MclZxWTF5RXJxNDRxeFdyRENwS05SVjRpeEY5SmdoTnBlcXRnSGczbVFidXdrczVmTTcwRC1GcjNUalBlUHBrcmthVGVtd1RuaVE3QmxyOHlsWXpYdEpDWTBaYzFMNA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBId2tBV3J2M3dsV0dqSWpFMzVZRlRNRGhIZUw4TGxIWUtmMkoxZ2cyai1XRkNVbm5zbWxPYVpZODc1ckJoMVFYOHVpYTRGQ3pTSWk5LUxtcl95RmVKNVBPM0xwWGEyWTM1bzlNdjFjUXBEWHFXSDA00gFmQVVfeXFMTnprdnFGeEw2QmFRZzQ2WVhMMFhaR0RfOXlZVzNTZ2NKTUhoYVFNalplcDdkMTkzVEZpUTRJV21zNC1YMGtMUG9zOXFDM3Q5Q3VQelhVNU5RalhhdFZuc0JCcVRhamFn?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "네타냐후 축출의 1등 공신",
+      "keyword": "이례적 ‘겨울 장마’ 일단",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTHMtUGEycy1XVnVRaE9WZjlXQ1A1VC1QV00xVm5KbkpHUE1NY1RWcmpRUU5va3J6Q1IxTks0NDR5aTVpNS1vNGFiWGtVTDBYU1EzV0lZTmU4YnVmRTd2bGdUSWgtRkp3bTZmM0NIal9YSk1lRkxVNmFOek9keTJBb1lVZ1k2OHVIVUs5QXh5Z2ZVZmR5dktPcDY1Rk51dw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMGc1djcwY01pOUV6aGEwUVBoanhrNU42NGQ4NFNUU3hmZkNuMFZIUENzTXNLZi1uWjcyOVlmdFFFajNpUnVWRTVFbFNGeW93RXU1VFhwUC03eEp4OXkxdlNMZlpjb3l4SmRFZXFaaWUxajBHcEFQMzdfZW5kMVdUdzJGTzAyYzlxLUJDa2lpZ0ExWjdPcXU0?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "네타냐후 축출의 1등 공신, 초정통파 유대교 정당은 왜 병역에 반대하나",
+          "title": "이례적 ‘겨울 장마’ 일단락...주말 강추위 뒤 또 눈·비",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTHMtUGEycy1XVnVRaE9WZjlXQ1A1VC1QV00xVm5KbkpHUE1NY1RWcmpRUU5va3J6Q1IxTks0NDR5aTVpNS1vNGFiWGtVTDBYU1EzV0lZTmU4YnVmRTd2bGdUSWgtRkp3bTZmM0NIal9YSk1lRkxVNmFOek9keTJBb1lVZ1k2OHVIVUs5QXh5Z2ZVZmR5dktPcDY1Rk51dw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMGc1djcwY01pOUV6aGEwUVBoanhrNU42NGQ4NFNUU3hmZkNuMFZIUENzTXNLZi1uWjcyOVlmdFFFajNpUnVWRTVFbFNGeW93RXU1VFhwUC03eEp4OXkxdlNMZlpjb3l4SmRFZXFaaWUxajBHcEFQMzdfZW5kMVdUdzJGTzAyYzlxLUJDa2lpZ0ExWjdPcXU0?oc=5"
         }
       ]
     }
