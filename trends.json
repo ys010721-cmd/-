@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-11 10:27:26",
+  "updated_at": "2026-12-11 11:56:01",
   "trends": [
     {
       "id": 1,
-      "keyword": "박상원",
+      "keyword": "강호동",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%B0%95%EC%83%81%EC%9B%90"
+          "url": "https://www.google.com/search?q=%EA%B0%95%ED%98%B8%EB%8F%99"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "박상원",
+          "title": "강호동",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%B0%95%EC%83%81%EC%9B%90"
+          "url": "https://www.google.com/search?q=%EA%B0%95%ED%98%B8%EB%8F%99"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "경찰청",
+      "keyword": "kbl",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EA%B2%BD%EC%B0%B0%EC%B2%AD"
+          "url": "https://www.google.com/search?q=kbl"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "경찰청",
+          "title": "kbl",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EA%B2%BD%EC%B0%B0%EC%B2%AD"
+          "url": "https://www.google.com/search?q=kbl"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "제임스 네일",
+      "keyword": "천천히 강렬하게",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%A0%9C%EC%9E%84%EC%8A%A4%20%EB%84%A4%EC%9D%BC"
+          "url": "https://www.google.com/search?q=%EC%B2%9C%EC%B2%9C%ED%9E%88%20%EA%B0%95%EB%A0%AC%ED%95%98%EA%B2%8C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "제임스 네일",
+          "title": "천천히 강렬하게",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%A0%9C%EC%9E%84%EC%8A%A4%20%EB%84%A4%EC%9D%BC"
+          "url": "https://www.google.com/search?q=%EC%B2%9C%EC%B2%9C%ED%9E%88%20%EA%B0%95%EB%A0%AC%ED%95%98%EA%B2%8C"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "경기남부경찰청",
+      "keyword": "차승원",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EA%B2%BD%EA%B8%B0%EB%82%A8%EB%B6%80%EA%B2%BD%EC%B0%B0%EC%B2%AD"
+          "url": "https://www.google.com/search?q=%EC%B0%A8%EC%8A%B9%EC%9B%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "경기남부경찰청",
+          "title": "차승원",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EA%B2%BD%EA%B8%B0%EB%82%A8%EB%B6%80%EA%B2%BD%EC%B0%B0%EC%B2%AD"
+          "url": "https://www.google.com/search?q=%EC%B0%A8%EC%8A%B9%EC%9B%90"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "약수역",
+      "keyword": "서울 sk 대 부산 kcc",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%95%BD%EC%88%98%EC%97%AD"
+          "url": "https://www.google.com/search?q=%EC%84%9C%EC%9A%B8%20sk%20%EB%8C%80%20%EB%B6%80%EC%82%B0%20kcc"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "약수역",
+          "title": "서울 sk 대 부산 kcc",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%95%BD%EC%88%98%EC%97%AD"
+          "url": "https://www.google.com/search?q=%EC%84%9C%EC%9A%B8%20sk%20%EB%8C%80%20%EB%B6%80%EC%82%B0%20kcc"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "왕즈이",
+      "keyword": "birkenstock",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%99%95%EC%A6%88%EC%9D%B4"
+          "url": "https://www.google.com/search?q=birkenstock"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "왕즈이",
+          "title": "birkenstock",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%99%95%EC%A6%88%EC%9D%B4"
+          "url": "https://www.google.com/search?q=birkenstock"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "제레미 비슬리",
+      "keyword": "삼성 갤럭시 폴드",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%A0%9C%EB%A0%88%EB%AF%B8%20%EB%B9%84%EC%8A%AC%EB%A6%AC"
+          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1%20%EA%B0%A4%EB%9F%AD%EC%8B%9C%20%ED%8F%B4%EB%93%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "제레미 비슬리",
+          "title": "삼성 갤럭시 폴드",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%A0%9C%EB%A0%88%EB%AF%B8%20%EB%B9%84%EC%8A%AC%EB%A6%AC"
+          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1%20%EA%B0%A4%EB%9F%AD%EC%8B%9C%20%ED%8F%B4%EB%93%9C"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "000660",
+      "keyword": "박시후",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=000660"
+          "url": "https://www.google.com/search?q=%EB%B0%95%EC%8B%9C%ED%9B%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "000660",
+          "title": "박시후",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=000660"
+          "url": "https://www.google.com/search?q=%EB%B0%95%EC%8B%9C%ED%9B%84"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "서울경찰청",
+      "keyword": "문성고",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%84%9C%EC%9A%B8%EA%B2%BD%EC%B0%B0%EC%B2%AD"
+          "url": "https://www.google.com/search?q=%EB%AC%B8%EC%84%B1%EA%B3%A0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "서울경찰청",
+          "title": "문성고",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%84%9C%EC%9A%B8%EA%B2%BD%EC%B0%B0%EC%B2%AD"
+          "url": "https://www.google.com/search?q=%EB%AC%B8%EC%84%B1%EA%B3%A0"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "김형연",
+      "keyword": "박상원",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%ED%98%95%EC%97%B0"
+          "url": "https://www.google.com/search?q=%EB%B0%95%EC%83%81%EC%9B%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "김형연",
+          "title": "박상원",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%ED%98%95%EC%97%B0"
+          "url": "https://www.google.com/search?q=%EB%B0%95%EC%83%81%EC%9B%90"
         }
       ]
     },
@@ -278,7 +278,7 @@
     },
     {
       "id": 12,
-      "keyword": "[단독] 답변 회피 29번",
+      "keyword": "한준호, 與의원들에 사과 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZTkhJcmdxbFhFTmRZNHZyZmhyMzVlaURvNkhoLWdEMWNpVEQ3QjRGX1N3OWZXdUdPOF9rRFY1OGYyRDJpb0JBSkZqTU04QVNMQ01iaXJnZTVzUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPODZuR3NfOFhPazJjdXJBTkRubjl1a05iQlZyUGtnMnFoVW5fcTBJa0RKT0FzOHBiODJtRnVGNjMzZVRNT01GcHNkMF80S0o5YUNzekhkRGYtbVVscE9nZ1h5XzIwU0NWZzVSZXNmSWNlZWhsTnFxVW1OZWhCaXFmUWYwSG9WVzhrZ1RSV2FKaTQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "[단독] 답변 회피 29번·사과 53번…숫자로 본 한준호 청문회",
+          "title": "한준호, 與의원들에 사과 문자... \"책임있게 소명\" 정면돌파 의지",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZTkhJcmdxbFhFTmRZNHZyZmhyMzVlaURvNkhoLWdEMWNpVEQ3QjRGX1N3OWZXdUdPOF9rRFY1OGYyRDJpb0JBSkZqTU04QVNMQ01iaXJnZTVzUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPODZuR3NfOFhPazJjdXJBTkRubjl1a05iQlZyUGtnMnFoVW5fcTBJa0RKT0FzOHBiODJtRnVGNjMzZVRNT01GcHNkMF80S0o5YUNzekhkRGYtbVVscE9nZ1h5XzIwU0NWZzVSZXNmSWNlZWhsTnFxVW1OZWhCaXFmUWYwSG9WVzhrZ1RSV2FKaTQ?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "강유정, 스쿨존 포함 ‘교",
+      "keyword": "‘벌금 100만원’ 내용 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUnkzUzBJOE1ycWZPZ3dVZnlPaGw1eWJiQmtlUS1BYzlYZ1VqRnlCdVJUeFlXM2xuM3hQa29WVDRGYVpDLS1GU1BUVGJGSUpiYTE3Y2h1cjQ0bzZ6SHUwOWZ2VG9BWVZpS2U5eDFSWG50RXQzOVR1RmNZRUVaLU8yNzljSHJPN0ZIVmoyLWRrV2xhUENa?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBFZ1dLRGF3OGxrYnJZcGx6dmNDWVJ2UDQyanplUHYzSXVVa0tLMzJmUGV3eF81RTRlRWhwRTR2MlluZmV5NGFLaVRwSVBsX2hTbzBWbXZ4RnYyalFWdEpWZU5xYnJDaFFOQ2xJdmxURHZSWFl1ZFJr0gFmQVVfeXFMUFBQYWM5Q0FIOUw1OGExZXRWQTZJMWsyY0ZEbTZ2WFRpa2QtcUdFNUVEbS13OG01Z3RIZ2hIMnNRYTh6WTY4REhtNkdKaWNydHQ4TlpvSG5mZTRtR05IZXlEcHlSbS13?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "강유정, 스쿨존 포함 ‘교통법규 26회 위반’ 지적에... “남편이 거의 운전했지만 송구”",
+          "title": "‘벌금 100만원’ 내용 함구하는 강유정…국힘 “인명피해 사고 아닌가”",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUnkzUzBJOE1ycWZPZ3dVZnlPaGw1eWJiQmtlUS1BYzlYZ1VqRnlCdVJUeFlXM2xuM3hQa29WVDRGYVpDLS1GU1BUVGJGSUpiYTE3Y2h1cjQ0bzZ6SHUwOWZ2VG9BWVZpS2U5eDFSWG50RXQzOVR1RmNZRUVaLU8yNzljSHJPN0ZIVmoyLWRrV2xhUENa?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBFZ1dLRGF3OGxrYnJZcGx6dmNDWVJ2UDQyanplUHYzSXVVa0tLMzJmUGV3eF81RTRlRWhwRTR2MlluZmV5NGFLaVRwSVBsX2hTbzBWbXZ4RnYyalFWdEpWZU5xYnJDaFFOQ2xJdmxURHZSWFl1ZFJr0gFmQVVfeXFMUFBQYWM5Q0FIOUw1OGExZXRWQTZJMWsyY0ZEbTZ2WFRpa2QtcUdFNUVEbS13OG01Z3RIZ2hIMnNRYTh6WTY4REhtNkdKaWNydHQ4TlpvSG5mZTRtR05IZXlEcHlSbS13?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "약수역 인근서 車돌진…50",
+      "keyword": "이재용 아들 이지호, 해외",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1oaklKSU1nMEo5eDZnN1o5MW5oVlZLVWQzX2JiMDh0MEI5ODVUNTRqUE5KN29EYXNxU0ltT1J6MWRkTGJnYXF5bFE3Z1BMNDhsNjBIYWNTVWE2eHBJS2VhVEpURG1uaDBPVEY2bTNEd3dkYTkyOVHSAWZBVV95cUxQakw0UmNIMW1RX2ZYUUlPcEFKUWRQZ0dEQWd6UmxMalEtMmIzcnJ1Y0lEMVpLbk91S1F3R2RnTGlKRFhyOWVndHc2WTlEMEtRZ0gzUjRkN1pMR09sc2s4V2xydjl6VVE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9sOFlsQ0wyUWJyOHZ2aGxLSjIwTU9LMVFtbkJkcFhDT1dWU1lQN2l3WHNQZmZHTW5zNFN6UjFHTmRYbmk4Tm1vWG1qbjlHUjdQNElIeFFqWHZFTEd4b0tYMU4zdlgxLVZ4WkE?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "약수역 인근서 車돌진…50대男 사망-60대女 심정지",
+          "title": "이재용 아들 이지호, 해외 파병 자원…UAE서 통역장교로 복무한다",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1oaklKSU1nMEo5eDZnN1o5MW5oVlZLVWQzX2JiMDh0MEI5ODVUNTRqUE5KN29EYXNxU0ltT1J6MWRkTGJnYXF5bFE3Z1BMNDhsNjBIYWNTVWE2eHBJS2VhVEpURG1uaDBPVEY2bTNEd3dkYTkyOVHSAWZBVV95cUxQakw0UmNIMW1RX2ZYUUlPcEFKUWRQZ0dEQWd6UmxMalEtMmIzcnJ1Y0lEMVpLbk91S1F3R2RnTGlKRFhyOWVndHc2WTlEMEtRZ0gzUjRkN1pMR09sc2s4V2xydjl6VVE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9sOFlsQ0wyUWJyOHZ2aGxLSjIwTU9LMVFtbkJkcFhDT1dWU1lQN2l3WHNQZmZHTW5zNFN6UjFHTmRYbmk4Tm1vWG1qbjlHUjdQNElIeFFqWHZFTEd4b0tYMU4zdlgxLVZ4WkE?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "이 대통령 지지율 35%로",
+      "keyword": "이 대통령 “자력방위 하고",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBLWXVmZU9qWVdMLU9pakRBY0d5Z2hpank3Vk1iSnhXQ1l5aTJyQVVsVURocmduMWx1bU9vNS1CWHROWmFyaDgxdmI2aHdaMGxGYzM4ZUUwaDZuNjZJNm13dE8wd254d0gxQjZuODU4SWN5YTBtYUNKSNIBeEFVX3lxTE1aREtBazczRGhLT3hFWTdydlM5MEFUYzFlYjdud1A2RWhIQ0RwMEJaRjIwXzNBbHNfN0k2RE5vY1k3T1BQSEZ1aWJxQ3prLWFMZlFhYjAtZUd6TUQwQUhHa1NSZ0xMSnFHZ2FQMjVhQi1BWnhwWlE4OA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE44S3VXb1VOTkZCZm43cHcwekJLTlE5T2ptSUZEWVZ5d2NfZ2pZbXZWTUF5QlJyX2RDdGhoMjEwT3VSZDFhMkx5Um04ZlF0bFdNSXp5dWZoTVQzamp4TGFmcHpUbzFpaXhpUVE4?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "이 대통령 지지율 35%로 최저치‥여당도 34%로 최저 [갤럽]",
+          "title": "이 대통령 “자력방위 하고도 남아”…미 전략자산 보도 논란 겨냥",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBLWXVmZU9qWVdMLU9pakRBY0d5Z2hpank3Vk1iSnhXQ1l5aTJyQVVsVURocmduMWx1bU9vNS1CWHROWmFyaDgxdmI2aHdaMGxGYzM4ZUUwaDZuNjZJNm13dE8wd254d0gxQjZuODU4SWN5YTBtYUNKSNIBeEFVX3lxTE1aREtBazczRGhLT3hFWTdydlM5MEFUYzFlYjdud1A2RWhIQ0RwMEJaRjIwXzNBbHNfN0k2RE5vY1k3T1BQSEZ1aWJxQ3prLWFMZlFhYjAtZUd6TUQwQUhHa1NSZ0xMSnFHZ2FQMjVhQi1BWnhwWlE4OA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE44S3VXb1VOTkZCZm43cHcwekJLTlE5T2ptSUZEWVZ5d2NfZ2pZbXZWTUF5QlJyX2RDdGhoMjEwT3VSZDFhMkx5Um04ZlF0bFdNSXp5dWZoTVQzamp4TGFmcHpUbzFpaXhpUVE4?oc=5"
         }
       ]
     }
