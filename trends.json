@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-11 05:15:21",
+  "updated_at": "2026-12-11 06:51:59",
   "trends": [
     {
       "id": 1,
-      "keyword": "묵인희",
+      "keyword": "카를로스 테베스",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%AC%B5%EC%9D%B8%ED%9D%AC"
+          "url": "https://www.google.com/search?q=%EC%B9%B4%EB%A5%BC%EB%A1%9C%EC%8A%A4%20%ED%85%8C%EB%B2%A0%EC%8A%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "묵인희",
+          "title": "카를로스 테베스",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%AC%B5%EC%9D%B8%ED%9D%AC"
+          "url": "https://www.google.com/search?q=%EC%B9%B4%EB%A5%BC%EB%A1%9C%EC%8A%A4%20%ED%85%8C%EB%B2%A0%EC%8A%A4"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "신분증",
+      "keyword": "수사",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%8B%A0%EB%B6%84%EC%A6%9D"
+          "url": "https://www.google.com/search?q=%EC%88%98%EC%82%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "신분증",
+          "title": "수사",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%8B%A0%EB%B6%84%EC%A6%9D"
+          "url": "https://www.google.com/search?q=%EC%88%98%EC%82%AC"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "김다현",
+      "keyword": "마이클 조던",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EB%8B%A4%ED%98%84"
+          "url": "https://www.google.com/search?q=%EB%A7%88%EC%9D%B4%ED%81%B4%20%EC%A1%B0%EB%8D%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "김다현",
+          "title": "마이클 조던",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EB%8B%A4%ED%98%84"
+          "url": "https://www.google.com/search?q=%EB%A7%88%EC%9D%B4%ED%81%B4%20%EC%A1%B0%EB%8D%98"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "메이플스토리",
+      "keyword": "인권",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%A9%94%EC%9D%B4%ED%94%8C%EC%8A%A4%ED%86%A0%EB%A6%AC"
+          "url": "https://www.google.com/search?q=%EC%9D%B8%EA%B6%8C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "메이플스토리",
+          "title": "인권",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%A9%94%EC%9D%B4%ED%94%8C%EC%8A%A4%ED%86%A0%EB%A6%AC"
+          "url": "https://www.google.com/search?q=%EC%9D%B8%EA%B6%8C"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "심진화",
+      "keyword": "권역 응급 의료 센터",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%8B%AC%EC%A7%84%ED%99%94"
+          "url": "https://www.google.com/search?q=%EA%B6%8C%EC%97%AD%20%EC%9D%91%EA%B8%89%20%EC%9D%98%EB%A3%8C%20%EC%84%BC%ED%84%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "심진화",
+          "title": "권역 응급 의료 센터",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%8B%AC%EC%A7%84%ED%99%94"
+          "url": "https://www.google.com/search?q=%EA%B6%8C%EC%97%AD%20%EC%9D%91%EA%B8%89%20%EC%9D%98%EB%A3%8C%20%EC%84%BC%ED%84%B0"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "일본 u-17 축구 국가대",
+      "keyword": "헤비급",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%9D%BC%EB%B3%B8%20u-17%20%EC%B6%95%EA%B5%AC%20%EA%B5%AD%EA%B0%80%EB%8C%80%ED%91%9C%ED%8C%80"
+          "url": "https://www.google.com/search?q=%ED%97%A4%EB%B9%84%EA%B8%89"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "일본 u-17 축구 국가대표팀",
+          "title": "헤비급",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%9D%BC%EB%B3%B8%20u-17%20%EC%B6%95%EA%B5%AC%20%EA%B5%AD%EA%B0%80%EB%8C%80%ED%91%9C%ED%8C%80"
+          "url": "https://www.google.com/search?q=%ED%97%A4%EB%B9%84%EA%B8%89"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "치매",
+      "keyword": "전주시",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%B9%98%EB%A7%A4"
+          "url": "https://www.google.com/search?q=%EC%A0%84%EC%A3%BC%EC%8B%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "치매",
+          "title": "전주시",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%B9%98%EB%A7%A4"
+          "url": "https://www.google.com/search?q=%EC%A0%84%EC%A3%BC%EC%8B%9C"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "위쳐4",
+      "keyword": "미라",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%9C%84%EC%B3%904"
+          "url": "https://www.google.com/search?q=%EB%AF%B8%EB%9D%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "위쳐4",
+          "title": "미라",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%9C%84%EC%B3%904"
+          "url": "https://www.google.com/search?q=%EB%AF%B8%EB%9D%BC"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "금융감독원",
+      "keyword": "묵인희",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EA%B8%88%EC%9C%B5%EA%B0%90%EB%8F%85%EC%9B%90"
+          "url": "https://www.google.com/search?q=%EB%AC%B5%EC%9D%B8%ED%9D%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "금융감독원",
+          "title": "묵인희",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EA%B8%88%EC%9C%B5%EA%B0%90%EB%8F%85%EC%9B%90"
+          "url": "https://www.google.com/search?q=%EB%AC%B5%EC%9D%B8%ED%9D%AC"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "자폭형 무인 항공기",
+      "keyword": "신분증",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%9E%90%ED%8F%AD%ED%98%95%20%EB%AC%B4%EC%9D%B8%20%ED%95%AD%EA%B3%B5%EA%B8%B0"
+          "url": "https://www.google.com/search?q=%EC%8B%A0%EB%B6%84%EC%A6%9D"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "자폭형 무인 항공기",
+          "title": "신분증",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%9E%90%ED%8F%AD%ED%98%95%20%EB%AC%B4%EC%9D%B8%20%ED%95%AD%EA%B3%B5%EA%B8%B0"
+          "url": "https://www.google.com/search?q=%EC%8B%A0%EB%B6%84%EC%A6%9D"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "국힘, 헌재 앞 의총 “조",
+      "keyword": "‘조희대 탄핵’ 대법원, ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9UNjllRlhVYXNlWGZxSFdVMVNaZF82dm0ydm85d3pFdFFneUVlSU5maktMUGlmbGpGN3BLMlgtT2tsRVlKLVB5T1RYZ3pIeUpONThZUmNOTmU2b1JBcTRUZHBBNVZ0LXFTcEwzZDFQQmdQOXBi?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0zZURwUzVPRlc1ZERuZkpGbWlsam5saGVmRkhXZklQWHY5NXdoV2ZmbWZ2dkF3bGRYalpFTUJLaGh5REh2b1JKMzhMNTFSSXlybUpva3hlQmFXdk5JU1ZWb0Zub242aFpnbWFWaTVHeHhidw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "국힘, 헌재 앞 의총 “조희대 탄핵안, 속전속결 각하 또는 기각해야”",
+          "title": "‘조희대 탄핵’ 대법원, 천대엽 대행체제 가동…“비통하다” 술렁이는 사법부",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9UNjllRlhVYXNlWGZxSFdVMVNaZF82dm0ydm85d3pFdFFneUVlSU5maktMUGlmbGpGN3BLMlgtT2tsRVlKLVB5T1RYZ3pIeUpONThZUmNOTmU2b1JBcTRUZHBBNVZ0LXFTcEwzZDFQQmdQOXBi?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0zZURwUzVPRlc1ZERuZkpGbWlsam5saGVmRkhXZklQWHY5NXdoV2ZmbWZ2dkF3bGRYalpFTUJLaGh5REh2b1JKMzhMNTFSSXlybUpva3hlQmFXdk5JU1ZWb0Zub242aFpnbWFWaTVHeHhidw?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "양부남 “원광보건대서 얼마",
+      "keyword": "국힘 주진우 “의무병 복무",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,16 +288,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2OGNIZ0pWTEIyWlRpNmVJbmlYc2IwUzlOcHQwYTVDV1JUb2kyN1NIUHdTZDF6LVA0X0tGcFdJU3hnWWxjczdURWM2YXlvNGEzd1lPS1N6ZFVmVG9fcWVMemZsOENra2xlYlpEdWxTRk1xQVhr?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1pWTNweE5mcTcxU0l0ejc5QjNNUmZNNnZGSzFEcHlqU1lJTVNFSWFsME5CeGFhckhJcTUtalQzUW4yQnM1dlp2U1cxVVhCVlpnZGpkeFV6NjVnbXdPbUd3ei14bWZBX0E0cHhaMV9DMEcxaDky?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "양부남 “원광보건대서 얼마나 영광스럽겠나”…한준호 두둔",
+          "title": "국힘 주진우 “의무병 복무 한준호, 아나운서 땐 헌병대라고 해”",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2OGNIZ0pWTEIyWlRpNmVJbmlYc2IwUzlOcHQwYTVDV1JUb2kyN1NIUHdTZDF6LVA0X0tGcFdJU3hnWWxjczdURWM2YXlvNGEzd1lPS1N6ZFVmVG9fcWVMemZsOENra2xlYlpEdWxTRk1xQVhr?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1pWTNweE5mcTcxU0l0ejc5QjNNUmZNNnZGSzFEcHlqU1lJTVNFSWFsME5CeGFhckhJcTUtalQzUW4yQnM1dlp2U1cxVVhCVlpnZGpkeFV6NjVnbXdPbUd3ei14bWZBX0E0cHhaMV9DMEcxaDky?oc=5"
         }
       ]
     },
@@ -328,7 +328,7 @@
     },
     {
       "id": 14,
-      "keyword": "이 대통령 지지율 35%,",
+      "keyword": "이 대통령·민주 지지율, ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OejFzUExWbkM2WmtGbjFNakkxSE4yeGRlNl85ek9jczQ2Uk44LWlyZzJwY1lOSEdEM014WUNoUXBZaVc5cHgzYWkyM0ZpQXZaSTB6ZVNtQU01Zw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xckR3U3NKdUN2M1pRcURSdTNQQ0NKVUI2U2VfMDA5U2ZzeUVKM2dtaDJYYkRqLVgtS3NBaFB5bk5sNGR5ZURoZUxReTBvb1M3QWFSeEhMVVd2WDBLRXhMVUtIZzMtQUFMT1E?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "이 대통령 지지율 35%, 취임 후 최저…‘한준호 임명’ 적합 17%·부적합 54%[한국갤럽]",
+          "title": "이 대통령·민주 지지율, 현 정부 출범 후 ‘최저’ [갤럽]",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OejFzUExWbkM2WmtGbjFNakkxSE4yeGRlNl85ek9jczQ2Uk44LWlyZzJwY1lOSEdEM014WUNoUXBZaVc5cHgzYWkyM0ZpQXZaSTB6ZVNtQU01Zw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xckR3U3NKdUN2M1pRcURSdTNQQ0NKVUI2U2VfMDA5U2ZzeUVKM2dtaDJYYkRqLVgtS3NBaFB5bk5sNGR5ZURoZUxReTBvb1M3QWFSeEhMVVd2WDBLRXhMVUtIZzMtQUFMT1E?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "경찰, 중수청에 고발된 한",
+      "keyword": "네타냐후, 실각 직후 ‘재",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zMHk3RFAxSGpIdVdKSFRMSGlmM251a1VaaG9EREtydXVsOXc0bmp2YkZldHhoM0tqREJrUWE2ZXVtVTFJTGtlaUpvaVdhRl84WjZzbncwUW5Pdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBDVTRHWm5MRWF2dHU3SjhnWEZ1VHN1ZTAzVFRNYm81NnQ0YlQ5RndJbWM2Q2k2ellTTEJJQ2lhbENwZVVhVUJrek16YksyRTBnd0dObE1MV3BMTmFCQTVoSFdrdWxxSmRfOU9aWk94MkZpVTA?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "경찰, 중수청에 고발된 한준호 후보자 사건···‘이해충돌’ 논란에 공수처가 나설까",
+          "title": "네타냐후, 실각 직후 ‘재집권 도전’ 선언…재판·고령 ‘암초’ 수두룩",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zMHk3RFAxSGpIdVdKSFRMSGlmM251a1VaaG9EREtydXVsOXc0bmp2YkZldHhoM0tqREJrUWE2ZXVtVTFJTGtlaUpvaVdhRl84WjZzbncwUW5Pdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBDVTRHWm5MRWF2dHU3SjhnWEZ1VHN1ZTAzVFRNYm81NnQ0YlQ5RndJbWM2Q2k2ellTTEJJQ2lhbENwZVVhVUJrek16YksyRTBnd0dObE1MV3BMTmFCQTVoSFdrdWxxSmRfOU9aWk94MkZpVTA?oc=5"
         }
       ]
     }
