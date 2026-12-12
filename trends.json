@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-12 18:31:59",
+  "updated_at": "2026-12-12 19:53:35",
   "trends": [
     {
       "id": 1,
-      "keyword": "málaga vs barc",
+      "keyword": "แมนซิตี พบ เชล",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=m%C3%A1laga%20vs%20barcelona"
+          "url": "https://www.google.com/search?q=%E0%B9%81%E0%B8%A1%E0%B8%99%E0%B8%8B%E0%B8%B4%E0%B8%95%E0%B8%B5%20%E0%B8%9E%E0%B8%9A%20%E0%B9%80%E0%B8%8A%E0%B8%A5%E0%B8%8B%E0%B8%B5"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "málaga vs barcelona",
+          "title": "แมนซิตี พบ เชลซี",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=m%C3%A1laga%20vs%20barcelona"
+          "url": "https://www.google.com/search?q=%E0%B9%81%E0%B8%A1%E0%B8%99%E0%B8%8B%E0%B8%B4%E0%B8%95%E0%B8%B5%20%E0%B8%9E%E0%B8%9A%20%E0%B9%80%E0%B8%8A%E0%B8%A5%E0%B8%8B%E0%B8%B5"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "man city vs ch",
+      "keyword": "엄지성",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=man%20city%20vs%20chelsea"
+          "url": "https://www.google.com/search?q=%EC%97%84%EC%A7%80%EC%84%B1"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "man city vs chelsea",
+          "title": "엄지성",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=man%20city%20vs%20chelsea"
+          "url": "https://www.google.com/search?q=%EC%97%84%EC%A7%80%EC%84%B1"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "psg vs paris f",
+      "keyword": "seoul weather",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=psg%20vs%20paris%20fc"
+          "url": "https://www.google.com/search?q=seoul%20weather"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "psg vs paris fc",
+          "title": "seoul weather",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=psg%20vs%20paris%20fc"
+          "url": "https://www.google.com/search?q=seoul%20weather"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "웨스트 햄 대 브리스틀 시",
+      "keyword": "첼시",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%9B%A8%EC%8A%A4%ED%8A%B8%20%ED%96%84%20%EB%8C%80%20%EB%B8%8C%EB%A6%AC%EC%8A%A4%ED%8B%80%20%EC%8B%9C%ED%8B%B0"
+          "url": "https://www.google.com/search?q=%EC%B2%BC%EC%8B%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "웨스트 햄 대 브리스틀 시티",
+          "title": "첼시",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%9B%A8%EC%8A%A4%ED%8A%B8%20%ED%96%84%20%EB%8C%80%20%EB%B8%8C%EB%A6%AC%EC%8A%A4%ED%8B%80%20%EC%8B%9C%ED%8B%B0"
+          "url": "https://www.google.com/search?q=%EC%B2%BC%EC%8B%9C"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "고아성",
+      "keyword": "málaga vs barc",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B3%A0%EC%95%84%EC%84%B1"
+          "url": "https://www.google.com/search?q=m%C3%A1laga%20vs%20barcelona"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "고아성",
+          "title": "málaga vs barcelona",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B3%A0%EC%95%84%EC%84%B1"
+          "url": "https://www.google.com/search?q=m%C3%A1laga%20vs%20barcelona"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "sa vs ban",
+      "keyword": "man city vs ch",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=sa%20vs%20ban"
+          "url": "https://www.google.com/search?q=man%20city%20vs%20chelsea"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "sa vs ban",
+          "title": "man city vs chelsea",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=sa%20vs%20ban"
+          "url": "https://www.google.com/search?q=man%20city%20vs%20chelsea"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "seoul universi",
+      "keyword": "psg vs paris f",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=seoul%20universities"
+          "url": "https://www.google.com/search?q=psg%20vs%20paris%20fc"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "seoul universities",
+          "title": "psg vs paris fc",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=seoul%20universities"
+          "url": "https://www.google.com/search?q=psg%20vs%20paris%20fc"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "알나스르 대 알샤바브",
+      "keyword": "웨스트 햄 대 브리스틀 시",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%95%8C%EB%82%98%EC%8A%A4%EB%A5%B4%20%EB%8C%80%20%EC%95%8C%EC%83%A4%EB%B0%94%EB%B8%8C"
+          "url": "https://www.google.com/search?q=%EC%9B%A8%EC%8A%A4%ED%8A%B8%20%ED%96%84%20%EB%8C%80%20%EB%B8%8C%EB%A6%AC%EC%8A%A4%ED%8B%80%20%EC%8B%9C%ED%8B%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "알나스르 대 알샤바브",
+          "title": "웨스트 햄 대 브리스틀 시티",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%95%8C%EB%82%98%EC%8A%A4%EB%A5%B4%20%EB%8C%80%20%EC%95%8C%EC%83%A4%EB%B0%94%EB%B8%8C"
+          "url": "https://www.google.com/search?q=%EC%9B%A8%EC%8A%A4%ED%8A%B8%20%ED%96%84%20%EB%8C%80%20%EB%B8%8C%EB%A6%AC%EC%8A%A4%ED%8B%80%20%EC%8B%9C%ED%8B%B0"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "seoul news",
+      "keyword": "고아성",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=seoul%20news"
+          "url": "https://www.google.com/search?q=%EA%B3%A0%EC%95%84%EC%84%B1"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "seoul news",
+          "title": "고아성",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=seoul%20news"
+          "url": "https://www.google.com/search?q=%EA%B3%A0%EC%95%84%EC%84%B1"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "비야레알 대 라요",
+      "keyword": "seoul universi",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%B9%84%EC%95%BC%EB%A0%88%EC%95%8C%20%EB%8C%80%20%EB%9D%BC%EC%9A%94"
+          "url": "https://www.google.com/search?q=seoul%20universities"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "비야레알 대 라요",
+          "title": "seoul universities",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%B9%84%EC%95%BC%EB%A0%88%EC%95%8C%20%EB%8C%80%20%EB%9D%BC%EC%9A%94"
+          "url": "https://www.google.com/search?q=seoul%20universities"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "대학 이어 고교서도 시국선",
+      "keyword": "이 대통령 향해 “깡패 두",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,16 +263,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5UcWpVdkg0VjBtUXFBWHdvUVVNMlZVSFQxVHdSNDlfRHRoQ1M0dFhtQTEyZ0k4eEhYdzR1TVdZSHA5V1l3YjRaVnduNGhlZFMyZTRpUXVvdm1zcDBiRlVEbW1DVVZ2ZXB2SVFIQzZ0S0sxakNsMlNn0gFmQVVfeXFMUFJKUGVVTlR4MHp3M2ZqUlJ0UXViZ1R1ZmxxMXZaQkRPeS14TjhBVS1hWE1CZjRQaGtTN2NOdlgxOW0yMVk3bGJTNlZYVGx1bHRRS3RWQURISzNPVmFveFF3TlhBUzl3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6R0Jxa3dBbnF3dWY4VU1obVdRdldjb3FFUTBRclkzY21QbVFkcUtCS2hCV1BHRGJLeWZXNGsyaUF3eWx2bmUtaUo4Y0NkTmhlNmx2QmFCd3NVQQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "대학 이어 고교서도 시국선언…“이게 그대들 외치던 국민정부냐”",
+          "title": "이 대통령 향해 “깡패 두목”···장동혁 “대법원장 탄핵은 독재 광란극, 내일이라도 기각해야”",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5UcWpVdkg0VjBtUXFBWHdvUVVNMlZVSFQxVHdSNDlfRHRoQ1M0dFhtQTEyZ0k4eEhYdzR1TVdZSHA5V1l3YjRaVnduNGhlZFMyZTRpUXVvdm1zcDBiRlVEbW1DVVZ2ZXB2SVFIQzZ0S0sxakNsMlNn0gFmQVVfeXFMUFJKUGVVTlR4MHp3M2ZqUlJ0UXViZ1R1ZmxxMXZaQkRPeS14TjhBVS1hWE1CZjRQaGtTN2NOdlgxOW0yMVk3bGJTNlZYVGx1bHRRS3RWQURISzNPVmFveFF3TlhBUzl3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6R0Jxa3dBbnF3dWY4VU1obVdRdldjb3FFUTBRclkzY21QbVFkcUtCS2hCV1BHRGJLeWZXNGsyaUF3eWx2bmUtaUo4Y0NkTmhlNmx2QmFCd3NVQQ?oc=5"
         }
       ]
     },
@@ -303,7 +303,7 @@
     },
     {
       "id": 13,
-      "keyword": "남부·동해안 눈비…밤부터 ",
+      "keyword": "내일(13일) 남부·동해안",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WV0oyVEpZZXdzNkxnY3otQV9yUjNlOTl0MmVRclozNW56TEQzeVQybmQ5ZVRrZXJTSmhoczVJYXBKcTlBemJEUkJ2Z3NQcnVweHhxdTd6RUl3RUU?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EVlFQZlhDOU1Mb1hhRzBINV9RY0w4UnQwNEFQMDA5ZW4tYzhQNkhRRmRhYURKZ1JHcXhXdDlwdFh4Y1FKSzFWRk5GWWRtT3RUSkZ5Zkg2MC1MZVE?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "남부·동해안 눈비…밤부터 강원 산지 ‘30cm’ 대설",
+          "title": "내일(13일) 남부·동해안 또다시 눈비…강원 산지 최대 30cm 대설",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1WV0oyVEpZZXdzNkxnY3otQV9yUjNlOTl0MmVRclozNW56TEQzeVQybmQ5ZVRrZXJTSmhoczVJYXBKcTlBemJEUkJ2Z3NQcnVweHhxdTd6RUl3RUU?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EVlFQZlhDOU1Mb1hhRzBINV9RY0w4UnQwNEFQMDA5ZW4tYzhQNkhRRmRhYURKZ1JHcXhXdDlwdFh4Y1FKSzFWRk5GWWRtT3RUSkZ5Zkg2MC1MZVE?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "오늘 남부·동해안 비...",
+      "keyword": "진보 시민단체도 “한준호 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5DdVlDcDRScFJzRGpKamNTZVFEbU1uaWN5ZV9IRnZ1eG1JMEZEUTNqbmhuRkdQdEtvOXl4U0NYUDVJY3owVTJYS2tUTXRZR1VPeHdOYUxCajBrQXA0bFE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBReW42XzJQaVR5WVZVd1ZXMzUtb3IwWTZRU29lYi1ta3ZCV3BTTTk1eDBxVkJWdWZlRmpwbHFEYTNYM25OdkhJamh6NDdyQ3JSTU1SRFBCcmtDeFdERDBjY1RhaVhZeDc4ZDNxSkhTOWMxV0JTS1lN0gFmQVVfeXFMT1I2WTFESi0tT2xuVUw2cGZndUNCQks3OENhcWhBd1RjeXhCdmlfbW9yOXdBSnp4eGR4a3hXTnNDSTJUU2dBd01VbzVZNGNXcFJ6Ml9OeUI4ZXIxbTR6MXVENkc0OHRR?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "오늘 남부·동해안 비...강원 산간은 30cm 폭설",
+          "title": "진보 시민단체도 “한준호 안돼”… 청문회 뒤 사퇴 요구 더 커졌다",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5DdVlDcDRScFJzRGpKamNTZVFEbU1uaWN5ZV9IRnZ1eG1JMEZEUTNqbmhuRkdQdEtvOXl4U0NYUDVJY3owVTJYS2tUTXRZR1VPeHdOYUxCajBrQXA0bFE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBReW42XzJQaVR5WVZVd1ZXMzUtb3IwWTZRU29lYi1ta3ZCV3BTTTk1eDBxVkJWdWZlRmpwbHFEYTNYM25OdkhJamh6NDdyQ3JSTU1SRFBCcmtDeFdERDBjY1RhaVhZeDc4ZDNxSkhTOWMxV0JTS1lN0gFmQVVfeXFMT1I2WTFESi0tT2xuVUw2cGZndUNCQks3OENhcWhBd1RjeXhCdmlfbW9yOXdBSnp4eGR4a3hXTnNDSTJUU2dBd01VbzVZNGNXcFJ6Ml9OeUI4ZXIxbTR6MXVENkc0OHRR?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "한준호 부정 여론 커져도…",
+      "keyword": "일요일, 제주·남부지방에 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ucGJxZ0hVTktMM2s1ZVpWS1EwVWptLUxDUFE5ektEeGZfbV9kcEc2R3ZiN1lFN0hTT181QTRzN1docWtUYTMycldyS2xBajI3WlBKY2JGR2M2UUtFQlhFZmRnR2hycE9lRGZN?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9JM3ZPbUV1WkhWQ0RRdjM1R2RVS3QwcEtlVVpoSTV4QUI1alVTNU1vek50QVJKSXlFbENXZFpPeEpyeFp3S0h4alVsakNlTzhYM2puNl9QWmNLR3dtQ3JvSXAtLVg0YUI2bGRqS3JyVTB1QQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "한준호 부정 여론 커져도…청와대 내부엔 ‘인선 강행’ 기류",
+          "title": "일요일, 제주·남부지방에 또 겨울비…강원 산지엔 30㎝ 이상 폭설",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ucGJxZ0hVTktMM2s1ZVpWS1EwVWptLUxDUFE5ektEeGZfbV9kcEc2R3ZiN1lFN0hTT181QTRzN1docWtUYTMycldyS2xBajI3WlBKY2JGR2M2UUtFQlhFZmRnR2hycE9lRGZN?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9JM3ZPbUV1WkhWQ0RRdjM1R2RVS3QwcEtlVVpoSTV4QUI1alVTNU1vek50QVJKSXlFbENXZFpPeEpyeFp3S0h4alVsakNlTzhYM2puNl9QWmNLR3dtQ3JvSXAtLVg0YUI2bGRqS3JyVTB1QQ?oc=5"
         }
       ]
     }
