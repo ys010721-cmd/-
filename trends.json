@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-12 00:44:44",
+  "updated_at": "2026-12-12 02:34:52",
   "trends": [
     {
       "id": 1,
-      "keyword": "광역철도",
+      "keyword": "이원주",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EA%B4%91%EC%97%AD%EC%B2%A0%EB%8F%84"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%9B%90%EC%A3%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "광역철도",
+          "title": "이원주",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EA%B4%91%EC%97%AD%EC%B2%A0%EB%8F%84"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%9B%90%EC%A3%BC"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "고현정",
+      "keyword": "한준호",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EA%B3%A0%ED%98%84%EC%A0%95"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EC%A4%80%ED%98%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "고현정",
+          "title": "한준호",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EA%B3%A0%ED%98%84%EC%A0%95"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EC%A4%80%ED%98%B8"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "상장",
+      "keyword": "김경수",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%83%81%EC%9E%A5"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EA%B2%BD%EC%88%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "상장",
+          "title": "김경수",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%83%81%EC%9E%A5"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EA%B2%BD%EC%88%98"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "유해란",
+      "keyword": "폐기물",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%9C%A0%ED%95%B4%EB%9E%80"
+          "url": "https://www.google.com/search?q=%ED%8F%90%EA%B8%B0%EB%AC%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "유해란",
+          "title": "폐기물",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%9C%A0%ED%95%B4%EB%9E%80"
+          "url": "https://www.google.com/search?q=%ED%8F%90%EA%B8%B0%EB%AC%BC"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "손흥민",
+      "keyword": "아스트라 6.3",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%86%90%ED%9D%A5%EB%AF%BC"
+          "url": "https://www.google.com/search?q=%EC%95%84%EC%8A%A4%ED%8A%B8%EB%9D%BC%206.3"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "손흥민",
+          "title": "아스트라 6.3",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%86%90%ED%9D%A5%EB%AF%BC"
+          "url": "https://www.google.com/search?q=%EC%95%84%EC%8A%A4%ED%8A%B8%EB%9D%BC%206.3"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "옷",
+      "keyword": "김선근",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%98%B7"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%84%A0%EA%B7%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "옷",
+          "title": "김선근",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%98%B7"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%84%A0%EA%B7%BC"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "이소희",
+      "keyword": "과태료",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%86%8C%ED%9D%AC"
+          "url": "https://www.google.com/search?q=%EA%B3%BC%ED%83%9C%EB%A3%8C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "이소희",
+          "title": "과태료",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%86%8C%ED%9D%AC"
+          "url": "https://www.google.com/search?q=%EA%B3%BC%ED%83%9C%EB%A3%8C"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "충주시",
+      "keyword": "위메이드",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%B6%A9%EC%A3%BC%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EC%9C%84%EB%A9%94%EC%9D%B4%EB%93%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "충주시",
+          "title": "위메이드",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%B6%A9%EC%A3%BC%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EC%9C%84%EB%A9%94%EC%9D%B4%EB%93%9C"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "vix",
+      "keyword": "래미안원베일리",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=vix"
+          "url": "https://www.google.com/search?q=%EB%9E%98%EB%AF%B8%EC%95%88%EC%9B%90%EB%B2%A0%EC%9D%BC%EB%A6%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "vix",
+          "title": "래미안원베일리",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=vix"
+          "url": "https://www.google.com/search?q=%EB%9E%98%EB%AF%B8%EC%95%88%EC%9B%90%EB%B2%A0%EC%9D%BC%EB%A6%AC"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "나스닥 100",
+      "keyword": "astra 6.3",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%82%98%EC%8A%A4%EB%8B%A5%20100"
+          "url": "https://www.google.com/search?q=astra%206.3"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "나스닥 100",
+          "title": "astra 6.3",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%82%98%EC%8A%A4%EB%8B%A5%20100"
+          "url": "https://www.google.com/search?q=astra%206.3"
         }
       ]
     },
@@ -278,7 +278,7 @@
     },
     {
       "id": 12,
-      "keyword": "李 국정 지지율 35%, ",
+      "keyword": "李 ‘화합 당부’ 나흘 만",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1OSklUV0o0Xzk5Zlc5TUtxQXBMX25EUmttM1laV2RlVDZKVkx5aXhUWGVTTnhnMkpZVVNpRW1UNTBDUjRhSU1kdnVaR1I5RFNYelh1dEVPWFhOalJ2N05rLTdPUTdLUjlaMjFNM0RoM1NxMDdPNmhJ0gFmQVVfeXFMT1huQzY0UWJDdXQ0VmZWdjZuTE9McXNHV1pVWHRYMTNvU09waDNNSGdjUVRGalVvbFZIZDEzcGgtZWxsN0xlcVVhaFBDcXdONU5teTdHdjZuYk9iX1VOY1R3YU1sMGhB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1mZGdaTEQwLXpqRFpWWE1VRm5OVVZRS3dfUW5aWjBqbi10bnREWHdSa3JNemxXbEVsLTV3S1ZFMldtUHNvemJ5LTdENDExc1R0VXhOZmdPMnBaellqbWMxYWVVYWZ2Mk1zRU85NFhuZ0pabVlSSV800gFmQVVfeXFMUEpZcHc4WG8wNnJaVVhqbVVmOE9tajJwM0xUeGFmUkUxWnVEZFlhaGNaTUJvNkM3V2twREdiSUdMODB2SmRtdmJXbzI4RWhnaXJ0RzA3S3hpUzFJblRWU1oxcXFNN0t3?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "李 국정 지지율 35%, 정부 출범 이후 최저치",
+          "title": "李 ‘화합 당부’ 나흘 만에 지도부 비판한 정청래…“뭔가 잘못돼서 바꾸잔 것”",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1OSklUV0o0Xzk5Zlc5TUtxQXBMX25EUmttM1laV2RlVDZKVkx5aXhUWGVTTnhnMkpZVVNpRW1UNTBDUjRhSU1kdnVaR1I5RFNYelh1dEVPWFhOalJ2N05rLTdPUTdLUjlaMjFNM0RoM1NxMDdPNmhJ0gFmQVVfeXFMT1huQzY0UWJDdXQ0VmZWdjZuTE9McXNHV1pVWHRYMTNvU09waDNNSGdjUVRGalVvbFZIZDEzcGgtZWxsN0xlcVVhaFBDcXdONU5teTdHdjZuYk9iX1VOY1R3YU1sMGhB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1mZGdaTEQwLXpqRFpWWE1VRm5OVVZRS3dfUW5aWjBqbi10bnREWHdSa3JNemxXbEVsLTV3S1ZFMldtUHNvemJ5LTdENDExc1R0VXhOZmdPMnBaellqbWMxYWVVYWZ2Mk1zRU85NFhuZ0pabVlSSV800gFmQVVfeXFMUEpZcHc4WG8wNnJaVVhqbVVmOE9tajJwM0xUeGFmUkUxWnVEZFlhaGNaTUJvNkM3V2twREdiSUdMODB2SmRtdmJXbzI4RWhnaXJ0RzA3S3hpUzFJblRWU1oxcXFNN0t3?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "與의원들의 민낯… 차기 공",
+      "keyword": "李 국정 지지율 35%, ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNc3dSb2ptbjU2VkdUOFUtTk5fZ3RrQTlTT2JyMkxvOUhXVEdyb05fNHRBamFQOWl6Z3lhVUFNRG15UGp6X0lYam53WG4wS3V0bmppanNveU9xaFFybGJkWE92OWdDS2t0OVlNLU5lbEQwMXM2R0ZHTXZyelpNb3ByXzJFekw0UQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1OSklUV0o0Xzk5Zlc5TUtxQXBMX25EUmttM1laV2RlVDZKVkx5aXhUWGVTTnhnMkpZVVNpRW1UNTBDUjRhSU1kdnVaR1I5RFNYelh1dEVPWFhOalJ2N05rLTdPUTdLUjlaMjFNM0RoM1NxMDdPNmhJ0gFmQVVfeXFMT1huQzY0UWJDdXQ0VmZWdjZuTE9McXNHV1pVWHRYMTNvU09waDNNSGdjUVRGalVvbFZIZDEzcGgtZWxsN0xlcVVhaFBDcXdONU5teTdHdjZuYk9iX1VOY1R3YU1sMGhB?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "與의원들의 민낯… 차기 공천 챙기려 사법독립 걷어찼다",
+          "title": "李 국정 지지율 35%, 정부 출범 이후 최저치",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNc3dSb2ptbjU2VkdUOFUtTk5fZ3RrQTlTT2JyMkxvOUhXVEdyb05fNHRBamFQOWl6Z3lhVUFNRG15UGp6X0lYam53WG4wS3V0bmppanNveU9xaFFybGJkWE92OWdDS2t0OVlNLU5lbEQwMXM2R0ZHTXZyelpNb3ByXzJFekw0UQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1OSklUV0o0Xzk5Zlc5TUtxQXBMX25EUmttM1laV2RlVDZKVkx5aXhUWGVTTnhnMkpZVVNpRW1UNTBDUjRhSU1kdnVaR1I5RFNYelh1dEVPWFhOalJ2N05rLTdPUTdLUjlaMjFNM0RoM1NxMDdPNmhJ0gFmQVVfeXFMT1huQzY0UWJDdXQ0VmZWdjZuTE9McXNHV1pVWHRYMTNvU09waDNNSGdjUVRGalVvbFZIZDEzcGgtZWxsN0xlcVVhaFBDcXdONU5teTdHdjZuYk9iX1VOY1R3YU1sMGhB?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "강유정 교통위반 38건..",
+      "keyword": "젤렌스키 “성탄·새해 휴전",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUnkzUzBJOE1ycWZPZ3dVZnlPaGw1eWJiQmtlUS1BYzlYZ1VqRnlCdVJUeFlXM2xuM3hQa29WVDRGYVpDLS1GU1BUVGJGSUpiYTE3Y2h1cjQ0bzZ6SHUwOWZ2VG9BWVZpS2U5eDFSWG50RXQzOVR1RmNZRUVaLU8yNzljSHJPN0ZIVmoyLWRrV2xhUENa?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mUTVPMHdGLURWa05Mcm9QanB1SWVPRVlfRmZfa0hoSFVoRWhpT3VTQTVLODhmZG9jdnJEdlpudVVVNFdabVpROFVmMEFqU2lSZHllNnpUQ1ZFS3M?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "강유정 교통위반 38건... \"남편이 거의 운전했다\"",
+          "title": "젤렌스키 “성탄·새해 휴전 동의…지속적인 평화 협상 기회”",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUnkzUzBJOE1ycWZPZ3dVZnlPaGw1eWJiQmtlUS1BYzlYZ1VqRnlCdVJUeFlXM2xuM3hQa29WVDRGYVpDLS1GU1BUVGJGSUpiYTE3Y2h1cjQ0bzZ6SHUwOWZ2VG9BWVZpS2U5eDFSWG50RXQzOVR1RmNZRUVaLU8yNzljSHJPN0ZIVmoyLWRrV2xhUENa?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mUTVPMHdGLURWa05Mcm9QanB1SWVPRVlfRmZfa0hoSFVoRWhpT3VTQTVLODhmZG9jdnJEdlpudVVVNFdabVpROFVmMEFqU2lSZHllNnpUQ1ZFS3M?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "국힘 “조정식 의장이 의원",
+      "keyword": "與의원들의 민낯… 차기 공",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1TWllUa1cwV0VER0QtWjVlc1BjaE1mUEl4RmtYUU5aTjZZdmRURmM2djhWNWliM1FVX09yQjU2cW5JeHRBUUkzM01WUnpyOUE1V2RhQlBvZlhiSklJVmppZnNadmNMWlA1UWVnNHhtYmJ4TENW?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNc3dSb2ptbjU2VkdUOFUtTk5fZ3RrQTlTT2JyMkxvOUhXVEdyb05fNHRBamFQOWl6Z3lhVUFNRG15UGp6X0lYam53WG4wS3V0bmppanNveU9xaFFybGJkWE92OWdDS2t0OVlNLU5lbEQwMXM2R0ZHTXZyelpNb3ByXzJFekw0UQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "국힘 “조정식 의장이 의원들 짓밟고 갔다” 국회의장실 “거짓말”",
+          "title": "與의원들의 민낯… 차기 공천 챙기려 사법독립 걷어찼다",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1TWllUa1cwV0VER0QtWjVlc1BjaE1mUEl4RmtYUU5aTjZZdmRURmM2djhWNWliM1FVX09yQjU2cW5JeHRBUUkzM01WUnpyOUE1V2RhQlBvZlhiSklJVmppZnNadmNMWlA1UWVnNHhtYmJ4TENW?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNc3dSb2ptbjU2VkdUOFUtTk5fZ3RrQTlTT2JyMkxvOUhXVEdyb05fNHRBamFQOWl6Z3lhVUFNRG15UGp6X0lYam53WG4wS3V0bmppanNveU9xaFFybGJkWE92OWdDS2t0OVlNLU5lbEQwMXM2R0ZHTXZyelpNb3ByXzJFekw0UQ?oc=5"
         }
       ]
     }
