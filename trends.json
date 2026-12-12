@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-12 11:57:13",
+  "updated_at": "2026-12-12 12:58:16",
   "trends": [
     {
       "id": 1,
-      "keyword": "하루",
+      "keyword": "로또",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%ED%95%98%EB%A3%A8"
+          "url": "https://www.google.com/search?q=%EB%A1%9C%EB%98%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "하루",
+          "title": "로또",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%ED%95%98%EB%A3%A8"
+          "url": "https://www.google.com/search?q=%EB%A1%9C%EB%98%90"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "유영우",
+      "keyword": "cuaca besok",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%9C%A0%EC%98%81%EC%9A%B0"
+          "url": "https://www.google.com/search?q=cuaca%20besok"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "유영우",
+          "title": "cuaca besok",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%9C%A0%EC%98%81%EC%9A%B0"
+          "url": "https://www.google.com/search?q=cuaca%20besok"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "최예나",
+      "keyword": "기온",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%B5%9C%EC%98%88%EB%82%98"
+          "url": "https://www.google.com/search?q=%EA%B8%B0%EC%98%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "최예나",
+          "title": "기온",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%B5%9C%EC%98%88%EB%82%98"
+          "url": "https://www.google.com/search?q=%EA%B8%B0%EC%98%A8"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "도경완",
+      "keyword": "로몬",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%8F%84%EA%B2%BD%EC%99%84"
+          "url": "https://www.google.com/search?q=%EB%A1%9C%EB%AA%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "도경완",
+          "title": "로몬",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%8F%84%EA%B2%BD%EC%99%84"
+          "url": "https://www.google.com/search?q=%EB%A1%9C%EB%AA%AC"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "메이플 자유전직",
+      "keyword": "가능한 사랑",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%A9%94%EC%9D%B4%ED%94%8C%20%EC%9E%90%EC%9C%A0%EC%A0%84%EC%A7%81"
+          "url": "https://www.google.com/search?q=%EA%B0%80%EB%8A%A5%ED%95%9C%20%EC%82%AC%EB%9E%91"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "메이플 자유전직",
+          "title": "가능한 사랑",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%A9%94%EC%9D%B4%ED%94%8C%20%EC%9E%90%EC%9C%A0%EC%A0%84%EC%A7%81"
+          "url": "https://www.google.com/search?q=%EA%B0%80%EB%8A%A5%ED%95%9C%20%EC%82%AC%EB%9E%91"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "icc cwc qualif",
+      "keyword": "아시아나항공",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=icc%20cwc%20qualifiers%20playoff"
+          "url": "https://www.google.com/search?q=%EC%95%84%EC%8B%9C%EC%95%84%EB%82%98%ED%95%AD%EA%B3%B5"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "icc cwc qualifiers playoff",
+          "title": "아시아나항공",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=icc%20cwc%20qualifiers%20playoff"
+          "url": "https://www.google.com/search?q=%EC%95%84%EC%8B%9C%EC%95%84%EB%82%98%ED%95%AD%EA%B3%B5"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "박현호",
+      "keyword": "대한민국 우주항공청",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%B0%95%ED%98%84%ED%98%B8"
+          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20%EC%9A%B0%EC%A3%BC%ED%95%AD%EA%B3%B5%EC%B2%AD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "박현호",
+          "title": "대한민국 우주항공청",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%B0%95%ED%98%84%ED%98%B8"
+          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20%EC%9A%B0%EC%A3%BC%ED%95%AD%EA%B3%B5%EC%B2%AD"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "풀무원",
+      "keyword": "세르비아",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%ED%92%80%EB%AC%B4%EC%9B%90"
+          "url": "https://www.google.com/search?q=%EC%84%B8%EB%A5%B4%EB%B9%84%EC%95%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "풀무원",
+          "title": "세르비아",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%ED%92%80%EB%AC%B4%EC%9B%90"
+          "url": "https://www.google.com/search?q=%EC%84%B8%EB%A5%B4%EB%B9%84%EC%95%84"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "프랑스",
+      "keyword": "하루",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%ED%94%84%EB%9E%91%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%ED%95%98%EB%A3%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "프랑스",
+          "title": "하루",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%ED%94%84%EB%9E%91%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%ED%95%98%EB%A3%A8"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "이지호",
+      "keyword": "유영우",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,141 +238,141 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%A7%80%ED%98%B8"
+          "url": "https://www.google.com/search?q=%EC%9C%A0%EC%98%81%EC%9A%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "이지호",
+          "title": "유영우",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%A7%80%ED%98%B8"
+          "url": "https://www.google.com/search?q=%EC%9C%A0%EC%98%81%EC%9A%B0"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "ìµëë¦¬ë",
+      "keyword": "대구과학고서 ‘조희대 탄핵",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "x": 67
+        "naver": 67
       },
       "badges": [
         {
-          "site": "x",
-          "label": "X 트렌드 1위",
-          "url": "https://x.com/search?q=%C3%AC%C2%B5%C2%9C%C3%AB%C2%8C%C2%80%C3%AB%C2%A6%C2%AC%C3%AB%C2%8B%C2%98"
+          "site": "naver",
+          "label": "네이버·뉴스 1위",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9PX0lVNTBXblZyWkFfOHFxLWxBYTBna2IxVlZsQWFGTWRDbENIeXgyWC1VdTFjeWRPTm9RZDVhLWZ6Mlk0N2NMYkRXT0NlN2Z5c1BBZG1XOWRFN1FEZk1FcDd5R3hTOU5zYTdGOXdHSVpGZw?oc=5"
         }
       ],
       "posts": [
         {
-          "site": "x",
-          "board": "X 트렌드 1위",
-          "title": "ìµëë¦¬ë",
-          "meta": "X 트렌드 1위",
-          "url": "https://x.com/search?q=%C3%AC%C2%B5%C2%9C%C3%AB%C2%8C%C2%80%C3%AB%C2%A6%C2%AC%C3%AB%C2%8B%C2%98"
+          "site": "naver",
+          "board": "네이버·뉴스 1위",
+          "title": "대구과학고서 ‘조희대 탄핵 비판’ 시국선언문…교육청 “학생회 의결은 아닌 듯”",
+          "meta": "네이버·뉴스 1위",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9PX0lVNTBXblZyWkFfOHFxLWxBYTBna2IxVlZsQWFGTWRDbENIeXgyWC1VdTFjeWRPTm9RZDVhLWZ6Mlk0N2NMYkRXT0NlN2Z5c1BBZG1XOWRFN1FEZk1FcDd5R3hTOU5zYTdGOXdHSVpGZw?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "ì°ì ì ì¡°ê",
+      "keyword": "미 연방정부 셧다운 일단 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "x": 64
+        "naver": 64
       },
       "badges": [
         {
-          "site": "x",
-          "label": "X 트렌드 2위",
-          "url": "https://x.com/search?q=%C3%AC%C2%97%C2%B0%C3%AC%C2%95%C2%A0%C3%AC%C2%9D%C2%98%20%C3%AC%C2%A1%C2%B0%C3%AA%C2%B1%C2%B4"
+          "site": "naver",
+          "label": "네이버·뉴스 2위",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MTEJBQjlFejNrQi14VmR2ekp1WDg2bDliYThreDJPalVFU2twejFKaEFNd1VIaHJWZnZGUWo5SEtsa0FwaGdQRDl4UXF0dDhTS21tMXRPdHJfdw?oc=5"
         }
       ],
       "posts": [
         {
-          "site": "x",
-          "board": "X 트렌드 2위",
-          "title": "ì°ì ì ì¡°ê±´",
-          "meta": "X 트렌드 2위",
-          "url": "https://x.com/search?q=%C3%AC%C2%97%C2%B0%C3%AC%C2%95%C2%A0%C3%AC%C2%9D%C2%98%20%C3%AC%C2%A1%C2%B0%C3%AA%C2%B1%C2%B4"
+          "site": "naver",
+          "board": "네이버·뉴스 2위",
+          "title": "미 연방정부 셧다운 일단 피했다···임시예산안 상원 통과, 트럼프 서명만 남아",
+          "meta": "네이버·뉴스 2위",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MTEJBQjlFejNrQi14VmR2ekp1WDg2bDliYThreDJPalVFU2twejFKaEFNd1VIaHJWZnZGUWo5SEtsa0FwaGdQRDl4UXF0dDhTS21tMXRPdHJfdw?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "ì¤í¬ë°ì¹",
+      "keyword": "금호타이어 신입 사원, 회",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "x": 61
+        "naver": 61
       },
       "badges": [
         {
-          "site": "x",
-          "label": "X 트렌드 3위",
-          "url": "https://x.com/search?q=%C3%AC%C2%8A%C2%A4%C3%AD%C2%81%C2%AC%C3%AB%C2%9F%C2%B0%C3%AC%C2%B9%C2%98"
+          "site": "naver",
+          "label": "네이버·뉴스 3위",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMS15cVJfOFJ1Ti1LSkw0R0VxSi1GSUl0MWZISzE0dGZGWDBlMWN3ZHJubkxFdlNDMmlZMzY1REUwVzZ3andHQThyamgwR2NzTUIySXk2WkZCQ0dmcXU3S3ZYWmV2VHNzNkp3RXBLV2YwYlg4dTJpNWFHSE9LdDhvWl9oelFhdw?oc=5"
         }
       ],
       "posts": [
         {
-          "site": "x",
-          "board": "X 트렌드 3위",
-          "title": "ì¤í¬ë°ì¹",
-          "meta": "X 트렌드 3위",
-          "url": "https://x.com/search?q=%C3%AC%C2%8A%C2%A4%C3%AD%C2%81%C2%AC%C3%AB%C2%9F%C2%B0%C3%AC%C2%B9%C2%98"
+          "site": "naver",
+          "board": "네이버·뉴스 3위",
+          "title": "금호타이어 신입 사원, 회사 화장실에서 극단적 선택",
+          "meta": "네이버·뉴스 3위",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMS15cVJfOFJ1Ti1LSkw0R0VxSi1GSUl0MWZISzE0dGZGWDBlMWN3ZHJubkxFdlNDMmlZMzY1REUwVzZ3andHQThyamgwR2NzTUIySXk2WkZCQ0dmcXU3S3ZYWmV2VHNzNkp3RXBLV2YwYlg4dTJpNWFHSE9LdDhvWl9oelFhdw?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "ëë ì ìì",
+      "keyword": "李 ‘화합’ 당부에도…정청",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "x": 58
+        "naver": 58
       },
       "badges": [
         {
-          "site": "x",
-          "label": "X 트렌드 4위",
-          "url": "https://x.com/search?q=%C3%AB%C2%82%C2%98%C3%AB%C2%82%C2%98%20%C3%AC%C2%8B%C2%A0%C3%AC%C2%9D%C2%98%C3%AC%C2%83%C2%81"
+          "site": "naver",
+          "label": "네이버·뉴스 4위",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1mZGdaTEQwLXpqRFpWWE1VRm5OVVZRS3dfUW5aWjBqbi10bnREWHdSa3JNemxXbEVsLTV3S1ZFMldtUHNvemJ5LTdENDExc1R0VXhOZmdPMnBaellqbWMxYWVVYWZ2Mk1zRU85NFhuZ0pabVlSSV800gFmQVVfeXFMUEpZcHc4WG8wNnJaVVhqbVVmOE9tajJwM0xUeGFmUkUxWnVEZFlhaGNaTUJvNkM3V2twREdiSUdMODB2SmRtdmJXbzI4RWhnaXJ0RzA3S3hpUzFJblRWU1oxcXFNN0t3?oc=5"
         }
       ],
       "posts": [
         {
-          "site": "x",
-          "board": "X 트렌드 4위",
-          "title": "ëë ì ìì",
-          "meta": "X 트렌드 4위",
-          "url": "https://x.com/search?q=%C3%AB%C2%82%C2%98%C3%AB%C2%82%C2%98%20%C3%AC%C2%8B%C2%A0%C3%AC%C2%9D%C2%98%C3%AC%C2%83%C2%81"
+          "site": "naver",
+          "board": "네이버·뉴스 4위",
+          "title": "李 ‘화합’ 당부에도…정청래 “지금 민주당 뭔가 잘못됐다”",
+          "meta": "네이버·뉴스 4위",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1mZGdaTEQwLXpqRFpWWE1VRm5OVVZRS3dfUW5aWjBqbi10bnREWHdSa3JNemxXbEVsLTV3S1ZFMldtUHNvemJ5LTdENDExc1R0VXhOZmdPMnBaellqbWMxYWVVYWZ2Mk1zRU85NFhuZ0pabVlSSV800gFmQVVfeXFMUEpZcHc4WG8wNnJaVVhqbVVmOE9tajJwM0xUeGFmUkUxWnVEZFlhaGNaTUJvNkM3V2twREdiSUdMODB2SmRtdmJXbzI4RWhnaXJ0RzA3S3hpUzFJblRWU1oxcXFNN0t3?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "ê³ì ì ê¸ë",
+      "keyword": "한준호 부정 여론 커져도…",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "x": 55
+        "naver": 55
       },
       "badges": [
         {
-          "site": "x",
-          "label": "X 트렌드 5위",
-          "url": "https://x.com/search?q=%C3%AA%C2%B3%C2%84%C3%AC%C2%A0%C2%95%C3%AC%C2%9D%C2%98%20%C3%AA%C2%B8%C2%80%C3%AB%C2%93%C2%A4"
+          "site": "naver",
+          "label": "네이버·뉴스 5위",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ucGJxZ0hVTktMM2s1ZVpWS1EwVWptLUxDUFE5ektEeGZfbV9kcEc2R3ZiN1lFN0hTT181QTRzN1docWtUYTMycldyS2xBajI3WlBKY2JGR2M2UUtFQlhFZmRnR2hycE9lRGZN?oc=5"
         }
       ],
       "posts": [
         {
-          "site": "x",
-          "board": "X 트렌드 5위",
-          "title": "ê³ì ì ê¸ë¤",
-          "meta": "X 트렌드 5위",
-          "url": "https://x.com/search?q=%C3%AA%C2%B3%C2%84%C3%AC%C2%A0%C2%95%C3%AC%C2%9D%C2%98%20%C3%AA%C2%B8%C2%80%C3%AB%C2%93%C2%A4"
+          "site": "naver",
+          "board": "네이버·뉴스 5위",
+          "title": "한준호 부정 여론 커져도…청와대 내부엔 ‘인선 강행’ 기류",
+          "meta": "네이버·뉴스 5위",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ucGJxZ0hVTktMM2s1ZVpWS1EwVWptLUxDUFE5ektEeGZfbV9kcEc2R3ZiN1lFN0hTT181QTRzN1docWtUYTMycldyS2xBajI3WlBKY2JGR2M2UUtFQlhFZmRnR2hycE9lRGZN?oc=5"
         }
       ]
     }
