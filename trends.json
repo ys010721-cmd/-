@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-12 08:37:40",
+  "updated_at": "2026-12-12 09:58:18",
   "trends": [
     {
       "id": 1,
-      "keyword": "이지호",
+      "keyword": "박현호",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%A7%80%ED%98%B8"
+          "url": "https://www.google.com/search?q=%EB%B0%95%ED%98%84%ED%98%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "이지호",
+          "title": "박현호",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%A7%80%ED%98%B8"
+          "url": "https://www.google.com/search?q=%EB%B0%95%ED%98%84%ED%98%B8"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "인벤",
+      "keyword": "풀무원",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%9D%B8%EB%B2%A4"
+          "url": "https://www.google.com/search?q=%ED%92%80%EB%AC%B4%EC%9B%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "인벤",
+          "title": "풀무원",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%9D%B8%EB%B2%A4"
+          "url": "https://www.google.com/search?q=%ED%92%80%EB%AC%B4%EC%9B%90"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "광주",
+      "keyword": "프랑스",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EA%B4%91%EC%A3%BC"
+          "url": "https://www.google.com/search?q=%ED%94%84%EB%9E%91%EC%8A%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "광주",
+          "title": "프랑스",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EA%B4%91%EC%A3%BC"
+          "url": "https://www.google.com/search?q=%ED%94%84%EB%9E%91%EC%8A%A4"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "넥슨",
+      "keyword": "이지호",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%84%A5%EC%8A%A8"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%A7%80%ED%98%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "넥슨",
+          "title": "이지호",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%84%A5%EC%8A%A8"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%A7%80%ED%98%B8"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "재정",
+      "keyword": "인벤",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%9E%AC%EC%A0%95"
+          "url": "https://www.google.com/search?q=%EC%9D%B8%EB%B2%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "재정",
+          "title": "인벤",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%9E%AC%EC%A0%95"
+          "url": "https://www.google.com/search?q=%EC%9D%B8%EB%B2%A4"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "조국",
+      "keyword": "광주",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%A1%B0%EA%B5%AD"
+          "url": "https://www.google.com/search?q=%EA%B4%91%EC%A3%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "조국",
+          "title": "광주",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%A1%B0%EA%B5%AD"
+          "url": "https://www.google.com/search?q=%EA%B4%91%EC%A3%BC"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "아 던트 뉴스",
+      "keyword": "넥슨",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%95%84%20%EB%8D%98%ED%8A%B8%20%EB%89%B4%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EB%84%A5%EC%8A%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "아 던트 뉴스",
+          "title": "넥슨",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%95%84%20%EB%8D%98%ED%8A%B8%20%EB%89%B4%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EB%84%A5%EC%8A%A8"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "걷기",
+      "keyword": "재정",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EA%B1%B7%EA%B8%B0"
+          "url": "https://www.google.com/search?q=%EC%9E%AC%EC%A0%95"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "걷기",
+          "title": "재정",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EA%B1%B7%EA%B8%B0"
+          "url": "https://www.google.com/search?q=%EC%9E%AC%EC%A0%95"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "죽음",
+      "keyword": "조국",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%A3%BD%EC%9D%8C"
+          "url": "https://www.google.com/search?q=%EC%A1%B0%EA%B5%AD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "죽음",
+          "title": "조국",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%A3%BD%EC%9D%8C"
+          "url": "https://www.google.com/search?q=%EC%A1%B0%EA%B5%AD"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "빌 게이츠",
+      "keyword": "아 던트 뉴스",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%B9%8C%20%EA%B2%8C%EC%9D%B4%EC%B8%A0"
+          "url": "https://www.google.com/search?q=%EC%95%84%20%EB%8D%98%ED%8A%B8%20%EB%89%B4%EC%8A%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "빌 게이츠",
+          "title": "아 던트 뉴스",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%B9%8C%20%EA%B2%8C%EC%9D%B4%EC%B8%A0"
+          "url": "https://www.google.com/search?q=%EC%95%84%20%EB%8D%98%ED%8A%B8%20%EB%89%B4%EC%8A%A4"
         }
       ]
     },
@@ -278,7 +278,7 @@
     },
     {
       "id": 12,
-      "keyword": "李 ‘화합’ 당부에도…정청",
+      "keyword": "국민의힘 “한준호, ‘형님",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1mZGdaTEQwLXpqRFpWWE1VRm5OVVZRS3dfUW5aWjBqbi10bnREWHdSa3JNemxXbEVsLTV3S1ZFMldtUHNvemJ5LTdENDExc1R0VXhOZmdPMnBaellqbWMxYWVVYWZ2Mk1zRU85NFhuZ0pabVlSSV800gFmQVVfeXFMUEpZcHc4WG8wNnJaVVhqbVVmOE9tajJwM0xUeGFmUkUxWnVEZFlhaGNaTUJvNkM3V2twREdiSUdMODB2SmRtdmJXbzI4RWhnaXJ0RzA3S3hpUzFJblRWU1oxcXFNN0t3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRDROOWRhUE1HNm1WaEJPUjQ1UWVFeU5XdDJiSzRzWENCdThLV2Mya1NBUjJJSVlwSWdiR2pCUmpXaFNJVnYyRnQyaGl0UU5hTjczbHdyRkJfdGJyaHdBaWM5TVdlVE9lUWdXYmJLQ2phSkpwdzJWeUp2R0JHMVpROWxNdW9MR1RKNGltREFvUzY?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "李 ‘화합’ 당부에도…정청래 “지금 민주당 뭔가 잘못됐다”",
+          "title": "국민의힘 “한준호, ‘형님 문자’로 자리 구걸… 지명 즉각 철회해야”",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1mZGdaTEQwLXpqRFpWWE1VRm5OVVZRS3dfUW5aWjBqbi10bnREWHdSa3JNemxXbEVsLTV3S1ZFMldtUHNvemJ5LTdENDExc1R0VXhOZmdPMnBaellqbWMxYWVVYWZ2Mk1zRU85NFhuZ0pabVlSSV800gFmQVVfeXFMUEpZcHc4WG8wNnJaVVhqbVVmOE9tajJwM0xUeGFmUkUxWnVEZFlhaGNaTUJvNkM3V2twREdiSUdMODB2SmRtdmJXbzI4RWhnaXJ0RzA3S3hpUzFJblRWU1oxcXFNN0t3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRDROOWRhUE1HNm1WaEJPUjQ1UWVFeU5XdDJiSzRzWENCdThLV2Mya1NBUjJJSVlwSWdiR2pCUmpXaFNJVnYyRnQyaGl0UU5hTjczbHdyRkJfdGJyaHdBaWM5TVdlVE9lUWdXYmJLQ2phSkpwdzJWeUp2R0JHMVpROWxNdW9MR1RKNGltREFvUzY?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "“상사가 괴롭혀”…금호타이",
+      "keyword": "李 ‘화합’ 당부에도…정청",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aUE5SSDdWYi12SHJKUzhKSldNYzFyeXRyQkVLaktoZ0h5Nm5RbVdoZC1fTFhqamRXcDFKdDEwbHNkcjFwdk0yMkNqMW45X2wta25pZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1mZGdaTEQwLXpqRFpWWE1VRm5OVVZRS3dfUW5aWjBqbi10bnREWHdSa3JNemxXbEVsLTV3S1ZFMldtUHNvemJ5LTdENDExc1R0VXhOZmdPMnBaellqbWMxYWVVYWZ2Mk1zRU85NFhuZ0pabVlSSV800gFmQVVfeXFMUEpZcHc4WG8wNnJaVVhqbVVmOE9tajJwM0xUeGFmUkUxWnVEZFlhaGNaTUJvNkM3V2twREdiSUdMODB2SmRtdmJXbzI4RWhnaXJ0RzA3S3hpUzFJblRWU1oxcXFNN0t3?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "“상사가 괴롭혀”…금호타이어 30대 직원, 쓰러진 뒤 하루 만에 숨져",
+          "title": "李 ‘화합’ 당부에도…정청래 “지금 민주당 뭔가 잘못됐다”",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aUE5SSDdWYi12SHJKUzhKSldNYzFyeXRyQkVLaktoZ0h5Nm5RbVdoZC1fTFhqamRXcDFKdDEwbHNkcjFwdk0yMkNqMW45X2wta25pZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1mZGdaTEQwLXpqRFpWWE1VRm5OVVZRS3dfUW5aWjBqbi10bnREWHdSa3JNemxXbEVsLTV3S1ZFMldtUHNvemJ5LTdENDExc1R0VXhOZmdPMnBaellqbWMxYWVVYWZ2Mk1zRU85NFhuZ0pabVlSSV800gFmQVVfeXFMUEpZcHc4WG8wNnJaVVhqbVVmOE9tajJwM0xUeGFmUkUxWnVEZFlhaGNaTUJvNkM3V2twREdiSUdMODB2SmRtdmJXbzI4RWhnaXJ0RzA3S3hpUzFJblRWU1oxcXFNN0t3?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "국민의힘 “한준호, ‘형님",
+      "keyword": "“상사가 괴롭혀”…금호타이",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRDROOWRhUE1HNm1WaEJPUjQ1UWVFeU5XdDJiSzRzWENCdThLV2Mya1NBUjJJSVlwSWdiR2pCUmpXaFNJVnYyRnQyaGl0UU5hTjczbHdyRkJfdGJyaHdBaWM5TVdlVE9lUWdXYmJLQ2phSkpwdzJWeUp2R0JHMVpROWxNdW9MR1RKNGltREFvUzY?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aUE5SSDdWYi12SHJKUzhKSldNYzFyeXRyQkVLaktoZ0h5Nm5RbVdoZC1fTFhqamRXcDFKdDEwbHNkcjFwdk0yMkNqMW45X2wta25pZw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "국민의힘 “한준호, ‘형님 문자’로 자리 구걸… 지명 즉각 철회해야”",
+          "title": "“상사가 괴롭혀”…금호타이어 30대 직원, 쓰러진 뒤 하루 만에 숨져",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRDROOWRhUE1HNm1WaEJPUjQ1UWVFeU5XdDJiSzRzWENCdThLV2Mya1NBUjJJSVlwSWdiR2pCUmpXaFNJVnYyRnQyaGl0UU5hTjczbHdyRkJfdGJyaHdBaWM5TVdlVE9lUWdXYmJLQ2phSkpwdzJWeUp2R0JHMVpROWxNdW9MR1RKNGltREFvUzY?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9aUE5SSDdWYi12SHJKUzhKSldNYzFyeXRyQkVLaktoZ0h5Nm5RbVdoZC1fTFhqamRXcDFKdDEwbHNkcjFwdk0yMkNqMW45X2wta25pZw?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "‘나치 방탄복’ 입고 총 ",
+      "keyword": "인사처 \"한준호 2020년",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YVDVTV2FhNFFDbEQ1TjJsT3kwdXdCUmtRaGg0VDFoRjJIdzhlcE1ISUd2ek1XQkJxcU1jRFo2N3VoVGtMTnBBQUxwMFZzbEhhYUlrN3locktndw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ZdXRMSjk2aThoQ2w0aUFsU2wzOUFmU2dmN2VkWGQ1YnhMSU51c250dk5tWGVMOWtiRU5iZ2VISmg5VFdtNDJPZ3NfcDlFMWt3M21RMWFNa3NXcjUyd2Q5dl94b2x5SG8?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "‘나치 방탄복’ 입고 총 쏘며 주차장 진입···미 밀워키서 무슬림 겨냥 총격, 21세 청년 사망·19세 용의자도 숨져",
+          "title": "인사처 \"한준호 2020년 재산서류 2023년 서식은 시스템 문제\"",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YVDVTV2FhNFFDbEQ1TjJsT3kwdXdCUmtRaGg0VDFoRjJIdzhlcE1ISUd2ek1XQkJxcU1jRFo2N3VoVGtMTnBBQUxwMFZzbEhhYUlrN3locktndw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ZdXRMSjk2aThoQ2w0aUFsU2wzOUFmU2dmN2VkWGQ1YnhMSU51c250dk5tWGVMOWtiRU5iZ2VISmg5VFdtNDJPZ3NfcDlFMWt3M21RMWFNa3NXcjUyd2Q5dl94b2x5SG8?oc=5"
         }
       ]
     }
