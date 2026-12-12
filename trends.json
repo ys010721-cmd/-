@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-12 20:52:06",
+  "updated_at": "2026-12-12 21:57:01",
   "trends": [
     {
       "id": 1,
-      "keyword": "김세진",
+      "keyword": "천궁",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%84%B8%EC%A7%84"
+          "url": "https://www.google.com/search?q=%EC%B2%9C%EA%B6%81"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "김세진",
+          "title": "천궁",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%84%B8%EC%A7%84"
+          "url": "https://www.google.com/search?q=%EC%B2%9C%EA%B6%81"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "바르셀로나",
+      "keyword": "málaga cf vs f",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%B0%94%EB%A5%B4%EC%85%80%EB%A1%9C%EB%82%98"
+          "url": "https://www.google.com/search?q=m%C3%A1laga%20cf%20vs%20fc%20barcelona%20standings"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "바르셀로나",
+          "title": "málaga cf vs fc barcelona standings",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%B0%94%EB%A5%B4%EC%85%80%EB%A1%9C%EB%82%98"
+          "url": "https://www.google.com/search?q=m%C3%A1laga%20cf%20vs%20fc%20barcelona%20standings"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "묀헨글라트바흐 대 아인트라",
+      "keyword": "제시 린가드",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%AC%80%ED%97%A8%EA%B8%80%EB%9D%BC%ED%8A%B8%EB%B0%94%ED%9D%90%20%EB%8C%80%20%EC%95%84%EC%9D%B8%ED%8A%B8%EB%9D%BC%ED%9D%90%ED%8A%B8"
+          "url": "https://www.google.com/search?q=%EC%A0%9C%EC%8B%9C%20%EB%A6%B0%EA%B0%80%EB%93%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "묀헨글라트바흐 대 아인트라흐트",
+          "title": "제시 린가드",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%AC%80%ED%97%A8%EA%B8%80%EB%9D%BC%ED%8A%B8%EB%B0%94%ED%9D%90%20%EB%8C%80%20%EC%95%84%EC%9D%B8%ED%8A%B8%EB%9D%BC%ED%9D%90%ED%8A%B8"
+          "url": "https://www.google.com/search?q=%EC%A0%9C%EC%8B%9C%20%EB%A6%B0%EA%B0%80%EB%93%9C"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "แมนซิตี พบ เชล",
+      "keyword": "김세진",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%E0%B9%81%E0%B8%A1%E0%B8%99%E0%B8%8B%E0%B8%B4%E0%B8%95%E0%B8%B5%20%E0%B8%9E%E0%B8%9A%20%E0%B9%80%E0%B8%8A%E0%B8%A5%E0%B8%8B%E0%B8%B5"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%84%B8%EC%A7%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "แมนซิตี พบ เชลซี",
+          "title": "김세진",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%E0%B9%81%E0%B8%A1%E0%B8%99%E0%B8%8B%E0%B8%B4%E0%B8%95%E0%B8%B5%20%E0%B8%9E%E0%B8%9A%20%E0%B9%80%E0%B8%8A%E0%B8%A5%E0%B8%8B%E0%B8%B5"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%84%B8%EC%A7%84"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "엄지성",
+      "keyword": "바르셀로나",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%97%84%EC%A7%80%EC%84%B1"
+          "url": "https://www.google.com/search?q=%EB%B0%94%EB%A5%B4%EC%85%80%EB%A1%9C%EB%82%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "엄지성",
+          "title": "바르셀로나",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%97%84%EC%A7%80%EC%84%B1"
+          "url": "https://www.google.com/search?q=%EB%B0%94%EB%A5%B4%EC%85%80%EB%A1%9C%EB%82%98"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "seoul weather",
+      "keyword": "묀헨글라트바흐 대 아인트라",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=seoul%20weather"
+          "url": "https://www.google.com/search?q=%EB%AC%80%ED%97%A8%EA%B8%80%EB%9D%BC%ED%8A%B8%EB%B0%94%ED%9D%90%20%EB%8C%80%20%EC%95%84%EC%9D%B8%ED%8A%B8%EB%9D%BC%ED%9D%90%ED%8A%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "seoul weather",
+          "title": "묀헨글라트바흐 대 아인트라흐트",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=seoul%20weather"
+          "url": "https://www.google.com/search?q=%EB%AC%80%ED%97%A8%EA%B8%80%EB%9D%BC%ED%8A%B8%EB%B0%94%ED%9D%90%20%EB%8C%80%20%EC%95%84%EC%9D%B8%ED%8A%B8%EB%9D%BC%ED%9D%90%ED%8A%B8"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "málaga vs barc",
+      "keyword": "แมนซิตี พบ เชล",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=m%C3%A1laga%20vs%20barcelona"
+          "url": "https://www.google.com/search?q=%E0%B9%81%E0%B8%A1%E0%B8%99%E0%B8%8B%E0%B8%B4%E0%B8%95%E0%B8%B5%20%E0%B8%9E%E0%B8%9A%20%E0%B9%80%E0%B8%8A%E0%B8%A5%E0%B8%8B%E0%B8%B5"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "málaga vs barcelona",
+          "title": "แมนซิตี พบ เชลซี",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=m%C3%A1laga%20vs%20barcelona"
+          "url": "https://www.google.com/search?q=%E0%B9%81%E0%B8%A1%E0%B8%99%E0%B8%8B%E0%B8%B4%E0%B8%95%E0%B8%B5%20%E0%B8%9E%E0%B8%9A%20%E0%B9%80%E0%B8%8A%E0%B8%A5%E0%B8%8B%E0%B8%B5"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "man city vs ch",
+      "keyword": "엄지성",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=man%20city%20vs%20chelsea"
+          "url": "https://www.google.com/search?q=%EC%97%84%EC%A7%80%EC%84%B1"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "man city vs chelsea",
+          "title": "엄지성",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=man%20city%20vs%20chelsea"
+          "url": "https://www.google.com/search?q=%EC%97%84%EC%A7%80%EC%84%B1"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "psg vs paris f",
+      "keyword": "첼시 맨시티",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=psg%20vs%20paris%20fc"
+          "url": "https://www.google.com/search?q=%EC%B2%BC%EC%8B%9C%20%EB%A7%A8%EC%8B%9C%ED%8B%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "psg vs paris fc",
+          "title": "첼시 맨시티",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=psg%20vs%20paris%20fc"
+          "url": "https://www.google.com/search?q=%EC%B2%BC%EC%8B%9C%20%EB%A7%A8%EC%8B%9C%ED%8B%B0"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "al-nassr vs al",
+      "keyword": "seoul weather",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=al-nassr%20vs%20al-shabab"
+          "url": "https://www.google.com/search?q=seoul%20weather"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "al-nassr vs al-shabab",
+          "title": "seoul weather",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=al-nassr%20vs%20al-shabab"
+          "url": "https://www.google.com/search?q=seoul%20weather"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "이 대통령 향해 “깡패 두",
+      "keyword": "조희대 탄핵 뒤 누가 웃나",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6R0Jxa3dBbnF3dWY4VU1obVdRdldjb3FFUTBRclkzY21QbVFkcUtCS2hCV1BHRGJLeWZXNGsyaUF3eWx2bmUtaUo4Y0NkTmhlNmx2QmFCd3NVQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9UcElfc3Q0U1puc2dtUnc5c1Z3NFpVYmVFQ3JDLXVYb243TmdMLUFXUVZyZUtEWUVrUjhBeF81NXAzMWQyVnl2N013LXpLckZwTWk0QmJQMjFaRTJ4bWlpMFVZR2NaMU5XS3JWVmM5U2hOUnNCZ2VxaTZR?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "이 대통령 향해 “깡패 두목”···장동혁 “대법원장 탄핵은 독재 광란극, 내일이라도 기각해야”",
+          "title": "조희대 탄핵 뒤 누가 웃나…헌재 결론 늦어질수록 민주당에 유리?",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6R0Jxa3dBbnF3dWY4VU1obVdRdldjb3FFUTBRclkzY21QbVFkcUtCS2hCV1BHRGJLeWZXNGsyaUF3eWx2bmUtaUo4Y0NkTmhlNmx2QmFCd3NVQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9UcElfc3Q0U1puc2dtUnc5c1Z3NFpVYmVFQ3JDLXVYb243TmdMLUFXUVZyZUtEWUVrUjhBeF81NXAzMWQyVnl2N013LXpLckZwTWk0QmJQMjFaRTJ4bWlpMFVZR2NaMU5XS3JWVmM5U2hOUnNCZ2VxaTZR?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "미 연방정부 셧다운 피했다",
+      "keyword": "한준호 부정 여론 커져도…",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5KdWtabDc0bG5OcXNSZjUzTlRKeHE1ckhLbDczXzh5ZmVkRl9XeUptRUtHemdZOHBoeWdIcGZ6eHp4S2hmaVBKSlB4RlBxRHdEM2tQbjI0RUpGUVpkSnlQd1FIczRrbkw0N1ZQelh0MA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ucGJxZ0hVTktMM2s1ZVpWS1EwVWptLUxDUFE5ektEeGZfbV9kcEc2R3ZiN1lFN0hTT181QTRzN1docWtUYTMycldyS2xBajI3WlBKY2JGR2M2UUtFQlhFZmRnR2hycE9lRGZN?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "미 연방정부 셧다운 피했다…이란전 ‘지출 제한’ 빠진 임시예산안 통과",
+          "title": "한준호 부정 여론 커져도…청와대 내부엔 ‘인선 강행’ 기류",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5KdWtabDc0bG5OcXNSZjUzTlRKeHE1ckhLbDczXzh5ZmVkRl9XeUptRUtHemdZOHBoeWdIcGZ6eHp4S2hmaVBKSlB4RlBxRHdEM2tQbjI0RUpGUVpkSnlQd1FIczRrbkw0N1ZQelh0MA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ucGJxZ0hVTktMM2s1ZVpWS1EwVWptLUxDUFE5ektEeGZfbV9kcEc2R3ZiN1lFN0hTT181QTRzN1docWtUYTMycldyS2xBajI3WlBKY2JGR2M2UUtFQlhFZmRnR2hycE9lRGZN?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "내일(13일) 남부·동해안",
+      "keyword": "미 연방정부 셧다운 일단 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9QamNXUTdyckg3ZjlENFVMUVZXUEVXTkJoOHpOTHY1ZkZjZVlOaFYyajRmcXpqb0g4XzMwVmlWSVhqbDlyOGZjUVBEZEdpZFBlaVlYQ2lXejNmNVhLbkI0WFNPLXkyQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MTEJBQjlFejNrQi14VmR2ekp1WDg2bDliYThreDJPalVFU2twejFKaEFNd1VIaHJWZnZGUWo5SEtsa0FwaGdQRDl4UXF0dDhTS21tMXRPdHJfdw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "내일(13일) 남부·동해안 또다시 눈비…강원 산지 최대 30cm 대설",
+          "title": "미 연방정부 셧다운 일단 피했다···임시예산안 상원 통과, 트럼프 서명만 남아",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9QamNXUTdyckg3ZjlENFVMUVZXUEVXTkJoOHpOTHY1ZkZjZVlOaFYyajRmcXpqb0g4XzMwVmlWSVhqbDlyOGZjUVBEZEdpZFBlaVlYQ2lXejNmNVhLbkI0WFNPLXkyQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MTEJBQjlFejNrQi14VmR2ekp1WDg2bDliYThreDJPalVFU2twejFKaEFNd1VIaHJWZnZGUWo5SEtsa0FwaGdQRDl4UXF0dDhTS21tMXRPdHJfdw?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "진보 시민단체도 “한준호 ",
+      "keyword": "내일(13일) 남부·동해안",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBReW42XzJQaVR5WVZVd1ZXMzUtb3IwWTZRU29lYi1ta3ZCV3BTTTk1eDBxVkJWdWZlRmpwbHFEYTNYM25OdkhJamh6NDdyQ3JSTU1SRFBCcmtDeFdERDBjY1RhaVhZeDc4ZDNxSkhTOWMxV0JTS1lN0gFmQVVfeXFMT1I2WTFESi0tT2xuVUw2cGZndUNCQks3OENhcWhBd1RjeXhCdmlfbW9yOXdBSnp4eGR4a3hXTnNDSTJUU2dBd01VbzVZNGNXcFJ6Ml9OeUI4ZXIxbTR6MXVENkc0OHRR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9QamNXUTdyckg3ZjlENFVMUVZXUEVXTkJoOHpOTHY1ZkZjZVlOaFYyajRmcXpqb0g4XzMwVmlWSVhqbDlyOGZjUVBEZEdpZFBlaVlYQ2lXejNmNVhLbkI0WFNPLXkyQQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "진보 시민단체도 “한준호 안돼”… 청문회 뒤 사퇴 요구 더 커졌다",
+          "title": "내일(13일) 남부·동해안 또다시 눈비…강원 산지 최대 30cm 대설",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBReW42XzJQaVR5WVZVd1ZXMzUtb3IwWTZRU29lYi1ta3ZCV3BTTTk1eDBxVkJWdWZlRmpwbHFEYTNYM25OdkhJamh6NDdyQ3JSTU1SRFBCcmtDeFdERDBjY1RhaVhZeDc4ZDNxSkhTOWMxV0JTS1lN0gFmQVVfeXFMT1I2WTFESi0tT2xuVUw2cGZndUNCQks3OENhcWhBd1RjeXhCdmlfbW9yOXdBSnp4eGR4a3hXTnNDSTJUU2dBd01VbzVZNGNXcFJ6Ml9OeUI4ZXIxbTR6MXVENkc0OHRR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9QamNXUTdyckg3ZjlENFVMUVZXUEVXTkJoOHpOTHY1ZkZjZVlOaFYyajRmcXpqb0g4XzMwVmlWSVhqbDlyOGZjUVBEZEdpZFBlaVlYQ2lXejNmNVhLbkI0WFNPLXkyQQ?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "일요일, 제주·남부지방에 ",
+      "keyword": "트럼프, G20 마지막 날",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9JM3ZPbUV1WkhWQ0RRdjM1R2RVS3QwcEtlVVpoSTV4QUI1alVTNU1vek50QVJKSXlFbENXZFpPeEpyeFp3S0h4alVsakNlTzhYM2puNl9QWmNLR3dtQ3JvSXAtLVg0YUI2bGRqS3JyVTB1QQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1aMEY4SmJ2V20teTAyalV0VE9aMy1xaGh4Q0NiaFNYSUZYaHJOVkVtS0NlenR4c2d0OGlFOExRY0hCcUg3UF9Eb09QYVFjNnU3QVk3c0VBV3RkQUotUklmM0VPX2Z3Ums?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "일요일, 제주·남부지방에 또 겨울비…강원 산지엔 30㎝ 이상 폭설",
+          "title": "트럼프, G20 마지막 날 시진핑과 만찬…미중 무역휴전 연장 등 논의",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9JM3ZPbUV1WkhWQ0RRdjM1R2RVS3QwcEtlVVpoSTV4QUI1alVTNU1vek50QVJKSXlFbENXZFpPeEpyeFp3S0h4alVsakNlTzhYM2puNl9QWmNLR3dtQ3JvSXAtLVg0YUI2bGRqS3JyVTB1QQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1aMEY4SmJ2V20teTAyalV0VE9aMy1xaGh4Q0NiaFNYSUZYaHJOVkVtS0NlenR4c2d0OGlFOExRY0hCcUg3UF9Eb09QYVFjNnU3QVk3c0VBV3RkQUotUklmM0VPX2Z3Ums?oc=5"
         }
       ]
     }
