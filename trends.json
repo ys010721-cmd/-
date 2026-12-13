@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-13 11:38:23",
+  "updated_at": "2026-12-13 12:39:59",
   "trends": [
     {
       "id": 1,
-      "keyword": "ai 에이전트",
+      "keyword": "삼성전자",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=ai%20%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8"
+          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "ai 에이전트",
+          "title": "삼성전자",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=ai%20%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8"
+          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "스 미싱",
+      "keyword": "데이터 센터",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%8A%A4%20%EB%AF%B8%EC%8B%B1"
+          "url": "https://www.google.com/search?q=%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EC%84%BC%ED%84%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "스 미싱",
+          "title": "데이터 센터",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%8A%A4%20%EB%AF%B8%EC%8B%B1"
+          "url": "https://www.google.com/search?q=%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EC%84%BC%ED%84%B0"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "복면가왕",
+      "keyword": "안영준",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%B3%B5%EB%A9%B4%EA%B0%80%EC%99%95"
+          "url": "https://www.google.com/search?q=%EC%95%88%EC%98%81%EC%A4%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "복면가왕",
+          "title": "안영준",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%B3%B5%EB%A9%B4%EA%B0%80%EC%99%95"
+          "url": "https://www.google.com/search?q=%EC%95%88%EC%98%81%EC%A4%80"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "최재훈",
+      "keyword": "고령화",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%B5%9C%EC%9E%AC%ED%9B%88"
+          "url": "https://www.google.com/search?q=%EA%B3%A0%EB%A0%B9%ED%99%94"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "최재훈",
+          "title": "고령화",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%B5%9C%EC%9E%AC%ED%9B%88"
+          "url": "https://www.google.com/search?q=%EA%B3%A0%EB%A0%B9%ED%99%94"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "구조조정",
+      "keyword": "축제",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B5%AC%EC%A1%B0%EC%A1%B0%EC%A0%95"
+          "url": "https://www.google.com/search?q=%EC%B6%95%EC%A0%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "구조조정",
+          "title": "축제",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B5%AC%EC%A1%B0%EC%A1%B0%EC%A0%95"
+          "url": "https://www.google.com/search?q=%EC%B6%95%EC%A0%9C"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "디스코드 피닉스",
+      "keyword": "라치오 대 로마",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%94%94%EC%8A%A4%EC%BD%94%EB%93%9C%20%ED%94%BC%EB%8B%89%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EB%9D%BC%EC%B9%98%EC%98%A4%20%EB%8C%80%20%EB%A1%9C%EB%A7%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "디스코드 피닉스",
+          "title": "라치오 대 로마",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%94%94%EC%8A%A4%EC%BD%94%EB%93%9C%20%ED%94%BC%EB%8B%89%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EB%9D%BC%EC%B9%98%EC%98%A4%20%EB%8C%80%20%EB%A1%9C%EB%A7%88"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "hd현대중공업",
+      "keyword": "비건뉴스",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=hd%ED%98%84%EB%8C%80%EC%A4%91%EA%B3%B5%EC%97%85"
+          "url": "https://www.google.com/search?q=%EB%B9%84%EA%B1%B4%EB%89%B4%EC%8A%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "hd현대중공업",
+          "title": "비건뉴스",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=hd%ED%98%84%EB%8C%80%EC%A4%91%EA%B3%B5%EC%97%85"
+          "url": "https://www.google.com/search?q=%EB%B9%84%EA%B1%B4%EB%89%B4%EC%8A%A4"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "밴쿠버 화이트캡스 fc 대",
+      "keyword": "한덕수",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%B0%B4%EC%BF%A0%EB%B2%84%20%ED%99%94%EC%9D%B4%ED%8A%B8%EC%BA%A1%EC%8A%A4%20fc%20%EB%8C%80%20%EC%84%B8%EC%9D%B8%ED%8A%B8%EB%A3%A8%EC%9D%B4%EC%8A%A4%20%EC%8B%9C%ED%8B%B0%20sc%20%EC%88%9C%EC%9C%84"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EB%8D%95%EC%88%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "밴쿠버 화이트캡스 fc 대 세인트루이스 시티 sc 순위",
+          "title": "한덕수",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%B0%B4%EC%BF%A0%EB%B2%84%20%ED%99%94%EC%9D%B4%ED%8A%B8%EC%BA%A1%EC%8A%A4%20fc%20%EB%8C%80%20%EC%84%B8%EC%9D%B8%ED%8A%B8%EB%A3%A8%EC%9D%B4%EC%8A%A4%20%EC%8B%9C%ED%8B%B0%20sc%20%EC%88%9C%EC%9C%84"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EB%8D%95%EC%88%98"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "india vs sri l",
+      "keyword": "재키량",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=india%20vs%20sri%20lanka"
+          "url": "https://www.google.com/search?q=%EC%9E%AC%ED%82%A4%EB%9F%89"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "india vs sri lanka",
+          "title": "재키량",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=india%20vs%20sri%20lanka"
+          "url": "https://www.google.com/search?q=%EC%9E%AC%ED%82%A4%EB%9F%89"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "케이크",
+      "keyword": "ai 에이전트",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%BC%80%EC%9D%B4%ED%81%AC"
+          "url": "https://www.google.com/search?q=ai%20%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "케이크",
+          "title": "ai 에이전트",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%BC%80%EC%9D%B4%ED%81%AC"
+          "url": "https://www.google.com/search?q=ai%20%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "“절제 잃은 견제” “국민",
+      "keyword": "‘조희대 탄핵 반대’ 곽상",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5CVjNPYUQxZW1DUUlXZmhNN1J2b2lOVW4zaUZzYzJPdGxSY2d1REFBLTlaaVBPMXNHdFllRFFvdGpDcktrd2RoM1RvNmhrTWhFTlJjQS1jeDBWUEVsR2FMR052SU1ibW9PaUNJUjViQVBSUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBLMEJkSTJ1MS11U25uVHJOdTg1NHl4VDlPUmd6eFBydC13Z2gxblZyQzBMcFBJeEM2eXRGbXFremZJZTVWRDRobjl4UDhQdDdVeEtEcnBDcTBOZk54UUdWbHlIQ1hPQ0VsWmdQa0tMVF9qMzFI?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "“절제 잃은 견제” “국민 납득부터”…‘대법원장 탄핵’ 대학가 시국선언 이어져",
+          "title": "‘조희대 탄핵 반대’ 곽상언 “이 대통령, ‘노무현 추도사’대로 정치하셨나”",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5CVjNPYUQxZW1DUUlXZmhNN1J2b2lOVW4zaUZzYzJPdGxSY2d1REFBLTlaaVBPMXNHdFllRFFvdGpDcktrd2RoM1RvNmhrTWhFTlJjQS1jeDBWUEVsR2FMR052SU1ibW9PaUNJUjViQVBSUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBLMEJkSTJ1MS11U25uVHJOdTg1NHl4VDlPUmd6eFBydC13Z2gxblZyQzBMcFBJeEM2eXRGbXFremZJZTVWRDRobjl4UDhQdDdVeEtEcnBDcTBOZk54UUdWbHlIQ1hPQ0VsWmdQa0tMVF9qMzFI?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "\"헌재 9명 중 6명이 이",
+      "keyword": "한준호 방어하는 여당…“2",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAteVlPaG8wTXdYcnJHR1hMdkZiV2pDNXZHNVpiaW9PZmIwdDM0T2cxRi01VFhNV1FjV2d4Vkk5UDJySXJpZXVrTjUtVEFtYWpUazVpa3dXdU5sRHlCWGxybHNOeG9nVjBaQTNRLU5B0gFzQVVfeXFMTjNkc2JWYUpCUnBkSHN6NmFmZmJRZmhQRTZrZ2NnNTJyLXdUYTVwbEJsNjZNZEZwOG5TZGpfd0NzWEtueWVzb1doR09zVW50bkU3VUw3aHVJZUpCZEZDZTA1TkV1VHNRRnBOcDZXa2FhODhKWQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTUzkyWnEyRnpJN1hfbmlZUnlOWkl2d3FYdHpTTHZIYnM1c2p2NnQ0REZIZUhnVkJUMklyUGltdkdzLU8tTldfX2hQZDVIUlFxanVVWlZqTzJnUQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "\"헌재 9명 중 6명이 이미 이재명 편\"… 국민의힘, 헌재 재판관 회피 요구까지",
+          "title": "한준호 방어하는 여당…“20%대 지지율 땐 위험” 물밑선 ‘비토’",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAteVlPaG8wTXdYcnJHR1hMdkZiV2pDNXZHNVpiaW9PZmIwdDM0T2cxRi01VFhNV1FjV2d4Vkk5UDJySXJpZXVrTjUtVEFtYWpUazVpa3dXdU5sRHlCWGxybHNOeG9nVjBaQTNRLU5B0gFzQVVfeXFMTjNkc2JWYUpCUnBkSHN6NmFmZmJRZmhQRTZrZ2NnNTJyLXdUYTVwbEJsNjZNZEZwOG5TZGpfd0NzWEtueWVzb1doR09zVW50bkU3VUw3aHVJZUpCZEZDZTA1TkV1VHNRRnBOcDZXa2FhODhKWQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTUzkyWnEyRnpJN1hfbmlZUnlOWkl2d3FYdHpTTHZIYnM1c2p2NnQ0REZIZUhnVkJUMklyUGltdkdzLU8tTldfX2hQZDVIUlFxanVVWlZqTzJnUQ?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "[기고]G20·페루 순방,",
+      "keyword": "李, G20 순방 출국… ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTSU5VVTk5MlZDR3d0Z1NGd0p5VVhfU3cwdFZacDhuODNmQWtDbGVlbXZ0MFpBVENObEpBS20zaUM3alB1eWN4cW5jMG9KcUxoSkVOWFZ0ZnVSZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWk1lTDdZbHdDdWpGMmhBZlNzbnlJUk9vR0lBbXljZmg4MXhNek9OQlVVcHJXWlFOaTlRajNuYXRpNDN2enV3RzVTU1NvS3pwMTJiVHppOEFhdkxxSEtUZDBWTXVCYXJCM0xaYXFhdTFkVmR1U2w3WnZCQVdhWE9XSkI1SXNpMmtWTFRuNVBUUTc?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "[기고]G20·페루 순방, 국제 협력과 연대를 이끄는 한국 외교",
+          "title": "李, G20 순방 출국… 트럼프와 회담 성사 주목",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTSU5VVTk5MlZDR3d0Z1NGd0p5VVhfU3cwdFZacDhuODNmQWtDbGVlbXZ0MFpBVENObEpBS20zaUM3alB1eWN4cW5jMG9KcUxoSkVOWFZ0ZnVSZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWk1lTDdZbHdDdWpGMmhBZlNzbnlJUk9vR0lBbXljZmg4MXhNek9OQlVVcHJXWlFOaTlRajNuYXRpNDN2enV3RzVTU1NvS3pwMTJiVHppOEFhdkxxSEtUZDBWTXVCYXJCM0xaYXFhdTFkVmR1U2w3WnZCQVdhWE9XSkI1SXNpMmtWTFRuNVBUUTc?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "이재명 대통령 \"성남집 근",
+      "keyword": "‘교제폭력’ 경찰 보호조치",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5RdG9TdWdoZDBDVDZmUWlMUlBDcndid0NmOGtIajBCdE1sX1lpLWhMaHJDWDhTaV9DWmNya0VId0FBSFNwZFhWQnVDTnRtVlVRN05ZZjZ0bXA3UQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1U05TTlVfZ0FSN2VwdFhmemlLYVNkWW0wZGRPYnNqWGttQmpwYVAtQ3J3bHNGY21QRHZUdnpGbkhBU3d4MkR4anRZdnpzSWtmbkliTFhDOGY5QQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "이재명 대통령 \"성남집 근저당 비판, 명예훼손\"",
+          "title": "‘교제폭력’ 경찰 보호조치 끝나자 다시 만난 두 남녀···지인들만 숨졌다",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5RdG9TdWdoZDBDVDZmUWlMUlBDcndid0NmOGtIajBCdE1sX1lpLWhMaHJDWDhTaV9DWmNya0VId0FBSFNwZFhWQnVDTnRtVlVRN05ZZjZ0bXA3UQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1U05TTlVfZ0FSN2VwdFhmemlLYVNkWW0wZGRPYnNqWGttQmpwYVAtQ3J3bHNGY21QRHZUdnpGbkhBU3d4MkR4anRZdnpzSWtmbkliTFhDOGY5QQ?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "[7시 날씨] 내일, 남부",
+      "keyword": "李 “부동산 투기 전수조사",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9RamdsTWZCMXZjSUs2X2t4ZlpQeklCbEt0Ql94WWVSU3A0R0xqaUtHQmxxeXNlelFGT1BLb1JNN2ptX09zWVR4eVBOYlpjUVFtby1ZNE5vZU5jRmc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1CUGhVaTFLVENMMzlDemhJUEpXTzdyMElyMzN4dVR2N19rUmRmU0pTQ3ZlcFRxQWtqMGpBamVSeWdGVlRTUVZlOHpiSl9PaHRjN2MxQWRYZ08tTlF1Nm1SSUcwbHFjdUQ3cTRZaVdUeE9iV2llSHU00gFmQVVfeXFMTXdGUEtXZUdmTTEwQmFPakJkQlEwcXh5b2IzVkJYQ0hOaHl5WUV0STc5ZG5XN2w4Wjg4ZmZkRVROcnhJQWlraHFPQmd3SGh2bWdVcTZmVFVXNnd6bEJKZXdoUmg2Z3RR?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "[7시 날씨] 내일, 남부·동해안에 비…강원 산지 모레까지 40cm 눈",
+          "title": "李 “부동산 투기 전수조사해 처벌-이익 환수”",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9RamdsTWZCMXZjSUs2X2t4ZlpQeklCbEt0Ql94WWVSU3A0R0xqaUtHQmxxeXNlelFGT1BLb1JNN2ptX09zWVR4eVBOYlpjUVFtby1ZNE5vZU5jRmc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1CUGhVaTFLVENMMzlDemhJUEpXTzdyMElyMzN4dVR2N19rUmRmU0pTQ3ZlcFRxQWtqMGpBamVSeWdGVlRTUVZlOHpiSl9PaHRjN2MxQWRYZ08tTlF1Nm1SSUcwbHFjdUQ3cTRZaVdUeE9iV2llSHU00gFmQVVfeXFMTXdGUEtXZUdmTTEwQmFPakJkQlEwcXh5b2IzVkJYQ0hOaHl5WUV0STc5ZG5XN2w4Wjg4ZmZkRVROcnhJQWlraHFPQmd3SGh2bWdVcTZmVFVXNnd6bEJKZXdoUmg2Z3RR?oc=5"
         }
       ]
     }
