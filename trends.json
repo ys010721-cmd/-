@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-13 12:39:59",
+  "updated_at": "2026-12-13 14:02:52",
   "trends": [
     {
       "id": 1,
-      "keyword": "삼성전자",
+      "keyword": "대한민국 대법관",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90"
+          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20%EB%8C%80%EB%B2%95%EA%B4%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "삼성전자",
+          "title": "대한민국 대법관",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90"
+          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20%EB%8C%80%EB%B2%95%EA%B4%80"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "데이터 센터",
+      "keyword": "tpg 캐피털",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EC%84%BC%ED%84%B0"
+          "url": "https://www.google.com/search?q=tpg%20%EC%BA%90%ED%94%BC%ED%84%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "데이터 센터",
+          "title": "tpg 캐피털",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EC%84%BC%ED%84%B0"
+          "url": "https://www.google.com/search?q=tpg%20%EC%BA%90%ED%94%BC%ED%84%B8"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "안영준",
+      "keyword": "이원석",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%95%88%EC%98%81%EC%A4%80"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%9B%90%EC%84%9D"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "안영준",
+          "title": "이원석",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%95%88%EC%98%81%EC%A4%80"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%9B%90%EC%84%9D"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "고령화",
+      "keyword": "레버리지",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EA%B3%A0%EB%A0%B9%ED%99%94"
+          "url": "https://www.google.com/search?q=%EB%A0%88%EB%B2%84%EB%A6%AC%EC%A7%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "고령화",
+          "title": "레버리지",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EA%B3%A0%EB%A0%B9%ED%99%94"
+          "url": "https://www.google.com/search?q=%EB%A0%88%EB%B2%84%EB%A6%AC%EC%A7%80"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "축제",
+      "keyword": "atlético vs va",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%B6%95%EC%A0%9C"
+          "url": "https://www.google.com/search?q=atl%C3%A9tico%20vs%20valencia"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "축제",
+          "title": "atlético vs valencia",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%B6%95%EC%A0%9C"
+          "url": "https://www.google.com/search?q=atl%C3%A9tico%20vs%20valencia"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "라치오 대 로마",
+      "keyword": "기프트",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%9D%BC%EC%B9%98%EC%98%A4%20%EB%8C%80%20%EB%A1%9C%EB%A7%88"
+          "url": "https://www.google.com/search?q=%EA%B8%B0%ED%94%84%ED%8A%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "라치오 대 로마",
+          "title": "기프트",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%9D%BC%EC%B9%98%EC%98%A4%20%EB%8C%80%20%EB%A1%9C%EB%A7%88"
+          "url": "https://www.google.com/search?q=%EA%B8%B0%ED%94%84%ED%8A%B8"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "비건뉴스",
+      "keyword": "아틀레티코 대 발렌시아",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%B9%84%EA%B1%B4%EB%89%B4%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EC%95%84%ED%8B%80%EB%A0%88%ED%8B%B0%EC%BD%94%20%EB%8C%80%20%EB%B0%9C%EB%A0%8C%EC%8B%9C%EC%95%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "비건뉴스",
+          "title": "아틀레티코 대 발렌시아",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%B9%84%EA%B1%B4%EB%89%B4%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EC%95%84%ED%8B%80%EB%A0%88%ED%8B%B0%EC%BD%94%20%EB%8C%80%20%EB%B0%9C%EB%A0%8C%EC%8B%9C%EC%95%84"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "한덕수",
+      "keyword": "明天的天氣",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EB%8D%95%EC%88%98"
+          "url": "https://www.google.com/search?q=%E6%98%8E%E5%A4%A9%E7%9A%84%E5%A4%A9%E6%B0%A3"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "한덕수",
+          "title": "明天的天氣",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EB%8D%95%EC%88%98"
+          "url": "https://www.google.com/search?q=%E6%98%8E%E5%A4%A9%E7%9A%84%E5%A4%A9%E6%B0%A3"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "재키량",
+      "keyword": "india national",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%9E%AC%ED%82%A4%EB%9F%89"
+          "url": "https://www.google.com/search?q=india%20national%20cricket%20team%20vs%20sri%20lanka%20national%20cricket%20team"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "재키량",
+          "title": "india national cricket team vs sri lanka national cricket team",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%9E%AC%ED%82%A4%EB%9F%89"
+          "url": "https://www.google.com/search?q=india%20national%20cricket%20team%20vs%20sri%20lanka%20national%20cricket%20team"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "ai 에이전트",
+      "keyword": "lazio vs roma",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=ai%20%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8"
+          "url": "https://www.google.com/search?q=lazio%20vs%20roma"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "ai 에이전트",
+          "title": "lazio vs roma",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=ai%20%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8"
+          "url": "https://www.google.com/search?q=lazio%20vs%20roma"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "‘조희대 탄핵 반대’ 곽상",
+      "keyword": "헌재 ‘조희대 탄핵심판’ ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,16 +263,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBLMEJkSTJ1MS11U25uVHJOdTg1NHl4VDlPUmd6eFBydC13Z2gxblZyQzBMcFBJeEM2eXRGbXFremZJZTVWRDRobjl4UDhQdDdVeEtEcnBDcTBOZk54UUdWbHlIQ1hPQ0VsWmdQa0tMVF9qMzFI?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZWmR1UkVfbDZ3WW4tUzI5ekZsZFBOR3FvRzNDSVlNUFAybE5hZ2FQcE1TRFJGR0lfclE4V1hKVkRTa0NpUXZDaVNiTWlSVFJQM0k3X3l4bDFnQkxFdGtDbF9ZS1N0SVhjajVRN1ljNzhTUQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "‘조희대 탄핵 반대’ 곽상언 “이 대통령, ‘노무현 추도사’대로 정치하셨나”",
+          "title": "헌재 ‘조희대 탄핵심판’ 본격화…퇴임 전 결론·완전체 재판 가능할까",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBLMEJkSTJ1MS11U25uVHJOdTg1NHl4VDlPUmd6eFBydC13Z2gxblZyQzBMcFBJeEM2eXRGbXFremZJZTVWRDRobjl4UDhQdDdVeEtEcnBDcTBOZk54UUdWbHlIQ1hPQ0VsWmdQa0tMVF9qMzFI?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZWmR1UkVfbDZ3WW4tUzI5ekZsZFBOR3FvRzNDSVlNUFAybE5hZ2FQcE1TRFJGR0lfclE4V1hKVkRTa0NpUXZDaVNiTWlSVFJQM0k3X3l4bDFnQkxFdGtDbF9ZS1N0SVhjajVRN1ljNzhTUQ?oc=5"
         }
       ]
     },
@@ -328,7 +328,7 @@
     },
     {
       "id": 14,
-      "keyword": "‘교제폭력’ 경찰 보호조치",
+      "keyword": "李 “부동산 불법 투기 전",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1U05TTlVfZ0FSN2VwdFhmemlLYVNkWW0wZGRPYnNqWGttQmpwYVAtQ3J3bHNGY21QRHZUdnpGbkhBU3d4MkR4anRZdnpzSWtmbkliTFhDOGY5QQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1CUGhVaTFLVENMMzlDemhJUEpXTzdyMElyMzN4dVR2N19rUmRmU0pTQ3ZlcFRxQWtqMGpBamVSeWdGVlRTUVZlOHpiSl9PaHRjN2MxQWRYZ08tTlF1Nm1SSUcwbHFjdUQ3cTRZaVdUeE9iV2llSHU00gFmQVVfeXFMTXdGUEtXZUdmTTEwQmFPakJkQlEwcXh5b2IzVkJYQ0hOaHl5WUV0STc5ZG5XN2w4Wjg4ZmZkRVROcnhJQWlraHFPQmd3SGh2bWdVcTZmVFVXNnd6bEJKZXdoUmg2Z3RR?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "‘교제폭력’ 경찰 보호조치 끝나자 다시 만난 두 남녀···지인들만 숨졌다",
+          "title": "李 “부동산 불법 투기 전수조사…전담기구 설치-투기이익 이상 환수”",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1U05TTlVfZ0FSN2VwdFhmemlLYVNkWW0wZGRPYnNqWGttQmpwYVAtQ3J3bHNGY21QRHZUdnpGbkhBU3d4MkR4anRZdnpzSWtmbkliTFhDOGY5QQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1CUGhVaTFLVENMMzlDemhJUEpXTzdyMElyMzN4dVR2N19rUmRmU0pTQ3ZlcFRxQWtqMGpBamVSeWdGVlRTUVZlOHpiSl9PaHRjN2MxQWRYZ08tTlF1Nm1SSUcwbHFjdUQ3cTRZaVdUeE9iV2llSHU00gFmQVVfeXFMTXdGUEtXZUdmTTEwQmFPakJkQlEwcXh5b2IzVkJYQ0hOaHl5WUV0STc5ZG5XN2w4Wjg4ZmZkRVROcnhJQWlraHFPQmd3SGh2bWdVcTZmVFVXNnd6bEJKZXdoUmg2Z3RR?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "李 “부동산 투기 전수조사",
+      "keyword": "‘트럼프 골프장’서 G20",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1CUGhVaTFLVENMMzlDemhJUEpXTzdyMElyMzN4dVR2N19rUmRmU0pTQ3ZlcFRxQWtqMGpBamVSeWdGVlRTUVZlOHpiSl9PaHRjN2MxQWRYZ08tTlF1Nm1SSUcwbHFjdUQ3cTRZaVdUeE9iV2llSHU00gFmQVVfeXFMTXdGUEtXZUdmTTEwQmFPakJkQlEwcXh5b2IzVkJYQ0hOaHl5WUV0STc5ZG5XN2w4Wjg4ZmZkRVROcnhJQWlraHFPQmd3SGh2bWdVcTZmVFVXNnd6bEJKZXdoUmg2Z3RR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE92MHd3b2RhUlZyaktrUEYta0xCZmFDRlBPblNIV2lfMHVsRVNxNTdYWWhVeDFTczRWWktFcjUwUkZHNGN5SWFZYWpHNTBwd0hNTEdtRElaeGZaU3dhcGRHcXpCcTRWRFZfVDB6ZHVnWQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "李 “부동산 투기 전수조사해 처벌-이익 환수”",
+          "title": "‘트럼프 골프장’서 G20 정상회의 개막…의제·참석자도 트럼프 ‘입맛대로’",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1CUGhVaTFLVENMMzlDemhJUEpXTzdyMElyMzN4dVR2N19rUmRmU0pTQ3ZlcFRxQWtqMGpBamVSeWdGVlRTUVZlOHpiSl9PaHRjN2MxQWRYZ08tTlF1Nm1SSUcwbHFjdUQ3cTRZaVdUeE9iV2llSHU00gFmQVVfeXFMTXdGUEtXZUdmTTEwQmFPakJkQlEwcXh5b2IzVkJYQ0hOaHl5WUV0STc5ZG5XN2w4Wjg4ZmZkRVROcnhJQWlraHFPQmd3SGh2bWdVcTZmVFVXNnd6bEJKZXdoUmg2Z3RR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE92MHd3b2RhUlZyaktrUEYta0xCZmFDRlBPblNIV2lfMHVsRVNxNTdYWWhVeDFTczRWWktFcjUwUkZHNGN5SWFZYWpHNTBwd0hNTEdtRElaeGZaU3dhcGRHcXpCcTRWRFZfVDB6ZHVnWQ?oc=5"
         }
       ]
     }
