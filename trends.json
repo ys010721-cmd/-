@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-13 06:52:05",
+  "updated_at": "2026-12-13 08:52:21",
   "trends": [
     {
       "id": 1,
-      "keyword": "스미싱",
+      "keyword": "ind vs sl",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%8A%A4%EB%AF%B8%EC%8B%B1"
+          "url": "https://www.google.com/search?q=ind%20vs%20sl"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "스미싱",
+          "title": "ind vs sl",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%8A%A4%EB%AF%B8%EC%8B%B1"
+          "url": "https://www.google.com/search?q=ind%20vs%20sl"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "테슬라",
+      "keyword": "부산 kcc 대 대구 한국",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%ED%85%8C%EC%8A%AC%EB%9D%BC"
+          "url": "https://www.google.com/search?q=%EB%B6%80%EC%82%B0%20kcc%20%EB%8C%80%20%EB%8C%80%EA%B5%AC%20%ED%95%9C%EA%B5%AD%EA%B0%80%EC%8A%A4%EA%B3%B5%EC%82%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "테슬라",
+          "title": "부산 kcc 대 대구 한국가스공사",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%ED%85%8C%EC%8A%AC%EB%9D%BC"
+          "url": "https://www.google.com/search?q=%EB%B6%80%EC%82%B0%20kcc%20%EB%8C%80%20%EB%8C%80%EA%B5%AC%20%ED%95%9C%EA%B5%AD%EA%B0%80%EC%8A%A4%EA%B3%B5%EC%82%AC"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "김범석",
+      "keyword": "유가",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EB%B2%94%EC%84%9D"
+          "url": "https://www.google.com/search?q=%EC%9C%A0%EA%B0%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "김범석",
+          "title": "유가",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EB%B2%94%EC%84%9D"
+          "url": "https://www.google.com/search?q=%EC%9C%A0%EA%B0%80"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "투기",
+      "keyword": "홍준표",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%ED%88%AC%EA%B8%B0"
+          "url": "https://www.google.com/search?q=%ED%99%8D%EC%A4%80%ED%91%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "투기",
+          "title": "홍준표",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%ED%88%AC%EA%B8%B0"
+          "url": "https://www.google.com/search?q=%ED%99%8D%EC%A4%80%ED%91%9C"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "강소휘",
+      "keyword": "아파트",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B0%95%EC%86%8C%ED%9C%98"
+          "url": "https://www.google.com/search?q=%EC%95%84%ED%8C%8C%ED%8A%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "강소휘",
+          "title": "아파트",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B0%95%EC%86%8C%ED%9C%98"
+          "url": "https://www.google.com/search?q=%EC%95%84%ED%8C%8C%ED%8A%B8"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "코즐로두이",
+      "keyword": "동국제강(포항공장)",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%BD%94%EC%A6%90%EB%A1%9C%EB%91%90%EC%9D%B4"
+          "url": "https://www.google.com/search?q=%EB%8F%99%EA%B5%AD%EC%A0%9C%EA%B0%95%28%ED%8F%AC%ED%95%AD%EA%B3%B5%EC%9E%A5%29"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "코즐로두이",
+          "title": "동국제강(포항공장)",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%BD%94%EC%A6%90%EB%A1%9C%EB%91%90%EC%9D%B4"
+          "url": "https://www.google.com/search?q=%EB%8F%99%EA%B5%AD%EC%A0%9C%EA%B0%95%28%ED%8F%AC%ED%95%AD%EA%B3%B5%EC%9E%A5%29"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "달러",
+      "keyword": "australia vs n",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%8B%AC%EB%9F%AC"
+          "url": "https://www.google.com/search?q=australia%20vs%20new%20zealand"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "달러",
+          "title": "australia vs new zealand",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%8B%AC%EB%9F%AC"
+          "url": "https://www.google.com/search?q=australia%20vs%20new%20zealand"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "xrp 레저",
+      "keyword": "상장지수 펀드",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=xrp%20%EB%A0%88%EC%A0%80"
+          "url": "https://www.google.com/search?q=%EC%83%81%EC%9E%A5%EC%A7%80%EC%88%98%20%ED%8E%80%EB%93%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "xrp 레저",
+          "title": "상장지수 펀드",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=xrp%20%EB%A0%88%EC%A0%80"
+          "url": "https://www.google.com/search?q=%EC%83%81%EC%9E%A5%EC%A7%80%EC%88%98%20%ED%8E%80%EB%93%9C"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "울산 현대모비스 대 수원 ",
+      "keyword": "올림피아드",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%9A%B8%EC%82%B0%20%ED%98%84%EB%8C%80%EB%AA%A8%EB%B9%84%EC%8A%A4%20%EB%8C%80%20%EC%88%98%EC%9B%90%20kt"
+          "url": "https://www.google.com/search?q=%EC%98%AC%EB%A6%BC%ED%94%BC%EC%95%84%EB%93%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "울산 현대모비스 대 수원 kt",
+          "title": "올림피아드",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%9A%B8%EC%82%B0%20%ED%98%84%EB%8C%80%EB%AA%A8%EB%B9%84%EC%8A%A4%20%EB%8C%80%20%EC%88%98%EC%9B%90%20kt"
+          "url": "https://www.google.com/search?q=%EC%98%AC%EB%A6%BC%ED%94%BC%EC%95%84%EB%93%9C"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "서울 sk 대 안양 정관장",
+      "keyword": "송가인",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%84%9C%EC%9A%B8%20sk%20%EB%8C%80%20%EC%95%88%EC%96%91%20%EC%A0%95%EA%B4%80%EC%9E%A5"
+          "url": "https://www.google.com/search?q=%EC%86%A1%EA%B0%80%EC%9D%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "서울 sk 대 안양 정관장",
+          "title": "송가인",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%84%9C%EC%9A%B8%20sk%20%EB%8C%80%20%EC%95%88%EC%96%91%20%EC%A0%95%EA%B4%80%EC%9E%A5"
+          "url": "https://www.google.com/search?q=%EC%86%A1%EA%B0%80%EC%9D%B8"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "“민주주의는 절제 위에 선",
+      "keyword": "국민의힘, 조희대 탄핵 반",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1DUF8zMEJCM21mTGxLS0txRkc5QkNlV05QLVZvVTFHcndBOWRoNnA4RUFwZ1ZHM0F2N2NSbkxDTkZFTVNqSFVOeFNRWVFZWE5uT1VKQWZtVUotUVVyNGdjd285NDl3TjNFNEdwTXlvTFVmOV9pTkd30gFmQVVfeXFMUHlRODk4eDZiWHRKNVpjbzBpbE5qbFFBYURnLU42ZFphMU45TTRnOV9MdHg5VW1PblJvcFUyVVZha1pac2V6M0JEUXNJMlc0YmtObXFpd2M2TDk1RDlUNDdPSTVjRXJ3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2UmRmYnEyUFZfV3RtaFBlaWlRQ0Y5anhWeDV1VDFFamhDWE92azYzMHVyVS12TXpuQjc1ak9LUGJSWnBrSVU2cUl0VUJudGFKT1lJVHZOMXlTdw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "“민주주의는 절제 위에 선다”…曺탄핵 시국선언 ‘실시간 지도’까지 등장",
+          "title": "국민의힘, 조희대 탄핵 반대 총력전…헌재 각하 시나리오도 미리 비판",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1DUF8zMEJCM21mTGxLS0txRkc5QkNlV05QLVZvVTFHcndBOWRoNnA4RUFwZ1ZHM0F2N2NSbkxDTkZFTVNqSFVOeFNRWVFZWE5uT1VKQWZtVUotUVVyNGdjd285NDl3TjNFNEdwTXlvTFVmOV9pTkd30gFmQVVfeXFMUHlRODk4eDZiWHRKNVpjbzBpbE5qbFFBYURnLU42ZFphMU45TTRnOV9MdHg5VW1PblJvcFUyVVZha1pac2V6M0JEUXNJMlc0YmtObXFpd2M2TDk1RDlUNDdPSTVjRXJ3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2UmRmYnEyUFZfV3RtaFBlaWlRQ0Y5anhWeDV1VDFFamhDWE92azYzMHVyVS12TXpuQjc1ak9LUGJSWnBrSVU2cUl0VUJudGFKT1lJVHZOMXlTdw?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "이 대통령, 미국 G20 ",
+      "keyword": "한준호 “피부과·스폰서·유",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoeEZDcEpNNlZWXzludDFKSnVvWWFweTlXalZaZHFrMXZ0bkxTUy1WRm9DRXVmSllTcGgwdmdMWlZUcTM5R1JZUEtMakxESlpkUENBdFgyZEdQckU?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5kMncydGFlcXM4cEZJbnRYYmxiV21GX3QzazFNX0lUSGNpYnVoRmJyN044MW0wQWc3cEVYR2dzYTFFVjBWMWJ6WnR5ZnNYclBxOW9BMUtRMFUtVVlISEJnb0dIcnRMTnhOWFE?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "이 대통령, 미국 G20 참석차 출국…한미 정상회담 성사 주목",
+          "title": "한준호 “피부과·스폰서·유흥업소 영상 의혹 사실무근…책임 묻겠다”",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoeEZDcEpNNlZWXzludDFKSnVvWWFweTlXalZaZHFrMXZ0bkxTUy1WRm9DRXVmSllTcGgwdmdMWlZUcTM5R1JZUEtMakxESlpkUENBdFgyZEdQckU?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5kMncydGFlcXM4cEZJbnRYYmxiV21GX3QzazFNX0lUSGNpYnVoRmJyN044MW0wQWc3cEVYR2dzYTFFVjBWMWJ6WnR5ZnNYclBxOW9BMUtRMFUtVVlISEJnb0dIcnRMTnhOWFE?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "한준호 “스폰서·유흥업소 ",
+      "keyword": "李, G20 순방 출국… ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5kMncydGFlcXM4cEZJbnRYYmxiV21GX3QzazFNX0lUSGNpYnVoRmJyN044MW0wQWc3cEVYR2dzYTFFVjBWMWJ6WnR5ZnNYclBxOW9BMUtRMFUtVVlISEJnb0dIcnRMTnhOWFE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWk1lTDdZbHdDdWpGMmhBZlNzbnlJUk9vR0lBbXljZmg4MXhNek9OQlVVcHJXWlFOaTlRajNuYXRpNDN2enV3RzVTU1NvS3pwMTJiVHppOEFhdkxxSEtUZDBWTXVCYXJCM0xaYXFhdTFkVmR1U2w3WnZCQVdhWE9XSkI1SXNpMmtWTFRuNVBUUTc?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "한준호 “스폰서·유흥업소 동영상 의혹 사실무근…책임 묻겠다”",
+          "title": "李, G20 순방 출국… 트럼프와 회담 성사 주목",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5kMncydGFlcXM4cEZJbnRYYmxiV21GX3QzazFNX0lUSGNpYnVoRmJyN044MW0wQWc3cEVYR2dzYTFFVjBWMWJ6WnR5ZnNYclBxOW9BMUtRMFUtVVlISEJnb0dIcnRMTnhOWFE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWk1lTDdZbHdDdWpGMmhBZlNzbnlJUk9vR0lBbXljZmg4MXhNek9OQlVVcHJXWlFOaTlRajNuYXRpNDN2enV3RzVTU1NvS3pwMTJiVHppOEFhdkxxSEtUZDBWTXVCYXJCM0xaYXFhdTFkVmR1U2w3WnZCQVdhWE9XSkI1SXNpMmtWTFRuNVBUUTc?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "밤부터 강원 산간 또 대설",
+      "keyword": "李대통령 \"모든 불법투기 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9KUzAtRmtUeWVmbkstbHdSZEQ1dGR3MXFaMzNnSGMwdHY3MC10bmNYZmVhbU1GTWNlTFF6VHViNkxINHAwdl9BNWpkNnh3Z0xBTFRxYzlkZUUwQ29rckE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjRGVsYUlHV1pBUUViZ0lRR01NUXlZdS1EUW1uQS1UenNmdERzRUxJci1GejNzOGVtOHQtcWJHMm1PS0hvS0pHWXZBa0hEZkxTUEcyQV9QcW9HNFXSAWBBVV95cUxPWVFIeXdNQWtKVEt4akplNUo0VjFSXy1laXZOcVh1WmRjQmExX3lIaUwtaS1TVG9uaXgzZkJpdDVDQThfWEx1Wkd2TEUzVHNqOGNFekRWVkMzZHFyb2FpUjY?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "밤부터 강원 산간 또 대설...많은 곳 40cm 이상",
+          "title": "李대통령 \"모든 불법투기 형사처벌 등 엄벌…전담기구 설치\"(종합)",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9KUzAtRmtUeWVmbkstbHdSZEQ1dGR3MXFaMzNnSGMwdHY3MC10bmNYZmVhbU1GTWNlTFF6VHViNkxINHAwdl9BNWpkNnh3Z0xBTFRxYzlkZUUwQ29rckE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjRGVsYUlHV1pBUUViZ0lRR01NUXlZdS1EUW1uQS1UenNmdERzRUxJci1GejNzOGVtOHQtcWJHMm1PS0hvS0pHWXZBa0hEZkxTUEcyQV9QcW9HNFXSAWBBVV95cUxPWVFIeXdNQWtKVEt4akplNUo0VjFSXy1laXZOcVh1WmRjQmExX3lIaUwtaS1TVG9uaXgzZkJpdDVDQThfWEx1Wkd2TEUzVHNqOGNFekRWVkMzZHFyb2FpUjY?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "세르비아 폭발 11명 사망",
+      "keyword": "피살된 요리사 량제차이 유",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9yZU1tSDQ3WjhySjhpOUtjQm01cjZmS3Vwd1dfZS1wQWp1dGNBSGYyR0V3NklrMVZMdjExN3Z0dk9vdm43MlpyeFJMblZ2MFJsUHZ2QzlEdmd3dw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5lYllhWUFicW9KSk8xUXgyYVpNNjQ3UjhIRkRNbUxSTGdUS1F6YjdyaXRQOGFicC1SN2ZXS1FxeHRDWDZMSUhVWnJiVnF6VWNzbnlzaXA2cUgtVWF3SkHSAWNBVV95cUxQYmJ0N2cxQldPaXROWmJTUlBDQXo3RVl5RVRnS29DbDMzdW5GR2NOYVdyanQyMWV1UnN4NmxsQ21ldkY0T2o1Y1F5Zi15LS1YSjF4UWFZVVRtRUlRLUNKajJKMjQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "세르비아 폭발 11명 사망, 1772명 부상…사보타주 가능성 포함해 조사",
+          "title": "피살된 요리사 량제차이 유족, 연대 촉구...미국 전역서 추모 집회",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9yZU1tSDQ3WjhySjhpOUtjQm01cjZmS3Vwd1dfZS1wQWp1dGNBSGYyR0V3NklrMVZMdjExN3Z0dk9vdm43MlpyeFJMblZ2MFJsUHZ2QzlEdmd3dw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5lYllhWUFicW9KSk8xUXgyYVpNNjQ3UjhIRkRNbUxSTGdUS1F6YjdyaXRQOGFicC1SN2ZXS1FxeHRDWDZMSUhVWnJiVnF6VWNzbnlzaXA2cUgtVWF3SkHSAWNBVV95cUxQYmJ0N2cxQldPaXROWmJTUlBDQXo3RVl5RVRnS29DbDMzdW5GR2NOYVdyanQyMWV1UnN4NmxsQ21ldkY0T2o1Y1F5Zi15LS1YSjF4UWFZVVRtRUlRLUNKajJKMjQ?oc=5"
         }
       ]
     }
