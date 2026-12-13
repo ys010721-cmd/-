@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-12 23:52:22",
+  "updated_at": "2026-12-13 01:12:47",
   "trends": [
     {
       "id": 1,
-      "keyword": "홍역",
+      "keyword": "주한 미군",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%ED%99%8D%EC%97%AD"
+          "url": "https://www.google.com/search?q=%EC%A3%BC%ED%95%9C%20%EB%AF%B8%EA%B5%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "홍역",
+          "title": "주한 미군",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%ED%99%8D%EC%97%AD"
+          "url": "https://www.google.com/search?q=%EC%A3%BC%ED%95%9C%20%EB%AF%B8%EA%B5%B0"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "코디 폰세",
+      "keyword": "일본원숭이",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%BD%94%EB%94%94%20%ED%8F%B0%EC%84%B8"
+          "url": "https://www.google.com/search?q=%EC%9D%BC%EB%B3%B8%EC%9B%90%EC%88%AD%EC%9D%B4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "코디 폰세",
+          "title": "일본원숭이",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%BD%94%EB%94%94%20%ED%8F%B0%EC%84%B8"
+          "url": "https://www.google.com/search?q=%EC%9D%BC%EB%B3%B8%EC%9B%90%EC%88%AD%EC%9D%B4"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "레알 베티스 대 라싱 산탄",
+      "keyword": "배치표",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%A0%88%EC%95%8C%20%EB%B2%A0%ED%8B%B0%EC%8A%A4%20%EB%8C%80%20%EB%9D%BC%EC%8B%B1%20%EC%82%B0%ED%83%84%EB%8D%B0%EB%A5%B4%20%EC%88%9C%EC%9C%84"
+          "url": "https://www.google.com/search?q=%EB%B0%B0%EC%B9%98%ED%91%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "레알 베티스 대 라싱 산탄데르 순위",
+          "title": "배치표",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%A0%88%EC%95%8C%20%EB%B2%A0%ED%8B%B0%EC%8A%A4%20%EB%8C%80%20%EB%9D%BC%EC%8B%B1%20%EC%82%B0%ED%83%84%EB%8D%B0%EB%A5%B4%20%EC%88%9C%EC%9C%84"
+          "url": "https://www.google.com/search?q=%EB%B0%B0%EC%B9%98%ED%91%9C"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "나는 solo, 그 후 사",
+      "keyword": "불",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%82%98%EB%8A%94%20solo%2C%20%EA%B7%B8%20%ED%9B%84%20%EC%82%AC%EB%9E%91%EC%9D%80%20%EA%B3%84%EC%86%8D%EB%90%9C%EB%8B%A4"
+          "url": "https://www.google.com/search?q=%EB%B6%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "나는 solo, 그 후 사랑은 계속된다",
+          "title": "불",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%82%98%EB%8A%94%20solo%2C%20%EA%B7%B8%20%ED%9B%84%20%EC%82%AC%EB%9E%91%EC%9D%80%20%EA%B3%84%EC%86%8D%EB%90%9C%EB%8B%A4"
+          "url": "https://www.google.com/search?q=%EB%B6%88"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "징역형",
+      "keyword": "학교",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%A7%95%EC%97%AD%ED%98%95"
+          "url": "https://www.google.com/search?q=%ED%95%99%EA%B5%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "징역형",
+          "title": "학교",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%A7%95%EC%97%AD%ED%98%95"
+          "url": "https://www.google.com/search?q=%ED%95%99%EA%B5%90"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "서울경제",
+      "keyword": "김수민 아나운서",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%84%9C%EC%9A%B8%EA%B2%BD%EC%A0%9C"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%88%98%EB%AF%BC%20%EC%95%84%EB%82%98%EC%9A%B4%EC%84%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "서울경제",
+          "title": "김수민 아나운서",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%84%9C%EC%9A%B8%EA%B2%BD%EC%A0%9C"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%88%98%EB%AF%BC%20%EC%95%84%EB%82%98%EC%9A%B4%EC%84%9C"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "체포",
+      "keyword": "노화",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%B2%B4%ED%8F%AC"
+          "url": "https://www.google.com/search?q=%EB%85%B8%ED%99%94"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "체포",
+          "title": "노화",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%B2%B4%ED%8F%AC"
+          "url": "https://www.google.com/search?q=%EB%85%B8%ED%99%94"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "메이저 리그 베이스볼",
+      "keyword": "태양의 후예",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%A9%94%EC%9D%B4%EC%A0%80%20%EB%A6%AC%EA%B7%B8%20%EB%B2%A0%EC%9D%B4%EC%8A%A4%EB%B3%BC"
+          "url": "https://www.google.com/search?q=%ED%83%9C%EC%96%91%EC%9D%98%20%ED%9B%84%EC%98%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "메이저 리그 베이스볼",
+          "title": "태양의 후예",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%A9%94%EC%9D%B4%EC%A0%80%20%EB%A6%AC%EA%B7%B8%20%EB%B2%A0%EC%9D%B4%EC%8A%A4%EB%B3%BC"
+          "url": "https://www.google.com/search?q=%ED%83%9C%EC%96%91%EC%9D%98%20%ED%9B%84%EC%98%88"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "thứ hạng của m",
+      "keyword": "치어리더",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=th%E1%BB%A9%20h%E1%BA%A1ng%20c%E1%BB%A7a%20man%20city%20g%E1%BA%B7p%20chelsea"
+          "url": "https://www.google.com/search?q=%EC%B9%98%EC%96%B4%EB%A6%AC%EB%8D%94"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "thứ hạng của man city gặp chelsea",
+          "title": "치어리더",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=th%E1%BB%A9%20h%E1%BA%A1ng%20c%E1%BB%A7a%20man%20city%20g%E1%BA%B7p%20chelsea"
+          "url": "https://www.google.com/search?q=%EC%B9%98%EC%96%B4%EB%A6%AC%EB%8D%94"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "погода",
+      "keyword": "백지영",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%D0%BF%D0%BE%D0%B3%D0%BE%D0%B4%D0%B0"
+          "url": "https://www.google.com/search?q=%EB%B0%B1%EC%A7%80%EC%98%81"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "погода",
+          "title": "백지영",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%D0%BF%D0%BE%D0%B3%D0%BE%D0%B4%D0%B0"
+          "url": "https://www.google.com/search?q=%EB%B0%B1%EC%A7%80%EC%98%81"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "조희대 탄핵 뒤 누가 웃나",
+      "keyword": "대구과학고 학생회 계정에 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,16 +263,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9UcElfc3Q0U1puc2dtUnc5c1Z3NFpVYmVFQ3JDLXVYb243TmdMLUFXUVZyZUtEWUVrUjhBeF81NXAzMWQyVnl2N013LXpLckZwTWk0QmJQMjFaRTJ4bWlpMFVZR2NaMU5XS3JWVmM5U2hOUnNCZ2VxaTZR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vdXNZYkNyQTM2amJCRF9kUEFmaTY4aEJHZkZVXzdNc3NyYklrWTB0Ukw4MXlZbGc1endFUGU2cVhtU0hIVWFSRkhkVHF2aEFDQldpa2VBd25KZw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "조희대 탄핵 뒤 누가 웃나…헌재 결론 늦어질수록 민주당에 유리?",
+          "title": "대구과학고 학생회 계정에 ‘조희대 탄핵소추’ 비판 글···“학생회 차원 아냐” 경위 조사 중",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9UcElfc3Q0U1puc2dtUnc5c1Z3NFpVYmVFQ3JDLXVYb243TmdMLUFXUVZyZUtEWUVrUjhBeF81NXAzMWQyVnl2N013LXpLckZwTWk0QmJQMjFaRTJ4bWlpMFVZR2NaMU5XS3JWVmM5U2hOUnNCZ2VxaTZR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vdXNZYkNyQTM2amJCRF9kUEFmaTY4aEJHZkZVXzdNc3NyYklrWTB0Ukw4MXlZbGc1endFUGU2cVhtU0hIVWFSRkhkVHF2aEFDQldpa2VBd25KZw?oc=5"
         }
       ]
     },
@@ -303,7 +303,7 @@
     },
     {
       "id": 13,
-      "keyword": "한준호 논란 얼마나 심각하",
+      "keyword": "술자리서 흉기 휘둘러 여성",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6MHhZb0NDN0t1SGRsWXJ5SXI0U3NLcUhZdXRycUNXTnJGbkhOUVh6Y2NmQllTNmpVaXg1b1cyaVp5QjFnS2N2blRBdkZEdERVZ0ZCSkxrb2ZKdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ILThseXFKMjFaUzNXMjhURHk0WDFFekRPbFQ0OTJsNkJWTTl0UEpIbkFqZkJCM3RtNHFvcEhmUkNvYXlqLXdYX3N5RDJRZVdNSVZCQXRNX0hTUQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "한준호 논란 얼마나 심각하길래…'용혜인 사태'의 98% [신현보의 딥데이터]",
+          "title": "술자리서 흉기 휘둘러 여성 2명 살해…경찰 50대 남성 검거",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6MHhZb0NDN0t1SGRsWXJ5SXI0U3NLcUhZdXRycUNXTnJGbkhOUVh6Y2NmQllTNmpVaXg1b1cyaVp5QjFnS2N2blRBdkZEdERVZ0ZCSkxrb2ZKdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ILThseXFKMjFaUzNXMjhURHk0WDFFekRPbFQ0OTJsNkJWTTl0UEpIbkFqZkJCM3RtNHFvcEhmUkNvYXlqLXdYX3N5RDJRZVdNSVZCQXRNX0hTUQ?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "세르비아 화약공장 연쇄 폭",
+      "keyword": "강원 산지에 무거운 ‘습설",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOLS1OMFd3dTNMc2NCOGx1dURVLU50OGhvWXhzUWNLWks5bFFsOGxEMHpXbHZtY3ZTb1Q1Z2djN0gzNi1NNzRyU0hHYlFtV2pBZXJSTUpEQXh0UEFvUGQxVVJFRzYtLU1CeENxemVYeXp5bGdHbEhpSzdxeUk1QTMtZWFB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9SWjIxY2E1eFk4VjBQRFVmUFpBdkp0NEVSZllPWHdMYjdneUltRWlkcmJYUTQzQjBEYWRtNnJobnUxb0FHQktCZVpzVW1ITVpYNFNUTEpxajBYd2pZSTF4bXR5Q3p2UlNETWszbEJ2Z1l3Zw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "세르비아 화약공장 연쇄 폭발로 최소 11명 숨져…러시아 배후설 증폭",
+          "title": "강원 산지에 무거운 ‘습설’ 최대 30㎝…남부·제주엔 비",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOLS1OMFd3dTNMc2NCOGx1dURVLU50OGhvWXhzUWNLWks5bFFsOGxEMHpXbHZtY3ZTb1Q1Z2djN0gzNi1NNzRyU0hHYlFtV2pBZXJSTUpEQXh0UEFvUGQxVVJFRzYtLU1CeENxemVYeXp5bGdHbEhpSzdxeUk1QTMtZWFB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9SWjIxY2E1eFk4VjBQRFVmUFpBdkp0NEVSZllPWHdMYjdneUltRWlkcmJYUTQzQjBEYWRtNnJobnUxb0FHQktCZVpzVW1ITVpYNFNUTEpxajBYd2pZSTF4bXR5Q3p2UlNETWszbEJ2Z1l3Zw?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "미 연방정부 셧다운 일단 ",
+      "keyword": "세르비아 화약공장 연쇄 폭",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MTEJBQjlFejNrQi14VmR2ekp1WDg2bDliYThreDJPalVFU2twejFKaEFNd1VIaHJWZnZGUWo5SEtsa0FwaGdQRDl4UXF0dDhTS21tMXRPdHJfdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOLS1OMFd3dTNMc2NCOGx1dURVLU50OGhvWXhzUWNLWks5bFFsOGxEMHpXbHZtY3ZTb1Q1Z2djN0gzNi1NNzRyU0hHYlFtV2pBZXJSTUpEQXh0UEFvUGQxVVJFRzYtLU1CeENxemVYeXp5bGdHbEhpSzdxeUk1QTMtZWFB?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "미 연방정부 셧다운 일단 피했다···임시예산안 상원 통과, 트럼프 서명만 남아",
+          "title": "세르비아 화약공장 연쇄 폭발로 최소 11명 숨져…러시아 배후설 증폭",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MTEJBQjlFejNrQi14VmR2ekp1WDg2bDliYThreDJPalVFU2twejFKaEFNd1VIaHJWZnZGUWo5SEtsa0FwaGdQRDl4UXF0dDhTS21tMXRPdHJfdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOLS1OMFd3dTNMc2NCOGx1dURVLU50OGhvWXhzUWNLWks5bFFsOGxEMHpXbHZtY3ZTb1Q1Z2djN0gzNi1NNzRyU0hHYlFtV2pBZXJSTUpEQXh0UEFvUGQxVVJFRzYtLU1CeENxemVYeXp5bGdHbEhpSzdxeUk1QTMtZWFB?oc=5"
         }
       ]
     }
