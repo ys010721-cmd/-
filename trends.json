@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 17:49:40",
+  "updated_at": "2026-12-14 19:04:40",
   "trends": [
     {
       "id": 1,
@@ -78,7 +78,7 @@
     },
     {
       "id": 4,
-      "keyword": "증여",
+      "keyword": "12·3 내란",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%A6%9D%EC%97%AC"
+          "url": "https://www.google.com/search?q=12%C2%B73%20%EB%82%B4%EB%9E%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "증여",
+          "title": "12·3 내란",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%A6%9D%EC%97%AC"
+          "url": "https://www.google.com/search?q=12%C2%B73%20%EB%82%B4%EB%9E%80"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "기예르모 에레디 아",
+      "keyword": "kbs",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B8%B0%EC%98%88%EB%A5%B4%EB%AA%A8%20%EC%97%90%EB%A0%88%EB%94%94%20%EC%95%84"
+          "url": "https://www.google.com/search?q=kbs"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "기예르모 에레디 아",
+          "title": "kbs",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B8%B0%EC%98%88%EB%A5%B4%EB%AA%A8%20%EC%97%90%EB%A0%88%EB%94%94%20%EC%95%84"
+          "url": "https://www.google.com/search?q=kbs"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "kbs",
+      "keyword": "알렉시스 디아즈",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=kbs"
+          "url": "https://www.google.com/search?q=%EC%95%8C%EB%A0%89%EC%8B%9C%EC%8A%A4%20%EB%94%94%EC%95%84%EC%A6%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "kbs",
+          "title": "알렉시스 디아즈",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=kbs"
+          "url": "https://www.google.com/search?q=%EC%95%8C%EB%A0%89%EC%8B%9C%EC%8A%A4%20%EB%94%94%EC%95%84%EC%A6%88"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "알렉시스 디아즈",
+      "keyword": "조현아",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%95%8C%EB%A0%89%EC%8B%9C%EC%8A%A4%20%EB%94%94%EC%95%84%EC%A6%88"
+          "url": "https://www.google.com/search?q=%EC%A1%B0%ED%98%84%EC%95%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "알렉시스 디아즈",
+          "title": "조현아",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%95%8C%EB%A0%89%EC%8B%9C%EC%8A%A4%20%EB%94%94%EC%95%84%EC%A6%88"
+          "url": "https://www.google.com/search?q=%EC%A1%B0%ED%98%84%EC%95%84"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "조현아",
+      "keyword": "경상북도교육청",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%A1%B0%ED%98%84%EC%95%84"
+          "url": "https://www.google.com/search?q=%EA%B2%BD%EC%83%81%EB%B6%81%EB%8F%84%EA%B5%90%EC%9C%A1%EC%B2%AD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "조현아",
+          "title": "경상북도교육청",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%A1%B0%ED%98%84%EC%95%84"
+          "url": "https://www.google.com/search?q=%EA%B2%BD%EC%83%81%EB%B6%81%EB%8F%84%EA%B5%90%EC%9C%A1%EC%B2%AD"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "경상북도교육청",
+      "keyword": "군대",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EA%B2%BD%EC%83%81%EB%B6%81%EB%8F%84%EA%B5%90%EC%9C%A1%EC%B2%AD"
+          "url": "https://www.google.com/search?q=%EA%B5%B0%EB%8C%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "경상북도교육청",
+          "title": "군대",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EA%B2%BD%EC%83%81%EB%B6%81%EB%8F%84%EA%B5%90%EC%9C%A1%EC%B2%AD"
+          "url": "https://www.google.com/search?q=%EA%B5%B0%EB%8C%80"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "군대",
+      "keyword": "뉴스",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EA%B5%B0%EB%8C%80"
+          "url": "https://www.google.com/search?q=%EB%89%B4%EC%8A%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "군대",
+          "title": "뉴스",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EA%B5%B0%EB%8C%80"
+          "url": "https://www.google.com/search?q=%EB%89%B4%EC%8A%A4"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "범여권서도 “한준호 임명 ",
+      "keyword": "[사설] 국민 놀림감 된 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1ekhrNl93LVctSlFKOUpaRWxXOXBneEpSS3dtbzZkdG9tVWNNekRnMU0zWVhuMUE4ZFZkcWk3TDF3NnVDUndWeXE5RXdKTWRjVlVZWjJlOVMzWFNaV2VtM3FxUTkzMmJnaU40ZlM4UElCR0VX?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZkllMHkyYVhHLVVsbF95a0dmbDR1OU5XZE1tZHVjYW9XdEpaTmNxOG9ZMndrUjN3UG42U3IyeUlfOXBja3g4Zy10MXVxWnE1REFKcjFsMDJYcW9SQmUxYWhLZ3NRaWI4MG13endHY3JabTRxc1hUSmVMZUU5NXFGWmEweGFjQQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "범여권서도 “한준호 임명 유감”…청년층서도 “공정성 훼손”",
+          "title": "[사설] 국민 놀림감 된 장관, 임명한 정권도 같은 수모 겪을 것",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1ekhrNl93LVctSlFKOUpaRWxXOXBneEpSS3dtbzZkdG9tVWNNekRnMU0zWVhuMUE4ZFZkcWk3TDF3NnVDUndWeXE5RXdKTWRjVlVZWjJlOVMzWFNaV2VtM3FxUTkzMmJnaU40ZlM4UElCR0VX?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZkllMHkyYVhHLVVsbF95a0dmbDR1OU5XZE1tZHVjYW9XdEpaTmNxOG9ZMndrUjN3UG42U3IyeUlfOXBja3g4Zy10MXVxWnE1REFKcjFsMDJYcW9SQmUxYWhLZ3NRaWI4MG13endHY3JabTRxc1hUSmVMZUU5NXFGWmEweGFjQQ?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "'12·3 계엄=내란' 첫",
+      "keyword": "이상민 내란 가담 유죄 확",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HejlOZndaSWN5a3UyRDRjdi1aNUptYVFKclF6amZ0LTlaYWQ1Nm80b1JSUHVPVEVERjRqM1pJcGsyR0tXTmVXbndOLXV3czBsSVlMLUxoWTFTYVnSAWBBVV95cUxNclcxYmZKWnEwT0dKeTYtREhCaGppU3NzSS1INDMweXVEMllfLWFZRVUzUVFQTWpINVg5RHJkZDJFalpadFVQbG9QT3M5cnBMaS1tS0p3TEFPRHRKb0J4czk?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9pMDZtX3M1Zl9ESEJYcWZVUWlUbndwWVZ6UXBpYThxLTNSMDhVMVVtZ2ZSWE0wU0ktVXBNM3ZLcHN5a3V0R0F3NmVaU1JaNlBzSS1JZTRlWHJsWmZkN0hYY00yQThzbVRNQzNnM1l6NGVLdw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "'12·3 계엄=내란' 첫 확정판결…尹 우두머리 재판 등 영향줄 듯",
+          "title": "이상민 내란 가담 유죄 확정…대법 ‘12·3 계엄은 내란’ 첫 결론",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HejlOZndaSWN5a3UyRDRjdi1aNUptYVFKclF6amZ0LTlaYWQ1Nm80b1JSUHVPVEVERjRqM1pJcGsyR0tXTmVXbndOLXV3czBsSVlMLUxoWTFTYVnSAWBBVV95cUxNclcxYmZKWnEwT0dKeTYtREhCaGppU3NzSS1INDMweXVEMllfLWFZRVUzUVFQTWpINVg5RHJkZDJFalpadFVQbG9QT3M5cnBMaS1tS0p3TEFPRHRKb0J4czk?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9pMDZtX3M1Zl9ESEJYcWZVUWlUbndwWVZ6UXBpYThxLTNSMDhVMVVtZ2ZSWE0wU0ktVXBNM3ZLcHN5a3V0R0F3NmVaU1JaNlBzSS1JZTRlWHJsWmZkN0hYY00yQThzbVRNQzNnM1l6NGVLdw?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "서울대서 ‘조희대 탄핵 찬",
+      "keyword": "이 대통령 \"기술혁신으로 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQlUtQnk4M2pLT0xUNG5waFJxeUlzUy1PcGlLY3VsOXhXYmxNV0RQdWsyVXNucmVyd2wtMzZGOFhvcG9yWm9kUmdocTVGZWJMdVpIbDBWY0lKZ2pyZlhKeVFkZmhxYkNWenhma0tpLVlSMnZxdW52S2l2ZU9wUzQ1M1RWYWlRN3NTUUpRYTZrMDQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5JdnJUQTZOU0VrSzVTc3FITTE3TjNhNlZSVHVlNUI1alRoLVZvZVpXdjktd1JsVFVKdHlFMUFIV3Q4blg2VE84ekJjX19ydzBEWDk5VWF5cGN4UHpETFJ0bXlLaTY1eHM?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "서울대서 ‘조희대 탄핵 찬반’ 맞불... 충돌에 경찰도 출동",
+          "title": "이 대통령 \"기술혁신으로 구조적 저성장 돌파\"…규제개혁도 강조",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQlUtQnk4M2pLT0xUNG5waFJxeUlzUy1PcGlLY3VsOXhXYmxNV0RQdWsyVXNucmVyd2wtMzZGOFhvcG9yWm9kUmdocTVGZWJMdVpIbDBWY0lKZ2pyZlhKeVFkZmhxYkNWenhma0tpLVlSMnZxdW52S2l2ZU9wUzQ1M1RWYWlRN3NTUUpRYTZrMDQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5JdnJUQTZOU0VrSzVTc3FITTE3TjNhNlZSVHVlNUI1alRoLVZvZVpXdjktd1JsVFVKdHlFMUFIV3Q4blg2VE84ekJjX19ydzBEWDk5VWF5cGN4UHpETFJ0bXlLaTY1eHM?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "청와대, 이 대통령 최저 ",
+      "keyword": "일선 판사들 “조희대 탄핵",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,16 +338,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAybHR5SEx0VjhrQ1VqNGNYZlFlVnFsakpKSTB4eDl6dGYyeldTVUhDNTVncVVYQUxyck83SVY1ZnV1dEViRWFsRm84UjlYc0t5WnBCVmRCQ1BVVVBxOXFWUFllRjVDSUY4VEVaMktzYUdoZ3l2?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4dXRVYXN3T21qYXhwcjhGVFE4c2NBR0Y4dnZPbGZuM21GaXVOZHNJNm9yaEpJd1k2NEZLYzQ2U1ZJOWQzWnZLeVJQc3kxcTUxMDFaQUdLRWJ2Zw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "청와대, 이 대통령 최저 지지율에 “외교안보·민생경제 집중”",
+          "title": "일선 판사들 “조희대 탄핵소추 우려·유감·반대”…잇단 입장 표명",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAybHR5SEx0VjhrQ1VqNGNYZlFlVnFsakpKSTB4eDl6dGYyeldTVUhDNTVncVVYQUxyck83SVY1ZnV1dEViRWFsRm84UjlYc0t5WnBCVmRCQ1BVVVBxOXFWUFllRjVDSUY4VEVaMktzYUdoZ3l2?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4dXRVYXN3T21qYXhwcjhGVFE4c2NBR0Y4dnZPbGZuM21GaXVOZHNJNm9yaEpJd1k2NEZLYzQ2U1ZJOWQzWnZLeVJQc3kxcTUxMDFaQUdLRWJ2Zw?oc=5"
         }
       ]
     },
