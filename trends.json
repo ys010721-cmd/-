@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-14 16:13:23",
+  "updated_at": "2026-12-14 17:49:40",
   "trends": [
     {
       "id": 1,
-      "keyword": "여주시",
+      "keyword": "가지안테프 대 베식타시",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%97%AC%EC%A3%BC%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EA%B0%80%EC%A7%80%EC%95%88%ED%85%8C%ED%94%84%20%EB%8C%80%20%EB%B2%A0%EC%8B%9D%ED%83%80%EC%8B%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "여주시",
+          "title": "가지안테프 대 베식타시",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%97%AC%EC%A3%BC%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EA%B0%80%EC%A7%80%EC%95%88%ED%85%8C%ED%94%84%20%EB%8C%80%20%EB%B2%A0%EC%8B%9D%ED%83%80%EC%8B%9C"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "증여",
+      "keyword": "허채민",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%A6%9D%EC%97%AC"
+          "url": "https://www.google.com/search?q=%ED%97%88%EC%B1%84%EB%AF%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "증여",
+          "title": "허채민",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%A6%9D%EC%97%AC"
+          "url": "https://www.google.com/search?q=%ED%97%88%EC%B1%84%EB%AF%BC"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "12·3 내란",
+      "keyword": "여주시",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=12%C2%B73%20%EB%82%B4%EB%9E%80"
+          "url": "https://www.google.com/search?q=%EC%97%AC%EC%A3%BC%EC%8B%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "12·3 내란",
+          "title": "여주시",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=12%C2%B73%20%EB%82%B4%EB%9E%80"
+          "url": "https://www.google.com/search?q=%EC%97%AC%EC%A3%BC%EC%8B%9C"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "기예르모 에레디 아",
+      "keyword": "증여",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EA%B8%B0%EC%98%88%EB%A5%B4%EB%AA%A8%20%EC%97%90%EB%A0%88%EB%94%94%20%EC%95%84"
+          "url": "https://www.google.com/search?q=%EC%A6%9D%EC%97%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "기예르모 에레디 아",
+          "title": "증여",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EA%B8%B0%EC%98%88%EB%A5%B4%EB%AA%A8%20%EC%97%90%EB%A0%88%EB%94%94%20%EC%95%84"
+          "url": "https://www.google.com/search?q=%EC%A6%9D%EC%97%AC"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "kbs",
+      "keyword": "기예르모 에레디 아",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=kbs"
+          "url": "https://www.google.com/search?q=%EA%B8%B0%EC%98%88%EB%A5%B4%EB%AA%A8%20%EC%97%90%EB%A0%88%EB%94%94%20%EC%95%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "kbs",
+          "title": "기예르모 에레디 아",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=kbs"
+          "url": "https://www.google.com/search?q=%EA%B8%B0%EC%98%88%EB%A5%B4%EB%AA%A8%20%EC%97%90%EB%A0%88%EB%94%94%20%EC%95%84"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "알렉시스 디아즈",
+      "keyword": "kbs",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%95%8C%EB%A0%89%EC%8B%9C%EC%8A%A4%20%EB%94%94%EC%95%84%EC%A6%88"
+          "url": "https://www.google.com/search?q=kbs"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "알렉시스 디아즈",
+          "title": "kbs",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%95%8C%EB%A0%89%EC%8B%9C%EC%8A%A4%20%EB%94%94%EC%95%84%EC%A6%88"
+          "url": "https://www.google.com/search?q=kbs"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "조현아",
+      "keyword": "알렉시스 디아즈",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%A1%B0%ED%98%84%EC%95%84"
+          "url": "https://www.google.com/search?q=%EC%95%8C%EB%A0%89%EC%8B%9C%EC%8A%A4%20%EB%94%94%EC%95%84%EC%A6%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "조현아",
+          "title": "알렉시스 디아즈",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%A1%B0%ED%98%84%EC%95%84"
+          "url": "https://www.google.com/search?q=%EC%95%8C%EB%A0%89%EC%8B%9C%EC%8A%A4%20%EB%94%94%EC%95%84%EC%A6%88"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "우리들의 발라드2",
+      "keyword": "조현아",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,16 +188,16 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%9A%B0%EB%A6%AC%EB%93%A4%EC%9D%98%20%EB%B0%9C%EB%9D%BC%EB%93%9C2"
+          "url": "https://www.google.com/search?q=%EC%A1%B0%ED%98%84%EC%95%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "우리들의 발라드2",
+          "title": "조현아",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%9A%B0%EB%A6%AC%EB%93%A4%EC%9D%98%20%EB%B0%9C%EB%9D%BC%EB%93%9C2"
+          "url": "https://www.google.com/search?q=%EC%A1%B0%ED%98%84%EC%95%84"
         }
       ]
     },
@@ -253,7 +253,7 @@
     },
     {
       "id": 11,
-      "keyword": "검증 무력화한 ‘명픽 인사",
+      "keyword": "범여권서도 “한준호 임명 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56YVpScFVWWTZZbnU4SXpDTkRQc1VXZUctX0pzVk9zV0JXcU5rMFIyTEs4VUp6MTJ6VnNKbkRqUEEtdlRZdzI3bGZFYkduSmExNkhWbjhWa3daUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1ekhrNl93LVctSlFKOUpaRWxXOXBneEpSS3dtbzZkdG9tVWNNekRnMU0zWVhuMUE4ZFZkcWk3TDF3NnVDUndWeXE5RXdKTWRjVlVZWjJlOVMzWFNaV2VtM3FxUTkzMmJnaU40ZlM4UElCR0VX?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "검증 무력화한 ‘명픽 인사’…이 대통령 ‘오기’가 국정 패착으로",
+          "title": "범여권서도 “한준호 임명 유감”…청년층서도 “공정성 훼손”",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE56YVpScFVWWTZZbnU4SXpDTkRQc1VXZUctX0pzVk9zV0JXcU5rMFIyTEs4VUp6MTJ6VnNKbkRqUEEtdlRZdzI3bGZFYkduSmExNkhWbjhWa3daUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1ekhrNl93LVctSlFKOUpaRWxXOXBneEpSS3dtbzZkdG9tVWNNekRnMU0zWVhuMUE4ZFZkcWk3TDF3NnVDUndWeXE5RXdKTWRjVlVZWjJlOVMzWFNaV2VtM3FxUTkzMmJnaU40ZlM4UElCR0VX?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "이상민 내란 가담 유죄 확",
+      "keyword": "'12·3 계엄=내란' 첫",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9pMDZtX3M1Zl9ESEJYcWZVUWlUbndwWVZ6UXBpYThxLTNSMDhVMVVtZ2ZSWE0wU0ktVXBNM3ZLcHN5a3V0R0F3NmVaU1JaNlBzSS1JZTRlWHJsWmZkN0hYY00yQThzbVRNQzNnM1l6NGVLdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HejlOZndaSWN5a3UyRDRjdi1aNUptYVFKclF6amZ0LTlaYWQ1Nm80b1JSUHVPVEVERjRqM1pJcGsyR0tXTmVXbndOLXV3czBsSVlMLUxoWTFTYVnSAWBBVV95cUxNclcxYmZKWnEwT0dKeTYtREhCaGppU3NzSS1INDMweXVEMllfLWFZRVUzUVFQTWpINVg5RHJkZDJFalpadFVQbG9QT3M5cnBMaS1tS0p3TEFPRHRKb0J4czk?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "이상민 내란 가담 유죄 확정…대법 ‘12·3 계엄은 내란’ 첫 결론",
+          "title": "'12·3 계엄=내란' 첫 확정판결…尹 우두머리 재판 등 영향줄 듯",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9pMDZtX3M1Zl9ESEJYcWZVUWlUbndwWVZ6UXBpYThxLTNSMDhVMVVtZ2ZSWE0wU0ktVXBNM3ZLcHN5a3V0R0F3NmVaU1JaNlBzSS1JZTRlWHJsWmZkN0hYY00yQThzbVRNQzNnM1l6NGVLdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HejlOZndaSWN5a3UyRDRjdi1aNUptYVFKclF6amZ0LTlaYWQ1Nm80b1JSUHVPVEVERjRqM1pJcGsyR0tXTmVXbndOLXV3czBsSVlMLUxoWTFTYVnSAWBBVV95cUxNclcxYmZKWnEwT0dKeTYtREhCaGppU3NzSS1INDMweXVEMllfLWFZRVUzUVFQTWpINVg5RHJkZDJFalpadFVQbG9QT3M5cnBMaS1tS0p3TEFPRHRKb0J4czk?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "“‘거짓말 말자’ 매년 다",
+      "keyword": "서울대서 ‘조희대 탄핵 찬",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2Vk15dUhGaFlxaE1VYXM4TTR2TUtWUjN3TlBROC1kMk55QnYyWGNFZ0ktRFRLd29zUXJCaU9QaFVsbUJPWG1udVdHOTdSUWs3NUhBUEcxRXhLMGJPTGxZZjhJcnJ2bFFBMDdoWk93VC1qYnhfeGNn0gFmQVVfeXFMT3liYm5TajItT2dHR1NxQ3V3bXJvbHl1S3lOWEQ4ck8yN0FOTkotM1ZJU0RCTThFY2ZXbE1oejlsUFdJeXJDSk5QVi1PUmxfWWdvTmpqVmlfSk5vN2pLSktqTnZmNXFR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQlUtQnk4M2pLT0xUNG5waFJxeUlzUy1PcGlLY3VsOXhXYmxNV0RQdWsyVXNucmVyd2wtMzZGOFhvcG9yWm9kUmdocTVGZWJMdVpIbDBWY0lKZ2pyZlhKeVFkZmhxYkNWenhma0tpLVlSMnZxdW52S2l2ZU9wUzQ1M1RWYWlRN3NTUUpRYTZrMDQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "“‘거짓말 말자’ 매년 다짐했단 한준호, 계속 조롱당할 것”[정치를 부탁해]",
+          "title": "서울대서 ‘조희대 탄핵 찬반’ 맞불... 충돌에 경찰도 출동",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2Vk15dUhGaFlxaE1VYXM4TTR2TUtWUjN3TlBROC1kMk55QnYyWGNFZ0ktRFRLd29zUXJCaU9QaFVsbUJPWG1udVdHOTdSUWs3NUhBUEcxRXhLMGJPTGxZZjhJcnJ2bFFBMDdoWk93VC1qYnhfeGNn0gFmQVVfeXFMT3liYm5TajItT2dHR1NxQ3V3bXJvbHl1S3lOWEQ4ck8yN0FOTkotM1ZJU0RCTThFY2ZXbE1oejlsUFdJeXJDSk5QVi1PUmxfWWdvTmpqVmlfSk5vN2pLSktqTnZmNXFR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQlUtQnk4M2pLT0xUNG5waFJxeUlzUy1PcGlLY3VsOXhXYmxNV0RQdWsyVXNucmVyd2wtMzZGOFhvcG9yWm9kUmdocTVGZWJMdVpIbDBWY0lKZ2pyZlhKeVFkZmhxYkNWenhma0tpLVlSMnZxdW52S2l2ZU9wUzQ1M1RWYWlRN3NTUUpRYTZrMDQ?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "헌재 ‘조희대 탄핵심판’ ",
+      "keyword": "청와대, 이 대통령 최저 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAyNDRWOVBWd2piek0xRkpiTS1DVkJTSmMtN2dFVFJQWUd4aWhCUTNRWjJJTEJHNUQ0UktVVTFvSmhVTDJzSEZjM09XMjRNZzYyTmZHa2RleHltVTU5OFhjTGZSRVFCTUMxendwQkZXTjQ3Zw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAybHR5SEx0VjhrQ1VqNGNYZlFlVnFsakpKSTB4eDl6dGYyeldTVUhDNTVncVVYQUxyck83SVY1ZnV1dEViRWFsRm84UjlYc0t5WnBCVmRCQ1BVVVBxOXFWUFllRjVDSUY4VEVaMktzYUdoZ3l2?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "헌재 ‘조희대 탄핵심판’ 수명재판관에 진보·보수 재판관 1명씩",
+          "title": "청와대, 이 대통령 최저 지지율에 “외교안보·민생경제 집중”",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAyNDRWOVBWd2piek0xRkpiTS1DVkJTSmMtN2dFVFJQWUd4aWhCUTNRWjJJTEJHNUQ0UktVVTFvSmhVTDJzSEZjM09XMjRNZzYyTmZHa2RleHltVTU5OFhjTGZSRVFCTUMxendwQkZXTjQ3Zw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAybHR5SEx0VjhrQ1VqNGNYZlFlVnFsakpKSTB4eDl6dGYyeldTVUhDNTVncVVYQUxyck83SVY1ZnV1dEViRWFsRm84UjlYc0t5WnBCVmRCQ1BVVVBxOXFWUFllRjVDSUY4VEVaMktzYUdoZ3l2?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "‘조희대 탄핵 규탄’ 시국",
+      "keyword": "헌재 ‘조희대 탄핵심판’ ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13MkRNT3ZLMGpJOWZXTmx5YU1qN1RGY0hROEtkMkl2LXdsRzVoVkF0MW9Ha0FRY2dXb3l1V3pXVC1YREUtM09NZTl6ZmQ1a2dvY2ZoVzlTRGFfeW8?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAyNDRWOVBWd2piek0xRkpiTS1DVkJTSmMtN2dFVFJQWUd4aWhCUTNRWjJJTEJHNUQ0UktVVTFvSmhVTDJzSEZjM09XMjRNZzYyTmZHa2RleHltVTU5OFhjTGZSRVFCTUMxendwQkZXTjQ3Zw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "‘조희대 탄핵 규탄’ 시국선언 확산…대학가에 중고생까지",
+          "title": "헌재 ‘조희대 탄핵심판’ 수명재판관에 진보·보수 재판관 1명씩",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13MkRNT3ZLMGpJOWZXTmx5YU1qN1RGY0hROEtkMkl2LXdsRzVoVkF0MW9Ha0FRY2dXb3l1V3pXVC1YREUtM09NZTl6ZmQ1a2dvY2ZoVzlTRGFfeW8?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAyNDRWOVBWd2piek0xRkpiTS1DVkJTSmMtN2dFVFJQWUd4aWhCUTNRWjJJTEJHNUQ0UktVVTFvSmhVTDJzSEZjM09XMjRNZzYyTmZHa2RleHltVTU5OFhjTGZSRVFCTUMxendwQkZXTjQ3Zw?oc=5"
         }
       ]
     }
