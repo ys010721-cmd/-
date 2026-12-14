@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-14 04:25:23",
+  "updated_at": "2026-12-14 06:27:35",
   "trends": [
     {
       "id": 1,
-      "keyword": "나솔사계",
+      "keyword": "한준호 임명",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%82%98%EC%86%94%EC%82%AC%EA%B3%84"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EC%A4%80%ED%98%B8%20%EC%9E%84%EB%AA%85"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "나솔사계",
+          "title": "한준호 임명",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%82%98%EC%86%94%EC%82%AC%EA%B3%84"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EC%A4%80%ED%98%B8%20%EC%9E%84%EB%AA%85"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "서울주택도시개발공사",
+      "keyword": "신민아",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%84%9C%EC%9A%B8%EC%A3%BC%ED%83%9D%EB%8F%84%EC%8B%9C%EA%B0%9C%EB%B0%9C%EA%B3%B5%EC%82%AC"
+          "url": "https://www.google.com/search?q=%EC%8B%A0%EB%AF%BC%EC%95%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "서울주택도시개발공사",
+          "title": "신민아",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%84%9C%EC%9A%B8%EC%A3%BC%ED%83%9D%EB%8F%84%EC%8B%9C%EA%B0%9C%EB%B0%9C%EA%B3%B5%EC%82%AC"
+          "url": "https://www.google.com/search?q=%EC%8B%A0%EB%AF%BC%EC%95%84"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "방탄소년단",
+      "keyword": "instagram",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%B0%A9%ED%83%84%EC%86%8C%EB%85%84%EB%8B%A8"
+          "url": "https://www.google.com/search?q=instagram"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "방탄소년단",
+          "title": "instagram",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%B0%A9%ED%83%84%EC%86%8C%EB%85%84%EB%8B%A8"
+          "url": "https://www.google.com/search?q=instagram"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "타자",
+      "keyword": "인스타그램",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%ED%83%80%EC%9E%90"
+          "url": "https://www.google.com/search?q=%EC%9D%B8%EC%8A%A4%ED%83%80%EA%B7%B8%EB%9E%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "타자",
+          "title": "인스타그램",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%ED%83%80%EC%9E%90"
+          "url": "https://www.google.com/search?q=%EC%9D%B8%EC%8A%A4%ED%83%80%EA%B7%B8%EB%9E%A8"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "can vs nep",
+      "keyword": "대관령",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=can%20vs%20nep"
+          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B4%80%EB%A0%B9"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "can vs nep",
+          "title": "대관령",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=can%20vs%20nep"
+          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B4%80%EB%A0%B9"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "백화점",
+      "keyword": "사기",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%B0%B1%ED%99%94%EC%A0%90"
+          "url": "https://www.google.com/search?q=%EC%82%AC%EA%B8%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "백화점",
+          "title": "사기",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%B0%B1%ED%99%94%EC%A0%90"
+          "url": "https://www.google.com/search?q=%EC%82%AC%EA%B8%B0"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "민호",
+      "keyword": "한수아",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%AF%BC%ED%98%B8"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EC%88%98%EC%95%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "민호",
+          "title": "한수아",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%AF%BC%ED%98%B8"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EC%88%98%EC%95%84"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "인사청문회",
+      "keyword": "이다해",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%9D%B8%EC%82%AC%EC%B2%AD%EB%AC%B8%ED%9A%8C"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EB%8B%A4%ED%95%B4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "인사청문회",
+          "title": "이다해",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%9D%B8%EC%82%AC%EC%B2%AD%EB%AC%B8%ED%9A%8C"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EB%8B%A4%ED%95%B4"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "낙원",
+      "keyword": "정윤희",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%82%99%EC%9B%90"
+          "url": "https://www.google.com/search?q=%EC%A0%95%EC%9C%A4%ED%9D%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "낙원",
+          "title": "정윤희",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%82%99%EC%9B%90"
+          "url": "https://www.google.com/search?q=%EC%A0%95%EC%9C%A4%ED%9D%AC"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "김상수",
+      "keyword": "어뢰발사관",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%83%81%EC%88%98"
+          "url": "https://www.google.com/search?q=%EC%96%B4%EB%A2%B0%EB%B0%9C%EC%82%AC%EA%B4%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "김상수",
+          "title": "어뢰발사관",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%83%81%EC%88%98"
+          "url": "https://www.google.com/search?q=%EC%96%B4%EB%A2%B0%EB%B0%9C%EC%82%AC%EA%B4%80"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "[속보] ‘언론사 단전·단",
+      "keyword": "[속보] 이 대통령, 한준",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBIZVdLRUtMdXcxV3ltdWRlY0QtUTNySzNBbm81U1RVcGQxQ0FlN0NhMVZIdjVGTWhjTHA5dHFpX2YtOFQ0b1EwRGpjaVdEbUpKazRLWkZiMkNwZ2pEdEN1NmoyOGxWNVRiWDI4YnV0bWVXdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5XZ05KdDRNa1lvSGN6WWd2WEtVbGstRktYM3Vmak1BN0N6dW84RDlKaEd3NjBabHlyS2thWm4waHY0SjBzMzlBdDQyWlMwMmFhT0RSOU1QZ29sNG43TzZwcmRPRTFhRWVxYkZ3?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "[속보] ‘언론사 단전·단수’ 이상민 징역 9년…내란죄 첫 확정",
+          "title": "[속보] 이 대통령, 한준호 행안부 장관 임명안 재가",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBIZVdLRUtMdXcxV3ltdWRlY0QtUTNySzNBbm81U1RVcGQxQ0FlN0NhMVZIdjVGTWhjTHA5dHFpX2YtOFQ0b1EwRGpjaVdEbUpKazRLWkZiMkNwZ2pEdEN1NmoyOGxWNVRiWDI4YnV0bWVXdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5XZ05KdDRNa1lvSGN6WWd2WEtVbGstRktYM3Vmak1BN0N6dW84RDlKaEd3NjBabHlyS2thWm4waHY0SjBzMzlBdDQyWlMwMmFhT0RSOU1QZ29sNG43TzZwcmRPRTFhRWVxYkZ3?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "[속보] ‘거짓말 논란’ ",
+      "keyword": "‘내란 가담’ 이상민 전 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUktLckxURU44aHpRQlIzUHBxcWJMQ3NTM1VnbmdVUVJNTGdXTWRzZXlIV2ttVkNKNUpxQUI0dVpwQkx4VFRKUllWMlZ1NjBTcmxXNjdsMnpBUWRUal9lUTdrU3prOXVicUx6LS0yZzRHTnVXTkNBdFJEeDNfbE14c1hwYnhTZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85b1ZEYXFjaHpQdzhJVVJMRDlNWHRhX2drMFJ0N2lrOUhXQ1p1WV9RcVJaT1ZuS3hDZ1hGOUxjUnZrdzVabDNNQmxWREpPdW5MQnFuemp5YUxkQQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "[속보] ‘거짓말 논란’ 한준호 임명 강행... 민주당, 인사청문보고서 채택",
+          "title": "‘내란 가담’ 이상민 전 장관 징역 9년 확정…대법 “단전·단수, 폭동 행위와 밀접하게 관련”",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUktLckxURU44aHpRQlIzUHBxcWJMQ3NTM1VnbmdVUVJNTGdXTWRzZXlIV2ttVkNKNUpxQUI0dVpwQkx4VFRKUllWMlZ1NjBTcmxXNjdsMnpBUWRUal9lUTdrU3prOXVicUx6LS0yZzRHTnVXTkNBdFJEeDNfbE14c1hwYnhTZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85b1ZEYXFjaHpQdzhJVVJMRDlNWHRhX2drMFJ0N2lrOUhXQ1p1WV9RcVJaT1ZuS3hDZ1hGOUxjUnZrdzVabDNNQmxWREpPdW5MQnFuemp5YUxkQQ?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "유승민 \"딸 인천대 교수 ",
+      "keyword": "[속보]조희대 법률대리인에",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE12WS0wR2NTT2pXRGREU2FTWFd3VXdLUHdPUWVkQk5tWm40TjBuME1IRkUxcUhISGVWNUd6MFNmWUZWdXRudzhBMWJzSXlFTWVlVFp4cXFVOTlGWGZKaEdwM2hCY0h3NFZmMFk5Y3FYZko0QTNDVlNhT1R30gF6QVVfeXFMTUhWSlExV0N1NjdUMkFlb1JIM2tJZ3Vsd0dYUGNGQ2VnNjQwLUxCanc0UFVLZ1NKQW9ZZF9HSUxHZTVILWstd2ZhNzlxX0dwbnRrekJrOUNPUTU0VTZwM25xR2E3Y0U1eDd4Njc4YVl1VjRPWFZyVDRUQ1E?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UalRUWmpFX1Jza1FNc2dFS0pDNXdEbkNHYy1vbVU3Y1dXcGpZSGMxUEpOeTdPY21mTHBhdjFCWHBDTi1FbGF2WXNVWElabFdjeFJhb3dEUkpkNUZhclZyVDRBLTJXbnJ3a3VqZVVpdFRuNTdmR0HSAWZBVV95cUxPUEtyZk00VTh0TlVDb1hPRzA4eEdQV2ZBVndtQlh6cjZyUDMzV0J1b1E3dFFvRHVVTlVrR1R5ZWdBVWd6b29QaVNIUVotb0d5MnljbDZIR3huajBSajlHWHJNZGhqS2c?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "유승민 \"딸 인천대 교수 채용 부정청탁 없었다‥정치 보복\"",
+          "title": "[속보]조희대 법률대리인에 이종석 前헌재소장 등 4명 선임",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE12WS0wR2NTT2pXRGREU2FTWFd3VXdLUHdPUWVkQk5tWm40TjBuME1IRkUxcUhISGVWNUd6MFNmWUZWdXRudzhBMWJzSXlFTWVlVFp4cXFVOTlGWGZKaEdwM2hCY0h3NFZmMFk5Y3FYZko0QTNDVlNhT1R30gF6QVVfeXFMTUhWSlExV0N1NjdUMkFlb1JIM2tJZ3Vsd0dYUGNGQ2VnNjQwLUxCanc0UFVLZ1NKQW9ZZF9HSUxHZTVILWstd2ZhNzlxX0dwbnRrekJrOUNPUTU0VTZwM25xR2E3Y0U1eDd4Njc4YVl1VjRPWFZyVDRUQ1E?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UalRUWmpFX1Jza1FNc2dFS0pDNXdEbkNHYy1vbVU3Y1dXcGpZSGMxUEpOeTdPY21mTHBhdjFCWHBDTi1FbGF2WXNVWElabFdjeFJhb3dEUkpkNUZhclZyVDRBLTJXbnJ3a3VqZVVpdFRuNTdmR0HSAWZBVV95cUxPUEtyZk00VTh0TlVDb1hPRzA4eEdQV2ZBVndtQlh6cjZyUDMzV0J1b1E3dFFvRHVVTlVrR1R5ZWdBVWd6b29QaVNIUVotb0d5MnljbDZIR3huajBSajlHWHJNZGhqS2c?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "조희대 탄핵·한준호 엄호,",
+      "keyword": "한준호 임명 강행에 국민의",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5fTVB2NlZzU043aVFWc1JMM0ZhN1A2d3VLamc2TDdQV0RWS0xUNXh5WnpzeWRqQVhuWFdtWURDRkcwaEk5M1BwVVlWRVhPTTJfeGxXNUJLZ0g3XzhPZ3NEMHczSFd6QzJ6UnFrNG9CVUtnYXJp?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOM280MEpPTU5pOEk0SFVLRzFJaDU3YlpPaWZINDlhdmtCVWE5eGhPQ1hadWpPdWdKM1I0X0dOQlAyRnFLSW5QVk4wa0RRTWtQemN2MjVxaXN5dXFsVjdJYlM4M1N5U3pfR2Z1UGpRenNJZHl5S1E4WFpESVpxVklSbExndmFyUQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "조희대 탄핵·한준호 엄호, 직진하는 민주…국정 지지율 35% ‘최저’",
+          "title": "한준호 임명 강행에 국민의힘 \"오만의 극치\"",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5fTVB2NlZzU043aVFWc1JMM0ZhN1A2d3VLamc2TDdQV0RWS0xUNXh5WnpzeWRqQVhuWFdtWURDRkcwaEk5M1BwVVlWRVhPTTJfeGxXNUJLZ0g3XzhPZ3NEMHczSFd6QzJ6UnFrNG9CVUtnYXJp?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOM280MEpPTU5pOEk0SFVLRzFJaDU3YlpPaWZINDlhdmtCVWE5eGhPQ1hadWpPdWdKM1I0X0dOQlAyRnFLSW5QVk4wa0RRTWtQemN2MjVxaXN5dXFsVjdJYlM4M1N5U3pfR2Z1UGpRenNJZHl5S1E4WFpESVpxVklSbExndmFyUQ?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "李, 외신 인터뷰서 “지금",
+      "keyword": "강원 산지, 내일까지 눈 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Ha2t4QzBhdkFETW5DOE1aa0NPckNPVjBBSnBPNFJ0NVhzSTVTZHZVTFpjWFN3YVVXUm1NOE1qV1V5T1F6eGdrWEVoTHRUU3Q5UXg0U2NYV1RxR09zWTZGYXB6QWtUUHVmandnbzJVcTB0Z05BclVr0gFmQVVfeXFMUE5CSjNaWWtMa3I4c3FrajEyRFppRy1uSXIyVVoxdjlHend2MXNvRWxzWTJDek1MN1JjQzUwVzZNS3p4Z1hrRnhCdzkwZGJzLVVDME1IMGlKUlRwNmhRSUNYd2ZaejhB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwLTFQcjkxV0ROcVpGdC1UeEctQXcxLXRVNG1IR3dqMlpXWkIwa0o5eUVoV2Y3YWlGTXFiWW9SZ2VzUzRjMU83dEMzR19Fci1maGFjSGltU0FNa0MzeHduZEVoR0stVFlSUDJVMg?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "李, 외신 인터뷰서 “지금이 韓주식 가장 싸게 살수 있는 때”",
+          "title": "강원 산지, 내일까지 눈 30㎝ 넘는 곳도…전국 대부분 강풍",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Ha2t4QzBhdkFETW5DOE1aa0NPckNPVjBBSnBPNFJ0NVhzSTVTZHZVTFpjWFN3YVVXUm1NOE1qV1V5T1F6eGdrWEVoTHRUU3Q5UXg0U2NYV1RxR09zWTZGYXB6QWtUUHVmandnbzJVcTB0Z05BclVr0gFmQVVfeXFMUE5CSjNaWWtMa3I4c3FrajEyRFppRy1uSXIyVVoxdjlHend2MXNvRWxzWTJDek1MN1JjQzUwVzZNS3p4Z1hrRnhCdzkwZGJzLVVDME1IMGlKUlRwNmhRSUNYd2ZaejhB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwLTFQcjkxV0ROcVpGdC1UeEctQXcxLXRVNG1IR3dqMlpXWkIwa0o5eUVoV2Y3YWlGTXFiWW9SZ2VzUzRjMU83dEMzR19Fci1maGFjSGltU0FNa0MzeHduZEVoR0stVFlSUDJVMg?oc=5"
         }
       ]
     }
