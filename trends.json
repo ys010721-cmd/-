@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-14 23:59:13",
+  "updated_at": "2026-12-15 01:22:36",
   "trends": [
     {
       "id": 1,
-      "keyword": "해병대",
+      "keyword": "올랜도 대 필라데피아",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%ED%95%B4%EB%B3%91%EB%8C%80"
+          "url": "https://www.google.com/search?q=%EC%98%AC%EB%9E%9C%EB%8F%84%20%EB%8C%80%20%ED%95%84%EB%9D%BC%EB%8D%B0%ED%94%BC%EC%95%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "해병대",
+          "title": "올랜도 대 필라데피아",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%ED%95%B4%EB%B3%91%EB%8C%80"
+          "url": "https://www.google.com/search?q=%EC%98%AC%EB%9E%9C%EB%8F%84%20%EB%8C%80%20%ED%95%84%EB%9D%BC%EB%8D%B0%ED%94%BC%EC%95%84"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "표절",
+      "keyword": "윤태화",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%ED%91%9C%EC%A0%88"
+          "url": "https://www.google.com/search?q=%EC%9C%A4%ED%83%9C%ED%99%94"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "표절",
+          "title": "윤태화",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%ED%91%9C%EC%A0%88"
+          "url": "https://www.google.com/search?q=%EC%9C%A4%ED%83%9C%ED%99%94"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "법원행정처",
+      "keyword": "지상파",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%B2%95%EC%9B%90%ED%96%89%EC%A0%95%EC%B2%98"
+          "url": "https://www.google.com/search?q=%EC%A7%80%EC%83%81%ED%8C%8C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "법원행정처",
+          "title": "지상파",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%B2%95%EC%9B%90%ED%96%89%EC%A0%95%EC%B2%98"
+          "url": "https://www.google.com/search?q=%EC%A7%80%EC%83%81%ED%8C%8C"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "대한항공",
+      "keyword": "정형식",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%ED%95%AD%EA%B3%B5"
+          "url": "https://www.google.com/search?q=%EC%A0%95%ED%98%95%EC%8B%9D"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "대한항공",
+          "title": "정형식",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%ED%95%AD%EA%B3%B5"
+          "url": "https://www.google.com/search?q=%EC%A0%95%ED%98%95%EC%8B%9D"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "강사",
+      "keyword": "인플루엔자",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B0%95%EC%82%AC"
+          "url": "https://www.google.com/search?q=%EC%9D%B8%ED%94%8C%EB%A3%A8%EC%97%94%EC%9E%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "강사",
+          "title": "인플루엔자",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B0%95%EC%82%AC"
+          "url": "https://www.google.com/search?q=%EC%9D%B8%ED%94%8C%EB%A3%A8%EC%97%94%EC%9E%90"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "대동",
+      "keyword": "변호사",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%EB%8F%99"
+          "url": "https://www.google.com/search?q=%EB%B3%80%ED%98%B8%EC%82%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "대동",
+          "title": "변호사",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%EB%8F%99"
+          "url": "https://www.google.com/search?q=%EB%B3%80%ED%98%B8%EC%82%AC"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "필라델피아 반도체 지수",
+      "keyword": "트레킹",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%ED%95%84%EB%9D%BC%EB%8D%B8%ED%94%BC%EC%95%84%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%A7%80%EC%88%98"
+          "url": "https://www.google.com/search?q=%ED%8A%B8%EB%A0%88%ED%82%B9"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "필라델피아 반도체 지수",
+          "title": "트레킹",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%ED%95%84%EB%9D%BC%EB%8D%B8%ED%94%BC%EC%95%84%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%A7%80%EC%88%98"
+          "url": "https://www.google.com/search?q=%ED%8A%B8%EB%A0%88%ED%82%B9"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "s&p 500",
+      "keyword": "트레이드",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=s%26p%20500"
+          "url": "https://www.google.com/search?q=%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%93%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "s&p 500",
+          "title": "트레이드",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=s%26p%20500"
+          "url": "https://www.google.com/search?q=%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%93%9C"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "서은수",
+      "keyword": "청담동",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%84%9C%EC%9D%80%EC%88%98"
+          "url": "https://www.google.com/search?q=%EC%B2%AD%EB%8B%B4%EB%8F%99"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "서은수",
+          "title": "청담동",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%84%9C%EC%9D%80%EC%88%98"
+          "url": "https://www.google.com/search?q=%EC%B2%AD%EB%8B%B4%EB%8F%99"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "사랑이 온다",
+      "keyword": "국방부",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%82%AC%EB%9E%91%EC%9D%B4%20%EC%98%A8%EB%8B%A4"
+          "url": "https://www.google.com/search?q=%EA%B5%AD%EB%B0%A9%EB%B6%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "사랑이 온다",
+          "title": "국방부",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%82%AC%EB%9E%91%EC%9D%B4%20%EC%98%A8%EB%8B%A4"
+          "url": "https://www.google.com/search?q=%EA%B5%AD%EB%B0%A9%EB%B6%80"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "헌재 ‘조희대 탄핵심판’ ",
+      "keyword": "[속보] 한준호 “국민 생",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAyNDRWOVBWd2piek0xRkpiTS1DVkJTSmMtN2dFVFJQWUd4aWhCUTNRWjJJTEJHNUQ0UktVVTFvSmhVTDJzSEZjM09XMjRNZzYyTmZHa2RleHltVTU5OFhjTGZSRVFCTUMxendwQkZXTjQ3Zw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBxUkotYVQ1ejItQkYwakJWTHgwQktRTHBZdFgyTElCSGNGQ1RKVERpQ2lIT0NDN1hQQ05tNzJneXJrTXBvZFZjMjFmcjlWTV9TanNHSWl4ZjF2cm5HbmZ4bGh5MlJBV0dWdVhmdk1DVQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "헌재 ‘조희대 탄핵심판’ 수명재판관에 진보·보수 재판관 1명씩",
+          "title": "[속보] 한준호 “국민 생명·안전 지키며 더 겸허하게 최선”… 공식업무 돌입",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAyNDRWOVBWd2piek0xRkpiTS1DVkJTSmMtN2dFVFJQWUd4aWhCUTNRWjJJTEJHNUQ0UktVVTFvSmhVTDJzSEZjM09XMjRNZzYyTmZHa2RleHltVTU5OFhjTGZSRVFCTUMxendwQkZXTjQ3Zw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBxUkotYVQ1ejItQkYwakJWTHgwQktRTHBZdFgyTElCSGNGQ1RKVERpQ2lIT0NDN1hQQ05tNzJneXJrTXBvZFZjMjFmcjlWTV9TanNHSWl4ZjF2cm5HbmZ4bGh5MlJBV0dWdVhmdk1DVQ?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "거짓 인생 살아도 장관 되",
+      "keyword": "헌재 ‘조희대 탄핵심판’ ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTEJkVE5WVGRadUhGUTRic1RFQmRMdmY5ZS0tRWg0eDhieGozZFBTVHVqcW9VZ2VINW1WSEhzb093djBaQnE0QkVhTklGeUpPbkdzTk1tQm5WYnJoRXI2UDBWV2tvUnQwbTduNXhDODBKcjJ3TWdRbFNZeGFaMkdkenlYMEQ0alBoTm15cE9qQUI?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAyNDRWOVBWd2piek0xRkpiTS1DVkJTSmMtN2dFVFJQWUd4aWhCUTNRWjJJTEJHNUQ0UktVVTFvSmhVTDJzSEZjM09XMjRNZzYyTmZHa2RleHltVTU5OFhjTGZSRVFCTUMxendwQkZXTjQ3Zw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "거짓 인생 살아도 장관 되는 나라",
+          "title": "헌재 ‘조희대 탄핵심판’ 수명재판관에 진보·보수 재판관 1명씩",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTEJkVE5WVGRadUhGUTRic1RFQmRMdmY5ZS0tRWg0eDhieGozZFBTVHVqcW9VZ2VINW1WSEhzb093djBaQnE0QkVhTklGeUpPbkdzTk1tQm5WYnJoRXI2UDBWV2tvUnQwbTduNXhDODBKcjJ3TWdRbFNZeGFaMkdkenlYMEQ0alBoTm15cE9qQUI?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAyNDRWOVBWd2piek0xRkpiTS1DVkJTSmMtN2dFVFJQWUd4aWhCUTNRWjJJTEJHNUQ0UktVVTFvSmhVTDJzSEZjM09XMjRNZzYyTmZHa2RleHltVTU5OFhjTGZSRVFCTUMxendwQkZXTjQ3Zw?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "대법 “12·3 비상계엄은",
+      "keyword": "고스란히 생중계된 국제사회",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBUM3pVWFVrY0JNeV9RYnBqZUdzcmlrQm96TUdqNzRIWk1HNjgzc3NUeWxCem9RbE4yTWUzdmd4bmxRYXRhaVZUT2dQUTJvRFRBWUlFMDdCUGdKSWhOaXNEa0lwM3Q2anJDMGhzS0VneGdpa2VOSWfSAWZBVV95cUxPZ204enA0VFVNcE1qWGFCdVF2QjdRbURtYkxsY3Jwa3ZSaHVBSjlKSFFYQWY2eTRlQzFlSG1mWk5CUFFBaXJnZjBvN0g5SjV3akNsLXU0X2hUSUF6Q2R5eTY5NFZoTlE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwX3dYWXoyZk8xMUZsSllEYno1Zk1GMEU0eW1YeU5YalQ1ZTk3dWxSS0N3RnlzcHNiZ2dyNHJ3TlBiZUxnNWFRUV95UGlkdV9aY01QcjZsbm02Zw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "대법 “12·3 비상계엄은 내란” 741일만에 첫 확정 판결",
+          "title": "고스란히 생중계된 국제사회 분열···각국 정상, G20서 관세·AI·우크라 둘러싸고 설전",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBUM3pVWFVrY0JNeV9RYnBqZUdzcmlrQm96TUdqNzRIWk1HNjgzc3NUeWxCem9RbE4yTWUzdmd4bmxRYXRhaVZUT2dQUTJvRFRBWUlFMDdCUGdKSWhOaXNEa0lwM3Q2anJDMGhzS0VneGdpa2VOSWfSAWZBVV95cUxPZ204enA0VFVNcE1qWGFCdVF2QjdRbURtYkxsY3Jwa3ZSaHVBSjlKSFFYQWY2eTRlQzFlSG1mWk5CUFFBaXJnZjBvN0g5SjV3akNsLXU0X2hUSUF6Q2R5eTY5NFZoTlE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwX3dYWXoyZk8xMUZsSllEYno1Zk1GMEU0eW1YeU5YalQ1ZTk3dWxSS0N3RnlzcHNiZ2dyNHJ3TlBiZUxnNWFRUV95UGlkdV9aY01QcjZsbm02Zw?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "이 대통령 \"기술혁신이 구",
+      "keyword": "이상민 대법서 징역 9년 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3NHVMRGJTSWVUQXJKSVRQTzljeDFnWHV3WGYwLU1nUFJkQmo3UWNRbExhbHZFdUpyRUZrYlBoanFmVnJoSjRyYThxMG9fNWNkZGdoMndRdEd5TUJDWXVNb1o3ZXlXWWxkTUdDVg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vcXdyQ2tVMVdfeW1GWDNsbElQSlhCRms4QWdsdXVKWGRteXhZRVZQeVVtODRobkhkUjBtNmpqRU9GSkZyUDRKVXJJTmFUMXhUNXJVbEZVOUlIVnZ5TC1sNjVId0FsSm9vY2RGNURGRHJzbFRBa0HSAWZBVV95cUxPSXk0NmRlMmdvT1RhNHhsaFFNX21BNzFjaWNZLTVkS2pYLTRLUENuMW9yazladzVvMkx5cE9UR0hKQllMaWlLT1pQbDBJZjA5cDFYbkx0UFMwVTZRZENIT2Z5SVhqNUE?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "이 대통령 \"기술혁신이 구조적 저성장 반전 열쇠…G20과 새 성장의 길 열 것\"",
+          "title": "이상민 대법서 징역 9년 확정…내란혐의 첫 확정판결",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3NHVMRGJTSWVUQXJKSVRQTzljeDFnWHV3WGYwLU1nUFJkQmo3UWNRbExhbHZFdUpyRUZrYlBoanFmVnJoSjRyYThxMG9fNWNkZGdoMndRdEd5TUJDWXVNb1o3ZXlXWWxkTUdDVg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vcXdyQ2tVMVdfeW1GWDNsbElQSlhCRms4QWdsdXVKWGRteXhZRVZQeVVtODRobkhkUjBtNmpqRU9GSkZyUDRKVXJJTmFUMXhUNXJVbEZVOUlIVnZ5TC1sNjVId0FsSm9vY2RGNURGRHJzbFRBa0HSAWZBVV95cUxPSXk0NmRlMmdvT1RhNHhsaFFNX21BNzFjaWNZLTVkS2pYLTRLUENuMW9yazladzVvMkx5cE9UR0hKQllMaWlLT1pQbDBJZjA5cDFYbkx0UFMwVTZRZENIT2Z5SVhqNUE?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "고스란히 생중계된 국제사회",
+      "keyword": "이 대통령 \"기술혁신이 구",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwX3dYWXoyZk8xMUZsSllEYno1Zk1GMEU0eW1YeU5YalQ1ZTk3dWxSS0N3RnlzcHNiZ2dyNHJ3TlBiZUxnNWFRUV95UGlkdV9aY01QcjZsbm02Zw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3NHVMRGJTSWVUQXJKSVRQTzljeDFnWHV3WGYwLU1nUFJkQmo3UWNRbExhbHZFdUpyRUZrYlBoanFmVnJoSjRyYThxMG9fNWNkZGdoMndRdEd5TUJDWXVNb1o3ZXlXWWxkTUdDVg?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "고스란히 생중계된 국제사회 분열···각국 정상, G20서 관세·AI·우크라 둘러싸고 설전",
+          "title": "이 대통령 \"기술혁신이 구조적 저성장 반전 열쇠…G20과 새 성장의 길 열 것\"",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBwX3dYWXoyZk8xMUZsSllEYno1Zk1GMEU0eW1YeU5YalQ1ZTk3dWxSS0N3RnlzcHNiZ2dyNHJ3TlBiZUxnNWFRUV95UGlkdV9aY01QcjZsbm02Zw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3NHVMRGJTSWVUQXJKSVRQTzljeDFnWHV3WGYwLU1nUFJkQmo3UWNRbExhbHZFdUpyRUZrYlBoanFmVnJoSjRyYThxMG9fNWNkZGdoMndRdEd5TUJDWXVNb1o3ZXlXWWxkTUdDVg?oc=5"
         }
       ]
     }
