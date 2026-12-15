@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-15 08:30:28",
+  "updated_at": "2026-12-15 10:21:22",
   "trends": [
     {
       "id": 1,
-      "keyword": "삼현",
+      "keyword": "영남대",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%82%BC%ED%98%84"
+          "url": "https://www.google.com/search?q=%EC%98%81%EB%82%A8%EB%8C%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "삼현",
+          "title": "영남대",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%82%BC%ED%98%84"
+          "url": "https://www.google.com/search?q=%EC%98%81%EB%82%A8%EB%8C%80"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "평가",
+      "keyword": "상여금",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%ED%8F%89%EA%B0%80"
+          "url": "https://www.google.com/search?q=%EC%83%81%EC%97%AC%EA%B8%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "평가",
+          "title": "상여금",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%ED%8F%89%EA%B0%80"
+          "url": "https://www.google.com/search?q=%EC%83%81%EC%97%AC%EA%B8%88"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "네이버페이",
+      "keyword": "삼성 갤럭시 z 시리즈",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%84%A4%EC%9D%B4%EB%B2%84%ED%8E%98%EC%9D%B4"
+          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1%20%EA%B0%A4%EB%9F%AD%EC%8B%9C%20z%20%EC%8B%9C%EB%A6%AC%EC%A6%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "네이버페이",
+          "title": "삼성 갤럭시 z 시리즈",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%84%A4%EC%9D%B4%EB%B2%84%ED%8E%98%EC%9D%B4"
+          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1%20%EA%B0%A4%EB%9F%AD%EC%8B%9C%20z%20%EC%8B%9C%EB%A6%AC%EC%A6%88"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "dl그룹",
+      "keyword": "천무 다연장로켓",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=dl%EA%B7%B8%EB%A3%B9"
+          "url": "https://www.google.com/search?q=%EC%B2%9C%EB%AC%B4%20%EB%8B%A4%EC%97%B0%EC%9E%A5%EB%A1%9C%EC%BC%93"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "dl그룹",
+          "title": "천무 다연장로켓",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=dl%EA%B7%B8%EB%A3%B9"
+          "url": "https://www.google.com/search?q=%EC%B2%9C%EB%AC%B4%20%EB%8B%A4%EC%97%B0%EC%9E%A5%EB%A1%9C%EC%BC%93"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "루이바오",
+      "keyword": "한덕수",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%A3%A8%EC%9D%B4%EB%B0%94%EC%98%A4"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EB%8D%95%EC%88%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "루이바오",
+          "title": "한덕수",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%A3%A8%EC%9D%B4%EB%B0%94%EC%98%A4"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EB%8D%95%EC%88%98"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "대한민국 국무총리",
+      "keyword": "여론",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20%EA%B5%AD%EB%AC%B4%EC%B4%9D%EB%A6%AC"
+          "url": "https://www.google.com/search?q=%EC%97%AC%EB%A1%A0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "대한민국 국무총리",
+          "title": "여론",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20%EA%B5%AD%EB%AC%B4%EC%B4%9D%EB%A6%AC"
+          "url": "https://www.google.com/search?q=%EC%97%AC%EB%A1%A0"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "노동자",
+      "keyword": "고양시",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%85%B8%EB%8F%99%EC%9E%90"
+          "url": "https://www.google.com/search?q=%EA%B3%A0%EC%96%91%EC%8B%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "노동자",
+          "title": "고양시",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%85%B8%EB%8F%99%EC%9E%90"
+          "url": "https://www.google.com/search?q=%EA%B3%A0%EC%96%91%EC%8B%9C"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "장윤기",
+      "keyword": "면직",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%9E%A5%EC%9C%A4%EA%B8%B0"
+          "url": "https://www.google.com/search?q=%EB%A9%B4%EC%A7%81"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "장윤기",
+          "title": "면직",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%9E%A5%EC%9C%A4%EA%B8%B0"
+          "url": "https://www.google.com/search?q=%EB%A9%B4%EC%A7%81"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "화순전남대학교병원",
+      "keyword": "노소영",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%ED%99%94%EC%88%9C%EC%A0%84%EB%82%A8%EB%8C%80%ED%95%99%EA%B5%90%EB%B3%91%EC%9B%90"
+          "url": "https://www.google.com/search?q=%EB%85%B8%EC%86%8C%EC%98%81"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "화순전남대학교병원",
+          "title": "노소영",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%ED%99%94%EC%88%9C%EC%A0%84%EB%82%A8%EB%8C%80%ED%95%99%EA%B5%90%EB%B3%91%EC%9B%90"
+          "url": "https://www.google.com/search?q=%EB%85%B8%EC%86%8C%EC%98%81"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "갈등",
+      "keyword": "둠스데이",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EA%B0%88%EB%93%B1"
+          "url": "https://www.google.com/search?q=%EB%91%A0%EC%8A%A4%EB%8D%B0%EC%9D%B4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "갈등",
+          "title": "둠스데이",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EA%B0%88%EB%93%B1"
+          "url": "https://www.google.com/search?q=%EB%91%A0%EC%8A%A4%EB%8D%B0%EC%9D%B4"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "‘조희대 대리인’ 이종석 ",
+      "keyword": "‘조희대 탄핵’에 대학가 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,16 +263,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE40Yy1xTTRyUnJmT1ZLS2c4Rk8tTlhXZ0ppN3RoRUh3bEtQQXd0RnpzUjhrVDRtNXVVTzExRHV0S2pZZU56MmdQNjRscEdaWGRkdW9WLUYwUmdBRHdoOVBnU1NhUmNhVlBHdDJqd1lpaW1XZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0zc3ZYdkdCZjNmWmlCVVFRYmpTR29pbzRBM0RXWkZydGgxTTdWcUJuandpZmxaTTZQQW5CZFV2WjFJRnp5akFaN2V4cWZxVkIxaExRdDh2SEJrQ1pwZzFKczBuVV9KMEFQRHV3ZlVkU2NLUQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "‘조희대 대리인’ 이종석 전 헌재소장 “탄핵소추, 선 넘었다”",
+          "title": "‘조희대 탄핵’에 대학가 집단행동 조짐…학생 여론 수렴·정치권 공개질의",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE40Yy1xTTRyUnJmT1ZLS2c4Rk8tTlhXZ0ppN3RoRUh3bEtQQXd0RnpzUjhrVDRtNXVVTzExRHV0S2pZZU56MmdQNjRscEdaWGRkdW9WLUYwUmdBRHdoOVBnU1NhUmNhVlBHdDJqd1lpaW1XZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0zc3ZYdkdCZjNmWmlCVVFRYmpTR29pbzRBM0RXWkZydGgxTTdWcUJuandpZmxaTTZQQW5CZFV2WjFJRnp5akFaN2V4cWZxVkIxaExRdDh2SEJrQ1pwZzFKczBuVV9KMEFQRHV3ZlVkU2NLUQ?oc=5"
         }
       ]
     },
@@ -303,7 +303,7 @@
     },
     {
       "id": 13,
-      "keyword": "대학가 ‘조희대 탄핵 반대",
+      "keyword": "대북 송금 수사했다고...",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85ZS1yb0ZjaUVmT0pnNFJRUjI3a1JqNkpDZngwVWFZbGkxN3FtUllHWWNaSFY3alprLWhsanZvX2E4UFpSRVFXNm9TcDVsekN5S2sxcHdyc2ctQdIBX0FVX3lxTFByRG1DbGpJNDU1VU9HSnNIY3lkcGxWeHQ1bUJ6a2Uwcnh2bURuQ1NHelNZbzJ2VVVUdUtGZU9TTDVXbUsxekF6UFJ5bjAzMjZ5eFZycEExTjJkMlo5YTBr?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZXhZeWdFTGhTTm9tN0V1SlkwY2wzcW1ybkUxaFk4NGVPcXhtU25LbkhURWIwZjYzdmpiZkp6RDFuc2hBcnBVcURCSHhybDZ2dUhYYkxDRXZzVjd3RFRxbU4xNlBjZkcxYzdzSDh6N0x2VkdwaTU5bHJnZndaTVZJbV9YZ0hmU2c?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "대학가 ‘조희대 탄핵 반대’ 시국선언에···“경위 의심” “‘복붙’ 형태” 여당 일각서 의혹 제기 잇따라",
+          "title": "대북 송금 수사했다고... 박상용 검사 면직 처분",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85ZS1yb0ZjaUVmT0pnNFJRUjI3a1JqNkpDZngwVWFZbGkxN3FtUllHWWNaSFY3alprLWhsanZvX2E4UFpSRVFXNm9TcDVsekN5S2sxcHdyc2ctQdIBX0FVX3lxTFByRG1DbGpJNDU1VU9HSnNIY3lkcGxWeHQ1bUJ6a2Uwcnh2bURuQ1NHelNZbzJ2VVVUdUtGZU9TTDVXbUsxekF6UFJ5bjAzMjZ5eFZycEExTjJkMlo5YTBr?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZXhZeWdFTGhTTm9tN0V1SlkwY2wzcW1ybkUxaFk4NGVPcXhtU25LbkhURWIwZjYzdmpiZkp6RDFuc2hBcnBVcURCSHhybDZ2dUhYYkxDRXZzVjd3RFRxbU4xNlBjZkcxYzdzSDh6N0x2VkdwaTU5bHJnZndaTVZJbV9YZ0hmU2c?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "대법원장 탄핵 부른 한덕수",
+      "keyword": "\"한덕수 파면\" 홀로 인용",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lZnpaUUJNdEtvYXRadVZJUXExSl85bENOajZXUVd2WUhKWUdmUWdPY3B5ZDRxdG9rcmhDcGxKckJMV2pkNC1walBQQUhYS09VNlN3ejNRNUg1Z9IBX0FVX3lxTFBhbkhmZGxYY20tdW5xMjBzN3VOMmVmNUdvZEhma0hrd2RjUEJyY1FpclJvek1WUmlVNmlnRkNfblBQNTZpNXk5ZF9CelNQNmVHV09UWTJ2QzZLckN1MVZF?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB3QW93bUJqVDY5Q25NQkJ4VXozTnltRXZhNTNVRVdrajgtUWZ0Si0yZkJrSnpFVnJUMFY0MUtyZGxNdU1vTEd5SFVfd2tBNE9jMEpERmtPdlJiMkRTMDg5bE9OUGI4UDl1N193bFJUUjF1LWNoUjZVRNIBeEFVX3lxTE9lTmE5RlV4alVmSkN1MDA3WFYyMFJBLUR3TUVKbFhSZVVxbW1BbW5fS2RFZEJ2eUgzQ0htMGUwMlA4QzZLbHdqNzNWeWJQbWNtMGhoQ2Q0dXJpaE9OaF9ycWtDWTF6dGlCdllBZS1adEFNSWFBTk1LRw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "대법원장 탄핵 부른 한덕수 ‘내란’ 파기환송…재판부 “비상계엄 선포 이후도 재판 대상”",
+          "title": "\"한덕수 파면\" 홀로 인용했던 정계선 무작위 추첨에 '주심'",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lZnpaUUJNdEtvYXRadVZJUXExSl85bENOajZXUVd2WUhKWUdmUWdPY3B5ZDRxdG9rcmhDcGxKckJMV2pkNC1walBQQUhYS09VNlN3ejNRNUg1Z9IBX0FVX3lxTFBhbkhmZGxYY20tdW5xMjBzN3VOMmVmNUdvZEhma0hrd2RjUEJyY1FpclJvek1WUmlVNmlnRkNfblBQNTZpNXk5ZF9CelNQNmVHV09UWTJ2QzZLckN1MVZF?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB3QW93bUJqVDY5Q25NQkJ4VXozTnltRXZhNTNVRVdrajgtUWZ0Si0yZkJrSnpFVnJUMFY0MUtyZGxNdU1vTEd5SFVfd2tBNE9jMEpERmtPdlJiMkRTMDg5bE9OUGI4UDl1N193bFJUUjF1LWNoUjZVRNIBeEFVX3lxTE9lTmE5RlV4alVmSkN1MDA3WFYyMFJBLUR3TUVKbFhSZVVxbW1BbW5fS2RFZEJ2eUgzQ0htMGUwMlA4QzZLbHdqNzNWeWJQbWNtMGhoQ2Q0dXJpaE9OaF9ycWtDWTF6dGlCdllBZS1adEFNSWFBTk1LRw?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "[속보] ‘대북 송금 수사",
+      "keyword": "대법원장 탄핵 부른 한덕수",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZXhZeWdFTGhTTm9tN0V1SlkwY2wzcW1ybkUxaFk4NGVPcXhtU25LbkhURWIwZjYzdmpiZkp6RDFuc2hBcnBVcURCSHhybDZ2dUhYYkxDRXZzVjd3RFRxbU4xNlBjZkcxYzdzSDh6N0x2VkdwaTU5bHJnZndaTVZJbV9YZ0hmU2c?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lZnpaUUJNdEtvYXRadVZJUXExSl85bENOajZXUVd2WUhKWUdmUWdPY3B5ZDRxdG9rcmhDcGxKckJMV2pkNC1walBQQUhYS09VNlN3ejNRNUg1Z9IBX0FVX3lxTFBhbkhmZGxYY20tdW5xMjBzN3VOMmVmNUdvZEhma0hrd2RjUEJyY1FpclJvek1WUmlVNmlnRkNfblBQNTZpNXk5ZF9CelNQNmVHV09UWTJ2QzZLckN1MVZF?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "[속보] ‘대북 송금 수사’ 박상용 검사 면직 처분",
+          "title": "대법원장 탄핵 부른 한덕수 ‘내란’ 파기환송…재판부 “비상계엄 선포 이후도 재판 대상”",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZXhZeWdFTGhTTm9tN0V1SlkwY2wzcW1ybkUxaFk4NGVPcXhtU25LbkhURWIwZjYzdmpiZkp6RDFuc2hBcnBVcURCSHhybDZ2dUhYYkxDRXZzVjd3RFRxbU4xNlBjZkcxYzdzSDh6N0x2VkdwaTU5bHJnZndaTVZJbV9YZ0hmU2c?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lZnpaUUJNdEtvYXRadVZJUXExSl85bENOajZXUVd2WUhKWUdmUWdPY3B5ZDRxdG9rcmhDcGxKckJMV2pkNC1walBQQUhYS09VNlN3ejNRNUg1Z9IBX0FVX3lxTFBhbkhmZGxYY20tdW5xMjBzN3VOMmVmNUdvZEhma0hrd2RjUEJyY1FpclJvek1WUmlVNmlnRkNfblBQNTZpNXk5ZF9CelNQNmVHV09UWTJ2QzZLckN1MVZF?oc=5"
         }
       ]
     }
