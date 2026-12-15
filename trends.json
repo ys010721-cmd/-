@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-15 13:26:51",
+  "updated_at": "2026-12-15 15:10:45",
   "trends": [
     {
       "id": 1,
-      "keyword": "유럽",
+      "keyword": "재판",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%9C%A0%EB%9F%BD"
+          "url": "https://www.google.com/search?q=%EC%9E%AC%ED%8C%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "유럽",
+          "title": "재판",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%9C%A0%EB%9F%BD"
+          "url": "https://www.google.com/search?q=%EC%9E%AC%ED%8C%90"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "이마트 트레이더스",
+      "keyword": "전청조",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EB%A7%88%ED%8A%B8%20%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8D%94%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EC%A0%84%EC%B2%AD%EC%A1%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "이마트 트레이더스",
+          "title": "전청조",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EB%A7%88%ED%8A%B8%20%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8D%94%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EC%A0%84%EC%B2%AD%EC%A1%B0"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "내일 날씨",
+      "keyword": "김희애",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%82%B4%EC%9D%BC%20%EB%82%A0%EC%94%A8"
+          "url": "https://www.google.com/search?q=%EA%B9%80%ED%9D%AC%EC%95%A0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "내일 날씨",
+          "title": "김희애",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%82%B4%EC%9D%BC%20%EB%82%A0%EC%94%A8"
+          "url": "https://www.google.com/search?q=%EA%B9%80%ED%9D%AC%EC%95%A0"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "강제 징수",
+      "keyword": "김도현",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EA%B0%95%EC%A0%9C%20%EC%A7%95%EC%88%98"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EB%8F%84%ED%98%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "강제 징수",
+          "title": "김도현",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EA%B0%95%EC%A0%9C%20%EC%A7%95%EC%88%98"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EB%8F%84%ED%98%84"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "공유",
+      "keyword": "ppi",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B3%B5%EC%9C%A0"
+          "url": "https://www.google.com/search?q=ppi"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "공유",
+          "title": "ppi",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B3%B5%EC%9C%A0"
+          "url": "https://www.google.com/search?q=ppi"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "weather tomorr",
+      "keyword": "유럽",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=weather%20tomorrow"
+          "url": "https://www.google.com/search?q=%EC%9C%A0%EB%9F%BD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "weather tomorrow",
+          "title": "유럽",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=weather%20tomorrow"
+          "url": "https://www.google.com/search?q=%EC%9C%A0%EB%9F%BD"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "cuaca besok",
+      "keyword": "이마트 트레이더스",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=cuaca%20besok"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EB%A7%88%ED%8A%B8%20%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8D%94%EC%8A%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "cuaca besok",
+          "title": "이마트 트레이더스",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=cuaca%20besok"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EB%A7%88%ED%8A%B8%20%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%8D%94%EC%8A%A4"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "thời tiết ngày",
+      "keyword": "내일 날씨",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=th%E1%BB%9Di%20ti%E1%BA%BFt%20ng%C3%A0y%20mai"
+          "url": "https://www.google.com/search?q=%EB%82%B4%EC%9D%BC%20%EB%82%A0%EC%94%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "thời tiết ngày mai",
+          "title": "내일 날씨",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=th%E1%BB%9Di%20ti%E1%BA%BFt%20ng%C3%A0y%20mai"
+          "url": "https://www.google.com/search?q=%EB%82%B4%EC%9D%BC%20%EB%82%A0%EC%94%A8"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "xsmb",
+      "keyword": "강제 징수",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=xsmb"
+          "url": "https://www.google.com/search?q=%EA%B0%95%EC%A0%9C%20%EC%A7%95%EC%88%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "xsmb",
+          "title": "강제 징수",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=xsmb"
+          "url": "https://www.google.com/search?q=%EA%B0%95%EC%A0%9C%20%EC%A7%95%EC%88%98"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "장유빈",
+      "keyword": "공유",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%9E%A5%EC%9C%A0%EB%B9%88"
+          "url": "https://www.google.com/search?q=%EA%B3%B5%EC%9C%A0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "장유빈",
+          "title": "공유",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%9E%A5%EC%9C%A0%EB%B9%88"
+          "url": "https://www.google.com/search?q=%EA%B3%B5%EC%9C%A0"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "한준호, 원광보건대 찾아 ",
+      "keyword": "조희대 탄핵에 청년들 헌재",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1NU3ljRWxxVGFQTXo0Y1oyZTJUejl1c0t5RmRXNGl1WFNkcVFYNDFZbTUtYnpnWmJuSkFoRVlzU3lxa1VHc09xZ1RlcFg5cDh6R0VDSU9yczFnQWpPYWlwVWtXYnFNR1Z0T0lwZE1KdmdxX2tS?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1aSkZLTG1HTnJqZkRQNWctbms0d3FnT05DTjk5VTBKalJ4VzZtVTZBZTcyWW01UHdVVkUwOUNVenFmVE9ISkRYQWVmMXJoSmpRcHV2MjVzcEVEOVRiZE96SEhlb0ZlbHhSWVVCZ0VOYjdfUQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "한준호, 원광보건대 찾아 “폐 끼쳐 송구”…동문들 “전국적 광고됐다”",
+          "title": "조희대 탄핵에 청년들 헌재 앞 ‘맞불 회견’…대학가선 “과잉 대표 경계해야”",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1NU3ljRWxxVGFQTXo0Y1oyZTJUejl1c0t5RmRXNGl1WFNkcVFYNDFZbTUtYnpnWmJuSkFoRVlzU3lxa1VHc09xZ1RlcFg5cDh6R0VDSU9yczFnQWpPYWlwVWtXYnFNR1Z0T0lwZE1KdmdxX2tS?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1aSkZLTG1HTnJqZkRQNWctbms0d3FnT05DTjk5VTBKalJ4VzZtVTZBZTcyWW01UHdVVkUwOUNVenFmVE9ISkRYQWVmMXJoSmpRcHV2MjVzcEVEOVRiZE96SEhlb0ZlbHhSWVVCZ0VOYjdfUQ?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "헌재 앞으로 온 찬반 목소",
+      "keyword": "국무회의 참석한 한준호 “",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE82SDF4YjkyR1ozdC1GZ3MxRVItSVR3SVNwWENHSVRkS3VfT1l0QlRLcGUzTmJnS2pmYl91ZjZGODRVb0FWMnF0TTRNY1pLaVZGblhjWDk2T3ZlUdIBX0FVX3lxTFBXd3dJbGtDYVFsVHctc0FvV1F0a3JiYVYxaktYR3o2QUVZWTVpMVF4TXJhQnhfdW9RSjhHMU8xZnpBa2NBZmw0U3EwdzhmWHd5c3NoWHZDUm1SVmNRcjlB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9hSmpwV3V0cjhuYjd5MXFobWo2QmpiRDVEamswSjB5WjdjeU96R1FMckRZMFNmZW9kZE1QWnF1SXBzSzA4NUpaU2JIYm9hTmJoYm5WdTJRUlNRemRKckp4VW4xWERTek52Nl9DNWowOFRWOGEySDY40gFmQVVfeXFMTWVzMFE3TjBTbU5Uek5YcEFsem5JWlFaQ25FVTFyMG96WEJsSnp3T3ZfQ2ZKSWRZR1lRTXlfQkdVSFF4VzlNdUpvLUwtX1g2WjhqZF9sY2tnc2I5YXVYb0R1ZWFhWGVn?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "헌재 앞으로 온 찬반 목소리 “즉각 파면” “정치적 보복”",
+          "title": "국무회의 참석한 한준호 “함께 하게 돼 영광…무거운 책임감 느껴”",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE82SDF4YjkyR1ozdC1GZ3MxRVItSVR3SVNwWENHSVRkS3VfT1l0QlRLcGUzTmJnS2pmYl91ZjZGODRVb0FWMnF0TTRNY1pLaVZGblhjWDk2T3ZlUdIBX0FVX3lxTFBXd3dJbGtDYVFsVHctc0FvV1F0a3JiYVYxaktYR3o2QUVZWTVpMVF4TXJhQnhfdW9RSjhHMU8xZnpBa2NBZmw0U3EwdzhmWHd5c3NoWHZDUm1SVmNRcjlB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9hSmpwV3V0cjhuYjd5MXFobWo2QmpiRDVEamswSjB5WjdjeU96R1FMckRZMFNmZW9kZE1QWnF1SXBzSzA4NUpaU2JIYm9hTmJoYm5WdTJRUlNRemRKckp4VW4xWERTek52Nl9DNWowOFRWOGEySDY40gFmQVVfeXFMTWVzMFE3TjBTbU5Uek5YcEFsem5JWlFaQ25FVTFyMG96WEJsSnp3T3ZfQ2ZKSWRZR1lRTXlfQkdVSFF4VzlNdUpvLUwtX1g2WjhqZF9sY2tnc2I5YXVYb0R1ZWFhWGVn?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "[속보] 대법원장 탄핵 규",
+      "keyword": "’한동훈 봉변 집회’ 영남",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JNUNZTFI2SWc5OFJ1QmdmRHl1N2lNek0xSDZwX2ZjSzJnd2RuXzFCSDRGQlA4VEVINlpaMzQwalh0TGJwMDdzUnl4Tm5oc2RYemV4T2t3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE81WjZLUmJaRXE3LUFEWnUtSDJGZHpjci1wZGtkWExMcDY1TUh0QnFNcTFsYnJ6aGsxOXdLbHJFNjY3WjFPSE1rcDJIWHo4TnF6YmMxWXB0Y2xEQW9aQTFvanJuU1ZyWEk?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "[속보] 대법원장 탄핵 규탄 영남대총학 집회 찾은 한동훈 봉변",
+          "title": "’한동훈 봉변 집회’ 영남대 총학생회 “특정 정치인 초청 안해“",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JNUNZTFI2SWc5OFJ1QmdmRHl1N2lNek0xSDZwX2ZjSzJnd2RuXzFCSDRGQlA4VEVINlpaMzQwalh0TGJwMDdzUnl4Tm5oc2RYemV4T2t3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE81WjZLUmJaRXE3LUFEWnUtSDJGZHpjci1wZGtkWExMcDY1TUh0QnFNcTFsYnJ6aGsxOXdLbHJFNjY3WjFPSE1rcDJIWHo4TnF6YmMxWXB0Y2xEQW9aQTFvanJuU1ZyWEk?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "대북 송금 수사했다고...",
+      "keyword": "[속보]‘진술회유 의혹’ ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZXhZeWdFTGhTTm9tN0V1SlkwY2wzcW1ybkUxaFk4NGVPcXhtU25LbkhURWIwZjYzdmpiZkp6RDFuc2hBcnBVcURCSHhybDZ2dUhYYkxDRXZzVjd3RFRxbU4xNlBjZkcxYzdzSDh6N0x2VkdwaTU5bHJnZndaTVZJbV9YZ0hmU2c?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3ajRtRE45UmxXQXd5WUJpUGpkczBrYW9RQjRvaDFyT2NER1FkcFVkYWwyN2JRMGlLTkhFLUNHOWJQbGxGRDVmakRRd1I5cVFzbnJjVkNjVndHQdIBX0FVX3lxTE1NcXJ4Zl90OGc4MlRzUWd2ZjhPVm42UkJmOWxsaW9ER1F3blljQTVrY1dTNnpiWEhDMDlVUHhCYXpxb0p4OWlqRnQwS0dpd2Y2TkdtdHNsY1RnWGpsbHhZ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "대북 송금 수사했다고... 박상용 검사 면직 처분",
+          "title": "[속보]‘진술회유 의혹’ 박상용 검사 “면직 통보받아”",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZXhZeWdFTGhTTm9tN0V1SlkwY2wzcW1ybkUxaFk4NGVPcXhtU25LbkhURWIwZjYzdmpiZkp6RDFuc2hBcnBVcURCSHhybDZ2dUhYYkxDRXZzVjd3RFRxbU4xNlBjZkcxYzdzSDh6N0x2VkdwaTU5bHJnZndaTVZJbV9YZ0hmU2c?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3ajRtRE45UmxXQXd5WUJpUGpkczBrYW9RQjRvaDFyT2NER1FkcFVkYWwyN2JRMGlLTkhFLUNHOWJQbGxGRDVmakRRd1I5cVFzbnJjVkNjVndHQdIBX0FVX3lxTE1NcXJ4Zl90OGc4MlRzUWd2ZjhPVm42UkJmOWxsaW9ER1F3blljQTVrY1dTNnpiWEhDMDlVUHhCYXpxb0p4OWlqRnQwS0dpd2Y2TkdtdHNsY1RnWGpsbHhZ?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "국힘, ‘조희대·한준호’ ",
+      "keyword": "대법원장 탄핵심판 ‘주심’",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE04d2h5OUpHTlBadk9YZFRJNkRZWHJnbFZaRXR4WDQtRm80anZEdFFDdjhpanEtcjBtTXoxUXJxTUhyeG1jWVc2MDdQZU0zdzF2OHZkT2JjQ3dJQdIBX0FVX3lxTE9EaDZIUFdKVHlHU091RXNfdXZ2OHZwMjdRNzZ2dWQ3ZFBXNGpsbk11VGNGTHBFZG9fQ0NHUjZXa0Q1V1RFLTdsZG5QbTV2X0VZLTlEZnl1LVJFdW5XdnFz?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWkhqWFN6bTVTaHVlcWdpZEttczQ0VTJTTkhweS14RXRqT3F1TmtvVkN6ZlZWalkzQlpWbzhuSTZlOXZXY1F1TGdaRS0zbzNWQVJPVXFod2MtaWNjeDU3SzJmMkRoQ2tqQkUtZ1VUNHFBdllXUDNHcm1kZ3QydHQ4UF8tcWdVY3M?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "국힘, ‘조희대·한준호’ 앞세워 대국민 여론전…“계엄 성찰 없는 투쟁, 민심잡기 한계” 의견도",
+          "title": "대법원장 탄핵심판 ‘주심’ 정계선 재판관은... 사시 수석에 우리법·인권법 출신",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE04d2h5OUpHTlBadk9YZFRJNkRZWHJnbFZaRXR4WDQtRm80anZEdFFDdjhpanEtcjBtTXoxUXJxTUhyeG1jWVc2MDdQZU0zdzF2OHZkT2JjQ3dJQdIBX0FVX3lxTE9EaDZIUFdKVHlHU091RXNfdXZ2OHZwMjdRNzZ2dWQ3ZFBXNGpsbk11VGNGTHBFZG9fQ0NHUjZXa0Q1V1RFLTdsZG5QbTV2X0VZLTlEZnl1LVJFdW5XdnFz?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWkhqWFN6bTVTaHVlcWdpZEttczQ0VTJTTkhweS14RXRqT3F1TmtvVkN6ZlZWalkzQlpWbzhuSTZlOXZXY1F1TGdaRS0zbzNWQVJPVXFod2MtaWNjeDU3SzJmMkRoQ2tqQkUtZ1VUNHFBdllXUDNHcm1kZ3QydHQ4UF8tcWdVY3M?oc=5"
         }
       ]
     }
