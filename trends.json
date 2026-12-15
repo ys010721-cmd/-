@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-15 18:09:28",
+  "updated_at": "2026-12-15 19:29:57",
   "trends": [
     {
       "id": 1,
-      "keyword": "남해고속도로",
+      "keyword": "아틀레티코 마드리드",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%82%A8%ED%95%B4%EA%B3%A0%EC%86%8D%EB%8F%84%EB%A1%9C"
+          "url": "https://www.google.com/search?q=%EC%95%84%ED%8B%80%EB%A0%88%ED%8B%B0%EC%BD%94%20%EB%A7%88%EB%93%9C%EB%A6%AC%EB%93%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "남해고속도로",
+          "title": "아틀레티코 마드리드",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%82%A8%ED%95%B4%EA%B3%A0%EC%86%8D%EB%8F%84%EB%A1%9C"
+          "url": "https://www.google.com/search?q=%EC%95%84%ED%8B%80%EB%A0%88%ED%8B%B0%EC%BD%94%20%EB%A7%88%EB%93%9C%EB%A6%AC%EB%93%9C"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "축구 선수",
+      "keyword": "남해고속도로",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%B6%95%EA%B5%AC%20%EC%84%A0%EC%88%98"
+          "url": "https://www.google.com/search?q=%EB%82%A8%ED%95%B4%EA%B3%A0%EC%86%8D%EB%8F%84%EB%A1%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "축구 선수",
+          "title": "남해고속도로",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%B6%95%EA%B5%AC%20%EC%84%A0%EC%88%98"
+          "url": "https://www.google.com/search?q=%EB%82%A8%ED%95%B4%EA%B3%A0%EC%86%8D%EB%8F%84%EB%A1%9C"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "위대한",
+      "keyword": "축구 선수",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%9C%84%EB%8C%80%ED%95%9C"
+          "url": "https://www.google.com/search?q=%EC%B6%95%EA%B5%AC%20%EC%84%A0%EC%88%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "위대한",
+          "title": "축구 선수",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%9C%84%EB%8C%80%ED%95%9C"
+          "url": "https://www.google.com/search?q=%EC%B6%95%EA%B5%AC%20%EC%84%A0%EC%88%98"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "생계",
+      "keyword": "위대한",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%83%9D%EA%B3%84"
+          "url": "https://www.google.com/search?q=%EC%9C%84%EB%8C%80%ED%95%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "생계",
+          "title": "위대한",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%83%9D%EA%B3%84"
+          "url": "https://www.google.com/search?q=%EC%9C%84%EB%8C%80%ED%95%9C"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "리그컵",
+      "keyword": "생계",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%A6%AC%EA%B7%B8%EC%BB%B5"
+          "url": "https://www.google.com/search?q=%EC%83%9D%EA%B3%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "리그컵",
+          "title": "생계",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%A6%AC%EA%B7%B8%EC%BB%B5"
+          "url": "https://www.google.com/search?q=%EC%83%9D%EA%B3%84"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "김구라",
+      "keyword": "리그컵",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EA%B5%AC%EB%9D%BC"
+          "url": "https://www.google.com/search?q=%EB%A6%AC%EA%B7%B8%EC%BB%B5"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "김구라",
+          "title": "리그컵",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EA%B5%AC%EB%9D%BC"
+          "url": "https://www.google.com/search?q=%EB%A6%AC%EA%B7%B8%EC%BB%B5"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "리사",
+      "keyword": "김구라",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%A6%AC%EC%82%AC"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EA%B5%AC%EB%9D%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "리사",
+          "title": "김구라",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%A6%AC%EC%82%AC"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EA%B5%AC%EB%9D%BC"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "박상용 면직",
+      "keyword": "리사",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,16 +188,16 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%B0%95%EC%83%81%EC%9A%A9%20%EB%A9%B4%EC%A7%81"
+          "url": "https://www.google.com/search?q=%EB%A6%AC%EC%82%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "박상용 면직",
+          "title": "리사",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%B0%95%EC%83%81%EC%9A%A9%20%EB%A9%B4%EC%A7%81"
+          "url": "https://www.google.com/search?q=%EB%A6%AC%EC%82%AC"
         }
       ]
     },
@@ -253,7 +253,7 @@
     },
     {
       "id": 11,
-      "keyword": "[김택근의 묵언]이재명이 ",
+      "keyword": "국힘, 출퇴근 선전전…지하",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByZ1RjVE94TGVOYXNBVzVIM3Zrdzlvc2xhVVlJa3ZmcXBDWkR6cVNMbVVncnBhMFl0eE1kdXhxTE5YOE5tZVI3aER3UFlDc3hCanIyLTVOOUdlUdIBX0FVX3lxTE1CUjVNVkxvME9PN2hLMVFUeTExZDRzQ0d5c1Z6eDdXSGtoSjQ0QmF1Y2gteDkyYnRSSXBmWGZvM3NwNkRqLXBNdDZVMmhOT2lvenNtdjVsNFo4b0htVFQ0?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAtSWt6R0JVYlNLQWdkaktyR2dEMHJpd243Q2NSS1ZzN2lYMndEa0xfNXM2SVZrZVEzOWRSUURKTGlXRzdPRGZpeGJwT2VtV0VjWnNpdXhIUTJObGxKNlRBU3NNb2JKdUVXUTFkLTFadzh5OE9H?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "[김택근의 묵언]이재명이 곧 한준호다",
+          "title": "국힘, 출퇴근 선전전…지하철역 손팻말·시민들에 유인물 배포",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFByZ1RjVE94TGVOYXNBVzVIM3Zrdzlvc2xhVVlJa3ZmcXBDWkR6cVNMbVVncnBhMFl0eE1kdXhxTE5YOE5tZVI3aER3UFlDc3hCanIyLTVOOUdlUdIBX0FVX3lxTE1CUjVNVkxvME9PN2hLMVFUeTExZDRzQ0d5c1Z6eDdXSGtoSjQ0QmF1Y2gteDkyYnRSSXBmWGZvM3NwNkRqLXBNdDZVMmhOT2lvenNtdjVsNFo4b0htVFQ0?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAtSWt6R0JVYlNLQWdkaktyR2dEMHJpd243Q2NSS1ZzN2lYMndEa0xfNXM2SVZrZVEzOWRSUURKTGlXRzdPRGZpeGJwT2VtV0VjWnNpdXhIUTJObGxKNlRBU3NNb2JKdUVXUTFkLTFadzh5OE9H?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "국힘, 출퇴근 선전전…지하",
+      "keyword": "인사 독주…흔들리는 ‘광장",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,16 +288,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAtSWt6R0JVYlNLQWdkaktyR2dEMHJpd243Q2NSS1ZzN2lYMndEa0xfNXM2SVZrZVEzOWRSUURKTGlXRzdPRGZpeGJwT2VtV0VjWnNpdXhIUTJObGxKNlRBU3NNb2JKdUVXUTFkLTFadzh5OE9H?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9yVGpwUnVZUnNfSkJNUjVXXzljM213djBRS1M3eVdjekdsQWtjYml5OFR1b1Z6a3Y1UlQ4TnZMekZpdWc3Z0tMYnU0X1FTMjk3THZ1X1BFaGRiR2l4TEVNM0xzaXJtYjdXc0lldU8wSDMtcWZD?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "국힘, 출퇴근 선전전…지하철역 손팻말·시민들에 유인물 배포",
+          "title": "인사 독주…흔들리는 ‘광장 시민들’",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAtSWt6R0JVYlNLQWdkaktyR2dEMHJpd243Q2NSS1ZzN2lYMndEa0xfNXM2SVZrZVEzOWRSUURKTGlXRzdPRGZpeGJwT2VtV0VjWnNpdXhIUTJObGxKNlRBU3NNb2JKdUVXUTFkLTFadzh5OE9H?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9yVGpwUnVZUnNfSkJNUjVXXzljM213djBRS1M3eVdjekdsQWtjYml5OFR1b1Z6a3Y1UlQ4TnZMekZpdWc3Z0tMYnU0X1FTMjk3THZ1X1BFaGRiR2l4TEVNM0xzaXJtYjdXc0lldU8wSDMtcWZD?oc=5"
         }
       ]
     },
@@ -328,7 +328,7 @@
     },
     {
       "id": 14,
-      "keyword": "[속보]‘진술회유 의혹’ ",
+      "keyword": "[VOA 인터뷰] 와일더 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3ajRtRE45UmxXQXd5WUJpUGpkczBrYW9RQjRvaDFyT2NER1FkcFVkYWwyN2JRMGlLTkhFLUNHOWJQbGxGRDVmakRRd1I5cVFzbnJjVkNjVndHQdIBX0FVX3lxTE1NcXJ4Zl90OGc4MlRzUWd2ZjhPVm42UkJmOWxsaW9ER1F3blljQTVrY1dTNnpiWEhDMDlVUHhCYXpxb0p4OWlqRnQwS0dpd2Y2TkdtdHNsY1RnWGpsbHhZ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE00TTlXQ01xVTNvOXFycVRIS0w1TzZ1MGJXTHU1UmNIMXNGQkJCeDg0ZTRxempiTWRPWjhNSWtIcWZCY01jZ1pPTW5Cd3VvakZF0gFTQVVfeXFMTVhnWVU2ZlBKYnAtelk0bHhBQUdzRkxudWlUZEVfSHpTNGFVUjlhbGVWUDhJN2RvSTI0UU45MVFuMC02QTFMbld4VjRrSjJXUnItU28?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "[속보]‘진술회유 의혹’ 박상용 검사 “면직 통보받아”",
+          "title": "[VOA 인터뷰] 와일더 “시진핑, 김정은 메시지 전달 가능성…미중 경쟁 속 안정 지속 전망”",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3ajRtRE45UmxXQXd5WUJpUGpkczBrYW9RQjRvaDFyT2NER1FkcFVkYWwyN2JRMGlLTkhFLUNHOWJQbGxGRDVmakRRd1I5cVFzbnJjVkNjVndHQdIBX0FVX3lxTE1NcXJ4Zl90OGc4MlRzUWd2ZjhPVm42UkJmOWxsaW9ER1F3blljQTVrY1dTNnpiWEhDMDlVUHhCYXpxb0p4OWlqRnQwS0dpd2Y2TkdtdHNsY1RnWGpsbHhZ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE00TTlXQ01xVTNvOXFycVRIS0w1TzZ1MGJXTHU1UmNIMXNGQkJCeDg0ZTRxempiTWRPWjhNSWtIcWZCY01jZ1pPTW5Cd3VvakZF0gFTQVVfeXFMTVhnWVU2ZlBKYnAtelk0bHhBQUdzRkxudWlUZEVfSHpTNGFVUjlhbGVWUDhJN2RvSTI0UU45MVFuMC02QTFMbld4VjRrSjJXUnItU28?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "[날씨] '1.5m 눈 폭",
+      "keyword": "한병도 \"무분별한 인신 공",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE05ZHdnWlRTbENIYmtUSFdyN29pUmNTci1zRmhxQzh4bjFzRUVESlFONjVSdWdVN2I0NlR1WWpqRnVqUkdwZVVDeDN3RDVMeERLR3JWZzRiVzlleTY0dXc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBzTktBc1pCWXZ6NHYxekNVY3hSUzZIZmVMTDJVcm5ZenpWU1lIWHZtQlFlTUg1QVVqYlQ3RFBBejcwekpEanN5OEtpREVGWUUzR2pPdTBtdFkybWtHcW9qU0J3NlVqX0RBZTc3ejN6cDZmdDBacmNpdDNR0gF6QVVfeXFMTVByRnlHNllDa2E1bE5PTkFNSXF6ME9LbGlKaWJ0eDFOa3VySVpHT0JrQWNTSWRDZ2M0Z1hsbXJsOUd0c19wdXp2ZV85M1ZmMDRIN1FEVVBPd0VUNHU5S2p4Rm1NVlY0RGpjYUhCRE1TUWNaeFZsSVowQUE?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "[날씨] '1.5m 눈 폭탄' 잠시 소강...녹기도 전에 내일 또 눈",
+          "title": "한병도 \"무분별한 인신 공격으로 인사청문회 취지 훼손돼\"",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE05ZHdnWlRTbENIYmtUSFdyN29pUmNTci1zRmhxQzh4bjFzRUVESlFONjVSdWdVN2I0NlR1WWpqRnVqUkdwZVVDeDN3RDVMeERLR3JWZzRiVzlleTY0dXc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBzTktBc1pCWXZ6NHYxekNVY3hSUzZIZmVMTDJVcm5ZenpWU1lIWHZtQlFlTUg1QVVqYlQ3RFBBejcwekpEanN5OEtpREVGWUUzR2pPdTBtdFkybWtHcW9qU0J3NlVqX0RBZTc3ejN6cDZmdDBacmNpdDNR0gF6QVVfeXFMTVByRnlHNllDa2E1bE5PTkFNSXF6ME9LbGlKaWJ0eDFOa3VySVpHT0JrQWNTSWRDZ2M0Z1hsbXJsOUd0c19wdXp2ZV85M1ZmMDRIN1FEVVBPd0VUNHU5S2p4Rm1NVlY0RGpjYUhCRE1TUWNaeFZsSVowQUE?oc=5"
         }
       ]
     }
