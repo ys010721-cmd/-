@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-15 20:44:35",
+  "updated_at": "2026-12-15 21:53:16",
   "trends": [
     {
       "id": 1,
-      "keyword": "맨 시티 대 브래드퍼드 시",
+      "keyword": "노동조합",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%A7%A8%20%EC%8B%9C%ED%8B%B0%20%EB%8C%80%20%EB%B8%8C%EB%9E%98%EB%93%9C%ED%8D%BC%EB%93%9C%20%EC%8B%9C%ED%8B%B0"
+          "url": "https://www.google.com/search?q=%EB%85%B8%EB%8F%99%EC%A1%B0%ED%95%A9"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "맨 시티 대 브래드퍼드 시티",
+          "title": "노동조합",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%A7%A8%20%EC%8B%9C%ED%8B%B0%20%EB%8C%80%20%EB%B8%8C%EB%9E%98%EB%93%9C%ED%8D%BC%EB%93%9C%20%EC%8B%9C%ED%8B%B0"
+          "url": "https://www.google.com/search?q=%EB%85%B8%EB%8F%99%EC%A1%B0%ED%95%A9"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "아틀레티코 마드리드",
+      "keyword": "맨시티",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%95%84%ED%8B%80%EB%A0%88%ED%8B%B0%EC%BD%94%20%EB%A7%88%EB%93%9C%EB%A6%AC%EB%93%9C"
+          "url": "https://www.google.com/search?q=%EB%A7%A8%EC%8B%9C%ED%8B%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "아틀레티코 마드리드",
+          "title": "맨시티",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%95%84%ED%8B%80%EB%A0%88%ED%8B%B0%EC%BD%94%20%EB%A7%88%EB%93%9C%EB%A6%AC%EB%93%9C"
+          "url": "https://www.google.com/search?q=%EB%A7%A8%EC%8B%9C%ED%8B%B0"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "남해고속도로",
+      "keyword": "시청률",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%82%A8%ED%95%B4%EA%B3%A0%EC%86%8D%EB%8F%84%EB%A1%9C"
+          "url": "https://www.google.com/search?q=%EC%8B%9C%EC%B2%AD%EB%A5%A0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "남해고속도로",
+          "title": "시청률",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%82%A8%ED%95%B4%EA%B3%A0%EC%86%8D%EB%8F%84%EB%A1%9C"
+          "url": "https://www.google.com/search?q=%EC%8B%9C%EC%B2%AD%EB%A5%A0"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "둠스데이 개봉일",
+      "keyword": "수출",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%91%A0%EC%8A%A4%EB%8D%B0%EC%9D%B4%20%EA%B0%9C%EB%B4%89%EC%9D%BC"
+          "url": "https://www.google.com/search?q=%EC%88%98%EC%B6%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "둠스데이 개봉일",
+          "title": "수출",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%91%A0%EC%8A%A4%EB%8D%B0%EC%9D%B4%20%EA%B0%9C%EB%B4%89%EC%9D%BC"
+          "url": "https://www.google.com/search?q=%EC%88%98%EC%B6%9C"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "축구 선수",
+      "keyword": "xrp 레저",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%B6%95%EA%B5%AC%20%EC%84%A0%EC%88%98"
+          "url": "https://www.google.com/search?q=xrp%20%EB%A0%88%EC%A0%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "축구 선수",
+          "title": "xrp 레저",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%B6%95%EA%B5%AC%20%EC%84%A0%EC%88%98"
+          "url": "https://www.google.com/search?q=xrp%20%EB%A0%88%EC%A0%80"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "생계",
+      "keyword": "real zaragoza ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%83%9D%EA%B3%84"
+          "url": "https://www.google.com/search?q=real%20zaragoza%20vs%20barcelona"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "생계",
+          "title": "real zaragoza vs barcelona",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%83%9D%EA%B3%84"
+          "url": "https://www.google.com/search?q=real%20zaragoza%20vs%20barcelona"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "위대한",
+      "keyword": "맨 시티 대 브래드퍼드 시",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%9C%84%EB%8C%80%ED%95%9C"
+          "url": "https://www.google.com/search?q=%EB%A7%A8%20%EC%8B%9C%ED%8B%B0%20%EB%8C%80%20%EB%B8%8C%EB%9E%98%EB%93%9C%ED%8D%BC%EB%93%9C%20%EC%8B%9C%ED%8B%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "위대한",
+          "title": "맨 시티 대 브래드퍼드 시티",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%9C%84%EB%8C%80%ED%95%9C"
+          "url": "https://www.google.com/search?q=%EB%A7%A8%20%EC%8B%9C%ED%8B%B0%20%EB%8C%80%20%EB%B8%8C%EB%9E%98%EB%93%9C%ED%8D%BC%EB%93%9C%20%EC%8B%9C%ED%8B%B0"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "리그컵",
+      "keyword": "사모라 대 레알 베티스",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%A6%AC%EA%B7%B8%EC%BB%B5"
+          "url": "https://www.google.com/search?q=%EC%82%AC%EB%AA%A8%EB%9D%BC%20%EB%8C%80%20%EB%A0%88%EC%95%8C%20%EB%B2%A0%ED%8B%B0%EC%8A%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "리그컵",
+          "title": "사모라 대 레알 베티스",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%A6%AC%EA%B7%B8%EC%BB%B5"
+          "url": "https://www.google.com/search?q=%EC%82%AC%EB%AA%A8%EB%9D%BC%20%EB%8C%80%20%EB%A0%88%EC%95%8C%20%EB%B2%A0%ED%8B%B0%EC%8A%A4"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "김구라",
+      "keyword": "아틀레티코 마드리드",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EA%B5%AC%EB%9D%BC"
+          "url": "https://www.google.com/search?q=%EC%95%84%ED%8B%80%EB%A0%88%ED%8B%B0%EC%BD%94%20%EB%A7%88%EB%93%9C%EB%A6%AC%EB%93%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "김구라",
+          "title": "아틀레티코 마드리드",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EA%B5%AC%EB%9D%BC"
+          "url": "https://www.google.com/search?q=%EC%95%84%ED%8B%80%EB%A0%88%ED%8B%B0%EC%BD%94%20%EB%A7%88%EB%93%9C%EB%A6%AC%EB%93%9C"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "리사",
+      "keyword": "남해고속도로",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%A6%AC%EC%82%AC"
+          "url": "https://www.google.com/search?q=%EB%82%A8%ED%95%B4%EA%B3%A0%EC%86%8D%EB%8F%84%EB%A1%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "리사",
+          "title": "남해고속도로",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%A6%AC%EC%82%AC"
+          "url": "https://www.google.com/search?q=%EB%82%A8%ED%95%B4%EA%B3%A0%EC%86%8D%EB%8F%84%EB%A1%9C"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "[단독] 국제기구 \"법관이",
+      "keyword": "인사 독주…흔들리는 ‘광장",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPb1liejJwMzd4QkRjM0FwMFFNbzdERHhaMGR0ZERCcHlRUmNkTlJMWkpkOTJlVzdJNFBKcEtFcGxtNkc5X3dnS0VQRHZYZVYtOHVGRVdFQnh3YTN1S01DVGZMMExVdndwWmNZNjlKSElONzFPRUVmaGZNVXFaN3djMXlZLXc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9yVGpwUnVZUnNfSkJNUjVXXzljM213djBRS1M3eVdjekdsQWtjYml5OFR1b1Z6a3Y1UlQ4TnZMekZpdWc3Z0tMYnU0X1FTMjk3THZ1X1BFaGRiR2l4TEVNM0xzaXJtYjdXc0lldU8wSDMtcWZD?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "[단독] 국제기구 \"법관이 판결 때문에 탄핵 두려워하는 상황 안 돼\"",
+          "title": "인사 독주…흔들리는 ‘광장 시민들’",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPb1liejJwMzd4QkRjM0FwMFFNbzdERHhaMGR0ZERCcHlRUmNkTlJMWkpkOTJlVzdJNFBKcEtFcGxtNkc5X3dnS0VQRHZYZVYtOHVGRVdFQnh3YTN1S01DVGZMMExVdndwWmNZNjlKSElONzFPRUVmaGZNVXFaN3djMXlZLXc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9yVGpwUnVZUnNfSkJNUjVXXzljM213djBRS1M3eVdjekdsQWtjYml5OFR1b1Z6a3Y1UlQ4TnZMekZpdWc3Z0tMYnU0X1FTMjk3THZ1X1BFaGRiR2l4TEVNM0xzaXJtYjdXc0lldU8wSDMtcWZD?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "인사 독주…흔들리는 ‘광장",
+      "keyword": "[단독] 국제기구 \"법관이",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9yVGpwUnVZUnNfSkJNUjVXXzljM213djBRS1M3eVdjekdsQWtjYml5OFR1b1Z6a3Y1UlQ4TnZMekZpdWc3Z0tMYnU0X1FTMjk3THZ1X1BFaGRiR2l4TEVNM0xzaXJtYjdXc0lldU8wSDMtcWZD?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPb1liejJwMzd4QkRjM0FwMFFNbzdERHhaMGR0ZERCcHlRUmNkTlJMWkpkOTJlVzdJNFBKcEtFcGxtNkc5X3dnS0VQRHZYZVYtOHVGRVdFQnh3YTN1S01DVGZMMExVdndwWmNZNjlKSElONzFPRUVmaGZNVXFaN3djMXlZLXc?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "인사 독주…흔들리는 ‘광장 시민들’",
+          "title": "[단독] 국제기구 \"법관이 판결 때문에 탄핵 두려워하는 상황 안 돼\"",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9yVGpwUnVZUnNfSkJNUjVXXzljM213djBRS1M3eVdjekdsQWtjYml5OFR1b1Z6a3Y1UlQ4TnZMekZpdWc3Z0tMYnU0X1FTMjk3THZ1X1BFaGRiR2l4TEVNM0xzaXJtYjdXc0lldU8wSDMtcWZD?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPb1liejJwMzd4QkRjM0FwMFFNbzdERHhaMGR0ZERCcHlRUmNkTlJMWkpkOTJlVzdJNFBKcEtFcGxtNkc5X3dnS0VQRHZYZVYtOHVGRVdFQnh3YTN1S01DVGZMMExVdndwWmNZNjlKSElONzFPRUVmaGZNVXFaN3djMXlZLXc?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "한층 과감해진 시진핑, 힘",
+      "keyword": "법무부, 박상용 검사직 박",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,16 +313,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rOWtzNkVENklmdWQyNm56bC1JMk5FcjBFRXJ3S3B3aGFheFg2Nkhia0NVSnhJMG9LTDhuT0taOGJBeGRzSGg1b29GbmtQR1gtTlItY0Zrd2RCUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbUMxY1RjNHFVS0FqT29pcTVweU9HVHY4RS0yRjZIc0l4UTB3U1FBM0NfanRBQTlRZ29Lb2VwcXJYOXZaSEphbDVVX21ESGRqdWxsVEFQc0FNbmRkcVhZdHM4OHdiTmo1LTRjcHEwMmNnSi1pUjV0Zmk1aHhZb3J2M05tYlMxR00?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "한층 과감해진 시진핑, 힘 빠진 트럼프...中 과잉생산·환율조작 지적 못할 듯[이상은의 워싱턴나우]",
+          "title": "법무부, 박상용 검사직 박탈… 李 공소취소 수순",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rOWtzNkVENklmdWQyNm56bC1JMk5FcjBFRXJ3S3B3aGFheFg2Nkhia0NVSnhJMG9LTDhuT0taOGJBeGRzSGg1b29GbmtQR1gtTlItY0Zrd2RCUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbUMxY1RjNHFVS0FqT29pcTVweU9HVHY4RS0yRjZIc0l4UTB3U1FBM0NfanRBQTlRZ29Lb2VwcXJYOXZaSEphbDVVX21ESGRqdWxsVEFQc0FNbmRkcVhZdHM4OHdiTmo1LTRjcHEwMmNnSi1pUjV0Zmk1aHhZb3J2M05tYlMxR00?oc=5"
         }
       ]
     },
@@ -353,7 +353,7 @@
     },
     {
       "id": 15,
-      "keyword": "이 대통령, 믹타 정상들과",
+      "keyword": "한미 국방장관, 미국서 회",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03S1c2eFlmSWdRYWladEhKT2U4elhRM0NNLUFuVmdJalByWWJSY1BVY1FJNGRSOGd1d1UzUERYd2ZsZG0wTExQRFZMTmpGWkxyUHRBeDUzNWEzdW5RQXF6Z1dpTXQ3X0pxRXhF?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfZXZhZ2Z4SlphdzYzTE12bmhIN1RLRFNDN1hYcjRZMmV3eU92OWx0a19TV1JVUTE2LXdpLThyTWtoYmk2OERjejBnUjhtQ3hKVnd1YlJ1a1ZyX28?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "이 대통령, 믹타 정상들과 회동…“다자주의 강화·공급망 협력”",
+          "title": "한미 국방장관, 미국서 회담…전작권 전환 핵심 쟁점 논의",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE03S1c2eFlmSWdRYWladEhKT2U4elhRM0NNLUFuVmdJalByWWJSY1BVY1FJNGRSOGd1d1UzUERYd2ZsZG0wTExQRFZMTmpGWkxyUHRBeDUzNWEzdW5RQXF6Z1dpTXQ3X0pxRXhF?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfZXZhZ2Z4SlphdzYzTE12bmhIN1RLRFNDN1hYcjRZMmV3eU92OWx0a19TV1JVUTE2LXdpLThyTWtoYmk2OERjejBnUjhtQ3hKVnd1YlJ1a1ZyX28?oc=5"
         }
       ]
     }
