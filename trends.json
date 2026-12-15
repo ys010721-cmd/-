@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-15 10:21:22",
+  "updated_at": "2026-12-15 11:59:11",
   "trends": [
     {
       "id": 1,
-      "keyword": "영남대",
+      "keyword": "서장훈의 이웃집 백만장자",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%98%81%EB%82%A8%EB%8C%80"
+          "url": "https://www.google.com/search?q=%EC%84%9C%EC%9E%A5%ED%9B%88%EC%9D%98%20%EC%9D%B4%EC%9B%83%EC%A7%91%20%EB%B0%B1%EB%A7%8C%EC%9E%A5%EC%9E%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "영남대",
+          "title": "서장훈의 이웃집 백만장자",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%98%81%EB%82%A8%EB%8C%80"
+          "url": "https://www.google.com/search?q=%EC%84%9C%EC%9E%A5%ED%9B%88%EC%9D%98%20%EC%9D%B4%EC%9B%83%EC%A7%91%20%EB%B0%B1%EB%A7%8C%EC%9E%A5%EC%9E%90"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "상여금",
+      "keyword": "한동훈 영남대",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%83%81%EC%97%AC%EA%B8%88"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EB%8F%99%ED%9B%88%20%EC%98%81%EB%82%A8%EB%8C%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "상여금",
+          "title": "한동훈 영남대",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%83%81%EC%97%AC%EA%B8%88"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EB%8F%99%ED%9B%88%20%EC%98%81%EB%82%A8%EB%8C%80"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "삼성 갤럭시 z 시리즈",
+      "keyword": "송지아",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1%20%EA%B0%A4%EB%9F%AD%EC%8B%9C%20z%20%EC%8B%9C%EB%A6%AC%EC%A6%88"
+          "url": "https://www.google.com/search?q=%EC%86%A1%EC%A7%80%EC%95%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "삼성 갤럭시 z 시리즈",
+          "title": "송지아",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1%20%EA%B0%A4%EB%9F%AD%EC%8B%9C%20z%20%EC%8B%9C%EB%A6%AC%EC%A6%88"
+          "url": "https://www.google.com/search?q=%EC%86%A1%EC%A7%80%EC%95%84"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "천무 다연장로켓",
+      "keyword": "sll",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%B2%9C%EB%AC%B4%20%EB%8B%A4%EC%97%B0%EC%9E%A5%EB%A1%9C%EC%BC%93"
+          "url": "https://www.google.com/search?q=sll"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "천무 다연장로켓",
+          "title": "sll",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%B2%9C%EB%AC%B4%20%EB%8B%A4%EC%97%B0%EC%9E%A5%EB%A1%9C%EC%BC%93"
+          "url": "https://www.google.com/search?q=sll"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "한덕수",
+      "keyword": "울릉도",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EB%8D%95%EC%88%98"
+          "url": "https://www.google.com/search?q=%EC%9A%B8%EB%A6%89%EB%8F%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "한덕수",
+          "title": "울릉도",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EB%8D%95%EC%88%98"
+          "url": "https://www.google.com/search?q=%EC%9A%B8%EB%A6%89%EB%8F%84"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "여론",
+      "keyword": "최영중",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%97%AC%EB%A1%A0"
+          "url": "https://www.google.com/search?q=%EC%B5%9C%EC%98%81%EC%A4%91"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "여론",
+          "title": "최영중",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%97%AC%EB%A1%A0"
+          "url": "https://www.google.com/search?q=%EC%B5%9C%EC%98%81%EC%A4%91"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "고양시",
+      "keyword": "doomsday",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B3%A0%EC%96%91%EC%8B%9C"
+          "url": "https://www.google.com/search?q=doomsday"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "고양시",
+          "title": "doomsday",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B3%A0%EC%96%91%EC%8B%9C"
+          "url": "https://www.google.com/search?q=doomsday"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "면직",
+      "keyword": "서울 sk 대 수원 kt",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%A9%B4%EC%A7%81"
+          "url": "https://www.google.com/search?q=%EC%84%9C%EC%9A%B8%20sk%20%EB%8C%80%20%EC%88%98%EC%9B%90%20kt"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "면직",
+          "title": "서울 sk 대 수원 kt",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%A9%B4%EC%A7%81"
+          "url": "https://www.google.com/search?q=%EC%84%9C%EC%9A%B8%20sk%20%EB%8C%80%20%EC%88%98%EC%9B%90%20kt"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "노소영",
+      "keyword": "용인반도체클러스터",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%85%B8%EC%86%8C%EC%98%81"
+          "url": "https://www.google.com/search?q=%EC%9A%A9%EC%9D%B8%EB%B0%98%EB%8F%84%EC%B2%B4%ED%81%B4%EB%9F%AC%EC%8A%A4%ED%84%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "노소영",
+          "title": "용인반도체클러스터",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%85%B8%EC%86%8C%EC%98%81"
+          "url": "https://www.google.com/search?q=%EC%9A%A9%EC%9D%B8%EB%B0%98%EB%8F%84%EC%B2%B4%ED%81%B4%EB%9F%AC%EC%8A%A4%ED%84%B0"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "둠스데이",
+      "keyword": "김동아",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%91%A0%EC%8A%A4%EB%8D%B0%EC%9D%B4"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EB%8F%99%EC%95%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "둠스데이",
+          "title": "김동아",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%91%A0%EC%8A%A4%EB%8D%B0%EC%9D%B4"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EB%8F%99%EC%95%84"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "‘조희대 탄핵’에 대학가 ",
+      "keyword": "공무원 노조 \"한준호 유감",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0zc3ZYdkdCZjNmWmlCVVFRYmpTR29pbzRBM0RXWkZydGgxTTdWcUJuandpZmxaTTZQQW5CZFV2WjFJRnp5akFaN2V4cWZxVkIxaExRdDh2SEJrQ1pwZzFKczBuVV9KMEFQRHV3ZlVkU2NLUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQX2huY1JyX2t0RnZmN1JzMUxSbGo5OW10NkRPUkNUU1Y0SElySzlTY0VlWDItQTd6MmNBQzBHM0FZc0lINXJyVExzOGFzQ2NZMG84QjdNelFJaVBodVR6Y0t6eTNqNzhyVi1zWnlzTjNfVnhKaGMydjFoZ3AtNGMxTF9B?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "‘조희대 탄핵’에 대학가 집단행동 조짐…학생 여론 수렴·정치권 공개질의",
+          "title": "공무원 노조 \"한준호 유감\"... 공개적 우려 표명 이례적",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0zc3ZYdkdCZjNmWmlCVVFRYmpTR29pbzRBM0RXWkZydGgxTTdWcUJuandpZmxaTTZQQW5CZFV2WjFJRnp5akFaN2V4cWZxVkIxaExRdDh2SEJrQ1pwZzFKczBuVV9KMEFQRHV3ZlVkU2NLUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQX2huY1JyX2t0RnZmN1JzMUxSbGo5OW10NkRPUkNUU1Y0SElySzlTY0VlWDItQTd6MmNBQzBHM0FZc0lINXJyVExzOGFzQ2NZMG84QjdNelFJaVBodVR6Y0t6eTNqNzhyVi1zWnlzTjNfVnhKaGMydjFoZ3AtNGMxTF9B?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "공무원 노조, 한준호 임명",
+      "keyword": "주요 대학 총학, 여야에 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQX2huY1JyX2t0RnZmN1JzMUxSbGo5OW10NkRPUkNUU1Y0SElySzlTY0VlWDItQTd6MmNBQzBHM0FZc0lINXJyVExzOGFzQ2NZMG84QjdNelFJaVBodVR6Y0t6eTNqNzhyVi1zWnlzTjNfVnhKaGMydjFoZ3AtNGMxTF9B?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0zc3ZYdkdCZjNmWmlCVVFRYmpTR29pbzRBM0RXWkZydGgxTTdWcUJuandpZmxaTTZQQW5CZFV2WjFJRnp5akFaN2V4cWZxVkIxaExRdDh2SEJrQ1pwZzFKczBuVV9KMEFQRHV3ZlVkU2NLUQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "공무원 노조, 한준호 임명에... \"깊은 유감과 우려\" 이례적 표명",
+          "title": "주요 대학 총학, 여야에 ‘조희대 탄핵’ 공개 질의…집단행동도 검토",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQX2huY1JyX2t0RnZmN1JzMUxSbGo5OW10NkRPUkNUU1Y0SElySzlTY0VlWDItQTd6MmNBQzBHM0FZc0lINXJyVExzOGFzQ2NZMG84QjdNelFJaVBodVR6Y0t6eTNqNzhyVi1zWnlzTjNfVnhKaGMydjFoZ3AtNGMxTF9B?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0zc3ZYdkdCZjNmWmlCVVFRYmpTR29pbzRBM0RXWkZydGgxTTdWcUJuandpZmxaTTZQQW5CZFV2WjFJRnp5akFaN2V4cWZxVkIxaExRdDh2SEJrQ1pwZzFKczBuVV9KMEFQRHV3ZlVkU2NLUQ?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "대북 송금 수사했다고...",
+      "keyword": "[속보]‘진술회유 의혹’ ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,16 +313,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZXhZeWdFTGhTTm9tN0V1SlkwY2wzcW1ybkUxaFk4NGVPcXhtU25LbkhURWIwZjYzdmpiZkp6RDFuc2hBcnBVcURCSHhybDZ2dUhYYkxDRXZzVjd3RFRxbU4xNlBjZkcxYzdzSDh6N0x2VkdwaTU5bHJnZndaTVZJbV9YZ0hmU2c?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3ajRtRE45UmxXQXd5WUJpUGpkczBrYW9RQjRvaDFyT2NER1FkcFVkYWwyN2JRMGlLTkhFLUNHOWJQbGxGRDVmakRRd1I5cVFzbnJjVkNjVndHQdIBX0FVX3lxTE1NcXJ4Zl90OGc4MlRzUWd2ZjhPVm42UkJmOWxsaW9ER1F3blljQTVrY1dTNnpiWEhDMDlVUHhCYXpxb0p4OWlqRnQwS0dpd2Y2TkdtdHNsY1RnWGpsbHhZ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "대북 송금 수사했다고... 박상용 검사 면직 처분",
+          "title": "[속보]‘진술회유 의혹’ 박상용 검사 “면직 통보받아”",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZXhZeWdFTGhTTm9tN0V1SlkwY2wzcW1ybkUxaFk4NGVPcXhtU25LbkhURWIwZjYzdmpiZkp6RDFuc2hBcnBVcURCSHhybDZ2dUhYYkxDRXZzVjd3RFRxbU4xNlBjZkcxYzdzSDh6N0x2VkdwaTU5bHJnZndaTVZJbV9YZ0hmU2c?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3ajRtRE45UmxXQXd5WUJpUGpkczBrYW9RQjRvaDFyT2NER1FkcFVkYWwyN2JRMGlLTkhFLUNHOWJQbGxGRDVmakRRd1I5cVFzbnJjVkNjVndHQdIBX0FVX3lxTE1NcXJ4Zl90OGc4MlRzUWd2ZjhPVm42UkJmOWxsaW9ER1F3blljQTVrY1dTNnpiWEhDMDlVUHhCYXpxb0p4OWlqRnQwS0dpd2Y2TkdtdHNsY1RnWGpsbHhZ?oc=5"
         }
       ]
     },
@@ -353,7 +353,7 @@
     },
     {
       "id": 15,
-      "keyword": "대법원장 탄핵 부른 한덕수",
+      "keyword": "푸틴, G20서 '우크라전",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lZnpaUUJNdEtvYXRadVZJUXExSl85bENOajZXUVd2WUhKWUdmUWdPY3B5ZDRxdG9rcmhDcGxKckJMV2pkNC1walBQQUhYS09VNlN3ejNRNUg1Z9IBX0FVX3lxTFBhbkhmZGxYY20tdW5xMjBzN3VOMmVmNUdvZEhma0hrd2RjUEJyY1FpclJvek1WUmlVNmlnRkNfblBQNTZpNXk5ZF9CelNQNmVHV09UWTJ2QzZLckN1MVZF?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBDNjVIN3dKdFFMRkh6RnE4V0lJYkllal9XWTQxZGd3SmZBM3E4UWdWVGE1cHM2ZVVLZXJfanhsc28wU0lwTnY5T3lFcGNtVy1BT3BUMURSNWRuc2xwMnfSAWNBVV95cUxOOU13NWE2TUdiLTdwZGpRVXN0c2htSmNNc0UxLXlpTXZPZExub0JyTG5LczVfLUFGSjgtMk41QU1mdDJSaXpPdW5pRUdjSG5kUUlpQmpHc0RpOHRFWklJNzV1OHc?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "대법원장 탄핵 부른 한덕수 ‘내란’ 파기환송…재판부 “비상계엄 선포 이후도 재판 대상”",
+          "title": "푸틴, G20서 '우크라전 침공 아냐' 주장…영국 버넘 총리, '지금 당장 살상 중단' 촉구",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lZnpaUUJNdEtvYXRadVZJUXExSl85bENOajZXUVd2WUhKWUdmUWdPY3B5ZDRxdG9rcmhDcGxKckJMV2pkNC1walBQQUhYS09VNlN3ejNRNUg1Z9IBX0FVX3lxTFBhbkhmZGxYY20tdW5xMjBzN3VOMmVmNUdvZEhma0hrd2RjUEJyY1FpclJvek1WUmlVNmlnRkNfblBQNTZpNXk5ZF9CelNQNmVHV09UWTJ2QzZLckN1MVZF?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBDNjVIN3dKdFFMRkh6RnE4V0lJYkllal9XWTQxZGd3SmZBM3E4UWdWVGE1cHM2ZVVLZXJfanhsc28wU0lwTnY5T3lFcGNtVy1BT3BUMURSNWRuc2xwMnfSAWNBVV95cUxOOU13NWE2TUdiLTdwZGpRVXN0c2htSmNNc0UxLXlpTXZPZExub0JyTG5LczVfLUFGSjgtMk41QU1mdDJSaXpPdW5pRUdjSG5kUUlpQmpHc0RpOHRFWklJNzV1OHc?oc=5"
         }
       ]
     }
