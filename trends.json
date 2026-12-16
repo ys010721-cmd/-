@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-16 22:37:51",
+  "updated_at": "2026-12-16 23:08:29",
   "trends": [
     {
       "id": 1,
-      "keyword": "คริสตัลพาเลซ พ",
+      "keyword": "오커스",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%E0%B8%84%E0%B8%A3%E0%B8%B4%E0%B8%AA%E0%B8%95%E0%B8%B1%E0%B8%A5%E0%B8%9E%E0%B8%B2%E0%B9%80%E0%B8%A5%E0%B8%8B%20%E0%B8%9E%E0%B8%9A%20%E0%B8%8B%E0%B8%B1%E0%B8%99%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B9%81%E0%B8%A5%E0%B8%99%E0%B8%94%E0%B9%8C"
+          "url": "https://www.google.com/search?q=%EC%98%A4%EC%BB%A4%EC%8A%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "คริสตัลพาเลซ พบ ซันเดอร์แลนด์",
+          "title": "오커스",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%E0%B8%84%E0%B8%A3%E0%B8%B4%E0%B8%AA%E0%B8%95%E0%B8%B1%E0%B8%A5%E0%B8%9E%E0%B8%B2%E0%B9%80%E0%B8%A5%E0%B8%8B%20%E0%B8%9E%E0%B8%9A%20%E0%B8%8B%E0%B8%B1%E0%B8%99%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B9%81%E0%B8%A5%E0%B8%99%E0%B8%94%E0%B9%8C"
+          "url": "https://www.google.com/search?q=%EC%98%A4%EC%BB%A4%EC%8A%A4"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "트레킹",
+      "keyword": "weather",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%ED%8A%B8%EB%A0%88%ED%82%B9"
+          "url": "https://www.google.com/search?q=weather"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "트레킹",
+          "title": "weather",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%ED%8A%B8%EB%A0%88%ED%82%B9"
+          "url": "https://www.google.com/search?q=weather"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "tving",
+      "keyword": "변호사",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=tving"
+          "url": "https://www.google.com/search?q=%EB%B3%80%ED%98%B8%EC%82%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "tving",
+          "title": "변호사",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=tving"
+          "url": "https://www.google.com/search?q=%EB%B3%80%ED%98%B8%EC%82%AC"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "산트 안드레우 대 발렌시아",
+      "keyword": "arosa vs atlét",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%82%B0%ED%8A%B8%20%EC%95%88%EB%93%9C%EB%A0%88%EC%9A%B0%20%EB%8C%80%20%EB%B0%9C%EB%A0%8C%EC%8B%9C%EC%95%84"
+          "url": "https://www.google.com/search?q=arosa%20vs%20atl%C3%A9tico"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "산트 안드레우 대 발렌시아",
+          "title": "arosa vs atlético",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%82%B0%ED%8A%B8%20%EC%95%88%EB%93%9C%EB%A0%88%EC%9A%B0%20%EB%8C%80%20%EB%B0%9C%EB%A0%8C%EC%8B%9C%EC%95%84"
+          "url": "https://www.google.com/search?q=arosa%20vs%20atl%C3%A9tico"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "맨체스터 유나이티드 fc",
+      "keyword": "맥도날드",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%A7%A8%EC%B2%B4%EC%8A%A4%ED%84%B0%20%EC%9C%A0%EB%82%98%EC%9D%B4%ED%8B%B0%EB%93%9C%20fc"
+          "url": "https://www.google.com/search?q=%EB%A7%A5%EB%8F%84%EB%82%A0%EB%93%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "맨체스터 유나이티드 fc",
+          "title": "맥도날드",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%A7%A8%EC%B2%B4%EC%8A%A4%ED%84%B0%20%EC%9C%A0%EB%82%98%EC%9D%B4%ED%8B%B0%EB%93%9C%20fc"
+          "url": "https://www.google.com/search?q=%EB%A7%A5%EB%8F%84%EB%82%A0%EB%93%9C"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "liverpool vs b",
+      "keyword": "al-fayha vs al",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=liverpool%20vs%20bournemouth"
+          "url": "https://www.google.com/search?q=al-fayha%20vs%20al-nassr%20standings"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "liverpool vs bournemouth",
+          "title": "al-fayha vs al-nassr standings",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=liverpool%20vs%20bournemouth"
+          "url": "https://www.google.com/search?q=al-fayha%20vs%20al-nassr%20standings"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "황희찬",
+      "keyword": "คริสตัลพาเลซ พ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%ED%99%A9%ED%9D%AC%EC%B0%AC"
+          "url": "https://www.google.com/search?q=%E0%B8%84%E0%B8%A3%E0%B8%B4%E0%B8%AA%E0%B8%95%E0%B8%B1%E0%B8%A5%E0%B8%9E%E0%B8%B2%E0%B9%80%E0%B8%A5%E0%B8%8B%20%E0%B8%9E%E0%B8%9A%20%E0%B8%8B%E0%B8%B1%E0%B8%99%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B9%81%E0%B8%A5%E0%B8%99%E0%B8%94%E0%B9%8C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "황희찬",
+          "title": "คริสตัลพาเลซ พบ ซันเดอร์แลนด์",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%ED%99%A9%ED%9D%AC%EC%B0%AC"
+          "url": "https://www.google.com/search?q=%E0%B8%84%E0%B8%A3%E0%B8%B4%E0%B8%AA%E0%B8%95%E0%B8%B1%E0%B8%A5%E0%B8%9E%E0%B8%B2%E0%B9%80%E0%B8%A5%E0%B8%8B%20%E0%B8%9E%E0%B8%9A%20%E0%B8%8B%E0%B8%B1%E0%B8%99%E0%B9%80%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B9%81%E0%B8%A5%E0%B8%99%E0%B8%94%E0%B9%8C"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "나폴리 대 피오렌티나",
+      "keyword": "트레킹",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%82%98%ED%8F%B4%EB%A6%AC%20%EB%8C%80%20%ED%94%BC%EC%98%A4%EB%A0%8C%ED%8B%B0%EB%82%98"
+          "url": "https://www.google.com/search?q=%ED%8A%B8%EB%A0%88%ED%82%B9"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "나폴리 대 피오렌티나",
+          "title": "트레킹",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%82%98%ED%8F%B4%EB%A6%AC%20%EB%8C%80%20%ED%94%BC%EC%98%A4%EB%A0%8C%ED%8B%B0%EB%82%98"
+          "url": "https://www.google.com/search?q=%ED%8A%B8%EB%A0%88%ED%82%B9"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "두산에너빌리티",
+      "keyword": "tving",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0"
+          "url": "https://www.google.com/search?q=tving"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "두산에너빌리티",
+          "title": "tving",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0"
+          "url": "https://www.google.com/search?q=tving"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "위례신도시",
+      "keyword": "산트 안드레우 대 발렌시아",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%9C%84%EB%A1%80%EC%8B%A0%EB%8F%84%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EC%82%B0%ED%8A%B8%20%EC%95%88%EB%93%9C%EB%A0%88%EC%9A%B0%20%EB%8C%80%20%EB%B0%9C%EB%A0%8C%EC%8B%9C%EC%95%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "위례신도시",
+          "title": "산트 안드레우 대 발렌시아",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%9C%84%EB%A1%80%EC%8B%A0%EB%8F%84%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EC%82%B0%ED%8A%B8%20%EC%95%88%EB%93%9C%EB%A0%88%EC%9A%B0%20%EB%8C%80%20%EB%B0%9C%EB%A0%8C%EC%8B%9C%EC%95%84"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "‘시국선언문 복붙 발언’ ",
+      "keyword": "‘조희대 탄핵’ 정국 첫 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YZ1dtNmJSTG9ucXMwSkdUNF9VSGlObEJZZW5jNnBKQTlnQU5vdDl2SlF1THNRbjRuRUpzYzBMekdRXzVmaHp5N0RGR3l3Z0I5TEt1NlJiNmRjWW1ib3VUV2s2a3YwRUt4aEliUVZFVXh6bHRk?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZMGJIcVZmSmhuSGpRR294N1A0VEZrb2hqN0pCeW5Ea2hOWEZDVURUdWw1ek1jczZXaXVMbmlfM3hjQ1Q5MmZja0F2U2ZjTm5GMVFOSXZ4M3Y5RnZNekdUMWFCOHdGWU9qd1RCYTNLbnNFZw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "‘시국선언문 복붙 발언’ 하루 만에 “사과”…탄핵 역풍에 몸낮춘 민주",
+          "title": "‘조희대 탄핵’ 정국 첫 법원장 사의…법관 ‘연쇄 사직’ 이어질까",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YZ1dtNmJSTG9ucXMwSkdUNF9VSGlObEJZZW5jNnBKQTlnQU5vdDl2SlF1THNRbjRuRUpzYzBMekdRXzVmaHp5N0RGR3l3Z0I5TEt1NlJiNmRjWW1ib3VUV2s2a3YwRUt4aEliUVZFVXh6bHRk?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZMGJIcVZmSmhuSGpRR294N1A0VEZrb2hqN0pCeW5Ea2hOWEZDVURUdWw1ek1jczZXaXVMbmlfM3hjQ1Q5MmZja0F2U2ZjTm5GMVFOSXZ4M3Y5RnZNekdUMWFCOHdGWU9qd1RCYTNLbnNFZw?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "탄핵 역풍 커진다... 2",
+      "keyword": "미한 18일 네 번째 정상",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOEV2cURyUnlfcTg2al9ZaGp4Uk5KZjNJLTQtVVluaEM5dkZsMDJzX1R1bmFKQ2p4a1V4V1B0MXZPd1hPWm9aUU5qVXJQdy1ydk95dF9tY1dCQmxNdkJQRDZMeHN4RklGNWN0eGlpeTJVdTYyMW5wNjRlRm9qUF95TmhLX1V3QjQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9pQjM5WHVGVkhHZGN6TGM4WTRrdXoyT3hudUlUX29GaHp4YVl1MmlHSGNXUld1QW9Ja05zSURIOHRwcE5BX1JSQXo5dnRweXk00gFTQVVfeXFMTUpiYmdqTzdPUGRKTkNVZzJMZmpWZlNpZmRWNTg2ektZWWtCc29oZ0owUm5fWk5INXVXeWNaNFNIeml4Zkk2QjZFbmQzMUxYam9TQlk?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "탄핵 역풍 커진다... 21개국 148개 대학 해외유학생도 시국선언",
+          "title": "미한 18일 네 번째 정상회담…핵잠수함·전작권·대미 투자 등 현안 산적",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOEV2cURyUnlfcTg2al9ZaGp4Uk5KZjNJLTQtVVluaEM5dkZsMDJzX1R1bmFKQ2p4a1V4V1B0MXZPd1hPWm9aUU5qVXJQdy1ydk95dF9tY1dCQmxNdkJQRDZMeHN4RklGNWN0eGlpeTJVdTYyMW5wNjRlRm9qUF95TmhLX1V3QjQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9pQjM5WHVGVkhHZGN6TGM4WTRrdXoyT3hudUlUX29GaHp4YVl1MmlHSGNXUld1QW9Ja05zSURIOHRwcE5BX1JSQXo5dnRweXk00gFTQVVfeXFMTUpiYmdqTzdPUGRKTkNVZzJMZmpWZlNpZmRWNTg2ektZWWtCc29oZ0owUm5fWk5INXVXeWNaNFNIeml4Zkk2QjZFbmQzMUxYam9TQlk?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "이 대통령 \"한미회담에 신",
+      "keyword": "‘시국선언문 복붙 발언’ ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1nd3pZUi1jUU9QLVVoTWhGSHBHQW5BT0hHSXpuNWZ0SExyMUtYTmVvSjVqeXJTN1Vxb2xjaWdoNXlpVVJDNW9CYXg5MEJaVzNfRjlVYmFxWXh6M3lSQjdxRlIyV0RJZmZUOUUyT0lfN1RwVG01RE9TeS130gF6QVVfeXFMTVR4eEg4N0pfdElKdmtzUUxnekNMdUthckJJdjY3dElEUm1zTVBReUREZkhONUJXam1OdE9vSFhDaUFNbEM2NUh3MTl3WFV1T0szWWJFUzFTRnF4VDNaRlJleDVaZWV3MDA0Rm5ES3pOa2ktQmZCQVQxS0E?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YZ1dtNmJSTG9ucXMwSkdUNF9VSGlObEJZZW5jNnBKQTlnQU5vdDl2SlF1THNRbjRuRUpzYzBMekdRXzVmaHp5N0RGR3l3Z0I5TEt1NlJiNmRjWW1ib3VUV2s2a3YwRUt4aEliUVZFVXh6bHRk?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "이 대통령 \"한미회담에 신임 외교 참석해야\"‥임웅순 등 재송부 요청",
+          "title": "‘시국선언문 복붙 발언’ 하루 만에 “사과”…탄핵 역풍에 몸낮춘 민주",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1nd3pZUi1jUU9QLVVoTWhGSHBHQW5BT0hHSXpuNWZ0SExyMUtYTmVvSjVqeXJTN1Vxb2xjaWdoNXlpVVJDNW9CYXg5MEJaVzNfRjlVYmFxWXh6M3lSQjdxRlIyV0RJZmZUOUUyT0lfN1RwVG01RE9TeS130gF6QVVfeXFMTVR4eEg4N0pfdElKdmtzUUxnekNMdUthckJJdjY3dElEUm1zTVBReUREZkhONUJXam1OdE9vSFhDaUFNbEM2NUh3MTl3WFV1T0szWWJFUzFTRnF4VDNaRlJleDVaZWV3MDA0Rm5ES3pOa2ktQmZCQVQxS0E?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YZ1dtNmJSTG9ucXMwSkdUNF9VSGlObEJZZW5jNnBKQTlnQU5vdDl2SlF1THNRbjRuRUpzYzBMekdRXzVmaHp5N0RGR3l3Z0I5TEt1NlJiNmRjWW1ib3VUV2s2a3YwRUt4aEliUVZFVXh6bHRk?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "李-트럼프 4번째 회담, ",
+      "keyword": "러트닉, ‘삼성 지분 15",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5JN0lmQmN0bmhncVNOenJRQ25ILVZlMEJDTlJ0SEY4THZucE9FdklITUNEN3E3Wl9xNEc3NDQzRWpEeFJtVlJYZnAzVGFSX1M4VnY5dlFiUTFMMXE5QmoyS0RDTi1aVndNTjBnU2MzUTNLbHpZYUY00gFmQVVfeXFMTmdlUEV0Zl9kcW9Ua3ItWFJmNktWVEt4dXFJWjUtS19OamUwRlBvLW9qZUlNOXAtOHAtZjU4RU5zNzhnZnhPOWc0Z0FmS3VTcVUtLVhnc1hxUGdpWHNsbFlwNDJQd3pB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1CQ2xzdWRBTktYMEFsUFZxTDNhS3QzQUFoVkI4Ukh3RXhpX3lsSTZuTnJ2cTd6NFFyWGhGbHZCZE5kUzhIVTR5Z1ZreUdLZjRkQ2c0bG9TcEJWcFc2NGVqcDJOODdNTVh0aE9rR1lQcw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "李-트럼프 4번째 회담, 핵잠 등 의제… 북미대화 논의될 수도",
+          "title": "러트닉, ‘삼성 지분 15% 요구’ 보도 부인…김정관 장관 문자까지 공개",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5JN0lmQmN0bmhncVNOenJRQ25ILVZlMEJDTlJ0SEY4THZucE9FdklITUNEN3E3Wl9xNEc3NDQzRWpEeFJtVlJYZnAzVGFSX1M4VnY5dlFiUTFMMXE5QmoyS0RDTi1aVndNTjBnU2MzUTNLbHpZYUY00gFmQVVfeXFMTmdlUEV0Zl9kcW9Ua3ItWFJmNktWVEt4dXFJWjUtS19OamUwRlBvLW9qZUlNOXAtOHAtZjU4RU5zNzhnZnhPOWc0Z0FmS3VTcVUtLVhnc1hxUGdpWHNsbFlwNDJQd3pB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1CQ2xzdWRBTktYMEFsUFZxTDNhS3QzQUFoVkI4Ukh3RXhpX3lsSTZuTnJ2cTd6NFFyWGhGbHZCZE5kUzhIVTR5Z1ZreUdLZjRkQ2c0bG9TcEJWcFc2NGVqcDJOODdNTVh0aE9rR1lQcw?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "미·한 국방수장 “내년 초",
+      "keyword": "한·미 국방장관 “전작권 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB1c2lhT1R4UUljXzNaZmtqQUZKRmpQWU1lcnBzWXRwdUM2MzlvN3RYNWZXeHBXTHYtUEk5NzB5Tjl4dkhyVmNwWExKTFkyRjh40gFTQVVfeXFMTVdBS3c4Q041WGJzWXB2aTRtSGZETzQ5d2ZFMDJ2WGd6U2tmYlBCdnctSnIzZ19mcERUamxidDRWYldVZHRaYVFXQTVZX3hHNDFoUUE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PRjE3NlBwdzdpb2VpTHhqbmxFU1pfZGVydGhleDdvSWVaWE02emdGLWN3MndzaUlSamdLVTkxRGNUNE5MV2djMmpnVHo1dUh3OHRkOEJScXBEQdIBX0FVX3lxTFBQUnYtV3ptSU1aOVd2QWFpRG9UTmMyQ2stZklQMHoxSWxlcm5CVFJzb1NXekFfZVQ3WEdBdzZTR0RtR0I3YnI4bEM5cVVrTXhUREN0R3BVdkNUVmxCVWJZ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "미·한 국방수장 “내년 초 SCM서 전작권 전환 목표연도 발표 논의 진전”",
+          "title": "한·미 국방장관 “전작권 전환 목표연도 발표 논의 진전 등 내년 초 SCM 기대”",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB1c2lhT1R4UUljXzNaZmtqQUZKRmpQWU1lcnBzWXRwdUM2MzlvN3RYNWZXeHBXTHYtUEk5NzB5Tjl4dkhyVmNwWExKTFkyRjh40gFTQVVfeXFMTVdBS3c4Q041WGJzWXB2aTRtSGZETzQ5d2ZFMDJ2WGd6U2tmYlBCdnctSnIzZ19mcERUamxidDRWYldVZHRaYVFXQTVZX3hHNDFoUUE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PRjE3NlBwdzdpb2VpTHhqbmxFU1pfZGVydGhleDdvSWVaWE02emdGLWN3MndzaUlSamdLVTkxRGNUNE5MV2djMmpnVHo1dUh3OHRkOEJScXBEQdIBX0FVX3lxTFBQUnYtV3ptSU1aOVd2QWFpRG9UTmMyQ2stZklQMHoxSWxlcm5CVFJzb1NXekFfZVQ3WEdBdzZTR0RtR0I3YnI4bEM5cVVrTXhUREN0R3BVdkNUVmxCVWJZ?oc=5"
         }
       ]
     }
