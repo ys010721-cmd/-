@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-16 08:43:08",
+  "updated_at": "2026-12-16 09:37:27",
   "trends": [
     {
       "id": 1,
-      "keyword": "한국은행",
+      "keyword": "노종면",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89"
+          "url": "https://www.google.com/search?q=%EB%85%B8%EC%A2%85%EB%A9%B4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "한국은행",
+          "title": "노종면",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89"
+          "url": "https://www.google.com/search?q=%EB%85%B8%EC%A2%85%EB%A9%B4"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "강예원",
+      "keyword": "김영옥",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EA%B0%95%EC%98%88%EC%9B%90"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%98%81%EC%98%A5"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "강예원",
+          "title": "김영옥",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EA%B0%95%EC%98%88%EC%9B%90"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%98%81%EC%98%A5"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "창원시",
+      "keyword": "외국인",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%B0%BD%EC%9B%90%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EC%99%B8%EA%B5%AD%EC%9D%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "창원시",
+          "title": "외국인",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%B0%BD%EC%9B%90%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EC%99%B8%EA%B5%AD%EC%9D%B8"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "마비노기 모바일",
+      "keyword": "india vs sri l",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC"
+          "url": "https://www.google.com/search?q=india%20vs%20sri%20lanka"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "마비노기 모바일",
+          "title": "india vs sri lanka",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%A7%88%EB%B9%84%EB%85%B8%EA%B8%B0%20%EB%AA%A8%EB%B0%94%EC%9D%BC"
+          "url": "https://www.google.com/search?q=india%20vs%20sri%20lanka"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "임웅순",
+      "keyword": "자녀",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%9E%84%EC%9B%85%EC%88%9C"
+          "url": "https://www.google.com/search?q=%EC%9E%90%EB%85%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "임웅순",
+          "title": "자녀",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%9E%84%EC%9B%85%EC%88%9C"
+          "url": "https://www.google.com/search?q=%EC%9E%90%EB%85%80"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "비음산",
+      "keyword": "한국은행",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%B9%84%EC%9D%8C%EC%82%B0"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "비음산",
+          "title": "한국은행",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%B9%84%EC%9D%8C%EC%82%B0"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "임영웅 아임 히어로 더 스",
+      "keyword": "강예원",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%9E%84%EC%98%81%EC%9B%85%20%EC%95%84%EC%9E%84%20%ED%9E%88%EC%96%B4%EB%A1%9C%20%EB%8D%94%20%EC%8A%A4%ED%83%80%EB%94%94%EC%9B%80"
+          "url": "https://www.google.com/search?q=%EA%B0%95%EC%98%88%EC%9B%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "임영웅 아임 히어로 더 스타디움",
+          "title": "강예원",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%9E%84%EC%98%81%EC%9B%85%20%EC%95%84%EC%9E%84%20%ED%9E%88%EC%96%B4%EB%A1%9C%20%EB%8D%94%20%EC%8A%A4%ED%83%80%EB%94%94%EC%9B%80"
+          "url": "https://www.google.com/search?q=%EA%B0%95%EC%98%88%EC%9B%90"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "산타랠리",
+      "keyword": "한동훈",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%82%B0%ED%83%80%EB%9E%A0%EB%A6%AC"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EB%8F%99%ED%9B%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "산타랠리",
+          "title": "한동훈",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%82%B0%ED%83%80%EB%9E%A0%EB%A6%AC"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EB%8F%99%ED%9B%88"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "금",
+      "keyword": "밥은영",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EA%B8%88"
+          "url": "https://www.google.com/search?q=%EB%B0%A5%EC%9D%80%EC%98%81"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "금",
+          "title": "밥은영",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EA%B8%88"
+          "url": "https://www.google.com/search?q=%EB%B0%A5%EC%9D%80%EC%98%81"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "직원",
+      "keyword": "창원시",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%A7%81%EC%9B%90"
+          "url": "https://www.google.com/search?q=%EC%B0%BD%EC%9B%90%EC%8B%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "직원",
+          "title": "창원시",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%A7%81%EC%9B%90"
+          "url": "https://www.google.com/search?q=%EC%B0%BD%EC%9B%90%EC%8B%9C"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "믹타 (MIKTA) 정상 ",
+      "keyword": "이재명 정부, 레임덕 위기",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5zc2Q3TXY1YjV5b0JCcUU3a2p0LVdpbzR6WmRaZTVDUVF2eS1ZVi1pekxZNXU0aUlrd0YxN2tuWXFTOFptZzRmUlJyQnlJMmlwMlhhMmNJQ3VqaXhaWW5UQU91eWhfV3U5VE5XOUp2cGF4UmUzZ25nejRB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14WDRCeU5GM3lmNl9aeF9JQ0RUT2YxdnlyemlKWk4tNTg3UjM1RHZWX1dKNnVQejlhQzEzUk9HVDZzVWVhbTd0cEs5NlRoWkE2UzhybXhQWlFuUdIBX0FVX3lxTE1IZzNYQmQzVlBueVNFVWJtVjhMcHJLTE00RFpudTZVTDNNd2pMWnhzTVNZUXRCTkluaFVkT2hCVW5rRVdfRlRBUm9pUlhQMnFPdm5CU01KXzlYc09lVzF3?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "믹타 (MIKTA) 정상 회동 - 사진 | 멀티미디어",
+          "title": "이재명 정부, 레임덕 위기…“대통령 스타일과 국정기조 전환해야”",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5zc2Q3TXY1YjV5b0JCcUU3a2p0LVdpbzR6WmRaZTVDUVF2eS1ZVi1pekxZNXU0aUlrd0YxN2tuWXFTOFptZzRmUlJyQnlJMmlwMlhhMmNJQ3VqaXhaWW5UQU91eWhfV3U5VE5XOUp2cGF4UmUzZ25nejRB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14WDRCeU5GM3lmNl9aeF9JQ0RUT2YxdnlyemlKWk4tNTg3UjM1RHZWX1dKNnVQejlhQzEzUk9HVDZzVWVhbTd0cEs5NlRoWkE2UzhybXhQWlFuUdIBX0FVX3lxTE1IZzNYQmQzVlBueVNFVWJtVjhMcHJLTE00RFpudTZVTDNNd2pMWnhzTVNZUXRCTkluaFVkT2hCVW5rRVdfRlRBUm9pUlhQMnFPdm5CU01KXzlYc09lVzF3?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "헌재, 내일 정기 전원재판",
+      "keyword": "李대통령, 18일 트럼프와",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5pNDF6RzlXZTdCWW1uLXJYOGpIUW15d0NGTVdrbzFQUmRFdVllUnVFbmhxOUNpU2VGZ00yRnV5ZUtWeHlFcGx4TlZrb0hadkU1bXJHa1BLWnZMSEVCY1E?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUjRrWktxbnFFMFNrT1VyR3FRZXptYnA3akFuZmhvY3dqbXlyMmxtc3VDN0M5c2FSeUJzRUNPRDlCamh3UXZUTWk3UXFZOVBKWGREdUpqS2psbzk3TWxlMTliZUdLanhpVWFaSTBtemp4MnVQaEVWWXI1SDFuUExEOENMSUtFME1jUWE4MVM4MFQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "헌재, 내일 정기 전원재판부 평의...탄핵 진행 상황 논의할 듯",
+          "title": "李대통령, 18일 트럼프와 정상회담...순방 일정 늘어나",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5pNDF6RzlXZTdCWW1uLXJYOGpIUW15d0NGTVdrbzFQUmRFdVllUnVFbmhxOUNpU2VGZ00yRnV5ZUtWeHlFcGx4TlZrb0hadkU1bXJHa1BLWnZMSEVCY1E?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUjRrWktxbnFFMFNrT1VyR3FRZXptYnA3akFuZmhvY3dqbXlyMmxtc3VDN0M5c2FSeUJzRUNPRDlCamh3UXZUTWk3UXFZOVBKWGREdUpqS2psbzk3TWxlMTliZUdLanhpVWFaSTBtemp4MnVQaEVWWXI1SDFuUExEOENMSUtFME1jUWE4MVM4MFQ?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "윤상도 서울북부지법원장 사",
+      "keyword": "민주당, 유엔 보고관에 “",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5DZDFnUHRCcm1aSE9vUzVHLWtha19UclRTQ2NkeWJxZjNaOGdtbmpZZWY1aW10Y1JLUEhCNmhYTkkxN3d2VDhZWmZaNU1EeF9NUjVLTTFSUzFGd2k1Zk1nWUdlNGxZZW9fVEwzU1F0dTh6QQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE96ZUZ1YmpudHhzM3NMcG9ONlBkYXNnN3cxUDZrUTJIQjB5emdzOTQ4UEY1YVowTzJURjJKVS1DdGFkVE5ZalJoRm5NcVBMb1JlNEpsVE9zSHhNVWlFSExsZElQWGFaQ29QTXdVRXFFdTR5dzdh?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "윤상도 서울북부지법원장 사의…조희대 탄핵소추 이후 처음",
+          "title": "민주당, 유엔 보고관에 “조희대 탄핵, 처음부터 꺼낸 수단 아냐” 서한",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5DZDFnUHRCcm1aSE9vUzVHLWtha19UclRTQ2NkeWJxZjNaOGdtbmpZZWY1aW10Y1JLUEhCNmhYTkkxN3d2VDhZWmZaNU1EeF9NUjVLTTFSUzFGd2k1Zk1nWUdlNGxZZW9fVEwzU1F0dTh6QQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE96ZUZ1YmpudHhzM3NMcG9ONlBkYXNnN3cxUDZrUTJIQjB5emdzOTQ4UEY1YVowTzJURjJKVS1DdGFkVE5ZalJoRm5NcVBMb1JlNEpsVE9zSHhNVWlFSExsZElQWGFaQ29QTXdVRXFFdTR5dzdh?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "이 대통령 지지율 결국 2",
+      "keyword": "미·중 정상회담서 트럼프 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zS3ZIMmJJTVRPLVlta1dsa0dSSG5JUEM3QzNFTWlROHdlNTNSMHJoQVItNmR4czJlakRzTzN6RERTamQ0SlBlaVlqd3kxQ0szUmVTTFJ3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeFF6TWJYOWZWRU5sV3dPNUdDZlNqMVZ4V0Nib2ZfVFBNVzlmZEZjLVhPWEYxakhDNU9MRUlNcklFcnl6UDRERURFZnhmSEJvWHI3bU5qYzVmdGNnNE12VV9XQm42d0RfQlFEWE5DNUM4MTZ4b2tYV3YwMGJiTEx4dFFQbzljQ0RqUUZCSEhtSHRkZ2ZBeW1oSGZjYktTUQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "이 대통령 지지율 결국 20%대로…40대도 등돌렸다 [조원씨앤아이]",
+          "title": "미·중 정상회담서 트럼프 \"中에 반도체 더 수출\"",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zS3ZIMmJJTVRPLVlta1dsa0dSSG5JUEM3QzNFTWlROHdlNTNSMHJoQVItNmR4czJlakRzTzN6RERTamQ0SlBlaVlqd3kxQ0szUmVTTFJ3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeFF6TWJYOWZWRU5sV3dPNUdDZlNqMVZ4V0Nib2ZfVFBNVzlmZEZjLVhPWEYxakhDNU9MRUlNcklFcnl6UDRERURFZnhmSEJvWHI3bU5qYzVmdGNnNE12VV9XQm42d0RfQlFEWE5DNUM4MTZ4b2tYV3YwMGJiTEx4dFFQbzljQ0RqUUZCSEhtSHRkZ2ZBeW1oSGZjYktTUQ?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "미·중 정상회담서 트럼프 ",
+      "keyword": "北 서해로 탄도미사일…G2",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeFF6TWJYOWZWRU5sV3dPNUdDZlNqMVZ4V0Nib2ZfVFBNVzlmZEZjLVhPWEYxakhDNU9MRUlNcklFcnl6UDRERURFZnhmSEJvWHI3bU5qYzVmdGNnNE12VV9XQm42d0RfQlFEWE5DNUM4MTZ4b2tYV3YwMGJiTEx4dFFQbzljQ0RqUUZCSEhtSHRkZ2ZBeW1oSGZjYktTUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ERENEZXJzeGk2c3pJYjM4TVE0eUtMamRvS19FLU1JNFVOUHl2NHdUMWI0bmxDa0YyOHlTUmgwamZJZzdqTHhFc2NBWkN4NFN4My05d1RpVGdSQXduUURFaWJMNWJ1dE0?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "미·중 정상회담서 트럼프 \"中에 반도체 더 수출\"",
+          "title": "北 서해로 탄도미사일…G20 美中 한반도논의·한미회담 발표직후",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeFF6TWJYOWZWRU5sV3dPNUdDZlNqMVZ4V0Nib2ZfVFBNVzlmZEZjLVhPWEYxakhDNU9MRUlNcklFcnl6UDRERURFZnhmSEJvWHI3bU5qYzVmdGNnNE12VV9XQm42d0RfQlFEWE5DNUM4MTZ4b2tYV3YwMGJiTEx4dFFQbzljQ0RqUUZCSEhtSHRkZ2ZBeW1oSGZjYktTUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ERENEZXJzeGk2c3pJYjM4TVE0eUtMamRvS19FLU1JNFVOUHl2NHdUMWI0bmxDa0YyOHlTUmgwamZJZzdqTHhFc2NBWkN4NFN4My05d1RpVGdSQXduUURFaWJMNWJ1dE0?oc=5"
         }
       ]
     }
