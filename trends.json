@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-15 22:59:08",
+  "updated_at": "2026-12-16 00:07:55",
   "trends": [
     {
       "id": 1,
-      "keyword": "날씨",
+      "keyword": "김준호",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%82%A0%EC%94%A8"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%A4%80%ED%98%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "날씨",
+          "title": "김준호",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%82%A0%EC%94%A8"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%A4%80%ED%98%B8"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "fifa u-17 월드컵",
+      "keyword": "정성호",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=fifa%20u-17%20%EC%9B%94%EB%93%9C%EC%BB%B5"
+          "url": "https://www.google.com/search?q=%EC%A0%95%EC%84%B1%ED%98%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "fifa u-17 월드컵",
+          "title": "정성호",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=fifa%20u-17%20%EC%9B%94%EB%93%9C%EC%BB%B5"
+          "url": "https://www.google.com/search?q=%EC%A0%95%EC%84%B1%ED%98%B8"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "weather",
+      "keyword": "정수빈",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=weather"
+          "url": "https://www.google.com/search?q=%EC%A0%95%EC%88%98%EB%B9%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "weather",
+          "title": "정수빈",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=weather"
+          "url": "https://www.google.com/search?q=%EC%A0%95%EC%88%98%EB%B9%88"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "브라이언 마타",
+      "keyword": "vix",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%B8%8C%EB%9D%BC%EC%9D%B4%EC%96%B8%20%EB%A7%88%ED%83%80"
+          "url": "https://www.google.com/search?q=vix"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "브라이언 마타",
+          "title": "vix",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%B8%8C%EB%9D%BC%EC%9D%B4%EC%96%B8%20%EB%A7%88%ED%83%80"
+          "url": "https://www.google.com/search?q=vix"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "thời tiết",
+      "keyword": "종합부동산세",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=th%E1%BB%9Di%20ti%E1%BA%BFt"
+          "url": "https://www.google.com/search?q=%EC%A2%85%ED%95%A9%EB%B6%80%EB%8F%99%EC%82%B0%EC%84%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "thời tiết",
+          "title": "종합부동산세",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=th%E1%BB%9Di%20ti%E1%BA%BFt"
+          "url": "https://www.google.com/search?q=%EC%A2%85%ED%95%A9%EB%B6%80%EB%8F%99%EC%82%B0%EC%84%B8"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "데이터 센터",
+      "keyword": "다우 존스 산업평균지수",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EC%84%BC%ED%84%B0"
+          "url": "https://www.google.com/search?q=%EB%8B%A4%EC%9A%B0%20%EC%A1%B4%EC%8A%A4%20%EC%82%B0%EC%97%85%ED%8F%89%EA%B7%A0%EC%A7%80%EC%88%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "데이터 센터",
+          "title": "다우 존스 산업평균지수",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EC%84%BC%ED%84%B0"
+          "url": "https://www.google.com/search?q=%EB%8B%A4%EC%9A%B0%20%EC%A1%B4%EC%8A%A4%20%EC%82%B0%EC%97%85%ED%8F%89%EA%B7%A0%EC%A7%80%EC%88%98"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "สภาพอากาศ",
+      "keyword": "관리종목",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%E0%B8%AA%E0%B8%A0%E0%B8%B2%E0%B8%9E%E0%B8%AD%E0%B8%B2%E0%B8%81%E0%B8%B2%E0%B8%A8"
+          "url": "https://www.google.com/search?q=%EA%B4%80%EB%A6%AC%EC%A2%85%EB%AA%A9"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "สภาพอากาศ",
+          "title": "관리종목",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%E0%B8%AA%E0%B8%A0%E0%B8%B2%E0%B8%9E%E0%B8%AD%E0%B8%B2%E0%B8%81%E0%B8%B2%E0%B8%A8"
+          "url": "https://www.google.com/search?q=%EA%B4%80%EB%A6%AC%EC%A2%85%EB%AA%A9"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "天気",
+      "keyword": "이해욱",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%E5%A4%A9%E6%B0%97"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%ED%95%B4%EC%9A%B1"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "天気",
+          "title": "이해욱",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%E5%A4%A9%E6%B0%97"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%ED%95%B4%EC%9A%B1"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "погода",
+      "keyword": "kt",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%D0%BF%D0%BE%D0%B3%D0%BE%D0%B4%D0%B0"
+          "url": "https://www.google.com/search?q=kt"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "погода",
+          "title": "kt",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%D0%BF%D0%BE%D0%B3%D0%BE%D0%B4%D0%B0"
+          "url": "https://www.google.com/search?q=kt"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "реал сарагоса ",
+      "keyword": "schd",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%D1%80%D0%B5%D0%B0%D0%BB%20%D1%81%D0%B0%D1%80%D0%B0%D0%B3%D0%BE%D1%81%D0%B0%20%E2%80%93%20%D0%B1%D0%B0%D1%80%D1%81%D0%B5%D0%BB%D0%BE%D0%BD%D0%B0"
+          "url": "https://www.google.com/search?q=schd"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "реал сарагоса – барселона",
+          "title": "schd",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%D1%80%D0%B5%D0%B0%D0%BB%20%D1%81%D0%B0%D1%80%D0%B0%D0%B3%D0%BE%D1%81%D0%B0%20%E2%80%93%20%D0%B1%D0%B0%D1%80%D1%81%D0%B5%D0%BB%D0%BE%D0%BD%D0%B0"
+          "url": "https://www.google.com/search?q=schd"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "여권 지지율 최저치에도 ‘",
+      "keyword": "[뉴스분석] 한준호 임명에",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04NUd3bEh1c2gzRGtOYXp3T3VaeHdmSWxDc3ljQ1ByU1F6VU5xR1I2dHFfamRCUlQ5Y0labzBCWHpLQ2tETUZoTEs4YVF5Y1NadUhtU0F6Ym82bjVxRG5kN1lBbm12YnZ5eWc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zd2JKajVPLXdUSEdxYUllSDNyakJVNGk4WGN5eFpwS24yUVNFY2RGd0ZwZDZhRzI4c1IycEhTTFhRRkI1T1YwWnVHTDFCTFN6bEVWQ3BEd3FRd9IBX0FVX3lxTE5keGFpSkVZQWRGc1FtdTdMZ1E1eERXdXc0cmlORUQ3ZGpuZHZYTU0yVEJEc2IyRFUyajJJaFJKd1lWTFhZNXd0N1FlZ2J1bldQSXZ3RU1Pc096YVhiVnZz?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "여권 지지율 최저치에도 ‘반사이익’ 20대 못 끌어오는 국민의힘",
+          "title": "[뉴스분석] 한준호 임명에서 드러난 당·청 무기력…결국 이 대통령 ‘1인 집중 리더십’ 문제",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04NUd3bEh1c2gzRGtOYXp3T3VaeHdmSWxDc3ljQ1ByU1F6VU5xR1I2dHFfamRCUlQ5Y0labzBCWHpLQ2tETUZoTEs4YVF5Y1NadUhtU0F6Ym82bjVxRG5kN1lBbm12YnZ5eWc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zd2JKajVPLXdUSEdxYUllSDNyakJVNGk4WGN5eFpwS24yUVNFY2RGd0ZwZDZhRzI4c1IycEhTTFhRRkI1T1YwWnVHTDFCTFN6bEVWQ3BEd3FRd9IBX0FVX3lxTE5keGFpSkVZQWRGc1FtdTdMZ1E1eERXdXc0cmlORUQ3ZGpuZHZYTU0yVEJEc2IyRFUyajJJaFJKd1lWTFhZNXd0N1FlZ2J1bldQSXZ3RU1Pc096YVhiVnZz?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "주요 대학 총학, 여야에 ",
+      "keyword": "트럼프 말 끝나자 바로 반",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0zc3ZYdkdCZjNmWmlCVVFRYmpTR29pbzRBM0RXWkZydGgxTTdWcUJuandpZmxaTTZQQW5CZFV2WjFJRnp5akFaN2V4cWZxVkIxaExRdDh2SEJrQ1pwZzFKczBuVV9KMEFQRHV3ZlVkU2NLUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rOWtzNkVENklmdWQyNm56bC1JMk5FcjBFRXJ3S3B3aGFheFg2Nkhia0NVSnhJMG9LTDhuT0taOGJBeGRzSGg1b29GbmtQR1gtTlItY0Zrd2RCUQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "주요 대학 총학, 여야에 ‘조희대 탄핵’ 공개 질의…집단행동도 검토",
+          "title": "트럼프 말 끝나자 바로 반격…시진핑, 대놓고 직격탄 날렸다 [이상은의 워싱턴나우]",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0zc3ZYdkdCZjNmWmlCVVFRYmpTR29pbzRBM0RXWkZydGgxTTdWcUJuandpZmxaTTZQQW5CZFV2WjFJRnp5akFaN2V4cWZxVkIxaExRdDh2SEJrQ1pwZzFKczBuVV9KMEFQRHV3ZlVkU2NLUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rOWtzNkVENklmdWQyNm56bC1JMk5FcjBFRXJ3S3B3aGFheFg2Nkhia0NVSnhJMG9LTDhuT0taOGJBeGRzSGg1b29GbmtQR1gtTlItY0Zrd2RCUQ?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "김혜경 여사 명품 논란에 ",
+      "keyword": "여권 지지율 최저치에도 ‘",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB0RjhIOEhWX1BGNlcxNkhXSDFoc0FXeThQaDBvU2E2YjVEVzBsQjMwUm9rSjhqWUVuT3k1MjlPS2JITGlCM0U5Tm9tOVcxNjZpS2xTNlVTMjJSVFJ4V2tBMVRZVmUwcm5PQXhv?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04NUd3bEh1c2gzRGtOYXp3T3VaeHdmSWxDc3ljQ1ByU1F6VU5xR1I2dHFfamRCUlQ5Y0labzBCWHpLQ2tETUZoTEs4YVF5Y1NadUhtU0F6Ym82bjVxRG5kN1lBbm12YnZ5eWc?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "김혜경 여사 명품 논란에 이 대통령 “남대문시장서 산 팔찌”",
+          "title": "여권 지지율 최저치에도 ‘반사이익’ 없는 국민의힘…20대는 무당층으로",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB0RjhIOEhWX1BGNlcxNkhXSDFoc0FXeThQaDBvU2E2YjVEVzBsQjMwUm9rSjhqWUVuT3k1MjlPS2JITGlCM0U5Tm9tOVcxNjZpS2xTNlVTMjJSVFJ4V2tBMVRZVmUwcm5PQXhv?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE04NUd3bEh1c2gzRGtOYXp3T3VaeHdmSWxDc3ljQ1ByU1F6VU5xR1I2dHFfamRCUlQ5Y0labzBCWHpLQ2tETUZoTEs4YVF5Y1NadUhtU0F6Ym82bjVxRG5kN1lBbm12YnZ5eWc?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "[뉴스분석] 한준호 임명에",
+      "keyword": "李, ‘金여사 1억원 팔찌",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zd2JKajVPLXdUSEdxYUllSDNyakJVNGk4WGN5eFpwS24yUVNFY2RGd0ZwZDZhRzI4c1IycEhTTFhRRkI1T1YwWnVHTDFCTFN6bEVWQ3BEd3FRd9IBX0FVX3lxTE5keGFpSkVZQWRGc1FtdTdMZ1E1eERXdXc0cmlORUQ3ZGpuZHZYTU0yVEJEc2IyRFUyajJJaFJKd1lWTFhZNXd0N1FlZ2J1bldQSXZ3RU1Pc096YVhiVnZz?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZ2o1UHl0OFRYNXNmSHBuTV8telpFcVBFTzFmb18xTjFoTW5zWS1mSEstMlJQbUx2MDVqYVBVSlUzaVF5SGVMLWprSnIzZVJtbU9Bb2s0VG1GajFHWlRBcDE2ZFdIOHQ2eGR1eXV5MktzUXFmQm02bDNSSWxUSXJ6U196UXpNV3Q2R3Z2VVM4ZkM?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "[뉴스분석] 한준호 임명에서 드러난 당·청 무기력…결국 이 대통령 ‘1인 집중 리더십’ 문제",
+          "title": "李, ‘金여사 1억원 팔찌’ 논란에 “남대문시장에서 산 것”",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4zd2JKajVPLXdUSEdxYUllSDNyakJVNGk4WGN5eFpwS24yUVNFY2RGd0ZwZDZhRzI4c1IycEhTTFhRRkI1T1YwWnVHTDFCTFN6bEVWQ3BEd3FRd9IBX0FVX3lxTE5keGFpSkVZQWRGc1FtdTdMZ1E1eERXdXc0cmlORUQ3ZGpuZHZYTU0yVEJEc2IyRFUyajJJaFJKd1lWTFhZNXd0N1FlZ2J1bldQSXZ3RU1Pc096YVhiVnZz?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZ2o1UHl0OFRYNXNmSHBuTV8telpFcVBFTzFmb18xTjFoTW5zWS1mSEstMlJQbUx2MDVqYVBVSlUzaVF5SGVMLWprSnIzZVJtbU9Bb2s0VG1GajFHWlRBcDE2ZFdIOHQ2eGR1eXV5MktzUXFmQm02bDNSSWxUSXJ6U196UXpNV3Q2R3Z2VVM4ZkM?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "한미 국방장관 회담…\"동맹",
+      "keyword": "주요 대학 총학, 여야에 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9HZ29MaHU3QjVjc2lfaVBDTzc4RkJycVAwWXFyclpDcXpnb3F6M0d5R2o5bFhKRjZiOTVaSXUteWtDV1VOU0JCdlJORFF2T201d2NLWTRlZG14cEE4OTVDNjRjVnNvTW8?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0zc3ZYdkdCZjNmWmlCVVFRYmpTR29pbzRBM0RXWkZydGgxTTdWcUJuandpZmxaTTZQQW5CZFV2WjFJRnp5akFaN2V4cWZxVkIxaExRdDh2SEJrQ1pwZzFKczBuVV9KMEFQRHV3ZlVkU2NLUQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "한미 국방장관 회담…\"동맹 새 출발\"·\"현대화 노력\"",
+          "title": "주요 대학 총학, 여야에 ‘조희대 탄핵’ 공개 질의…집단행동도 검토",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9HZ29MaHU3QjVjc2lfaVBDTzc4RkJycVAwWXFyclpDcXpnb3F6M0d5R2o5bFhKRjZiOTVaSXUteWtDV1VOU0JCdlJORFF2T201d2NLWTRlZG14cEE4OTVDNjRjVnNvTW8?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0zc3ZYdkdCZjNmWmlCVVFRYmpTR29pbzRBM0RXWkZydGgxTTdWcUJuandpZmxaTTZQQW5CZFV2WjFJRnp5akFaN2V4cWZxVkIxaExRdDh2SEJrQ1pwZzFKczBuVV9KMEFQRHV3ZlVkU2NLUQ?oc=5"
         }
       ]
     }
