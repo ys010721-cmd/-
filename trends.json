@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-16 14:27:25",
+  "updated_at": "2026-12-16 15:13:51",
   "trends": [
     {
       "id": 1,
-      "keyword": "이재명",
+      "keyword": "정유미",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,16 +13,16 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%9E%AC%EB%AA%85"
+          "url": "https://www.google.com/search?q=%EC%A0%95%EC%9C%A0%EB%AF%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "이재명",
+          "title": "정유미",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%9E%AC%EB%AA%85"
+          "url": "https://www.google.com/search?q=%EC%A0%95%EC%9C%A0%EB%AF%B8"
         }
       ]
     },
@@ -253,7 +253,7 @@
     },
     {
       "id": 11,
-      "keyword": "‘바닥이 안 보인다’, 이",
+      "keyword": "‘시국선언문 복붙 발언’ ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14WDRCeU5GM3lmNl9aeF9JQ0RUT2YxdnlyemlKWk4tNTg3UjM1RHZWX1dKNnVQejlhQzEzUk9HVDZzVWVhbTd0cEs5NlRoWkE2UzhybXhQWlFuUdIBX0FVX3lxTE1IZzNYQmQzVlBueVNFVWJtVjhMcHJLTE00RFpudTZVTDNNd2pMWnhzTVNZUXRCTkluaFVkT2hCVW5rRVdfRlRBUm9pUlhQMnFPdm5CU01KXzlYc09lVzF3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YZ1dtNmJSTG9ucXMwSkdUNF9VSGlObEJZZW5jNnBKQTlnQU5vdDl2SlF1THNRbjRuRUpzYzBMekdRXzVmaHp5N0RGR3l3Z0I5TEt1NlJiNmRjWW1ib3VUV2s2a3YwRUt4aEliUVZFVXh6bHRk?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "‘바닥이 안 보인다’, 이재명 정부 레임덕 위기···“대통령 스타일·국정기조 전환해야”",
+          "title": "‘시국선언문 복붙 발언’ 하루 만에 “사과”…탄핵 역풍에 몸낮춘 민주",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14WDRCeU5GM3lmNl9aeF9JQ0RUT2YxdnlyemlKWk4tNTg3UjM1RHZWX1dKNnVQejlhQzEzUk9HVDZzVWVhbTd0cEs5NlRoWkE2UzhybXhQWlFuUdIBX0FVX3lxTE1IZzNYQmQzVlBueVNFVWJtVjhMcHJLTE00RFpudTZVTDNNd2pMWnhzTVNZUXRCTkluaFVkT2hCVW5rRVdfRlRBUm9pUlhQMnFPdm5CU01KXzlYc09lVzF3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YZ1dtNmJSTG9ucXMwSkdUNF9VSGlObEJZZW5jNnBKQTlnQU5vdDl2SlF1THNRbjRuRUpzYzBMekdRXzVmaHp5N0RGR3l3Z0I5TEt1NlJiNmRjWW1ib3VUV2s2a3YwRUt4aEliUVZFVXh6bHRk?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "‘시국선언문 복붙 발언’ ",
+      "keyword": "‘바닥이 안 보인다’, 이",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YZ1dtNmJSTG9ucXMwSkdUNF9VSGlObEJZZW5jNnBKQTlnQU5vdDl2SlF1THNRbjRuRUpzYzBMekdRXzVmaHp5N0RGR3l3Z0I5TEt1NlJiNmRjWW1ib3VUV2s2a3YwRUt4aEliUVZFVXh6bHRk?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14WDRCeU5GM3lmNl9aeF9JQ0RUT2YxdnlyemlKWk4tNTg3UjM1RHZWX1dKNnVQejlhQzEzUk9HVDZzVWVhbTd0cEs5NlRoWkE2UzhybXhQWlFuUdIBX0FVX3lxTE1IZzNYQmQzVlBueVNFVWJtVjhMcHJLTE00RFpudTZVTDNNd2pMWnhzTVNZUXRCTkluaFVkT2hCVW5rRVdfRlRBUm9pUlhQMnFPdm5CU01KXzlYc09lVzF3?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "‘시국선언문 복붙 발언’ 하루 만에 “사과”…탄핵 역풍에 몸낮춘 민주",
+          "title": "‘바닥이 안 보인다’, 이재명 정부 레임덕 위기···“대통령 스타일·국정기조 전환해야”",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YZ1dtNmJSTG9ucXMwSkdUNF9VSGlObEJZZW5jNnBKQTlnQU5vdDl2SlF1THNRbjRuRUpzYzBMekdRXzVmaHp5N0RGR3l3Z0I5TEt1NlJiNmRjWW1ib3VUV2s2a3YwRUt4aEliUVZFVXh6bHRk?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14WDRCeU5GM3lmNl9aeF9JQ0RUT2YxdnlyemlKWk4tNTg3UjM1RHZWX1dKNnVQejlhQzEzUk9HVDZzVWVhbTd0cEs5NlRoWkE2UzhybXhQWlFuUdIBX0FVX3lxTE1IZzNYQmQzVlBueVNFVWJtVjhMcHJLTE00RFpudTZVTDNNd2pMWnhzTVNZUXRCTkluaFVkT2hCVW5rRVdfRlRBUm9pUlhQMnFPdm5CU01KXzlYc09lVzF3?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "이 대통령, 시진핑과 16",
+      "keyword": "합참 “북한, 서해상으로 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9KVmhManpBTGJGblJmaksxZ3JwWFh0THZ3S3FNS0FOdFBoblhtYWZMTndjNnNKVmNnZVFtY3Q2djUyWmtySnl4R01GN0pzUTc3dmYyVTBYcG9sYlkwUEl5TWhWLUwzZTBfTm1v?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjQkZ5bW9HTElzQmlXTDNBXy1GOEJGT1RxMjc5UHZ3UE9ISlhrOGZIMUxfdmljVGg1Vk56SUl4eEFGRmFuc2JHYjRFeFJ6SjkwN1NmUTJzY0t3Yl9ZaU81QVYycWFwY2h2?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "이 대통령, 시진핑과 16분 회동 “한반도 평화에 중국 역할 당부”",
+          "title": "합참 “북한, 서해상으로 근거리 탄도미사일 포함 여러 발 발사”",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9KVmhManpBTGJGblJmaksxZ3JwWFh0THZ3S3FNS0FOdFBoblhtYWZMTndjNnNKVmNnZVFtY3Q2djUyWmtySnl4R01GN0pzUTc3dmYyVTBYcG9sYlkwUEl5TWhWLUwzZTBfTm1v?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjQkZ5bW9HTElzQmlXTDNBXy1GOEJGT1RxMjc5UHZ3UE9ISlhrOGZIMUxfdmljVGg1Vk56SUl4eEFGRmFuc2JHYjRFeFJ6SjkwN1NmUTJzY0t3Yl9ZaU81QVYycWFwY2h2?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "北, 서해로 탄도미사일…G",
+      "keyword": "외신 “美러트닉, 삼성 지",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcHRaRklJTHF0Y0FLWTdiNnB3SFhOc3dqSjFESFQ5VGtQc05tV25NRUp0bXhEeHkwZUdUVFZQMkprclRYNlNmOFhta1JxOXlKTVZKc0pEazZibjBVcVltNnRtOFViOUVWNkdUeURIZ0E1T0M2SlFpdE1hcnhFSjllNVZ6T3NKVTBJQnYxN3N4eGFQdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YX09WY0VSbnRoSURfRHRDTm1fRjl1YmZqc21wWEhmTHkxR3pXSzNBaUNieFdkQkxxNWk1U215N0dyNE1DTGlpbkpBLXJsYzRNOTE0TFRn?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "北, 서해로 탄도미사일…G20서 美·中 한반도 논의 직후 발사",
+          "title": "외신 “美러트닉, 삼성 지분 15% 내놔라…李대통령, 방미 취소까지 검토”",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcHRaRklJTHF0Y0FLWTdiNnB3SFhOc3dqSjFESFQ5VGtQc05tV25NRUp0bXhEeHkwZUdUVFZQMkprclRYNlNmOFhta1JxOXlKTVZKc0pEazZibjBVcVltNnRtOFViOUVWNkdUeURIZ0E1T0M2SlFpdE1hcnhFSjllNVZ6T3NKVTBJQnYxN3N4eGFQdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YX09WY0VSbnRoSURfRHRDTm1fRjl1YmZqc21wWEhmTHkxR3pXSzNBaUNieFdkQkxxNWk1U215N0dyNE1DTGlpbkpBLXJsYzRNOTE0TFRn?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "외신 “美러트닉, 삼성 지",
+      "keyword": "“20분 걸어 배달”…강남",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YX09WY0VSbnRoSURfRHRDTm1fRjl1YmZqc21wWEhmTHkxR3pXSzNBaUNieFdkQkxxNWk1U215N0dyNE1DTGlpbkpBLXJsYzRNOTE0TFRn?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9JS2VhQXpyb0VZRzVKQlotTU9PM1VSTThjQkFTeHNrVVFtanJfUWthUkt4OG52WjJwNlVoTzdPYzZIandPN1Fzd2IyOEhsQ3ktTFZ1cHlVZFBfRzdRLTEyWE9DZk85UzJPYjdPbU1TZG9KQQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "외신 “美러트닉, 삼성 지분 15% 내놔라…李대통령, 방미 취소까지 검토”",
+          "title": "“20분 걸어 배달”…강남 아파트 ‘오토바이 금지’ 이어 ‘집회도 말라’",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1YX09WY0VSbnRoSURfRHRDTm1fRjl1YmZqc21wWEhmTHkxR3pXSzNBaUNieFdkQkxxNWk1U215N0dyNE1DTGlpbkpBLXJsYzRNOTE0TFRn?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9JS2VhQXpyb0VZRzVKQlotTU9PM1VSTThjQkFTeHNrVVFtanJfUWthUkt4OG52WjJwNlVoTzdPYzZIandPN1Fzd2IyOEhsQ3ktTFZ1cHlVZFBfRzdRLTEyWE9DZk85UzJPYjdPbU1TZG9KQQ?oc=5"
         }
       ]
     }
