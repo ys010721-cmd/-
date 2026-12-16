@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-16 04:56:09",
+  "updated_at": "2026-12-16 05:30:19",
   "trends": [
     {
       "id": 1,
-      "keyword": "은마아파트",
+      "keyword": "랜섬웨어",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%9D%80%EB%A7%88%EC%95%84%ED%8C%8C%ED%8A%B8"
+          "url": "https://www.google.com/search?q=%EB%9E%9C%EC%84%AC%EC%9B%A8%EC%96%B4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "은마아파트",
+          "title": "랜섬웨어",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%9D%80%EB%A7%88%EC%95%84%ED%8C%8C%ED%8A%B8"
+          "url": "https://www.google.com/search?q=%EB%9E%9C%EC%84%AC%EC%9B%A8%EC%96%B4"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "버스",
+      "keyword": "아시아나항공",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%B2%84%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EC%95%84%EC%8B%9C%EC%95%84%EB%82%98%ED%95%AD%EA%B3%B5"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "버스",
+          "title": "아시아나항공",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%B2%84%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EC%95%84%EC%8B%9C%EC%95%84%EB%82%98%ED%95%AD%EA%B3%B5"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "김민수",
+      "keyword": "대한민국의 합동참모의장",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EB%AF%BC%EC%88%98"
+          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%9D%98%20%ED%95%A9%EB%8F%99%EC%B0%B8%EB%AA%A8%EC%9D%98%EC%9E%A5"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "김민수",
+          "title": "대한민국의 합동참모의장",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EB%AF%BC%EC%88%98"
+          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%9D%98%20%ED%95%A9%EB%8F%99%EC%B0%B8%EB%AA%A8%EC%9D%98%EC%9E%A5"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "ces",
+      "keyword": "은마아파트",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=ces"
+          "url": "https://www.google.com/search?q=%EC%9D%80%EB%A7%88%EC%95%84%ED%8C%8C%ED%8A%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "ces",
+          "title": "은마아파트",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=ces"
+          "url": "https://www.google.com/search?q=%EC%9D%80%EB%A7%88%EC%95%84%ED%8C%8C%ED%8A%B8"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "버드",
+      "keyword": "버스",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%B2%84%EB%93%9C"
+          "url": "https://www.google.com/search?q=%EB%B2%84%EC%8A%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "버드",
+          "title": "버스",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%B2%84%EB%93%9C"
+          "url": "https://www.google.com/search?q=%EB%B2%84%EC%8A%A4"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "투수",
+      "keyword": "김민수",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%ED%88%AC%EC%88%98"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EB%AF%BC%EC%88%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "투수",
+          "title": "김민수",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%ED%88%AC%EC%88%98"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EB%AF%BC%EC%88%98"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "삼전닉스",
+      "keyword": "ces",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4"
+          "url": "https://www.google.com/search?q=ces"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "삼전닉스",
+          "title": "ces",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4"
+          "url": "https://www.google.com/search?q=ces"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "종합운동장",
+      "keyword": "김종국",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%A2%85%ED%95%A9%EC%9A%B4%EB%8F%99%EC%9E%A5"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%A2%85%EA%B5%AD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "종합운동장",
+          "title": "김종국",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%A2%85%ED%95%A9%EC%9A%B4%EB%8F%99%EC%9E%A5"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%A2%85%EA%B5%AD"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "윤상도",
+      "keyword": "투수",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%9C%A4%EC%83%81%EB%8F%84"
+          "url": "https://www.google.com/search?q=%ED%88%AC%EC%88%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "윤상도",
+          "title": "투수",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%9C%A4%EC%83%81%EB%8F%84"
+          "url": "https://www.google.com/search?q=%ED%88%AC%EC%88%98"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "최형우",
+      "keyword": "삼전닉스",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%B5%9C%ED%98%95%EC%9A%B0"
+          "url": "https://www.google.com/search?q=%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "최형우",
+          "title": "삼전닉스",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%B5%9C%ED%98%95%EC%9A%B0"
+          "url": "https://www.google.com/search?q=%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "[속보] 서울북부지법원장 ",
+      "keyword": "이 대통령, 19일 마러라",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5DZDFnUHRCcm1aSE9vUzVHLWtha19UclRTQ2NkeWJxZjNaOGdtbmpZZWY1aW10Y1JLUEhCNmhYTkkxN3d2VDhZWmZaNU1EeF9NUjVLTTFSUzFGd2k1Zk1nWUdlNGxZZW9fVEwzU1F0dTh6QQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtV3puZzNWMnpWMVAtOEd6WGlmSGtVZ1BQVFZpTlg2OFdER3EwUEl3VlZsMXFyMkt0NDJYcUk5SGh3S2FJcklaV091eUFHNE9jTElRdjh4WjI4YXZOMTd3SFVjdFhZQ3lISXVv?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "[속보] 서울북부지법원장 사의…조희대 탄핵소추 이후 처음",
+          "title": "이 대통령, 19일 마러라고서 트럼프와 정상회담",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5DZDFnUHRCcm1aSE9vUzVHLWtha19UclRTQ2NkeWJxZjNaOGdtbmpZZWY1aW10Y1JLUEhCNmhYTkkxN3d2VDhZWmZaNU1EeF9NUjVLTTFSUzFGd2k1Zk1nWUdlNGxZZW9fVEwzU1F0dTh6QQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtV3puZzNWMnpWMVAtOEd6WGlmSGtVZ1BQVFZpTlg2OFdER3EwUEl3VlZsMXFyMkt0NDJYcUk5SGh3S2FJcklaV091eUFHNE9jTElRdjh4WjI4YXZOMTd3SFVjdFhZQ3lISXVv?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "李대통령, 18일 트럼프와",
+      "keyword": "전용기 \"대학생 가르치려 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUjRrWktxbnFFMFNrT1VyR3FRZXptYnA3akFuZmhvY3dqbXlyMmxtc3VDN0M5c2FSeUJzRUNPRDlCamh3UXZUTWk3UXFZOVBKWGREdUpqS2psbzk3TWxlMTliZUdLanhpVWFaSTBtemp4MnVQaEVWWXI1SDFuUExEOENMSUtFME1jUWE4MVM4MFQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9jVnZ5MDVDa2JTZWN4NnlnMWZ6RFlVRllDVUlsRnpBeTFualFGdmxCYU5JR055UWtmWUI2bUN2UFNtRDhBdFF4d3ZUX19YMnVpTnpJNWN6ejdlazFZdU44cGgxS0ZEbXh1Q3hnS2o2NVgxMERPQlNJc3RR0gF6QVVfeXFMUENFbE5qWno3NTJIYjZUd1dkWDl6ak0xYmpmYWpnWV8waGZVQVRPaDFETlFJckt1SUR6RENHNGwwaExBN3J4SW1FMGVZVDV3Q1BibDBaNUJJQVRDVGVUOHZMbTd1MHo0VU1vdHhWX1JGOHZRaXNtSHJpeHc?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "李대통령, 18일 트럼프와 정상회담...순방 일정 늘어나",
+          "title": "전용기 \"대학생 가르치려 들기 전에 들었어야‥사과드린다\"",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUjRrWktxbnFFMFNrT1VyR3FRZXptYnA3akFuZmhvY3dqbXlyMmxtc3VDN0M5c2FSeUJzRUNPRDlCamh3UXZUTWk3UXFZOVBKWGREdUpqS2psbzk3TWxlMTliZUdLanhpVWFaSTBtemp4MnVQaEVWWXI1SDFuUExEOENMSUtFME1jUWE4MVM4MFQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9jVnZ5MDVDa2JTZWN4NnlnMWZ6RFlVRllDVUlsRnpBeTFualFGdmxCYU5JR055UWtmWUI2bUN2UFNtRDhBdFF4d3ZUX19YMnVpTnpJNWN6ejdlazFZdU44cGgxS0ZEbXh1Q3hnS2o2NVgxMERPQlNJc3RR0gF6QVVfeXFMUENFbE5qWno3NTJIYjZUd1dkWDl6ak0xYmpmYWpnWV8waGZVQVRPaDFETlFJckt1SUR6RENHNGwwaExBN3J4SW1FMGVZVDV3Q1BibDBaNUJJQVRDVGVUOHZMbTd1MHo0VU1vdHhWX1JGOHZRaXNtSHJpeHc?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "국민의힘, 탄핵 규탄 보고",
+      "keyword": "서울북부지법원장 사의…조희",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,16 +313,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0TG5ENlozLUJQNmIwQVdGNnR2VDNEUzk3QS1WTzlYY09URTdIbUFWZFpyU1QxbmJfeUhYaWJudmEyaThpdXIxaW5BQzFZOEhfS0VPa3o3a05jVkU?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5DZDFnUHRCcm1aSE9vUzVHLWtha19UclRTQ2NkeWJxZjNaOGdtbmpZZWY1aW10Y1JLUEhCNmhYTkkxN3d2VDhZWmZaNU1EeF9NUjVLTTFSUzFGd2k1Zk1nWUdlNGxZZW9fVEwzU1F0dTh6QQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "국민의힘, 탄핵 규탄 보고대회…“탄핵 사유 모두 거짓, 대통령 위한 ‘보복’”",
+          "title": "서울북부지법원장 사의…조희대 탄핵소추 이후 처음",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0TG5ENlozLUJQNmIwQVdGNnR2VDNEUzk3QS1WTzlYY09URTdIbUFWZFpyU1QxbmJfeUhYaWJudmEyaThpdXIxaW5BQzFZOEhfS0VPa3o3a05jVkU?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5DZDFnUHRCcm1aSE9vUzVHLWtha19UclRTQ2NkeWJxZjNaOGdtbmpZZWY1aW10Y1JLUEhCNmhYTkkxN3d2VDhZWmZaNU1EeF9NUjVLTTFSUzFGd2k1Zk1nWUdlNGxZZW9fVEwzU1F0dTh6QQ?oc=5"
         }
       ]
     },
@@ -353,7 +353,7 @@
     },
     {
       "id": 15,
-      "keyword": "'윤 탄핵심판 발언' 문형",
+      "keyword": "K팝 팬 ‘멜로니 총리 딸",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1MV2NMN3BQS29oWkd3N0pjdGhuSndodmNrUDJHVkluVGFrR2ZxVkdpVjVIX2FRelQ5MmFxTi01ZUlHaHVMaXF2VzNzblhrdjBHTnBQUTJ4NDhON3Z0blE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBiQlRUcGpmZS1lVVN0Z0RpZU1DS2Y1RXFONG1nWVdiSWhvWkhha2tSNDZHa0NWTC1XZl9xQlFwQldSbmRMWTFQNnBLOWl4RmQzbmNZeVl2cTRKQdIBX0FVX3lxTE1MelAwQk1PQVhXQVNVUXNnRGh0dGg1eGdnTXJNaU1NX2hLNHc3MmRON1Vta2FFQW5mY0VwbjBSWGlremdObHBxTW9rTkd6VWVrWXFBS0VCVzJCWS1JTk1j?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "'윤 탄핵심판 발언' 문형배, 직권남용 혐의 고발당해",
+          "title": "K팝 팬 ‘멜로니 총리 딸’의 한글 편지…“안녕하세요, LEE와 KIM”",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1MV2NMN3BQS29oWkd3N0pjdGhuSndodmNrUDJHVkluVGFrR2ZxVkdpVjVIX2FRelQ5MmFxTi01ZUlHaHVMaXF2VzNzblhrdjBHTnBQUTJ4NDhON3Z0blE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBiQlRUcGpmZS1lVVN0Z0RpZU1DS2Y1RXFONG1nWVdiSWhvWkhha2tSNDZHa0NWTC1XZl9xQlFwQldSbmRMWTFQNnBLOWl4RmQzbmNZeVl2cTRKQdIBX0FVX3lxTE1MelAwQk1PQVhXQVNVUXNnRGh0dGg1eGdnTXJNaU1NX2hLNHc3MmRON1Vta2FFQW5mY0VwbjBSWGlremdObHBxTW9rTkd6VWVrWXFBS0VCVzJCWS1JTk1j?oc=5"
         }
       ]
     }
