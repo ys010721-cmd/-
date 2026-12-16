@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 06:59:11",
+  "updated_at": "2026-12-16 07:51:57",
   "trends": [
     {
       "id": 1,
@@ -103,7 +103,7 @@
     },
     {
       "id": 5,
-      "keyword": "산타랠리",
+      "keyword": "금",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%82%B0%ED%83%80%EB%9E%A0%EB%A6%AC"
+          "url": "https://www.google.com/search?q=%EA%B8%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "산타랠리",
+          "title": "금",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%82%B0%ED%83%80%EB%9E%A0%EB%A6%AC"
+          "url": "https://www.google.com/search?q=%EA%B8%88"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "금",
+      "keyword": "직원",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EA%B8%88"
+          "url": "https://www.google.com/search?q=%EC%A7%81%EC%9B%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "금",
+          "title": "직원",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EA%B8%88"
+          "url": "https://www.google.com/search?q=%EC%A7%81%EC%9B%90"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "직원",
+      "keyword": "이은애",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%A7%81%EC%9B%90"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%9D%80%EC%95%A0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "직원",
+          "title": "이은애",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%A7%81%EC%9B%90"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%9D%80%EC%95%A0"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "이은애",
+      "keyword": "변호사",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%9D%80%EC%95%A0"
+          "url": "https://www.google.com/search?q=%EB%B3%80%ED%98%B8%EC%82%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "이은애",
+          "title": "변호사",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%9D%80%EC%95%A0"
+          "url": "https://www.google.com/search?q=%EB%B3%80%ED%98%B8%EC%82%AC"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "변호사",
+      "keyword": "두산 베어스",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%B3%80%ED%98%B8%EC%82%AC"
+          "url": "https://www.google.com/search?q=%EB%91%90%EC%82%B0%20%EB%B2%A0%EC%96%B4%EC%8A%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "변호사",
+          "title": "두산 베어스",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%B3%80%ED%98%B8%EC%82%AC"
+          "url": "https://www.google.com/search?q=%EB%91%90%EC%82%B0%20%EB%B2%A0%EC%96%B4%EC%8A%A4"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "두산 베어스",
+      "keyword": "평택시",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%91%90%EC%82%B0%20%EB%B2%A0%EC%96%B4%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%ED%8F%89%ED%83%9D%EC%8B%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "두산 베어스",
+          "title": "평택시",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%91%90%EC%82%B0%20%EB%B2%A0%EC%96%B4%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%ED%8F%89%ED%83%9D%EC%8B%9C"
         }
       ]
     },
@@ -278,7 +278,7 @@
     },
     {
       "id": 12,
-      "keyword": "李대통령, 18일 트럼프와",
+      "keyword": "이 대통령, 19일 트럼프",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUjRrWktxbnFFMFNrT1VyR3FRZXptYnA3akFuZmhvY3dqbXlyMmxtc3VDN0M5c2FSeUJzRUNPRDlCamh3UXZUTWk3UXFZOVBKWGREdUpqS2psbzk3TWxlMTliZUdLanhpVWFaSTBtemp4MnVQaEVWWXI1SDFuUExEOENMSUtFME1jUWE4MVM4MFQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5SX1huY2lSZFkxNVdUdWFvN3h3WTI3aDc5Yk5QcWQ2cFNfdEF5Y3BzbkVmbGRCdjBwU2Ffekt4YkhSbnlzTUp6TUl6ZENMbUJzXzE0UkRoX0ZXUdIBX0FVX3lxTE42bGU2Mkl6ZURBNzg3eTllTUR1RThYUDQzYW51Wk94VjBVUksxZU83dHpmZXJKbW9IZC03VlotdUJUTVV2UkFjOVE5Z3F6bTZZTVljNHJrUkV6Y0ZQNnpZ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "李대통령, 18일 트럼프와 정상회담...순방 일정 늘어나",
+          "title": "이 대통령, 19일 트럼프와 마이애미서 정상회담…“한반도 평화 공조방안 논의”",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUjRrWktxbnFFMFNrT1VyR3FRZXptYnA3akFuZmhvY3dqbXlyMmxtc3VDN0M5c2FSeUJzRUNPRDlCamh3UXZUTWk3UXFZOVBKWGREdUpqS2psbzk3TWxlMTliZUdLanhpVWFaSTBtemp4MnVQaEVWWXI1SDFuUExEOENMSUtFME1jUWE4MVM4MFQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5SX1huY2lSZFkxNVdUdWFvN3h3WTI3aDc5Yk5QcWQ2cFNfdEF5Y3BzbkVmbGRCdjBwU2Ffekt4YkhSbnlzTUp6TUl6ZENMbUJzXzE0UkRoX0ZXUdIBX0FVX3lxTE42bGU2Mkl6ZURBNzg3eTllTUR1RThYUDQzYW51Wk94VjBVUksxZU83dHpmZXJKbW9IZC03VlotdUJUTVV2UkFjOVE5Z3F6bTZZTVljNHJrUkV6Y0ZQNnpZ?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "민주 \"시국선언 진정성 안",
+      "keyword": "‘조희대 탄핵 대리인’ 이",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE96YTMwWDQ0UkZ2OUxIOVNJb3JOdDVkN1RaNFNpd0gtWHFKUkk2YUI1dGFJVnI2Uzk4aUNwX2dlaFdNakxqTzZkdlFZcWFHMkRIQjRHWlVPSm5sQmRUZEd3cmtXc1NNQ3c?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1DWGw4R3VOd0MxcnhxNlY5Mk0tOEotaGt5d2VWYjdzaTE4Q0RqRHhhOGhJNUhOemhxWFFhd3VhQmpxa1FPeTBhZUY1SFVNX1pQQlZITDRxOXljRjdQNzk1cmFRanExa3M1X0YtMVBwX2NOQQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "민주 \"시국선언 진정성 안다\"…청년층 달래기 부심",
+          "title": "‘조희대 탄핵 대리인’ 이은애 전 헌법재판관 “소추권 남용 살필 것”",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE96YTMwWDQ0UkZ2OUxIOVNJb3JOdDVkN1RaNFNpd0gtWHFKUkk2YUI1dGFJVnI2Uzk4aUNwX2dlaFdNakxqTzZkdlFZcWFHMkRIQjRHWlVPSm5sQmRUZEd3cmtXc1NNQ3c?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1DWGw4R3VOd0MxcnhxNlY5Mk0tOEotaGt5d2VWYjdzaTE4Q0RqRHhhOGhJNUhOemhxWFFhd3VhQmpxa1FPeTBhZUY1SFVNX1pQQlZITDRxOXljRjdQNzk1cmFRanExa3M1X0YtMVBwX2NOQQ?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "대구가정법원 판사들도 \"대",
+      "keyword": "\"與 의원들, 지금 대학생",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOV2hQS1luUHMxV3VkN0cwcEdKa0FQTkRQWTJ3b0JrYm1PTzlXM1FESEJpZ0duY0tqenFFSm5ZM1Q0aDZvUEZpOTVueG8yUWlHeHZwdDNJTXJhRm1xOWFQTjVGdG5QanZXSGlncmlYY0dwR0xqbm1ESEktSkNHM0dXMHBIajVZUzQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTm9QaXhJRnRidEFtSkYwMEQ1WGF6XzUxdmp5a21oZ1FmX2E1N1JtaFhzaGdhd0VWcHd1MVFIWHhMcTF3OTRVSFQyOE9pNDdvWGV2NWtEei1BV1FCR0xYblpUbEN4elNPajg4TnROTmZOaDVReGtNMTNmNFBsSE1KZzFUNk1jZw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "대구가정법원 판사들도 \"대법원장 탄핵소추 의결에 깊은 유감\" 의견 표명",
+          "title": "\"與 의원들, 지금 대학생이었다면 침묵했겠나\"…시국선언 대학생들 성토",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOV2hQS1luUHMxV3VkN0cwcEdKa0FQTkRQWTJ3b0JrYm1PTzlXM1FESEJpZ0duY0tqenFFSm5ZM1Q0aDZvUEZpOTVueG8yUWlHeHZwdDNJTXJhRm1xOWFQTjVGdG5QanZXSGlncmlYY0dwR0xqbm1ESEktSkNHM0dXMHBIajVZUzQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTm9QaXhJRnRidEFtSkYwMEQ1WGF6XzUxdmp5a21oZ1FmX2E1N1JtaFhzaGdhd0VWcHd1MVFIWHhMcTF3OTRVSFQyOE9pNDdvWGV2NWtEei1BV1FCR0xYblpUbEN4elNPajg4TnROTmZOaDVReGtNMTNmNFBsSE1KZzFUNk1jZw?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "‘조희대 탄핵 대리인’ 이",
+      "keyword": "트럼프, G20 회의 돌발",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1DWGw4R3VOd0MxcnhxNlY5Mk0tOEotaGt5d2VWYjdzaTE4Q0RqRHhhOGhJNUhOemhxWFFhd3VhQmpxa1FPeTBhZUY1SFVNX1pQQlZITDRxOXljRjdQNzk1cmFRanExa3M1X0YtMVBwX2NOQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORW5ndUFPSGJQSVVxckk1ZTB6ZTNhLUZkbi03N0NueW9BdF9LOHkzNWdXWmpCcUJIN1RmNHVRcVJyU3RmZmEtWmZtOXV2SnV6cEpJYWNjMU8xem9mZERWeHVUdWtaeUVieVAzeXVyQXRqZzBJdVY4QWNyVEpidjdfdWtn?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "‘조희대 탄핵 대리인’ 이은애 전 헌법재판관 “소추권 남용 살필 것”",
+          "title": "트럼프, G20 회의 돌발 종료…이 대통령 발언 못 했다",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1DWGw4R3VOd0MxcnhxNlY5Mk0tOEotaGt5d2VWYjdzaTE4Q0RqRHhhOGhJNUhOemhxWFFhd3VhQmpxa1FPeTBhZUY1SFVNX1pQQlZITDRxOXljRjdQNzk1cmFRanExa3M1X0YtMVBwX2NOQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORW5ndUFPSGJQSVVxckk1ZTB6ZTNhLUZkbi03N0NueW9BdF9LOHkzNWdXWmpCcUJIN1RmNHVRcVJyU3RmZmEtWmZtOXV2SnV6cEpJYWNjMU8xem9mZERWeHVUdWtaeUVieVAzeXVyQXRqZzBJdVY4QWNyVEpidjdfdWtn?oc=5"
         }
       ]
     }
