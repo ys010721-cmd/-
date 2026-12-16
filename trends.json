@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 19:31:10",
+  "updated_at": "2026-12-16 20:09:41",
   "trends": [
     {
       "id": 1,
@@ -53,7 +53,7 @@
     },
     {
       "id": 3,
-      "keyword": "fifa 인터컨티넨털컵",
+      "keyword": "sk스퀘어",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,16 +63,16 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=fifa%20%EC%9D%B8%ED%84%B0%EC%BB%A8%ED%8B%B0%EB%84%A8%ED%84%B8%EC%BB%B5"
+          "url": "https://www.google.com/search?q=sk%EC%8A%A4%ED%80%98%EC%96%B4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "fifa 인터컨티넨털컵",
+          "title": "sk스퀘어",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=fifa%20%EC%9D%B8%ED%84%B0%EC%BB%A8%ED%8B%B0%EB%84%A8%ED%84%B8%EC%BB%B5"
+          "url": "https://www.google.com/search?q=sk%EC%8A%A4%ED%80%98%EC%96%B4"
         }
       ]
     },
@@ -253,126 +253,126 @@
     },
     {
       "id": 11,
-      "keyword": "ë ì¤ë°ì´",
+      "keyword": "‘시국선언문 복붙 발언’ ",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "x": 67
+        "naver": 67
       },
       "badges": [
         {
-          "site": "x",
-          "label": "X 트렌드 1위",
-          "url": "https://x.com/search?q=%C3%AB%C2%91%C2%A0%C3%AC%C2%8A%C2%A4%C3%AB%C2%8D%C2%B0%C3%AC%C2%9D%C2%B4"
+          "site": "naver",
+          "label": "네이버·뉴스 1위",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YZ1dtNmJSTG9ucXMwSkdUNF9VSGlObEJZZW5jNnBKQTlnQU5vdDl2SlF1THNRbjRuRUpzYzBMekdRXzVmaHp5N0RGR3l3Z0I5TEt1NlJiNmRjWW1ib3VUV2s2a3YwRUt4aEliUVZFVXh6bHRk?oc=5"
         }
       ],
       "posts": [
         {
-          "site": "x",
-          "board": "X 트렌드 1위",
-          "title": "ë ì¤ë°ì´",
-          "meta": "X 트렌드 1위",
-          "url": "https://x.com/search?q=%C3%AB%C2%91%C2%A0%C3%AC%C2%8A%C2%A4%C3%AB%C2%8D%C2%B0%C3%AC%C2%9D%C2%B4"
+          "site": "naver",
+          "board": "네이버·뉴스 1위",
+          "title": "‘시국선언문 복붙 발언’ 하루 만에 “사과”…탄핵 역풍에 몸낮춘 민주",
+          "meta": "네이버·뉴스 1위",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YZ1dtNmJSTG9ucXMwSkdUNF9VSGlObEJZZW5jNnBKQTlnQU5vdDl2SlF1THNRbjRuRUpzYzBMekdRXzVmaHp5N0RGR3l3Z0I5TEt1NlJiNmRjWW1ib3VUV2s2a3YwRUt4aEliUVZFVXh6bHRk?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "ê¼¬ë¤ 1811",
+      "keyword": "미한 18일 네 번째 정상",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "x": 64
+        "naver": 64
       },
       "badges": [
         {
-          "site": "x",
-          "label": "X 트렌드 2위",
-          "url": "https://x.com/search?q=%C3%AA%C2%BC%C2%AC%C3%AB%C2%93%C2%A4%201811"
+          "site": "naver",
+          "label": "네이버·뉴스 2위",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9pQjM5WHVGVkhHZGN6TGM4WTRrdXoyT3hudUlUX29GaHp4YVl1MmlHSGNXUld1QW9Ja05zSURIOHRwcE5BX1JSQXo5dnRweXk00gFTQVVfeXFMTUpiYmdqTzdPUGRKTkNVZzJMZmpWZlNpZmRWNTg2ektZWWtCc29oZ0owUm5fWk5INXVXeWNaNFNIeml4Zkk2QjZFbmQzMUxYam9TQlk?oc=5"
         }
       ],
       "posts": [
         {
-          "site": "x",
-          "board": "X 트렌드 2위",
-          "title": "ê¼¬ë¤ 1811",
-          "meta": "X 트렌드 2위",
-          "url": "https://x.com/search?q=%C3%AA%C2%BC%C2%AC%C3%AB%C2%93%C2%A4%201811"
+          "site": "naver",
+          "board": "네이버·뉴스 2위",
+          "title": "미한 18일 네 번째 정상회담…핵잠수함·전작권·대미 투자 등 현안 산적",
+          "meta": "네이버·뉴스 2위",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9pQjM5WHVGVkhHZGN6TGM4WTRrdXoyT3hudUlUX29GaHp4YVl1MmlHSGNXUld1QW9Ja05zSURIOHRwcE5BX1JSQXo5dnRweXk00gFTQVVfeXFMTUpiYmdqTzdPUGRKTkNVZzJMZmpWZlNpZmRWNTg2ektZWWtCc29oZ0owUm5fWk5INXVXeWNaNFNIeml4Zkk2QjZFbmQzMUxYam9TQlk?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "ìììë",
+      "keyword": "헌재, 17일 전원재판부 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "x": 61
+        "naver": 61
       },
       "badges": [
         {
-          "site": "x",
-          "label": "X 트렌드 3위",
-          "url": "https://x.com/search?q=%C3%AC%C2%95%C2%84%C3%AC%C2%8B%C2%9C%C3%AC%C2%95%C2%84%C3%AB%C2%82%C2%98"
+          "site": "naver",
+          "label": "네이버·뉴스 3위",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wUEQtWkhhZGxLa1lQMHQtcksyODRkYkpxOUpaSHctb0tMQkFhM0ZONTQwTWVCTFF0X3JLcXpXNnd4MU1Yc2U1QXE0Qk5ibjBPRFFiOGI3V3VVQdIBX0FVX3lxTE9naXh3cG5fcmc4MFBwT1JoZzZaZlZtQTBhUG12T25ySTg2cUxzSFVTRnlPZDBianhuanVSakhuYUlCSTRtbWg1eUxYV1Q4QjRvVDhybnE3Z1IxTzdjQkdR?oc=5"
         }
       ],
       "posts": [
         {
-          "site": "x",
-          "board": "X 트렌드 3위",
-          "title": "ìììë",
-          "meta": "X 트렌드 3위",
-          "url": "https://x.com/search?q=%C3%AC%C2%95%C2%84%C3%AC%C2%8B%C2%9C%C3%AC%C2%95%C2%84%C3%AB%C2%82%C2%98"
+          "site": "naver",
+          "board": "네이버·뉴스 3위",
+          "title": "헌재, 17일 전원재판부 평의 “탄핵심판 진행 논의”",
+          "meta": "네이버·뉴스 3위",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wUEQtWkhhZGxLa1lQMHQtcksyODRkYkpxOUpaSHctb0tMQkFhM0ZONTQwTWVCTFF0X3JLcXpXNnd4MU1Yc2U1QXE0Qk5ibjBPRFFiOGI3V3VVQdIBX0FVX3lxTE9naXh3cG5fcmc4MFBwT1JoZzZaZlZtQTBhUG12T25ySTg2cUxzSFVTRnlPZDBianhuanVSakhuYUlCSTRtbWg1eUxYV1Q4QjRvVDhybnE3Z1IxTzdjQkdR?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "ìí¬ë¦¿ìì¦",
+      "keyword": "‘조희대 탄핵’ 정국 첫 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "x": 58
+        "naver": 58
       },
       "badges": [
         {
-          "site": "x",
-          "label": "X 트렌드 4위",
-          "url": "https://x.com/search?q=%C3%AC%C2%8B%C2%9C%C3%AD%C2%81%C2%AC%C3%AB%C2%A6%C2%BF%C3%AC%C2%9B%C2%8C%C3%AC%C2%A6%C2%88"
+          "site": "naver",
+          "label": "네이버·뉴스 4위",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZMGJIcVZmSmhuSGpRR294N1A0VEZrb2hqN0pCeW5Ea2hOWEZDVURUdWw1ek1jczZXaXVMbmlfM3hjQ1Q5MmZja0F2U2ZjTm5GMVFOSXZ4M3Y5RnZNekdUMWFCOHdGWU9qd1RCYTNLbnNFZw?oc=5"
         }
       ],
       "posts": [
         {
-          "site": "x",
-          "board": "X 트렌드 4위",
-          "title": "ìí¬ë¦¿ìì¦",
-          "meta": "X 트렌드 4위",
-          "url": "https://x.com/search?q=%C3%AC%C2%8B%C2%9C%C3%AD%C2%81%C2%AC%C3%AB%C2%A6%C2%BF%C3%AC%C2%9B%C2%8C%C3%AC%C2%A6%C2%88"
+          "site": "naver",
+          "board": "네이버·뉴스 4위",
+          "title": "‘조희대 탄핵’ 정국 첫 법원장 사의…법관 ‘연쇄 사직’ 이어질까",
+          "meta": "네이버·뉴스 4위",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZMGJIcVZmSmhuSGpRR294N1A0VEZrb2hqN0pCeW5Ea2hOWEZDVURUdWw1ek1jczZXaXVMbmlfM3hjQ1Q5MmZja0F2U2ZjTm5GMVFOSXZ4M3Y5RnZNekdUMWFCOHdGWU9qd1RCYTNLbnNFZw?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "ì¸í¼ëí°",
+      "keyword": "밤사이 강원 산간 또 폭설",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "x": 55
+        "naver": 55
       },
       "badges": [
         {
-          "site": "x",
-          "label": "X 트렌드 5위",
-          "url": "https://x.com/search?q=%C3%AC%C2%9D%C2%B8%C3%AD%C2%94%C2%BC%C3%AB%C2%8B%C2%88%C3%AD%C2%8B%C2%B0"
+          "site": "naver",
+          "label": "네이버·뉴스 5위",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Yblh0RmZCOHVrMlg5WF9rZkV6WEZ0bG5DdlVyOF9paHVkbFpPTklCSjZqbVl1bENoVF94SkotemZxM0k5MUpHU1ZvaGE4cVFyV3lkME9Hclp1d3NjS3c?oc=5"
         }
       ],
       "posts": [
         {
-          "site": "x",
-          "board": "X 트렌드 5위",
-          "title": "ì¸í¼ëí°",
-          "meta": "X 트렌드 5위",
-          "url": "https://x.com/search?q=%C3%AC%C2%9D%C2%B8%C3%AD%C2%94%C2%BC%C3%AB%C2%8B%C2%88%C3%AD%C2%8B%C2%B0"
+          "site": "naver",
+          "board": "네이버·뉴스 5위",
+          "title": "밤사이 강원 산간 또 폭설...다음 주까지 '눈·추위' 반복",
+          "meta": "네이버·뉴스 5위",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Yblh0RmZCOHVrMlg5WF9rZkV6WEZ0bG5DdlVyOF9paHVkbFpPTklCSjZqbVl1bENoVF94SkotemZxM0k5MUpHU1ZvaGE4cVFyV3lkME9Hclp1d3NjS3c?oc=5"
         }
       ]
     }
