@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-16 12:40:17",
+  "updated_at": "2026-12-16 13:37:53",
   "trends": [
     {
       "id": 1,
-      "keyword": "이화영",
+      "keyword": "너구리",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%ED%99%94%EC%98%81"
+          "url": "https://www.google.com/search?q=%EB%84%88%EA%B5%AC%EB%A6%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "이화영",
+          "title": "너구리",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%ED%99%94%EC%98%81"
+          "url": "https://www.google.com/search?q=%EB%84%88%EA%B5%AC%EB%A6%AC"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "lck 어워즈",
+      "keyword": "압구정현대3차아파트",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=lck%20%EC%96%B4%EC%9B%8C%EC%A6%88"
+          "url": "https://www.google.com/search?q=%EC%95%95%EA%B5%AC%EC%A0%95%ED%98%84%EB%8C%803%EC%B0%A8%EC%95%84%ED%8C%8C%ED%8A%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "lck 어워즈",
+          "title": "압구정현대3차아파트",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=lck%20%EC%96%B4%EC%9B%8C%EC%A6%88"
+          "url": "https://www.google.com/search?q=%EC%95%95%EA%B5%AC%EC%A0%95%ED%98%84%EB%8C%803%EC%B0%A8%EC%95%84%ED%8C%8C%ED%8A%B8"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "서초구",
+      "keyword": "정읍시",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%84%9C%EC%B4%88%EA%B5%AC"
+          "url": "https://www.google.com/search?q=%EC%A0%95%EC%9D%8D%EC%8B%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "서초구",
+          "title": "정읍시",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%84%9C%EC%B4%88%EA%B5%AC"
+          "url": "https://www.google.com/search?q=%EC%A0%95%EC%9D%8D%EC%8B%9C"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "하워드 러트닉",
+      "keyword": "금융감독원",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%ED%95%98%EC%9B%8C%EB%93%9C%20%EB%9F%AC%ED%8A%B8%EB%8B%89"
+          "url": "https://www.google.com/search?q=%EA%B8%88%EC%9C%B5%EA%B0%90%EB%8F%85%EC%9B%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "하워드 러트닉",
+          "title": "금융감독원",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%ED%95%98%EC%9B%8C%EB%93%9C%20%EB%9F%AC%ED%8A%B8%EB%8B%89"
+          "url": "https://www.google.com/search?q=%EA%B8%88%EC%9C%B5%EA%B0%90%EB%8F%85%EC%9B%90"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "스마일게이트",
+      "keyword": "공공기관",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%8A%A4%EB%A7%88%EC%9D%BC%EA%B2%8C%EC%9D%B4%ED%8A%B8"
+          "url": "https://www.google.com/search?q=%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "스마일게이트",
+          "title": "공공기관",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%8A%A4%EB%A7%88%EC%9D%BC%EA%B2%8C%EC%9D%B4%ED%8A%B8"
+          "url": "https://www.google.com/search?q=%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "mc몽",
+      "keyword": "부모",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=mc%EB%AA%BD"
+          "url": "https://www.google.com/search?q=%EB%B6%80%EB%AA%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "mc몽",
+          "title": "부모",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=mc%EB%AA%BD"
+          "url": "https://www.google.com/search?q=%EB%B6%80%EB%AA%A8"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "대구 벚꽃",
+      "keyword": "이화영",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B5%AC%20%EB%B2%9A%EA%BD%83"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%ED%99%94%EC%98%81"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "대구 벚꽃",
+          "title": "이화영",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B5%AC%20%EB%B2%9A%EA%BD%83"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%ED%99%94%EC%98%81"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "india national",
+      "keyword": "lck 어워즈",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=india%20national%20cricket%20team%20vs%20sri%20lanka%20national%20cricket%20team"
+          "url": "https://www.google.com/search?q=lck%20%EC%96%B4%EC%9B%8C%EC%A6%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "india national cricket team vs sri lanka national cricket team",
+          "title": "lck 어워즈",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=india%20national%20cricket%20team%20vs%20sri%20lanka%20national%20cricket%20team"
+          "url": "https://www.google.com/search?q=lck%20%EC%96%B4%EC%9B%8C%EC%A6%88"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "한강 벨트",
+      "keyword": "서초구",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B0%95%20%EB%B2%A8%ED%8A%B8"
+          "url": "https://www.google.com/search?q=%EC%84%9C%EC%B4%88%EA%B5%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "한강 벨트",
+          "title": "서초구",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B0%95%20%EB%B2%A8%ED%8A%B8"
+          "url": "https://www.google.com/search?q=%EC%84%9C%EC%B4%88%EA%B5%AC"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "스파이더맨",
+      "keyword": "스마일게이트",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%8A%A4%ED%8C%8C%EC%9D%B4%EB%8D%94%EB%A7%A8"
+          "url": "https://www.google.com/search?q=%EC%8A%A4%EB%A7%88%EC%9D%BC%EA%B2%8C%EC%9D%B4%ED%8A%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "스파이더맨",
+          "title": "스마일게이트",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%8A%A4%ED%8C%8C%EC%9D%B4%EB%8D%94%EB%A7%A8"
+          "url": "https://www.google.com/search?q=%EC%8A%A4%EB%A7%88%EC%9D%BC%EA%B2%8C%EC%9D%B4%ED%8A%B8"
         }
       ]
     },
@@ -278,7 +278,7 @@
     },
     {
       "id": 12,
-      "keyword": "‘시국선언문 복붙 발언’ ",
+      "keyword": "이 대통령, 시진핑과 16",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YZ1dtNmJSTG9ucXMwSkdUNF9VSGlObEJZZW5jNnBKQTlnQU5vdDl2SlF1THNRbjRuRUpzYzBMekdRXzVmaHp5N0RGR3l3Z0I5TEt1NlJiNmRjWW1ib3VUV2s2a3YwRUt4aEliUVZFVXh6bHRk?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9KVmhManpBTGJGblJmaksxZ3JwWFh0THZ3S3FNS0FOdFBoblhtYWZMTndjNnNKVmNnZVFtY3Q2djUyWmtySnl4R01GN0pzUTc3dmYyVTBYcG9sYlkwUEl5TWhWLUwzZTBfTm1v?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "‘시국선언문 복붙 발언’ 하루 만에 “사과”…탄핵 역풍에 몸낮춘 민주",
+          "title": "이 대통령, 시진핑과 16분 회동 “한반도 평화에 중국 역할 당부”",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YZ1dtNmJSTG9ucXMwSkdUNF9VSGlObEJZZW5jNnBKQTlnQU5vdDl2SlF1THNRbjRuRUpzYzBMekdRXzVmaHp5N0RGR3l3Z0I5TEt1NlJiNmRjWW1ib3VUV2s2a3YwRUt4aEliUVZFVXh6bHRk?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9KVmhManpBTGJGblJmaksxZ3JwWFh0THZ3S3FNS0FOdFBoblhtYWZMTndjNnNKVmNnZVFtY3Q2djUyWmtySnl4R01GN0pzUTc3dmYyVTBYcG9sYlkwUEl5TWhWLUwzZTBfTm1v?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "이 대통령, 시진핑과 16",
+      "keyword": "합참 “북한, 서해상으로 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9KVmhManpBTGJGblJmaksxZ3JwWFh0THZ3S3FNS0FOdFBoblhtYWZMTndjNnNKVmNnZVFtY3Q2djUyWmtySnl4R01GN0pzUTc3dmYyVTBYcG9sYlkwUEl5TWhWLUwzZTBfTm1v?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjQkZ5bW9HTElzQmlXTDNBXy1GOEJGT1RxMjc5UHZ3UE9ISlhrOGZIMUxfdmljVGg1Vk56SUl4eEFGRmFuc2JHYjRFeFJ6SjkwN1NmUTJzY0t3Yl9ZaU81QVYycWFwY2h2?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "이 대통령, 시진핑과 16분 회동 “한반도 평화에 중국 역할 당부”",
+          "title": "합참 “북한, 서해상으로 근거리 탄도미사일 포함 여러 발 발사”",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9KVmhManpBTGJGblJmaksxZ3JwWFh0THZ3S3FNS0FOdFBoblhtYWZMTndjNnNKVmNnZVFtY3Q2djUyWmtySnl4R01GN0pzUTc3dmYyVTBYcG9sYlkwUEl5TWhWLUwzZTBfTm1v?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjQkZ5bW9HTElzQmlXTDNBXy1GOEJGT1RxMjc5UHZ3UE9ISlhrOGZIMUxfdmljVGg1Vk56SUl4eEFGRmFuc2JHYjRFeFJ6SjkwN1NmUTJzY0t3Yl9ZaU81QVYycWFwY2h2?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "北, 서해로 탄도미사일…G",
+      "keyword": "‘시국선언문 복붙 발언’ ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcHRaRklJTHF0Y0FLWTdiNnB3SFhOc3dqSjFESFQ5VGtQc05tV25NRUp0bXhEeHkwZUdUVFZQMkprclRYNlNmOFhta1JxOXlKTVZKc0pEazZibjBVcVltNnRtOFViOUVWNkdUeURIZ0E1T0M2SlFpdE1hcnhFSjllNVZ6T3NKVTBJQnYxN3N4eGFQdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YZ1dtNmJSTG9ucXMwSkdUNF9VSGlObEJZZW5jNnBKQTlnQU5vdDl2SlF1THNRbjRuRUpzYzBMekdRXzVmaHp5N0RGR3l3Z0I5TEt1NlJiNmRjWW1ib3VUV2s2a3YwRUt4aEliUVZFVXh6bHRk?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "北, 서해로 탄도미사일…G20서 美·中 한반도 논의 직후 발사",
+          "title": "‘시국선언문 복붙 발언’ 하루 만에 “사과”…탄핵 역풍에 몸낮춘 민주",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcHRaRklJTHF0Y0FLWTdiNnB3SFhOc3dqSjFESFQ5VGtQc05tV25NRUp0bXhEeHkwZUdUVFZQMkprclRYNlNmOFhta1JxOXlKTVZKc0pEazZibjBVcVltNnRtOFViOUVWNkdUeURIZ0E1T0M2SlFpdE1hcnhFSjllNVZ6T3NKVTBJQnYxN3N4eGFQdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YZ1dtNmJSTG9ucXMwSkdUNF9VSGlObEJZZW5jNnBKQTlnQU5vdDl2SlF1THNRbjRuRUpzYzBMekdRXzVmaHp5N0RGR3l3Z0I5TEt1NlJiNmRjWW1ib3VUV2s2a3YwRUt4aEliUVZFVXh6bHRk?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "이 대통령, 강금실 등 임",
+      "keyword": "\"삼성 지분 15% 내놔라",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1qQmpBMFl0ZDVRcG5RM21xVEJzUnY2UUlCUUV6VkxLbURKd1drTGEtY1B1QUZKWG9mOVFBOTFPUnRSazRIRW1rOWhtbnBGM1FTS0NYd1VCTUNHaXFldEE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE82b1pDUFZCWndGU0pTTmwxdl9zWS1YYTQzWDJmN25vbGNBTExDbnlEOS1NNDE2Z2dXZGs3Zi1sSWRYdW1lSnpxYkppVVJ5UzZLLURZM1ZxMDk?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "이 대통령, 강금실 등 임명 수순...지지율 첫 20%대",
+          "title": "\"삼성 지분 15% 내놔라\"…러트닉 美상무 무리수에 일촉즉발 있었다",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1qQmpBMFl0ZDVRcG5RM21xVEJzUnY2UUlCUUV6VkxLbURKd1drTGEtY1B1QUZKWG9mOVFBOTFPUnRSazRIRW1rOWhtbnBGM1FTS0NYd1VCTUNHaXFldEE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE82b1pDUFZCWndGU0pTTmwxdl9zWS1YYTQzWDJmN25vbGNBTExDbnlEOS1NNDE2Z2dXZGs3Zi1sSWRYdW1lSnpxYkppVVJ5UzZLLURZM1ZxMDk?oc=5"
         }
       ]
     }
