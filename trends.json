@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-16 15:53:34",
+  "updated_at": "2026-12-16 16:23:45",
   "trends": [
     {
       "id": 1,
-      "keyword": "양현종",
+      "keyword": "psg 대 마멜로디 선다운",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%96%91%ED%98%84%EC%A2%85"
+          "url": "https://www.google.com/search?q=psg%20%EB%8C%80%20%EB%A7%88%EB%A9%9C%EB%A1%9C%EB%94%94%20%EC%84%A0%EB%8B%A4%EC%9A%B4%EC%A6%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "양현종",
+          "title": "psg 대 마멜로디 선다운즈",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%96%91%ED%98%84%EC%A2%85"
+          "url": "https://www.google.com/search?q=psg%20%EB%8C%80%20%EB%A7%88%EB%A9%9C%EB%A1%9C%EB%94%94%20%EC%84%A0%EB%8B%A4%EC%9A%B4%EC%A6%88"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "대학",
+      "keyword": "근로장려금",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%99"
+          "url": "https://www.google.com/search?q=%EA%B7%BC%EB%A1%9C%EC%9E%A5%EB%A0%A4%EA%B8%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "대학",
+          "title": "근로장려금",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%99"
+          "url": "https://www.google.com/search?q=%EA%B7%BC%EB%A1%9C%EC%9E%A5%EB%A0%A4%EA%B8%88"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "진중권",
+      "keyword": "양현종",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%A7%84%EC%A4%91%EA%B6%8C"
+          "url": "https://www.google.com/search?q=%EC%96%91%ED%98%84%EC%A2%85"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "진중권",
+          "title": "양현종",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%A7%84%EC%A4%91%EA%B6%8C"
+          "url": "https://www.google.com/search?q=%EC%96%91%ED%98%84%EC%A2%85"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "비야디",
+      "keyword": "대학",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%B9%84%EC%95%BC%EB%94%94"
+          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%99"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "비야디",
+          "title": "대학",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%B9%84%EC%95%BC%EB%94%94"
+          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%99"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "정유미",
+      "keyword": "진중권",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%A0%95%EC%9C%A0%EB%AF%B8"
+          "url": "https://www.google.com/search?q=%EC%A7%84%EC%A4%91%EA%B6%8C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "정유미",
+          "title": "진중권",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%A0%95%EC%9C%A0%EB%AF%B8"
+          "url": "https://www.google.com/search?q=%EC%A7%84%EC%A4%91%EA%B6%8C"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "이재명",
+      "keyword": "비야디",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%9E%AC%EB%AA%85"
+          "url": "https://www.google.com/search?q=%EB%B9%84%EC%95%BC%EB%94%94"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "이재명",
+          "title": "비야디",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%9E%AC%EB%AA%85"
+          "url": "https://www.google.com/search?q=%EB%B9%84%EC%95%BC%EB%94%94"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "압구정 현대 3 차 아파트",
+      "keyword": "정유미",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%95%95%EA%B5%AC%EC%A0%95%20%ED%98%84%EB%8C%80%203%20%EC%B0%A8%20%EC%95%84%ED%8C%8C%ED%8A%B8"
+          "url": "https://www.google.com/search?q=%EC%A0%95%EC%9C%A0%EB%AF%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "압구정 현대 3 차 아파트",
+          "title": "정유미",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%95%95%EA%B5%AC%EC%A0%95%20%ED%98%84%EB%8C%80%203%20%EC%B0%A8%20%EC%95%84%ED%8C%8C%ED%8A%B8"
+          "url": "https://www.google.com/search?q=%EC%A0%95%EC%9C%A0%EB%AF%B8"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "서유정",
+      "keyword": "이재명",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%84%9C%EC%9C%A0%EC%A0%95"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%9E%AC%EB%AA%85"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "서유정",
+          "title": "이재명",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%84%9C%EC%9C%A0%EC%A0%95"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%9E%AC%EB%AA%85"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "배두나",
+      "keyword": "압구정 현대 3 차 아파트",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%B0%B0%EB%91%90%EB%82%98"
+          "url": "https://www.google.com/search?q=%EC%95%95%EA%B5%AC%EC%A0%95%20%ED%98%84%EB%8C%80%203%20%EC%B0%A8%20%EC%95%84%ED%8C%8C%ED%8A%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "배두나",
+          "title": "압구정 현대 3 차 아파트",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%B0%B0%EB%91%90%EB%82%98"
+          "url": "https://www.google.com/search?q=%EC%95%95%EA%B5%AC%EC%A0%95%20%ED%98%84%EB%8C%80%203%20%EC%B0%A8%20%EC%95%84%ED%8C%8C%ED%8A%B8"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "너구리",
+      "keyword": "서유정",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%84%88%EA%B5%AC%EB%A6%AC"
+          "url": "https://www.google.com/search?q=%EC%84%9C%EC%9C%A0%EC%A0%95"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "너구리",
+          "title": "서유정",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%84%88%EA%B5%AC%EB%A6%AC"
+          "url": "https://www.google.com/search?q=%EC%84%9C%EC%9C%A0%EC%A0%95"
         }
       ]
     },
@@ -278,7 +278,7 @@
     },
     {
       "id": 12,
-      "keyword": "‘바닥이 안 보인다’, 이",
+      "keyword": "“러트닉 미 상무, 지난해",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14WDRCeU5GM3lmNl9aeF9JQ0RUT2YxdnlyemlKWk4tNTg3UjM1RHZWX1dKNnVQejlhQzEzUk9HVDZzVWVhbTd0cEs5NlRoWkE2UzhybXhQWlFuUdIBX0FVX3lxTE1IZzNYQmQzVlBueVNFVWJtVjhMcHJLTE00RFpudTZVTDNNd2pMWnhzTVNZUXRCTkluaFVkT2hCVW5rRVdfRlRBUm9pUlhQMnFPdm5CU01KXzlYc09lVzF3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAtbFFGT1pBaDFMTjZVVUVMTkZMaDk3Nk03YU5CbjZnVkxJc1FoZzlQSE51OHp5cDdNS09MUkEybUdNZ2ZfYnZ0M0tzSkt5UnBPdy05ZmVKLWpkU1hqQTFsTE9FVUNVbGtFQlFNRElkYw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "‘바닥이 안 보인다’, 이재명 정부 레임덕 위기···“대통령 스타일·국정기조 전환해야”",
+          "title": "“러트닉 미 상무, 지난해 삼성 지분 15% 요구…이 대통령 격노”",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14WDRCeU5GM3lmNl9aeF9JQ0RUT2YxdnlyemlKWk4tNTg3UjM1RHZWX1dKNnVQejlhQzEzUk9HVDZzVWVhbTd0cEs5NlRoWkE2UzhybXhQWlFuUdIBX0FVX3lxTE1IZzNYQmQzVlBueVNFVWJtVjhMcHJLTE00RFpudTZVTDNNd2pMWnhzTVNZUXRCTkluaFVkT2hCVW5rRVdfRlRBUm9pUlhQMnFPdm5CU01KXzlYc09lVzF3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAtbFFGT1pBaDFMTjZVVUVMTkZMaDk3Nk03YU5CbjZnVkxJc1FoZzlQSE51OHp5cDdNS09MUkEybUdNZ2ZfYnZ0M0tzSkt5UnBPdy05ZmVKLWpkU1hqQTFsTE9FVUNVbGtFQlFNRElkYw?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "한·미 정상회담, 전작권 ",
+      "keyword": "북한, 엿새만에 탄도미사일",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fYURoYUxkb0xQQlNILWdyT2JwRHdrTmVONWpTWkJseHRPLW9RUlZtdTJ4N0IyUWEtTXdBT004WFlpSmNLajR6RXJoVVN3WE5QNWRHOTdnVE1KUdIBX0FVX3lxTFBZUFVSUVpCVFhKcUNXRnlNUWc2SWtlSktaYWpUR2dGbUotVUNHcDlPSlJ2RW9hcHZ5Q2pvWUV0RzlPdEp6VFdsOE0zZDVnVnhINDhES0tqQmN3SV9aTVVF?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5qN0ZHT1ZSSnRheF9vV2Z6YVJTR1JFRTRmQThndFBSTE5ybkNQMDRIQVV2Vk5WOFJRTkRWcDFETzFVblM4R28yaVU4UFZqQm9D0gFTQVVfeXFMTjNYWWhaVFVneEpGRW1EM1VCYkl2bXoyaWNrWEJkV3hramRWNjlXZXF0a2hBczJiNzRvTUtTbG9SMHhVcnhfY1RIcHZjQzkyZGppX1E?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "한·미 정상회담, 전작권 담판하나…미국 “전환 후 주한미군 독립적인 영공통과권 달라”",
+          "title": "북한, 엿새만에 탄도미사일 발사…미한 정상회담 일정 직후",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fYURoYUxkb0xQQlNILWdyT2JwRHdrTmVONWpTWkJseHRPLW9RUlZtdTJ4N0IyUWEtTXdBT004WFlpSmNLajR6RXJoVVN3WE5QNWRHOTdnVE1KUdIBX0FVX3lxTFBZUFVSUVpCVFhKcUNXRnlNUWc2SWtlSktaYWpUR2dGbUotVUNHcDlPSlJ2RW9hcHZ5Q2pvWUV0RzlPdEp6VFdsOE0zZDVnVnhINDhES0tqQmN3SV9aTVVF?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5qN0ZHT1ZSSnRheF9vV2Z6YVJTR1JFRTRmQThndFBSTE5ybkNQMDRIQVV2Vk5WOFJRTkRWcDFETzFVblM4R28yaVU4UFZqQm9D0gFTQVVfeXFMTjNYWWhaVFVneEpGRW1EM1VCYkl2bXoyaWNrWEJkV3hramRWNjlXZXF0a2hBczJiNzRvTUtTbG9SMHhVcnhfY1RIcHZjQzkyZGppX1E?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "\"美 러트닉, 작년 정상회",
+      "keyword": "‘수도권 잔류 최소화’ 2",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTWxxRmtuV3JuLXdPV1VUY0pJRGNUQ285NDVwcGJjQ0tDNjk3aVlEMVp1SHY2bnA4UlRQemUzdnlMTU1jczFWQkpUZU5tbmNmTXJCOFU1Yl90UjNrVDFxMHpFaTg5cjBzSy0ycWlMaUU5MUFEeWlMTlMzOWVDbzYwUmQ5NG1yT244aUZVTGRhRkIzLWsxamFISkc5RnlZUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcGhCdWJGNkVJdFhVMkhaM3dHMnJyQ0laalpLTGowMExhSWhtODlBVHdMRFVlMEdQWElCcWFtRHJsMEJXeEVxMUlDQ1pwN1UzdDVTek5JbXVENkZoYkUyMVp0R3REODZValdxLW5yWWxwUUFHSHJZVXpXQm9qakNzYUt6UFFiUGRR?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "\"美 러트닉, 작년 정상회담 직전 李대통령에 삼성 지분 15% 요구\"",
+          "title": "‘수도권 잔류 최소화’ 2차 공공기관 지방 이전 청사진 23일 나온다",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTWxxRmtuV3JuLXdPV1VUY0pJRGNUQ285NDVwcGJjQ0tDNjk3aVlEMVp1SHY2bnA4UlRQemUzdnlMTU1jczFWQkpUZU5tbmNmTXJCOFU1Yl90UjNrVDFxMHpFaTg5cjBzSy0ycWlMaUU5MUFEeWlMTlMzOWVDbzYwUmQ5NG1yT244aUZVTGRhRkIzLWsxamFISkc5RnlZUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcGhCdWJGNkVJdFhVMkhaM3dHMnJyQ0laalpLTGowMExhSWhtODlBVHdMRFVlMEdQWElCcWFtRHJsMEJXeEVxMUlDQ1pwN1UzdDVTek5JbXVENkZoYkUyMVp0R3REODZValdxLW5yWWxwUUFHSHJZVXpXQm9qakNzYUt6UFFiUGRR?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "합참 “북한, 서해상으로 ",
+      "keyword": "[날씨] 전국 대부분 강풍",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjQkZ5bW9HTElzQmlXTDNBXy1GOEJGT1RxMjc5UHZ3UE9ISlhrOGZIMUxfdmljVGg1Vk56SUl4eEFGRmFuc2JHYjRFeFJ6SjkwN1NmUTJzY0t3Yl9ZaU81QVYycWFwY2h2?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4xeEJmRWE3bng5OGZrbTNTTTgzMC1GeWRydE0tUEZXaE5sN0ppbzM4VFFqRDBRLTRYQUg4dEZacHRVLS1NZWFick0tbk5VOTV5VmRyR1REZWxqLVJvVEpMbFQwaE1xM2w2U1p0TmNvTWFTTlpVTXlJSdIBeEFVX3lxTE5sUWlsR2tQOHhaSjRrNTNTZVJiYTE4aUFYVWtnMGVBdS1jTFQ3VmJzdG9SOWNZQ08tM19ILTNFZkxCVE9oa2JjRWVaWW1QNGEzTVl2SGpiWExkcVh6WGhHSFFuZVE0QVJTM3MwWndSOVhaXzZnUFYzYg?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "합참 “북한, 서해상으로 근거리 탄도미사일 포함 여러 발 발사”",
+          "title": "[날씨] 전국 대부분 강풍에 비‥도로 살얼음 주의",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjQkZ5bW9HTElzQmlXTDNBXy1GOEJGT1RxMjc5UHZ3UE9ISlhrOGZIMUxfdmljVGg1Vk56SUl4eEFGRmFuc2JHYjRFeFJ6SjkwN1NmUTJzY0t3Yl9ZaU81QVYycWFwY2h2?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4xeEJmRWE3bng5OGZrbTNTTTgzMC1GeWRydE0tUEZXaE5sN0ppbzM4VFFqRDBRLTRYQUg4dEZacHRVLS1NZWFick0tbk5VOTV5VmRyR1REZWxqLVJvVEpMbFQwaE1xM2w2U1p0TmNvTWFTTlpVTXlJSdIBeEFVX3lxTE5sUWlsR2tQOHhaSjRrNTNTZVJiYTE4aUFYVWtnMGVBdS1jTFQ3VmJzdG9SOWNZQ08tM19ILTNFZkxCVE9oa2JjRWVaWW1QNGEzTVl2SGpiWExkcVh6WGhHSFFuZVE0QVJTM3MwWndSOVhaXzZnUFYzYg?oc=5"
         }
       ]
     }
