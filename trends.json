@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-16 02:55:05",
+  "updated_at": "2026-12-16 03:29:40",
   "trends": [
     {
       "id": 1,
-      "keyword": "시장",
+      "keyword": "sk하이닉스 자사주 매입 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%8B%9C%EC%9E%A5"
+          "url": "https://www.google.com/search?q=sk%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%20%EC%9E%90%EC%82%AC%EC%A3%BC%20%EB%A7%A4%EC%9E%85%20%EC%A2%85%EB%A3%8C%EC%99%80%20%EC%B5%9C%EA%B7%BC%20%EC%BD%94%EC%8A%A4%ED%94%BC%20%ED%95%98%EB%9D%BD%20%EC%9B%90%EC%9D%B8%20%EB%B0%8F%20%EC%A0%84%EB%A7%9D%EC%97%90%20%EB%8C%80%ED%95%B4%20%EC%95%8C%EB%A0%A4%EC%A4%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "시장",
+          "title": "sk하이닉스 자사주 매입 종료와 최근 코스피 하락 원인 및 전망에 대해 알려줘",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%8B%9C%EC%9E%A5"
+          "url": "https://www.google.com/search?q=sk%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%20%EC%9E%90%EC%82%AC%EC%A3%BC%20%EB%A7%A4%EC%9E%85%20%EC%A2%85%EB%A3%8C%EC%99%80%20%EC%B5%9C%EA%B7%BC%20%EC%BD%94%EC%8A%A4%ED%94%BC%20%ED%95%98%EB%9D%BD%20%EC%9B%90%EC%9D%B8%20%EB%B0%8F%20%EC%A0%84%EB%A7%9D%EC%97%90%20%EB%8C%80%ED%95%B4%20%EC%95%8C%EB%A0%A4%EC%A4%98"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "핫픽스",
+      "keyword": "집",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%ED%95%AB%ED%94%BD%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EC%A7%91"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "핫픽스",
+          "title": "집",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%ED%95%AB%ED%94%BD%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EC%A7%91"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "무인 자동차",
+      "keyword": "싼타페",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%AC%B4%EC%9D%B8%20%EC%9E%90%EB%8F%99%EC%B0%A8"
+          "url": "https://www.google.com/search?q=%EC%8B%BC%ED%83%80%ED%8E%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "무인 자동차",
+          "title": "싼타페",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%AC%B4%EC%9D%B8%20%EC%9E%90%EB%8F%99%EC%B0%A8"
+          "url": "https://www.google.com/search?q=%EC%8B%BC%ED%83%80%ED%8E%98"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "마크 카니",
+      "keyword": "한국마사회",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%A7%88%ED%81%AC%20%EC%B9%B4%EB%8B%88"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EB%A7%88%EC%82%AC%ED%9A%8C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "마크 카니",
+          "title": "한국마사회",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%A7%88%ED%81%AC%20%EC%B9%B4%EB%8B%88"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EB%A7%88%EC%82%AC%ED%9A%8C"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "이마트",
+      "keyword": "핫픽스",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EB%A7%88%ED%8A%B8"
+          "url": "https://www.google.com/search?q=%ED%95%AB%ED%94%BD%EC%8A%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "이마트",
+          "title": "핫픽스",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EB%A7%88%ED%8A%B8"
+          "url": "https://www.google.com/search?q=%ED%95%AB%ED%94%BD%EC%8A%A4"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "이스타항공",
+      "keyword": "무인 자동차",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%8A%A4%ED%83%80%ED%95%AD%EA%B3%B5"
+          "url": "https://www.google.com/search?q=%EB%AC%B4%EC%9D%B8%20%EC%9E%90%EB%8F%99%EC%B0%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "이스타항공",
+          "title": "무인 자동차",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%8A%A4%ED%83%80%ED%95%AD%EA%B3%B5"
+          "url": "https://www.google.com/search?q=%EB%AC%B4%EC%9D%B8%20%EC%9E%90%EB%8F%99%EC%B0%A8"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "이상민 이혜영",
+      "keyword": "마크 카니",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%83%81%EB%AF%BC%20%EC%9D%B4%ED%98%9C%EC%98%81"
+          "url": "https://www.google.com/search?q=%EB%A7%88%ED%81%AC%20%EC%B9%B4%EB%8B%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "이상민 이혜영",
+          "title": "마크 카니",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%83%81%EB%AF%BC%20%EC%9D%B4%ED%98%9C%EC%98%81"
+          "url": "https://www.google.com/search?q=%EB%A7%88%ED%81%AC%20%EC%B9%B4%EB%8B%88"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "저축은행",
+      "keyword": "이마트",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%A0%80%EC%B6%95%EC%9D%80%ED%96%89"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EB%A7%88%ED%8A%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "저축은행",
+          "title": "이마트",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%A0%80%EC%B6%95%EC%9D%80%ED%96%89"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EB%A7%88%ED%8A%B8"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "아파트",
+      "keyword": "이스타항공",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%95%84%ED%8C%8C%ED%8A%B8"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%8A%A4%ED%83%80%ED%95%AD%EA%B3%B5"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "아파트",
+          "title": "이스타항공",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%95%84%ED%8C%8C%ED%8A%B8"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%8A%A4%ED%83%80%ED%95%AD%EA%B3%B5"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "김영희",
+      "keyword": "이상민 이혜영",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%98%81%ED%9D%AC"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%83%81%EB%AF%BC%20%EC%9D%B4%ED%98%9C%EC%98%81"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "김영희",
+          "title": "이상민 이혜영",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%98%81%ED%9D%AC"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%83%81%EB%AF%BC%20%EC%9D%B4%ED%98%9C%EC%98%81"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "이 대통령, 19일 마러라",
+      "keyword": "윤상도 서울북부지법원장 사",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtV3puZzNWMnpWMVAtOEd6WGlmSGtVZ1BQVFZpTlg2OFdER3EwUEl3VlZsMXFyMkt0NDJYcUk5SGh3S2FJcklaV091eUFHNE9jTElRdjh4WjI4YXZOMTd3SFVjdFhZQ3lISXVv?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5DZDFnUHRCcm1aSE9vUzVHLWtha19UclRTQ2NkeWJxZjNaOGdtbmpZZWY1aW10Y1JLUEhCNmhYTkkxN3d2VDhZWmZaNU1EeF9NUjVLTTFSUzFGd2k1Zk1nWUdlNGxZZW9fVEwzU1F0dTh6QQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "이 대통령, 19일 마러라고서 트럼프와 정상회담",
+          "title": "윤상도 서울북부지법원장 사의 표명…대법원장 탄핵에 반대해와",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtV3puZzNWMnpWMVAtOEd6WGlmSGtVZ1BQVFZpTlg2OFdER3EwUEl3VlZsMXFyMkt0NDJYcUk5SGh3S2FJcklaV091eUFHNE9jTElRdjh4WjI4YXZOMTd3SFVjdFhZQ3lISXVv?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5DZDFnUHRCcm1aSE9vUzVHLWtha19UclRTQ2NkeWJxZjNaOGdtbmpZZWY1aW10Y1JLUEhCNmhYTkkxN3d2VDhZWmZaNU1EeF9NUjVLTTFSUzFGd2k1Zk1nWUdlNGxZZW9fVEwzU1F0dTh6QQ?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "李 지지율 20%대…40대",
+      "keyword": "[속보] 이 대통령, 19",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOGdMNXRrUWVKcjB2MWpQM0lScHVwVGdxOG5IcFdHUG95UUNrMTI1NVpQM3pGOUhDM3BRLUlTQk83X0dpa2ZxQWtCZXM2QUpIUGRJaFlobXhBZjNPSHFkQnE3S2lTVGRDeE5YaTdGR1ZSTkZleDB6bTN0TkowcVF0TVpLMlJaUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAtWHBXOHpIYzRIT0R4U1R5UVA3ajd6SkZpcjdPakFWbUIwU0oxa25kdUVPUGE4VjdMMEczbWE2RW44dG5ldzdUYVFMeVh4TXNWaF92RlBB?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "李 지지율 20%대…40대 방파제 무너졌다",
+          "title": "[속보] 이 대통령, 19일 마이애미서 트럼프와 한미정상회담",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOGdMNXRrUWVKcjB2MWpQM0lScHVwVGdxOG5IcFdHUG95UUNrMTI1NVpQM3pGOUhDM3BRLUlTQk83X0dpa2ZxQWtCZXM2QUpIUGRJaFlobXhBZjNPSHFkQnE3S2lTVGRDeE5YaTdGR1ZSTkZleDB6bTN0TkowcVF0TVpLMlJaUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAtWHBXOHpIYzRIT0R4U1R5UVA3ajd6SkZpcjdPakFWbUIwU0oxa25kdUVPUGE4VjdMMEczbWE2RW44dG5ldzdUYVFMeVh4TXNWaF92RlBB?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "조희대 대리인단 “탄핵소추",
+      "keyword": "與박성준, 조희대 변호인단",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0xTFdnR002ZVpkMWhVZGg3LUt3VkNjLXBaNVloYlZCZzhSRVNEUmhfZHlYQ0MzM25RQzNablFmcDZXTUhBOVRWRGoySlpFZkZmcGJCUWVXVWN0WnVITFk1QkN1QXFxbEZQalhROUd5OFJva0FUNkhV0gFmQVVfeXFMUHZzZGlWdGFCeGRBWk5zR2F0ckpud3ZsUXlKRlRZUjU5c3RBY3VtQ1J4a0YyR2llRTBwSlJ3VWk1STVUWkV2czRIeW9xVThuVU1ZNGpVOGJCNnQzS2NyV0dvWERhTndB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNS0pNQXl1cEhhUjR1R1pKY2lYazFySkFpYy1nd2ZjYlpfdTlLRHd5dzJ0X3RJTTFNT1ZKWk1QNDZORTUzVExDQUt5VTBVbFBPM3p5MlhuaUZaYkNtR0J4cnRTOWg3bi14blJSNHlxLXpSZkFtVDFtRmRHYVBnNU41TUJMUU9rQQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "조희대 대리인단 “탄핵소추권 남용 여부 심도 있게 살펴볼 것”",
+          "title": "與박성준, 조희대 변호인단에 \"얼마나 두려웠으면\"",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0xTFdnR002ZVpkMWhVZGg3LUt3VkNjLXBaNVloYlZCZzhSRVNEUmhfZHlYQ0MzM25RQzNablFmcDZXTUhBOVRWRGoySlpFZkZmcGJCUWVXVWN0WnVITFk1QkN1QXFxbEZQalhROUd5OFJva0FUNkhV0gFmQVVfeXFMUHZzZGlWdGFCeGRBWk5zR2F0ckpud3ZsUXlKRlRZUjU5c3RBY3VtQ1J4a0YyR2llRTBwSlJ3VWk1STVUWkV2czRIeW9xVThuVU1ZNGpVOGJCNnQzS2NyV0dvWERhTndB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNS0pNQXl1cEhhUjR1R1pKY2lYazFySkFpYy1nd2ZjYlpfdTlLRHd5dzJ0X3RJTTFNT1ZKWk1QNDZORTUzVExDQUt5VTBVbFBPM3p5MlhuaUZaYkNtR0J4cnRTOWg3bi14blJSNHlxLXpSZkFtVDFtRmRHYVBnNU41TUJMUU9rQQ?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "트럼프 말 끝나자 바로 반",
+      "keyword": "이 대통령, 시진핑 주석과",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rOWtzNkVENklmdWQyNm56bC1JMk5FcjBFRXJ3S3B3aGFheFg2Nkhia0NVSnhJMG9LTDhuT0taOGJBeGRzSGg1b29GbmtQR1gtTlItY0Zrd2RCUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA5R1hWV0xESElnQU81bTlDbjBsbjh4amNVMGNMczVHNUJIVlhoZGw5dGVXUTA5b3RzX00zRXdFZEFCVHdONEs4R1JEMXkwS1pybDM1NVBiSG9BekV1a1hFMkZiREFVc1pRZFRaRg?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "트럼프 말 끝나자 바로 반격…시진핑, 대놓고 직격탄 날렸다 [이상은의 워싱턴나우]",
+          "title": "이 대통령, 시진핑 주석과 회동…\"한중관계 더 높은 수준으로 발전\"",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rOWtzNkVENklmdWQyNm56bC1JMk5FcjBFRXJ3S3B3aGFheFg2Nkhia0NVSnhJMG9LTDhuT0taOGJBeGRzSGg1b29GbmtQR1gtTlItY0Zrd2RCUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA5R1hWV0xESElnQU81bTlDbjBsbjh4amNVMGNMczVHNUJIVlhoZGw5dGVXUTA5b3RzX00zRXdFZEFCVHdONEs4R1JEMXkwS1pybDM1NVBiSG9BekV1a1hFMkZiREFVc1pRZFRaRg?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "‘영남대 봉변’ 한동훈 “",
+      "keyword": "트럼프, G20 행사장 사",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5TWmdBR0R5QzcxRTJ2WEJPOE9UNGJUcE1sUlo2RjluOGxVR0FhQnlQaFZlbmoxQjBRVXl6c2Q2d2pMMXZMTFh3MlVZTHo1MDl4aHZCVmVTSzgxcjk1eEttc2RWU3lIWHhuOW14X0tHbUxHdnJt?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzd3c3RDRwbll3Y3diWnY1b1ltZXNDeDQ4bjJibXY1MXZXUHVqMGFXeTRSNUNKYlVielU2dUVwTlA1dFRwTjJTeF9oa2t6SzZ4RFpWNTJYSzBIaTQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "‘영남대 봉변’ 한동훈 “사전 허락 받았다”…“초청 안 해” 총학과 진실공방",
+          "title": "트럼프, G20 행사장 사익추구 논란에 “1박에 받는 건 푼돈”",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5TWmdBR0R5QzcxRTJ2WEJPOE9UNGJUcE1sUlo2RjluOGxVR0FhQnlQaFZlbmoxQjBRVXl6c2Q2d2pMMXZMTFh3MlVZTHo1MDl4aHZCVmVTSzgxcjk1eEttc2RWU3lIWHhuOW14X0tHbUxHdnJt?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzd3c3RDRwbll3Y3diWnY1b1ltZXNDeDQ4bjJibXY1MXZXUHVqMGFXeTRSNUNKYlVielU2dUVwTlA1dFRwTjJTeF9oa2t6SzZ4RFpWNTJYSzBIaTQ?oc=5"
         }
       ]
     }
