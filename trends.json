@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-16 20:09:41",
+  "updated_at": "2026-12-16 20:47:27",
   "trends": [
     {
       "id": 1,
-      "keyword": "psg",
+      "keyword": "lg 트윈스",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=psg"
+          "url": "https://www.google.com/search?q=lg%20%ED%8A%B8%EC%9C%88%EC%8A%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "psg",
+          "title": "lg 트윈스",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=psg"
+          "url": "https://www.google.com/search?q=lg%20%ED%8A%B8%EC%9C%88%EC%8A%A4"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "psg vs mamelod",
+      "keyword": "reus fcr 대 레알 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=psg%20vs%20mamelodi%20sundowns"
+          "url": "https://www.google.com/search?q=reus%20fcr%20%EB%8C%80%20%EB%A0%88%EC%95%8C%20%EC%86%8C%EC%8B%9C%EC%97%90%EB%8B%A4%EB%93%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "psg vs mamelodi sundowns",
+          "title": "reus fcr 대 레알 소시에다드",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=psg%20vs%20mamelodi%20sundowns"
+          "url": "https://www.google.com/search?q=reus%20fcr%20%EB%8C%80%20%EB%A0%88%EC%95%8C%20%EC%86%8C%EC%8B%9C%EC%97%90%EB%8B%A4%EB%93%9C"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "sk스퀘어",
+      "keyword": "리버풀 대 본머스",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=sk%EC%8A%A4%ED%80%98%EC%96%B4"
+          "url": "https://www.google.com/search?q=%EB%A6%AC%EB%B2%84%ED%92%80%20%EB%8C%80%20%EB%B3%B8%EB%A8%B8%EC%8A%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "sk스퀘어",
+          "title": "리버풀 대 본머스",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=sk%EC%8A%A4%ED%80%98%EC%96%B4"
+          "url": "https://www.google.com/search?q=%EB%A6%AC%EB%B2%84%ED%92%80%20%EB%8C%80%20%EB%B3%B8%EB%A8%B8%EC%8A%A4"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "알파이하 대 알나스르",
+      "keyword": "이승기",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%95%8C%ED%8C%8C%EC%9D%B4%ED%95%98%20%EB%8C%80%20%EC%95%8C%EB%82%98%EC%8A%A4%EB%A5%B4"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%8A%B9%EA%B8%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "알파이하 대 알나스르",
+          "title": "이승기",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%95%8C%ED%8C%8C%EC%9D%B4%ED%95%98%20%EB%8C%80%20%EC%95%8C%EB%82%98%EC%8A%A4%EB%A5%B4"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%8A%B9%EA%B8%B0"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "에어부산",
+      "keyword": "조국",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%97%90%EC%96%B4%EB%B6%80%EC%82%B0"
+          "url": "https://www.google.com/search?q=%EC%A1%B0%EA%B5%AD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "에어부산",
+          "title": "조국",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%97%90%EC%96%B4%EB%B6%80%EC%82%B0"
+          "url": "https://www.google.com/search?q=%EC%A1%B0%EA%B5%AD"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "psg 대 마멜로디 선다운",
+      "keyword": "psg",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=psg%20%EB%8C%80%20%EB%A7%88%EB%A9%9C%EB%A1%9C%EB%94%94%20%EC%84%A0%EB%8B%A4%EC%9A%B4%EC%A6%88"
+          "url": "https://www.google.com/search?q=psg"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "psg 대 마멜로디 선다운즈",
+          "title": "psg",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=psg%20%EB%8C%80%20%EB%A7%88%EB%A9%9C%EB%A1%9C%EB%94%94%20%EC%84%A0%EB%8B%A4%EC%9A%B4%EC%A6%88"
+          "url": "https://www.google.com/search?q=psg"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "근로장려금",
+      "keyword": "al-fayha vs al",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B7%BC%EB%A1%9C%EC%9E%A5%EB%A0%A4%EA%B8%88"
+          "url": "https://www.google.com/search?q=al-fayha%20vs%20al-nassr"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "근로장려금",
+          "title": "al-fayha vs al-nassr",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B7%BC%EB%A1%9C%EC%9E%A5%EB%A0%A4%EA%B8%88"
+          "url": "https://www.google.com/search?q=al-fayha%20vs%20al-nassr"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "양현종",
+      "keyword": "psg vs mamelod",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%96%91%ED%98%84%EC%A2%85"
+          "url": "https://www.google.com/search?q=psg%20vs%20mamelodi%20sundowns"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "양현종",
+          "title": "psg vs mamelodi sundowns",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%96%91%ED%98%84%EC%A2%85"
+          "url": "https://www.google.com/search?q=psg%20vs%20mamelodi%20sundowns"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "진중권",
+      "keyword": "sk스퀘어",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%A7%84%EC%A4%91%EA%B6%8C"
+          "url": "https://www.google.com/search?q=sk%EC%8A%A4%ED%80%98%EC%96%B4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "진중권",
+          "title": "sk스퀘어",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%A7%84%EC%A4%91%EA%B6%8C"
+          "url": "https://www.google.com/search?q=sk%EC%8A%A4%ED%80%98%EC%96%B4"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "대학",
+      "keyword": "알파이하 대 알나스르",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%99"
+          "url": "https://www.google.com/search?q=%EC%95%8C%ED%8C%8C%EC%9D%B4%ED%95%98%20%EB%8C%80%20%EC%95%8C%EB%82%98%EC%8A%A4%EB%A5%B4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "대학",
+          "title": "알파이하 대 알나스르",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%99"
+          "url": "https://www.google.com/search?q=%EC%95%8C%ED%8C%8C%EC%9D%B4%ED%95%98%20%EB%8C%80%20%EC%95%8C%EB%82%98%EC%8A%A4%EB%A5%B4"
         }
       ]
     },
@@ -278,7 +278,7 @@
     },
     {
       "id": 12,
-      "keyword": "미한 18일 네 번째 정상",
+      "keyword": "李-트럼프 4번째 회담, ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,16 +288,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9pQjM5WHVGVkhHZGN6TGM4WTRrdXoyT3hudUlUX29GaHp4YVl1MmlHSGNXUld1QW9Ja05zSURIOHRwcE5BX1JSQXo5dnRweXk00gFTQVVfeXFMTUpiYmdqTzdPUGRKTkNVZzJMZmpWZlNpZmRWNTg2ektZWWtCc29oZ0owUm5fWk5INXVXeWNaNFNIeml4Zkk2QjZFbmQzMUxYam9TQlk?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5JN0lmQmN0bmhncVNOenJRQ25ILVZlMEJDTlJ0SEY4THZucE9FdklITUNEN3E3Wl9xNEc3NDQzRWpEeFJtVlJYZnAzVGFSX1M4VnY5dlFiUTFMMXE5QmoyS0RDTi1aVndNTjBnU2MzUTNLbHpZYUY00gFmQVVfeXFMTmdlUEV0Zl9kcW9Ua3ItWFJmNktWVEt4dXFJWjUtS19OamUwRlBvLW9qZUlNOXAtOHAtZjU4RU5zNzhnZnhPOWc0Z0FmS3VTcVUtLVhnc1hxUGdpWHNsbFlwNDJQd3pB?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "미한 18일 네 번째 정상회담…핵잠수함·전작권·대미 투자 등 현안 산적",
+          "title": "李-트럼프 4번째 회담, 핵잠 등 의제… 북미대화 논의될 수도",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9pQjM5WHVGVkhHZGN6TGM4WTRrdXoyT3hudUlUX29GaHp4YVl1MmlHSGNXUld1QW9Ja05zSURIOHRwcE5BX1JSQXo5dnRweXk00gFTQVVfeXFMTUpiYmdqTzdPUGRKTkNVZzJMZmpWZlNpZmRWNTg2ektZWWtCc29oZ0owUm5fWk5INXVXeWNaNFNIeml4Zkk2QjZFbmQzMUxYam9TQlk?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5JN0lmQmN0bmhncVNOenJRQ25ILVZlMEJDTlJ0SEY4THZucE9FdklITUNEN3E3Wl9xNEc3NDQzRWpEeFJtVlJYZnAzVGFSX1M4VnY5dlFiUTFMMXE5QmoyS0RDTi1aVndNTjBnU2MzUTNLbHpZYUY00gFmQVVfeXFMTmdlUEV0Zl9kcW9Ua3ItWFJmNktWVEt4dXFJWjUtS19OamUwRlBvLW9qZUlNOXAtOHAtZjU4RU5zNzhnZnhPOWc0Z0FmS3VTcVUtLVhnc1hxUGdpWHNsbFlwNDJQd3pB?oc=5"
         }
       ]
     },
@@ -328,7 +328,7 @@
     },
     {
       "id": 14,
-      "keyword": "‘조희대 탄핵’ 정국 첫 ",
+      "keyword": "미·한 국방수장 “내년 초",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZMGJIcVZmSmhuSGpRR294N1A0VEZrb2hqN0pCeW5Ea2hOWEZDVURUdWw1ek1jczZXaXVMbmlfM3hjQ1Q5MmZja0F2U2ZjTm5GMVFOSXZ4M3Y5RnZNekdUMWFCOHdGWU9qd1RCYTNLbnNFZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB1c2lhT1R4UUljXzNaZmtqQUZKRmpQWU1lcnBzWXRwdUM2MzlvN3RYNWZXeHBXTHYtUEk5NzB5Tjl4dkhyVmNwWExKTFkyRjh40gFTQVVfeXFMTVdBS3c4Q041WGJzWXB2aTRtSGZETzQ5d2ZFMDJ2WGd6U2tmYlBCdnctSnIzZ19mcERUamxidDRWYldVZHRaYVFXQTVZX3hHNDFoUUE?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "‘조희대 탄핵’ 정국 첫 법원장 사의…법관 ‘연쇄 사직’ 이어질까",
+          "title": "미·한 국방수장 “내년 초 SCM서 전작권 전환 목표연도 발표 논의 진전”",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZMGJIcVZmSmhuSGpRR294N1A0VEZrb2hqN0pCeW5Ea2hOWEZDVURUdWw1ek1jczZXaXVMbmlfM3hjQ1Q5MmZja0F2U2ZjTm5GMVFOSXZ4M3Y5RnZNekdUMWFCOHdGWU9qd1RCYTNLbnNFZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB1c2lhT1R4UUljXzNaZmtqQUZKRmpQWU1lcnBzWXRwdUM2MzlvN3RYNWZXeHBXTHYtUEk5NzB5Tjl4dkhyVmNwWExKTFkyRjh40gFTQVVfeXFMTVdBS3c4Q041WGJzWXB2aTRtSGZETzQ5d2ZFMDJ2WGd6U2tmYlBCdnctSnIzZ19mcERUamxidDRWYldVZHRaYVFXQTVZX3hHNDFoUUE?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "밤사이 강원 산간 또 폭설",
+      "keyword": "‘바닥이 안 보인다’, 이",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Yblh0RmZCOHVrMlg5WF9rZkV6WEZ0bG5DdlVyOF9paHVkbFpPTklCSjZqbVl1bENoVF94SkotemZxM0k5MUpHU1ZvaGE4cVFyV3lkME9Hclp1d3NjS3c?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14WDRCeU5GM3lmNl9aeF9JQ0RUT2YxdnlyemlKWk4tNTg3UjM1RHZWX1dKNnVQejlhQzEzUk9HVDZzVWVhbTd0cEs5NlRoWkE2UzhybXhQWlFuUdIBX0FVX3lxTE1IZzNYQmQzVlBueVNFVWJtVjhMcHJLTE00RFpudTZVTDNNd2pMWnhzTVNZUXRCTkluaFVkT2hCVW5rRVdfRlRBUm9pUlhQMnFPdm5CU01KXzlYc09lVzF3?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "밤사이 강원 산간 또 폭설...다음 주까지 '눈·추위' 반복",
+          "title": "‘바닥이 안 보인다’, 이재명 정부 레임덕 위기···“대통령 스타일·국정기조 전환해야”",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Yblh0RmZCOHVrMlg5WF9rZkV6WEZ0bG5DdlVyOF9paHVkbFpPTklCSjZqbVl1bENoVF94SkotemZxM0k5MUpHU1ZvaGE4cVFyV3lkME9Hclp1d3NjS3c?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14WDRCeU5GM3lmNl9aeF9JQ0RUT2YxdnlyemlKWk4tNTg3UjM1RHZWX1dKNnVQejlhQzEzUk9HVDZzVWVhbTd0cEs5NlRoWkE2UzhybXhQWlFuUdIBX0FVX3lxTE1IZzNYQmQzVlBueVNFVWJtVjhMcHJLTE00RFpudTZVTDNNd2pMWnhzTVNZUXRCTkluaFVkT2hCVW5rRVdfRlRBUm9pUlhQMnFPdm5CU01KXzlYc09lVzF3?oc=5"
         }
       ]
     }
