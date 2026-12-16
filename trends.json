@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 18:58:10",
+  "updated_at": "2026-12-16 19:31:10",
   "trends": [
     {
       "id": 1,
@@ -28,7 +28,7 @@
     },
     {
       "id": 2,
-      "keyword": "al-fayha vs al",
+      "keyword": "psg vs mamelod",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,16 +38,16 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=al-fayha%20vs%20al-nassr"
+          "url": "https://www.google.com/search?q=psg%20vs%20mamelodi%20sundowns"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "al-fayha vs al-nassr",
+          "title": "psg vs mamelodi sundowns",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=al-fayha%20vs%20al-nassr"
+          "url": "https://www.google.com/search?q=psg%20vs%20mamelodi%20sundowns"
         }
       ]
     },
@@ -253,126 +253,126 @@
     },
     {
       "id": 11,
-      "keyword": "미·한 국방수장 “내년 초",
+      "keyword": "ë ì¤ë°ì´",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "naver": 67
+        "x": 67
       },
       "badges": [
         {
-          "site": "naver",
-          "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB1c2lhT1R4UUljXzNaZmtqQUZKRmpQWU1lcnBzWXRwdUM2MzlvN3RYNWZXeHBXTHYtUEk5NzB5Tjl4dkhyVmNwWExKTFkyRjh40gFTQVVfeXFMTVdBS3c4Q041WGJzWXB2aTRtSGZETzQ5d2ZFMDJ2WGd6U2tmYlBCdnctSnIzZ19mcERUamxidDRWYldVZHRaYVFXQTVZX3hHNDFoUUE?oc=5"
+          "site": "x",
+          "label": "X 트렌드 1위",
+          "url": "https://x.com/search?q=%C3%AB%C2%91%C2%A0%C3%AC%C2%8A%C2%A4%C3%AB%C2%8D%C2%B0%C3%AC%C2%9D%C2%B4"
         }
       ],
       "posts": [
         {
-          "site": "naver",
-          "board": "네이버·뉴스 1위",
-          "title": "미·한 국방수장 “내년 초 SCM서 전작권 전환 목표연도 발표 논의 진전”",
-          "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB1c2lhT1R4UUljXzNaZmtqQUZKRmpQWU1lcnBzWXRwdUM2MzlvN3RYNWZXeHBXTHYtUEk5NzB5Tjl4dkhyVmNwWExKTFkyRjh40gFTQVVfeXFMTVdBS3c4Q041WGJzWXB2aTRtSGZETzQ5d2ZFMDJ2WGd6U2tmYlBCdnctSnIzZ19mcERUamxidDRWYldVZHRaYVFXQTVZX3hHNDFoUUE?oc=5"
+          "site": "x",
+          "board": "X 트렌드 1위",
+          "title": "ë ì¤ë°ì´",
+          "meta": "X 트렌드 1위",
+          "url": "https://x.com/search?q=%C3%AB%C2%91%C2%A0%C3%AC%C2%8A%C2%A4%C3%AB%C2%8D%C2%B0%C3%AC%C2%9D%C2%B4"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "‘시국선언문 복붙 발언’ ",
+      "keyword": "ê¼¬ë¤ 1811",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "naver": 64
+        "x": 64
       },
       "badges": [
         {
-          "site": "naver",
-          "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YZ1dtNmJSTG9ucXMwSkdUNF9VSGlObEJZZW5jNnBKQTlnQU5vdDl2SlF1THNRbjRuRUpzYzBMekdRXzVmaHp5N0RGR3l3Z0I5TEt1NlJiNmRjWW1ib3VUV2s2a3YwRUt4aEliUVZFVXh6bHRk?oc=5"
+          "site": "x",
+          "label": "X 트렌드 2위",
+          "url": "https://x.com/search?q=%C3%AA%C2%BC%C2%AC%C3%AB%C2%93%C2%A4%201811"
         }
       ],
       "posts": [
         {
-          "site": "naver",
-          "board": "네이버·뉴스 2위",
-          "title": "‘시국선언문 복붙 발언’ 하루 만에 “사과”…탄핵 역풍에 몸낮춘 민주",
-          "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YZ1dtNmJSTG9ucXMwSkdUNF9VSGlObEJZZW5jNnBKQTlnQU5vdDl2SlF1THNRbjRuRUpzYzBMekdRXzVmaHp5N0RGR3l3Z0I5TEt1NlJiNmRjWW1ib3VUV2s2a3YwRUt4aEliUVZFVXh6bHRk?oc=5"
+          "site": "x",
+          "board": "X 트렌드 2위",
+          "title": "ê¼¬ë¤ 1811",
+          "meta": "X 트렌드 2위",
+          "url": "https://x.com/search?q=%C3%AA%C2%BC%C2%AC%C3%AB%C2%93%C2%A4%201811"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "FT \"러트닉, 삼성 지분",
+      "keyword": "ìììë",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "naver": 61
+        "x": 61
       },
       "badges": [
         {
-          "site": "naver",
-          "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLaFlpRmFJZ3NBU0hiemxwM2QzTG51OEVrUUFKdVBJaUhHQ2ZhNkkzaUo1VjV1bm0zLVRfMUE4OTA1ZXowT1dqcUo2eHViM1BRVXc?oc=5"
+          "site": "x",
+          "label": "X 트렌드 3위",
+          "url": "https://x.com/search?q=%C3%AC%C2%95%C2%84%C3%AC%C2%8B%C2%9C%C3%AC%C2%95%C2%84%C3%AB%C2%82%C2%98"
         }
       ],
       "posts": [
         {
-          "site": "naver",
-          "board": "네이버·뉴스 3위",
-          "title": "FT \"러트닉, 삼성 지분 15% 요구\"",
-          "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBLaFlpRmFJZ3NBU0hiemxwM2QzTG51OEVrUUFKdVBJaUhHQ2ZhNkkzaUo1VjV1bm0zLVRfMUE4OTA1ZXowT1dqcUo2eHViM1BRVXc?oc=5"
+          "site": "x",
+          "board": "X 트렌드 3위",
+          "title": "ìììë",
+          "meta": "X 트렌드 3위",
+          "url": "https://x.com/search?q=%C3%AC%C2%95%C2%84%C3%AC%C2%8B%C2%9C%C3%AC%C2%95%C2%84%C3%AB%C2%82%C2%98"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "정부, ‘2차 공공기관 지",
+      "keyword": "ìí¬ë¦¿ìì¦",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "naver": 58
+        "x": 58
       },
       "badges": [
         {
-          "site": "naver",
-          "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MVXktblRQOUxKSWJzZ2hrR2liTzhUZ2JjMzNEOTlWc0ZyNDBybERiYWdwelNEdjBCX2Y4c1VSZ0xFd3YxUHBaUUV2djNpcFk3bVE5dllYZzlpbnc?oc=5"
+          "site": "x",
+          "label": "X 트렌드 4위",
+          "url": "https://x.com/search?q=%C3%AC%C2%8B%C2%9C%C3%AD%C2%81%C2%AC%C3%AB%C2%A6%C2%BF%C3%AC%C2%9B%C2%8C%C3%AC%C2%A6%C2%88"
         }
       ],
       "posts": [
         {
-          "site": "naver",
-          "board": "네이버·뉴스 4위",
-          "title": "정부, ‘2차 공공기관 지방이전 계획’ 23일 발표",
-          "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MVXktblRQOUxKSWJzZ2hrR2liTzhUZ2JjMzNEOTlWc0ZyNDBybERiYWdwelNEdjBCX2Y4c1VSZ0xFd3YxUHBaUUV2djNpcFk3bVE5dllYZzlpbnc?oc=5"
+          "site": "x",
+          "board": "X 트렌드 4위",
+          "title": "ìí¬ë¦¿ìì¦",
+          "meta": "X 트렌드 4위",
+          "url": "https://x.com/search?q=%C3%AC%C2%8B%C2%9C%C3%AD%C2%81%C2%AC%C3%AB%C2%A6%C2%BF%C3%AC%C2%9B%C2%8C%C3%AC%C2%A6%C2%88"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "밤사이 강원 산간 또 폭설",
+      "keyword": "ì¸í¼ëí°",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "naver": 55
+        "x": 55
       },
       "badges": [
         {
-          "site": "naver",
-          "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Yblh0RmZCOHVrMlg5WF9rZkV6WEZ0bG5DdlVyOF9paHVkbFpPTklCSjZqbVl1bENoVF94SkotemZxM0k5MUpHU1ZvaGE4cVFyV3lkME9Hclp1d3NjS3c?oc=5"
+          "site": "x",
+          "label": "X 트렌드 5위",
+          "url": "https://x.com/search?q=%C3%AC%C2%9D%C2%B8%C3%AD%C2%94%C2%BC%C3%AB%C2%8B%C2%88%C3%AD%C2%8B%C2%B0"
         }
       ],
       "posts": [
         {
-          "site": "naver",
-          "board": "네이버·뉴스 5위",
-          "title": "밤사이 강원 산간 또 폭설...다음 주까지 '눈·추위' 반복",
-          "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Yblh0RmZCOHVrMlg5WF9rZkV6WEZ0bG5DdlVyOF9paHVkbFpPTklCSjZqbVl1bENoVF94SkotemZxM0k5MUpHU1ZvaGE4cVFyV3lkME9Hclp1d3NjS3c?oc=5"
+          "site": "x",
+          "board": "X 트렌드 5위",
+          "title": "ì¸í¼ëí°",
+          "meta": "X 트렌드 5위",
+          "url": "https://x.com/search?q=%C3%AC%C2%9D%C2%B8%C3%AD%C2%94%C2%BC%C3%AB%C2%8B%C2%88%C3%AD%C2%8B%C2%B0"
         }
       ]
     }
