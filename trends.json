@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-16 11:57:22",
+  "updated_at": "2026-12-16 12:40:17",
   "trends": [
     {
       "id": 1,
-      "keyword": "대구 벚꽃",
+      "keyword": "이화영",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B5%AC%20%EB%B2%9A%EA%BD%83"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%ED%99%94%EC%98%81"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "대구 벚꽃",
+          "title": "이화영",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B5%AC%20%EB%B2%9A%EA%BD%83"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%ED%99%94%EC%98%81"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "india national",
+      "keyword": "lck 어워즈",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=india%20national%20cricket%20team%20vs%20sri%20lanka%20national%20cricket%20team"
+          "url": "https://www.google.com/search?q=lck%20%EC%96%B4%EC%9B%8C%EC%A6%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "india national cricket team vs sri lanka national cricket team",
+          "title": "lck 어워즈",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=india%20national%20cricket%20team%20vs%20sri%20lanka%20national%20cricket%20team"
+          "url": "https://www.google.com/search?q=lck%20%EC%96%B4%EC%9B%8C%EC%A6%88"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "한강 벨트",
+      "keyword": "서초구",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B0%95%20%EB%B2%A8%ED%8A%B8"
+          "url": "https://www.google.com/search?q=%EC%84%9C%EC%B4%88%EA%B5%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "한강 벨트",
+          "title": "서초구",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B0%95%20%EB%B2%A8%ED%8A%B8"
+          "url": "https://www.google.com/search?q=%EC%84%9C%EC%B4%88%EA%B5%AC"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "스파이더맨",
+      "keyword": "하워드 러트닉",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%8A%A4%ED%8C%8C%EC%9D%B4%EB%8D%94%EB%A7%A8"
+          "url": "https://www.google.com/search?q=%ED%95%98%EC%9B%8C%EB%93%9C%20%EB%9F%AC%ED%8A%B8%EB%8B%89"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "스파이더맨",
+          "title": "하워드 러트닉",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%8A%A4%ED%8C%8C%EC%9D%B4%EB%8D%94%EB%A7%A8"
+          "url": "https://www.google.com/search?q=%ED%95%98%EC%9B%8C%EB%93%9C%20%EB%9F%AC%ED%8A%B8%EB%8B%89"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "신현송",
+      "keyword": "스마일게이트",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%8B%A0%ED%98%84%EC%86%A1"
+          "url": "https://www.google.com/search?q=%EC%8A%A4%EB%A7%88%EC%9D%BC%EA%B2%8C%EC%9D%B4%ED%8A%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "신현송",
+          "title": "스마일게이트",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%8B%A0%ED%98%84%EC%86%A1"
+          "url": "https://www.google.com/search?q=%EC%8A%A4%EB%A7%88%EC%9D%BC%EA%B2%8C%EC%9D%B4%ED%8A%B8"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "부산 kcc 대 안양 정관",
+      "keyword": "mc몽",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%B6%80%EC%82%B0%20kcc%20%EB%8C%80%20%EC%95%88%EC%96%91%20%EC%A0%95%EA%B4%80%EC%9E%A5"
+          "url": "https://www.google.com/search?q=mc%EB%AA%BD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "부산 kcc 대 안양 정관장",
+          "title": "mc몽",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%B6%80%EC%82%B0%20kcc%20%EB%8C%80%20%EC%95%88%EC%96%91%20%EC%A0%95%EA%B4%80%EC%9E%A5"
+          "url": "https://www.google.com/search?q=mc%EB%AA%BD"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "배구",
+      "keyword": "대구 벚꽃",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%B0%B0%EA%B5%AC"
+          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B5%AC%20%EB%B2%9A%EA%BD%83"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "배구",
+          "title": "대구 벚꽃",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%B0%B0%EA%B5%AC"
+          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B5%AC%20%EB%B2%9A%EA%BD%83"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "persija jakart",
+      "keyword": "india national",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=persija%20jakarta%20vs%20madura%20united"
+          "url": "https://www.google.com/search?q=india%20national%20cricket%20team%20vs%20sri%20lanka%20national%20cricket%20team"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "persija jakarta vs madura united",
+          "title": "india national cricket team vs sri lanka national cricket team",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=persija%20jakarta%20vs%20madura%20united"
+          "url": "https://www.google.com/search?q=india%20national%20cricket%20team%20vs%20sri%20lanka%20national%20cricket%20team"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "강백호",
+      "keyword": "한강 벨트",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EA%B0%95%EB%B0%B1%ED%98%B8"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B0%95%20%EB%B2%A8%ED%8A%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "강백호",
+          "title": "한강 벨트",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EA%B0%95%EB%B0%B1%ED%98%B8"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B0%95%20%EB%B2%A8%ED%8A%B8"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "한준호 행정안전부 장관 임",
+      "keyword": "스파이더맨",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EC%A4%80%ED%98%B8%20%ED%96%89%EC%A0%95%EC%95%88%EC%A0%84%EB%B6%80%20%EC%9E%A5%EA%B4%80%20%EC%9E%84%EB%AA%85%20%EA%B0%95%ED%96%89%EA%B3%BC%20%EC%97%AC%EC%95%BC%20%EB%8C%80%EC%B9%98%20%EC%83%81%ED%99%A9%EC%97%90%20%EB%8C%80%ED%95%9C%20%EC%B5%9C%EC%8B%A0%20%EC%86%8C%EC%8B%9D%EC%9D%84%20%EC%95%8C%EB%A0%A4%EC%A4%98"
+          "url": "https://www.google.com/search?q=%EC%8A%A4%ED%8C%8C%EC%9D%B4%EB%8D%94%EB%A7%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "한준호 행정안전부 장관 임명 강행과 여야 대치 상황에 대한 최신 소식을 알려줘",
+          "title": "스파이더맨",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EC%A4%80%ED%98%B8%20%ED%96%89%EC%A0%95%EC%95%88%EC%A0%84%EB%B6%80%20%EC%9E%A5%EA%B4%80%20%EC%9E%84%EB%AA%85%20%EA%B0%95%ED%96%89%EA%B3%BC%20%EC%97%AC%EC%95%BC%20%EB%8C%80%EC%B9%98%20%EC%83%81%ED%99%A9%EC%97%90%20%EB%8C%80%ED%95%9C%20%EC%B5%9C%EC%8B%A0%20%EC%86%8C%EC%8B%9D%EC%9D%84%20%EC%95%8C%EB%A0%A4%EC%A4%98"
+          "url": "https://www.google.com/search?q=%EC%8A%A4%ED%8C%8C%EC%9D%B4%EB%8D%94%EB%A7%A8"
         }
       ]
     },
@@ -278,7 +278,7 @@
     },
     {
       "id": 12,
-      "keyword": "민주당, 유엔 보고관에 “",
+      "keyword": "‘시국선언문 복붙 발언’ ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE96ZUZ1YmpudHhzM3NMcG9ONlBkYXNnN3cxUDZrUTJIQjB5emdzOTQ4UEY1YVowTzJURjJKVS1DdGFkVE5ZalJoRm5NcVBMb1JlNEpsVE9zSHhNVWlFSExsZElQWGFaQ29QTXdVRXFFdTR5dzdh?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YZ1dtNmJSTG9ucXMwSkdUNF9VSGlObEJZZW5jNnBKQTlnQU5vdDl2SlF1THNRbjRuRUpzYzBMekdRXzVmaHp5N0RGR3l3Z0I5TEt1NlJiNmRjWW1ib3VUV2s2a3YwRUt4aEliUVZFVXh6bHRk?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "민주당, 유엔 보고관에 “조희대 탄핵, 처음부터 꺼낸 수단 아냐” 서한",
+          "title": "‘시국선언문 복붙 발언’ 하루 만에 “사과”…탄핵 역풍에 몸낮춘 민주",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE96ZUZ1YmpudHhzM3NMcG9ONlBkYXNnN3cxUDZrUTJIQjB5emdzOTQ4UEY1YVowTzJURjJKVS1DdGFkVE5ZalJoRm5NcVBMb1JlNEpsVE9zSHhNVWlFSExsZElQWGFaQ29QTXdVRXFFdTR5dzdh?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YZ1dtNmJSTG9ucXMwSkdUNF9VSGlObEJZZW5jNnBKQTlnQU5vdDl2SlF1THNRbjRuRUpzYzBMekdRXzVmaHp5N0RGR3l3Z0I5TEt1NlJiNmRjWW1ib3VUV2s2a3YwRUt4aEliUVZFVXh6bHRk?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "北, 서해로 탄도미사일…G",
+      "keyword": "이 대통령, 시진핑과 16",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcHRaRklJTHF0Y0FLWTdiNnB3SFhOc3dqSjFESFQ5VGtQc05tV25NRUp0bXhEeHkwZUdUVFZQMkprclRYNlNmOFhta1JxOXlKTVZKc0pEazZibjBVcVltNnRtOFViOUVWNkdUeURIZ0E1T0M2SlFpdE1hcnhFSjllNVZ6T3NKVTBJQnYxN3N4eGFQdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9KVmhManpBTGJGblJmaksxZ3JwWFh0THZ3S3FNS0FOdFBoblhtYWZMTndjNnNKVmNnZVFtY3Q2djUyWmtySnl4R01GN0pzUTc3dmYyVTBYcG9sYlkwUEl5TWhWLUwzZTBfTm1v?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "北, 서해로 탄도미사일…G20서 美·中 한반도 논의 직후 발사",
+          "title": "이 대통령, 시진핑과 16분 회동 “한반도 평화에 중국 역할 당부”",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcHRaRklJTHF0Y0FLWTdiNnB3SFhOc3dqSjFESFQ5VGtQc05tV25NRUp0bXhEeHkwZUdUVFZQMkprclRYNlNmOFhta1JxOXlKTVZKc0pEazZibjBVcVltNnRtOFViOUVWNkdUeURIZ0E1T0M2SlFpdE1hcnhFSjllNVZ6T3NKVTBJQnYxN3N4eGFQdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9KVmhManpBTGJGblJmaksxZ3JwWFh0THZ3S3FNS0FOdFBoblhtYWZMTndjNnNKVmNnZVFtY3Q2djUyWmtySnl4R01GN0pzUTc3dmYyVTBYcG9sYlkwUEl5TWhWLUwzZTBfTm1v?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "경찰에 공문보낸 청담르엘,",
+      "keyword": "北, 서해로 탄도미사일…G",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3VjE1cG1tbDRQNXVLN0NJRGV6TDJSdExqQU5rNWN0OC1fYy1wcUFjVkFFdjk3eDhQWTdsX29sUmdQSkwtRWt1U0FPamZYeU9IXzIydE5BblBHd9IBX0FVX3lxTFAxZ1U2UDBuQmNWT1lVLU12TERYbjdVY2EyY29BcURud1l4WkNSVWxjTnF4dGVLWUloaHBqallBR25GZkNwb091OGxPajkyN003MHJQak9ZbFAtcW0wOUFB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcHRaRklJTHF0Y0FLWTdiNnB3SFhOc3dqSjFESFQ5VGtQc05tV25NRUp0bXhEeHkwZUdUVFZQMkprclRYNlNmOFhta1JxOXlKTVZKc0pEazZibjBVcVltNnRtOFViOUVWNkdUeURIZ0E1T0M2SlFpdE1hcnhFSjllNVZ6T3NKVTBJQnYxN3N4eGFQdw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "경찰에 공문보낸 청담르엘, 인권위 진정한 배달노조…‘라이더 출입 제한’ 갈등 심화",
+          "title": "北, 서해로 탄도미사일…G20서 美·中 한반도 논의 직후 발사",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3VjE1cG1tbDRQNXVLN0NJRGV6TDJSdExqQU5rNWN0OC1fYy1wcUFjVkFFdjk3eDhQWTdsX29sUmdQSkwtRWt1U0FPamZYeU9IXzIydE5BblBHd9IBX0FVX3lxTFAxZ1U2UDBuQmNWT1lVLU12TERYbjdVY2EyY29BcURud1l4WkNSVWxjTnF4dGVLWUloaHBqallBR25GZkNwb091OGxPajkyN003MHJQak9ZbFAtcW0wOUFB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcHRaRklJTHF0Y0FLWTdiNnB3SFhOc3dqSjFESFQ5VGtQc05tV25NRUp0bXhEeHkwZUdUVFZQMkprclRYNlNmOFhta1JxOXlKTVZKc0pEazZibjBVcVltNnRtOFViOUVWNkdUeURIZ0E1T0M2SlFpdE1hcnhFSjllNVZ6T3NKVTBJQnYxN3N4eGFQdw?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "‘검사직 박탈’ 박상용, ",
+      "keyword": "이 대통령, 강금실 등 임",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDbkNCa3R5RUJkU3J1ZGp0bFUzNTlfM0xHcmhoSWJwbkp4eHhwRHNIZTMwMHFHcFUyR2xwdWROUG1yMHFHWVBkREhBTE5qcjZuaEJMN3kycWFMUdIBX0FVX3lxTE1Hang4SU9fOEo4dGxscWotRXJrcjN5MUFZSUpRZGwybjU0RVNTZVZoZlFDQUxRbHcwcm1MMDdDcEM5ZXFnX0xaZFk5dVBRVnJaVkJFeWFfa2VFVVJWVTVn?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1qQmpBMFl0ZDVRcG5RM21xVEJzUnY2UUlCUUV6VkxLbURKd1drTGEtY1B1QUZKWG9mOVFBOTFPUnRSazRIRW1rOWhtbnBGM1FTS0NYd1VCTUNHaXFldEE?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "‘검사직 박탈’ 박상용, 조작기소 특검법에 헌법소원 예고…“난 대통령 공소취소 희생양”",
+          "title": "이 대통령, 강금실 등 임명 수순...지지율 첫 20%대",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDbkNCa3R5RUJkU3J1ZGp0bFUzNTlfM0xHcmhoSWJwbkp4eHhwRHNIZTMwMHFHcFUyR2xwdWROUG1yMHFHWVBkREhBTE5qcjZuaEJMN3kycWFMUdIBX0FVX3lxTE1Hang4SU9fOEo4dGxscWotRXJrcjN5MUFZSUpRZGwybjU0RVNTZVZoZlFDQUxRbHcwcm1MMDdDcEM5ZXFnX0xaZFk5dVBRVnJaVkJFeWFfa2VFVVJWVTVn?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1qQmpBMFl0ZDVRcG5RM21xVEJzUnY2UUlCUUV6VkxLbURKd1drTGEtY1B1QUZKWG9mOVFBOTFPUnRSazRIRW1rOWhtbnBGM1FTS0NYd1VCTUNHaXFldEE?oc=5"
         }
       ]
     }
