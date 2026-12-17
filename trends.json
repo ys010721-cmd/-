@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-17 18:19:25",
+  "updated_at": "2026-12-17 19:06:44",
   "trends": [
     {
       "id": 1,
-      "keyword": "대진연",
+      "keyword": "토마스 프랑크",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%EC%A7%84%EC%97%B0"
+          "url": "https://www.google.com/search?q=%ED%86%A0%EB%A7%88%EC%8A%A4%20%ED%94%84%EB%9E%91%ED%81%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "대진연",
+          "title": "토마스 프랑크",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%EC%A7%84%EC%97%B0"
+          "url": "https://www.google.com/search?q=%ED%86%A0%EB%A7%88%EC%8A%A4%20%ED%94%84%EB%9E%91%ED%81%AC"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "스팀 겨울할인",
+      "keyword": "대진연",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%8A%A4%ED%8C%80%20%EA%B2%A8%EC%9A%B8%ED%95%A0%EC%9D%B8"
+          "url": "https://www.google.com/search?q=%EB%8C%80%EC%A7%84%EC%97%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "스팀 겨울할인",
+          "title": "대진연",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%8A%A4%ED%8C%80%20%EA%B2%A8%EC%9A%B8%ED%95%A0%EC%9D%B8"
+          "url": "https://www.google.com/search?q=%EB%8C%80%EC%A7%84%EC%97%B0"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "혼인",
+      "keyword": "스팀 겨울할인",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%ED%98%BC%EC%9D%B8"
+          "url": "https://www.google.com/search?q=%EC%8A%A4%ED%8C%80%20%EA%B2%A8%EC%9A%B8%ED%95%A0%EC%9D%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "혼인",
+          "title": "스팀 겨울할인",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%ED%98%BC%EC%9D%B8"
+          "url": "https://www.google.com/search?q=%EC%8A%A4%ED%8C%80%20%EA%B2%A8%EC%9A%B8%ED%95%A0%EC%9D%B8"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "김우석",
+      "keyword": "이창용",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%9A%B0%EC%84%9D"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%B0%BD%EC%9A%A9"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "김우석",
+          "title": "이창용",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%9A%B0%EC%84%9D"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%B0%BD%EC%9A%A9"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "연합뉴스",
+      "keyword": "혼인",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%97%B0%ED%95%A9%EB%89%B4%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%ED%98%BC%EC%9D%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "연합뉴스",
+          "title": "혼인",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%97%B0%ED%95%A9%EB%89%B4%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%ED%98%BC%EC%9D%B8"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "마이크론 실적발표",
+      "keyword": "김우석",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%A0%20%EC%8B%A4%EC%A0%81%EB%B0%9C%ED%91%9C"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%9A%B0%EC%84%9D"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "마이크론 실적발표",
+          "title": "김우석",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%A0%20%EC%8B%A4%EC%A0%81%EB%B0%9C%ED%91%9C"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%9A%B0%EC%84%9D"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "연구",
+      "keyword": "마이크론 실적발표",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%97%B0%EA%B5%AC"
+          "url": "https://www.google.com/search?q=%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%A0%20%EC%8B%A4%EC%A0%81%EB%B0%9C%ED%91%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "연구",
+          "title": "마이크론 실적발표",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%97%B0%EA%B5%AC"
+          "url": "https://www.google.com/search?q=%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%A0%20%EC%8B%A4%EC%A0%81%EB%B0%9C%ED%91%9C"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "편의점",
+      "keyword": "연구",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%ED%8E%B8%EC%9D%98%EC%A0%90"
+          "url": "https://www.google.com/search?q=%EC%97%B0%EA%B5%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "편의점",
+          "title": "연구",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%ED%8E%B8%EC%9D%98%EC%A0%90"
+          "url": "https://www.google.com/search?q=%EC%97%B0%EA%B5%AC"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "압구정동",
+      "keyword": "편의점",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%95%95%EA%B5%AC%EC%A0%95%EB%8F%99"
+          "url": "https://www.google.com/search?q=%ED%8E%B8%EC%9D%98%EC%A0%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "압구정동",
+          "title": "편의점",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%95%95%EA%B5%AC%EC%A0%95%EB%8F%99"
+          "url": "https://www.google.com/search?q=%ED%8E%B8%EC%9D%98%EC%A0%90"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "노무현",
+      "keyword": "압구정동",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%85%B8%EB%AC%B4%ED%98%84"
+          "url": "https://www.google.com/search?q=%EC%95%95%EA%B5%AC%EC%A0%95%EB%8F%99"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "노무현",
+          "title": "압구정동",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%85%B8%EB%AC%B4%ED%98%84"
+          "url": "https://www.google.com/search?q=%EC%95%95%EA%B5%AC%EC%A0%95%EB%8F%99"
         }
       ]
     },
@@ -278,7 +278,7 @@
     },
     {
       "id": 12,
-      "keyword": "중국 상무부 “미중, 무역",
+      "keyword": "중국 “미중 무역휴전 연장",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,16 +288,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBvVDZ6M0VyREhKZlFhMkwtZTNaekpid2NxdE50c3RMelMtS2JoN3N3dWMwTy1faHJCZ0lHQTF4WndlSk54Vlh5Q0xCa3p0MVpIdmZYSHd5ZWpxSjFYdEpVYi04ZExSUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5OVUR2UTRBNDNETDNwMGxMcS0wOTRaRThyR1lPV3ZrYzNKU2FDcUExTGpoendySy1mNHVicXFpdnRpcjZ6RWxTWEJkdWZ6eDhMZlVTb3B5V1NpYkE?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "중국 상무부 “미중, 무역 휴전 합의 연장할 것”",
+          "title": "중국 “미중 무역휴전 연장할 것…양국 기업에 양호한 환경 제공”",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBvVDZ6M0VyREhKZlFhMkwtZTNaekpid2NxdE50c3RMelMtS2JoN3N3dWMwTy1faHJCZ0lHQTF4WndlSk54Vlh5Q0xCa3p0MVpIdmZYSHd5ZWpxSjFYdEpVYi04ZExSUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5OVUR2UTRBNDNETDNwMGxMcS0wOTRaRThyR1lPV3ZrYzNKU2FDcUExTGpoendySy1mNHVicXFpdnRpcjZ6RWxTWEJkdWZ6eDhMZlVTb3B5V1NpYkE?oc=5"
         }
       ]
     },
@@ -313,7 +313,7 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Mbko1ZjFwNjNWbnZEYkFmSlNfbHRPbWNRdEZiRjdINEFua002QUo4cjFhM0lCYV9TUS00TlZLdGU5d19FTEI3cVU2dmFaUC0wWkl2SjN2dFUzS0JubUVQMUcwcWh4NjVHUmZXUWIxdlg1cUNyYnA4?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Mbko1ZjFwNjNWbnZEYkFmSlNfbHRPbWNRdEZiRjdINEFua002QUo4cjFhM0lCYV9TUS00TlZLdGU5d19FTEI3cVU2dmFaUC0wWkl2SjN2dFUzS0JubUVQMUcwcWh4NjVHUmZXUWIxdlg1cUNyYnA40gFmQVVfeXFMTkNDWlVHN2kzWHFmZ0gxalk0RkVEQl8yVmV2VC1vMHkxeVlLODFCOEVZUWF2Y0hpc21QQi1TTjJBdFNCdm0xRVRfTmVnY0wxRldYWlgtamJOcGhBMFJkYTAtdXhRWWZR?oc=5"
         }
       ],
       "posts": [
@@ -322,7 +322,7 @@
           "board": "네이버·뉴스 3위",
           "title": "서영교 “전직 헌재소장이 曺 대리인이라니…전관 특혜”",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Mbko1ZjFwNjNWbnZEYkFmSlNfbHRPbWNRdEZiRjdINEFua002QUo4cjFhM0lCYV9TUS00TlZLdGU5d19FTEI3cVU2dmFaUC0wWkl2SjN2dFUzS0JubUVQMUcwcWh4NjVHUmZXUWIxdlg1cUNyYnA4?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Mbko1ZjFwNjNWbnZEYkFmSlNfbHRPbWNRdEZiRjdINEFua002QUo4cjFhM0lCYV9TUS00TlZLdGU5d19FTEI3cVU2dmFaUC0wWkl2SjN2dFUzS0JubUVQMUcwcWh4NjVHUmZXUWIxdlg1cUNyYnA40gFmQVVfeXFMTkNDWlVHN2kzWHFmZ0gxalk0RkVEQl8yVmV2VC1vMHkxeVlLODFCOEVZUWF2Y0hpc21QQi1TTjJBdFNCdm0xRVRfTmVnY0wxRldYWlgtamJOcGhBMFJkYTAtdXhRWWZR?oc=5"
         }
       ]
     },
