@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-17 07:44:36",
+  "updated_at": "2026-12-17 08:31:50",
   "trends": [
     {
       "id": 1,
-      "keyword": "종정",
+      "keyword": "김지민",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%A2%85%EC%A0%95"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%A7%80%EB%AF%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "종정",
+          "title": "김지민",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%A2%85%EC%A0%95"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%A7%80%EB%AF%BC"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "우리 은행 해킹",
+      "keyword": "노원구",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%9A%B0%EB%A6%AC%20%EC%9D%80%ED%96%89%20%ED%95%B4%ED%82%B9"
+          "url": "https://www.google.com/search?q=%EB%85%B8%EC%9B%90%EA%B5%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "우리 은행 해킹",
+          "title": "노원구",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%9A%B0%EB%A6%AC%20%EC%9D%80%ED%96%89%20%ED%95%B4%ED%82%B9"
+          "url": "https://www.google.com/search?q=%EB%85%B8%EC%9B%90%EA%B5%AC"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "쿠키 영상",
+      "keyword": "2030년 fifa 월드컵",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%BF%A0%ED%82%A4%20%EC%98%81%EC%83%81"
+          "url": "https://www.google.com/search?q=2030%EB%85%84%20fifa%20%EC%9B%94%EB%93%9C%EC%BB%B5"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "쿠키 영상",
+          "title": "2030년 fifa 월드컵",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%BF%A0%ED%82%A4%20%EC%98%81%EC%83%81"
+          "url": "https://www.google.com/search?q=2030%EB%85%84%20fifa%20%EC%9B%94%EB%93%9C%EC%BB%B5"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "비행기",
+      "keyword": "종정",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%B9%84%ED%96%89%EA%B8%B0"
+          "url": "https://www.google.com/search?q=%EC%A2%85%EC%A0%95"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "비행기",
+          "title": "종정",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%B9%84%ED%96%89%EA%B8%B0"
+          "url": "https://www.google.com/search?q=%EC%A2%85%EC%A0%95"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "ngân hàng",
+      "keyword": "쿠키 영상",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=ng%C3%A2n%20h%C3%A0ng"
+          "url": "https://www.google.com/search?q=%EC%BF%A0%ED%82%A4%20%EC%98%81%EC%83%81"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "ngân hàng",
+          "title": "쿠키 영상",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=ng%C3%A2n%20h%C3%A0ng"
+          "url": "https://www.google.com/search?q=%EC%BF%A0%ED%82%A4%20%EC%98%81%EC%83%81"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "전 청조",
+      "keyword": "ngân hàng",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%A0%84%20%EC%B2%AD%EC%A1%B0"
+          "url": "https://www.google.com/search?q=ng%C3%A2n%20h%C3%A0ng"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "전 청조",
+          "title": "ngân hàng",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%A0%84%20%EC%B2%AD%EC%A1%B0"
+          "url": "https://www.google.com/search?q=ng%C3%A2n%20h%C3%A0ng"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "김도영",
+      "keyword": "전 청조",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EB%8F%84%EC%98%81"
+          "url": "https://www.google.com/search?q=%EC%A0%84%20%EC%B2%AD%EC%A1%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "김도영",
+          "title": "전 청조",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EB%8F%84%EC%98%81"
+          "url": "https://www.google.com/search?q=%EC%A0%84%20%EC%B2%AD%EC%A1%B0"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "ai 버블",
+      "keyword": "김도영",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=ai%20%EB%B2%84%EB%B8%94"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EB%8F%84%EC%98%81"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "ai 버블",
+          "title": "김도영",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=ai%20%EB%B2%84%EB%B8%94"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EB%8F%84%EC%98%81"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "박근형",
+      "keyword": "세탁기",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%B0%95%EA%B7%BC%ED%98%95"
+          "url": "https://www.google.com/search?q=%EC%84%B8%ED%83%81%EA%B8%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "박근형",
+          "title": "세탁기",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%B0%95%EA%B7%BC%ED%98%95"
+          "url": "https://www.google.com/search?q=%EC%84%B8%ED%83%81%EA%B8%B0"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "퇴직금",
+      "keyword": "ai 버블",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%ED%87%B4%EC%A7%81%EA%B8%88"
+          "url": "https://www.google.com/search?q=ai%20%EB%B2%84%EB%B8%94"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "퇴직금",
+          "title": "ai 버블",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%ED%87%B4%EC%A7%81%EA%B8%88"
+          "url": "https://www.google.com/search?q=ai%20%EB%B2%84%EB%B8%94"
         }
       ]
     },
@@ -278,7 +278,7 @@
     },
     {
       "id": 12,
-      "keyword": "조희대 탄핵심판 재판관도 ",
+      "keyword": "친명 김영진 \"민심과 싸워",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1yWDBNMk5sYndxZDVLenhPVE9zX2tZd1BkZTg2U19YT1plYTBSbXlVSU5HRHZvNTNjUjgyejJEWlJZbW42Rmw5bkh2OW90NG53cXc3X19LM0RRTzZCR0E?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPR3BJek5VdTRpYjVBVVVtandIVlVwR3A0LXBUMFRLM1RYUWVGMjNuSl8zd2Z2YzZpU2tYTFNIaDI4VjBZMVEtck04Mk9vUk4wWnBkaWE2UG92Y01SVTgwdnRTbEVTUnFpdUN6Rml0aUhtOUs0TEVlZXRjTzk2TWc2SzdUaGNvUQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "조희대 탄핵심판 재판관도 논란...2명 빠지면 어떻게 되나? [이슈톺]",
+          "title": "친명 김영진 \"민심과 싸워 이긴 정권 없어… 李 지지율 하락은 한준호 임명 때문\"",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1yWDBNMk5sYndxZDVLenhPVE9zX2tZd1BkZTg2U19YT1plYTBSbXlVSU5HRHZvNTNjUjgyejJEWlJZbW42Rmw5bkh2OW90NG53cXc3X19LM0RRTzZCR0E?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPR3BJek5VdTRpYjVBVVVtandIVlVwR3A0LXBUMFRLM1RYUWVGMjNuSl8zd2Z2YzZpU2tYTFNIaDI4VjBZMVEtck04Mk9vUk4wWnBkaWE2UG92Y01SVTgwdnRTbEVTUnFpdUN6Rml0aUhtOUs0TEVlZXRjTzk2TWc2SzdUaGNvUQ?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "국민의힘 “박상용 면직, ",
+      "keyword": "‘피고발’ 한준호 취임사 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RMjg3WE12T3ZzdlJNWU9Tekd5QlNjclN3VUoxbkNtdmpFZGtOcmZSRy1uR1FZcFBzR3RHWXZTejlPUWZiSXBIWHdGSnNzX2xTTnF1anN6UWxYWWs?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9MSVUzWXdFd2NXSjhIMFRoVG5KR0F2LS1SeWZxZHZvdElKWjA1VzdMNjc3ajJrZC1HMjlibHNmald1V1hnZjkwa3FOTWE0cEZDWFBELWxDOHkzRWJUM0lELXB2VQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "국민의힘 “박상용 면직, ‘보복 정치’의 민낯…목적지는 대통령 ‘공소 취소’”",
+          "title": "‘피고발’ 한준호 취임사 “수사기관 공정성·정치적 중립 보장”",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RMjg3WE12T3ZzdlJNWU9Tekd5QlNjclN3VUoxbkNtdmpFZGtOcmZSRy1uR1FZcFBzR3RHWXZTejlPUWZiSXBIWHdGSnNzX2xTTnF1anN6UWxYWWs?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9MSVUzWXdFd2NXSjhIMFRoVG5KR0F2LS1SeWZxZHZvdElKWjA1VzdMNjc3ajJrZC1HMjlibHNmald1V1hnZjkwa3FOTWE0cEZDWFBELWxDOHkzRWJUM0lELXB2VQ?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "권익위 “한준호, 경찰·중",
+      "keyword": "조국 \"민생·복지 새 설계",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0wN041VlhSR2loOFdXNDZ4alk0Uk1TV2dkRFVZanVwd2VhQXFhOVdZVG1BV25xMXJKS01qOEItMllOaExLaEVncFJjdXZ3SG92OGZfWHNBX2poc2NxbzJ6SVRNaHJmR1FSTEE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91c1ozZm1haTgwbURFMnBXaWZLV2wwRnMyRnU5ZlBBODJuMDZQcXNObFF5ZVdqbDE5R1ZjZzhNd2hJUm1iYkRwcWs4SEs4UHFFV3VCVFp1c20yZmVrZXVfc0tZeGVSZm8?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "권익위 “한준호, 경찰·중수청 보고 안 받으면 직무회피 의무 없어”",
+          "title": "조국 \"민생·복지 새 설계도 필요…제2의 무상급식 정책 나와야\"",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0wN041VlhSR2loOFdXNDZ4alk0Uk1TV2dkRFVZanVwd2VhQXFhOVdZVG1BV25xMXJKS01qOEItMllOaExLaEVncFJjdXZ3SG92OGZfWHNBX2poc2NxbzJ6SVRNaHJmR1FSTEE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91c1ozZm1haTgwbURFMnBXaWZLV2wwRnMyRnU5ZlBBODJuMDZQcXNObFF5ZVdqbDE5R1ZjZzhNd2hJUm1iYkRwcWs4SEs4UHFFV3VCVFp1c20yZmVrZXVfc0tZeGVSZm8?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "조희대 탄핵 후 첫 대법관",
+      "keyword": "권익위 \"한준호, 중수청 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JUTI0UGtpdUdYZ1U5aG5SblNFRGpZRFBLYlFtazBpbGtFRkxXS1Azd281ZVFxTlB6cGRTRGlKdjNxYi02SmV5UU8tWUppeHVyXy1SaWJESmxUUdIBX0FVX3lxTFBRVUdtb1E3R2ktU3NxOGlNdlE4RkVRbzVvT1Nmbi1XYWxsSnBDelB5T1Zkb1I5MVpMY2tPX0ZGQkNRLU1vaUxlZE52YlUwcUl0R0JZcWkxRlNiTmZrM3VJ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pOE10eV9nUVhqTTN2LVBFUGV1Y2c3T2d0OHVlNUMtSFphRkRUOE0tUVhUckEweE1xTmNwWm8zNkNKT2NrYWJLWEIxelpNdXAtZXlsS2tmeE45Q3o1SGdEODNBTzhULXM?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "조희대 탄핵 후 첫 대법관 정기회의 열려…천대엽 권한대행, 권한행사 어디까지",
+          "title": "권익위 \"한준호, 중수청 이해충돌시 2주내 직무회피해야\"",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JUTI0UGtpdUdYZ1U5aG5SblNFRGpZRFBLYlFtazBpbGtFRkxXS1Azd281ZVFxTlB6cGRTRGlKdjNxYi02SmV5UU8tWUppeHVyXy1SaWJESmxUUdIBX0FVX3lxTFBRVUdtb1E3R2ktU3NxOGlNdlE4RkVRbzVvT1Nmbi1XYWxsSnBDelB5T1Zkb1I5MVpMY2tPX0ZGQkNRLU1vaUxlZE52YlUwcUl0R0JZcWkxRlNiTmZrM3VJ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pOE10eV9nUVhqTTN2LVBFUGV1Y2c3T2d0OHVlNUMtSFphRkRUOE0tUVhUckEweE1xTmNwWm8zNkNKT2NrYWJLWEIxelpNdXAtZXlsS2tmeE45Q3o1SGdEODNBTzhULXM?oc=5"
         }
       ]
     }
