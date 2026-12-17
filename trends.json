@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-17 22:29:18",
+  "updated_at": "2026-12-17 22:58:49",
   "trends": [
     {
       "id": 1,
-      "keyword": "모병제",
+      "keyword": "nvda",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%AA%A8%EB%B3%91%EC%A0%9C"
+          "url": "https://www.google.com/search?q=nvda"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "모병제",
+          "title": "nvda",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%AA%A8%EB%B3%91%EC%A0%9C"
+          "url": "https://www.google.com/search?q=nvda"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "경찰",
+      "keyword": "축구",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EA%B2%BD%EC%B0%B0"
+          "url": "https://www.google.com/search?q=%EC%B6%95%EA%B5%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "경찰",
+          "title": "축구",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EA%B2%BD%EC%B0%B0"
+          "url": "https://www.google.com/search?q=%EC%B6%95%EA%B5%AC"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "배추",
+      "keyword": "정상빈",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%B0%B0%EC%B6%94"
+          "url": "https://www.google.com/search?q=%EC%A0%95%EC%83%81%EB%B9%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "배추",
+          "title": "정상빈",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%B0%B0%EC%B6%94"
+          "url": "https://www.google.com/search?q=%EC%A0%95%EC%83%81%EB%B9%88"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "경기도교육청 조원청사",
+      "keyword": "모병제",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EA%B2%BD%EA%B8%B0%EB%8F%84%EA%B5%90%EC%9C%A1%EC%B2%AD%20%EC%A1%B0%EC%9B%90%EC%B2%AD%EC%82%AC"
+          "url": "https://www.google.com/search?q=%EB%AA%A8%EB%B3%91%EC%A0%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "경기도교육청 조원청사",
+          "title": "모병제",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EA%B2%BD%EA%B8%B0%EB%8F%84%EA%B5%90%EC%9C%A1%EC%B2%AD%20%EC%A1%B0%EC%9B%90%EC%B2%AD%EC%82%AC"
+          "url": "https://www.google.com/search?q=%EB%AA%A8%EB%B3%91%EC%A0%9C"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "real ávila – р",
+      "keyword": "재난지원금",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=real%20%C3%A1vila%20%E2%80%93%20%D1%80%D0%B5%D0%B0%D0%BB%20%D0%BC%D0%B0%D0%B4%D1%80%D0%B8%D0%B4"
+          "url": "https://www.google.com/search?q=%EC%9E%AC%EB%82%9C%EC%A7%80%EC%9B%90%EA%B8%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "real ávila – реал мадрид",
+          "title": "재난지원금",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=real%20%C3%A1vila%20%E2%80%93%20%D1%80%D0%B5%D0%B0%D0%BB%20%D0%BC%D0%B0%D0%B4%D1%80%D0%B8%D0%B4"
+          "url": "https://www.google.com/search?q=%EC%9E%AC%EB%82%9C%EC%A7%80%EC%9B%90%EA%B8%88"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "xrp 레저",
+      "keyword": "경찰",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=xrp%20%EB%A0%88%EC%A0%80"
+          "url": "https://www.google.com/search?q=%EA%B2%BD%EC%B0%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "xrp 레저",
+          "title": "경찰",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=xrp%20%EB%A0%88%EC%A0%80"
+          "url": "https://www.google.com/search?q=%EA%B2%BD%EC%B0%B0"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "한경",
+      "keyword": "배추",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B2%BD"
+          "url": "https://www.google.com/search?q=%EB%B0%B0%EC%B6%94"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "한경",
+          "title": "배추",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B2%BD"
+          "url": "https://www.google.com/search?q=%EB%B0%B0%EC%B6%94"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "드라마",
+      "keyword": "경기도교육청 조원청사",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%93%9C%EB%9D%BC%EB%A7%88"
+          "url": "https://www.google.com/search?q=%EA%B2%BD%EA%B8%B0%EB%8F%84%EA%B5%90%EC%9C%A1%EC%B2%AD%20%EC%A1%B0%EC%9B%90%EC%B2%AD%EC%82%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "드라마",
+          "title": "경기도교육청 조원청사",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%93%9C%EB%9D%BC%EB%A7%88"
+          "url": "https://www.google.com/search?q=%EA%B2%BD%EA%B8%B0%EB%8F%84%EA%B5%90%EC%9C%A1%EC%B2%AD%20%EC%A1%B0%EC%9B%90%EC%B2%AD%EC%82%AC"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "이준영",
+      "keyword": "마이크론 주가",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%A4%80%EC%98%81"
+          "url": "https://www.google.com/search?q=%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%A0%20%EC%A3%BC%EA%B0%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "이준영",
+          "title": "마이크론 주가",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%A4%80%EC%98%81"
+          "url": "https://www.google.com/search?q=%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%A0%20%EC%A3%BC%EA%B0%80"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "국방수권법",
+      "keyword": "real ávila – р",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EA%B5%AD%EB%B0%A9%EC%88%98%EA%B6%8C%EB%B2%95"
+          "url": "https://www.google.com/search?q=real%20%C3%A1vila%20%E2%80%93%20%D1%80%D0%B5%D0%B0%D0%BB%20%D0%BC%D0%B0%D0%B4%D1%80%D0%B8%D0%B4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "국방수권법",
+          "title": "real ávila – реал мадрид",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EA%B5%AD%EB%B0%A9%EC%88%98%EA%B6%8C%EB%B2%95"
+          "url": "https://www.google.com/search?q=real%20%C3%A1vila%20%E2%80%93%20%D1%80%D0%B5%D0%B0%D0%BB%20%D0%BC%D0%B0%D0%B4%D1%80%D0%B8%D0%B4"
         }
       ]
     },
@@ -278,7 +278,7 @@
     },
     {
       "id": 12,
-      "keyword": "고대생 2201명 철야 광",
+      "keyword": "페루 해군기지 찾은 이 대",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTUpXLXRyRFVQUWpWNGNrN2pnUTNtZURzemJZd2hZbGRsRXIybGRoWXFMVUhwUExzSlZJSzN5UDRSY2J4dnVfTUE2TTZUWldCQWtVLUVCbkREalMxUmZ5WmJ4eFBjdkp4djlIZDd5Q0NrY2NGOV8yUi1GN2JCd2k1ODNKRzR5Tm1tUVRmeGZhc3g?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBBRm43cG4yb0tmVDByRmlLd21YWjdDS2pxTFRhWU1fVTRfQmR2b3JRNkZ5S3M2SXpVdFlCNG5WZmlYdjUzX01XakdDRkNFeko0UG90QnpMNEt4a3dJSDhYVTQ0Zi1kU2s?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "고대생 2201명 철야 광장 총회... 2166명 찬성 ‘대법원장 탄핵 규탄 결의’",
+          "title": "페루 해군기지 찾은 이 대통령 \"K-조선, 페루 해군력 발전 기여\"",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTUpXLXRyRFVQUWpWNGNrN2pnUTNtZURzemJZd2hZbGRsRXIybGRoWXFMVUhwUExzSlZJSzN5UDRSY2J4dnVfTUE2TTZUWldCQWtVLUVCbkREalMxUmZ5WmJ4eFBjdkp4djlIZDd5Q0NrY2NGOV8yUi1GN2JCd2k1ODNKRzR5Tm1tUVRmeGZhc3g?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBBRm43cG4yb0tmVDByRmlLd21YWjdDS2pxTFRhWU1fVTRfQmR2b3JRNkZ5S3M2SXpVdFlCNG5WZmlYdjUzX01XakdDRkNFeko0UG90QnpMNEt4a3dJSDhYVTQ0Zi1kU2s?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "이 대통령, 페루와 정상회",
+      "keyword": "\"당 분위기 일신용\" 설화",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ob1BuUG1iMmgybHl5cDZ3Y0dJVVY3RTdHdVMzT0NRcHl6NlZqS3lENTNCaEM0VU15T2paRDk4elZoM1hNQVBUMENMR2RybUtiVDgwZi1zb20tRkZKTnR4QVpfTXVGR1VscDBz?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SaDVLZy16N21mdnl0T3A3Nlk3SmlaNkh3Yjk5SzhkVU5UZDNBTXdIc3RQa0ZpWWR6MEVhR19SVzVMcVFETkNxTEhrbl9jenpiM1Z3eGxlQTdSRDF0ZEE?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "이 대통령, 페루와 정상회담서 “전차·장갑차 도입 등 지속적 협력 희망”",
+          "title": "\"당 분위기 일신용\" 설화...이해충돌 논란 속 취임",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ob1BuUG1iMmgybHl5cDZ3Y0dJVVY3RTdHdVMzT0NRcHl6NlZqS3lENTNCaEM0VU15T2paRDk4elZoM1hNQVBUMENMR2RybUtiVDgwZi1zb20tRkZKTnR4QVpfTXVGR1VscDBz?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SaDVLZy16N21mdnl0T3A3Nlk3SmlaNkh3Yjk5SzhkVU5UZDNBTXdIc3RQa0ZpWWR6MEVhR19SVzVMcVFETkNxTEhrbl9jenpiM1Z3eGxlQTdSRDF0ZEE?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "\"당 분위기 일신용\" 설화",
+      "keyword": "“욕먹더라도 보내겠다”던 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SaDVLZy16N21mdnl0T3A3Nlk3SmlaNkh3Yjk5SzhkVU5UZDNBTXdIc3RQa0ZpWWR6MEVhR19SVzVMcVFETkNxTEhrbl9jenpiM1Z3eGxlQTdSRDF0ZEE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wZGJ5aWFnUjdIVjhkU2dTdDFzMVhUMWYza1k2bzRCNV9TMU5ZenBaY08xOFFoZ0lVZ0hSeXlhWV9fUHpTUG80d1R5VEYwaTJVeWRWSlJMMTJPUdIBX0FVX3lxTFBhRmJnQzZvMHAtNXFEX2NCN2Z4Zk9ITXNHRjRkcFVQOXkyZjFlbFpaNFpETURiaks3enpzcWZELXlaRWlxYmdwRmF0RFZwaEItU2UyaFFnN2JkdGEwNVJv?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "\"당 분위기 일신용\" 설화...이해충돌 논란 속 취임",
+          "title": "“욕먹더라도 보내겠다”던 공공기관 2차 이전 계획, 23일 공개…한은 포함될까",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5SaDVLZy16N21mdnl0T3A3Nlk3SmlaNkh3Yjk5SzhkVU5UZDNBTXdIc3RQa0ZpWWR6MEVhR19SVzVMcVFETkNxTEhrbl9jenpiM1Z3eGxlQTdSRDF0ZEE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wZGJ5aWFnUjdIVjhkU2dTdDFzMVhUMWYza1k2bzRCNV9TMU5ZenBaY08xOFFoZ0lVZ0hSeXlhWV9fUHpTUG80d1R5VEYwaTJVeWRWSlJMMTJPUdIBX0FVX3lxTFBhRmJnQzZvMHAtNXFEX2NCN2Z4Zk9ITXNHRjRkcFVQOXkyZjFlbFpaNFpETURiaks3enpzcWZELXlaRWlxYmdwRmF0RFZwaEItU2UyaFFnN2JkdGEwNVJv?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "오늘부터 ‘진짜 겨울’…아",
+      "keyword": "영하로 내려간 아침…본격적",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAxdW9LcVFYVUtEbWRzLUZkN2Y0YXlXZ1pIcFJtZjZqZE14TWI1WEhmYjhDQzlXOG9IemVlSHh4SlZSMVpqb0ZDS05ELVYyQlBzeC1oT1BXLVdSdHlJbVVzdU5xVThSeFNsdE9wc0gzeUtQZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0tZGhsMEs4N0JUQ1dqcnQ2S3ZBLVhVcHhtbXBhWHppS0FBbU94OTdtcE4wVE9VVjlybDNBTWFIOFJMZDZ3Y1A4ZzZoLUtQYlIwa1RxcXdlaXdVVFk?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "오늘부터 ‘진짜 겨울’…아침 영하 5~8도, 주말엔 눈 소식",
+          "title": "영하로 내려간 아침…본격적인 겨울 추위 이어져",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAxdW9LcVFYVUtEbWRzLUZkN2Y0YXlXZ1pIcFJtZjZqZE14TWI1WEhmYjhDQzlXOG9IemVlSHh4SlZSMVpqb0ZDS05ELVYyQlBzeC1oT1BXLVdSdHlJbVVzdU5xVThSeFNsdE9wc0gzeUtQZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0tZGhsMEs4N0JUQ1dqcnQ2S3ZBLVhVcHhtbXBhWHppS0FBbU94OTdtcE4wVE9VVjlybDNBTWFIOFJMZDZ3Y1A4ZzZoLUtQYlIwa1RxcXdlaXdVVFk?oc=5"
         }
       ]
     }
