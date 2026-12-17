@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-17 10:55:17",
+  "updated_at": "2026-12-17 11:25:44",
   "trends": [
     {
       "id": 1,
-      "keyword": "장윤정",
+      "keyword": "두산 베어스",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%9E%A5%EC%9C%A4%EC%A0%95"
+          "url": "https://www.google.com/search?q=%EB%91%90%EC%82%B0%20%EB%B2%A0%EC%96%B4%EC%8A%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "장윤정",
+          "title": "두산 베어스",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%9E%A5%EC%9C%A4%EC%A0%95"
+          "url": "https://www.google.com/search?q=%EB%91%90%EC%82%B0%20%EB%B2%A0%EC%96%B4%EC%8A%A4"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "울산 현대모비스 대 원주 ",
+      "keyword": "윤석민",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%9A%B8%EC%82%B0%20%ED%98%84%EB%8C%80%EB%AA%A8%EB%B9%84%EC%8A%A4%20%EB%8C%80%20%EC%9B%90%EC%A3%BC%20db"
+          "url": "https://www.google.com/search?q=%EC%9C%A4%EC%84%9D%EB%AF%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "울산 현대모비스 대 원주 db",
+          "title": "윤석민",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%9A%B8%EC%82%B0%20%ED%98%84%EB%8C%80%EB%AA%A8%EB%B9%84%EC%8A%A4%20%EB%8C%80%20%EC%9B%90%EC%A3%BC%20db"
+          "url": "https://www.google.com/search?q=%EC%9C%A4%EC%84%9D%EB%AF%BC"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "배두나",
+      "keyword": "england vs sou",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%B0%B0%EB%91%90%EB%82%98"
+          "url": "https://www.google.com/search?q=england%20vs%20south%20africa"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "배두나",
+          "title": "england vs south africa",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%B0%B0%EB%91%90%EB%82%98"
+          "url": "https://www.google.com/search?q=england%20vs%20south%20africa"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "india national",
+      "keyword": "장윤정",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=india%20national%20cricket%20team%20vs%20sri%20lanka%20national%20cricket%20team"
+          "url": "https://www.google.com/search?q=%EC%9E%A5%EC%9C%A4%EC%A0%95"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "india national cricket team vs sri lanka national cricket team",
+          "title": "장윤정",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=india%20national%20cricket%20team%20vs%20sri%20lanka%20national%20cricket%20team"
+          "url": "https://www.google.com/search?q=%EC%9E%A5%EC%9C%A4%EC%A0%95"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "ตรวจหวย",
+      "keyword": "울산 현대모비스 대 원주 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%E0%B8%95%E0%B8%A3%E0%B8%A7%E0%B8%88%E0%B8%AB%E0%B8%A7%E0%B8%A2"
+          "url": "https://www.google.com/search?q=%EC%9A%B8%EC%82%B0%20%ED%98%84%EB%8C%80%EB%AA%A8%EB%B9%84%EC%8A%A4%20%EB%8C%80%20%EC%9B%90%EC%A3%BC%20db"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "ตรวจหวย",
+          "title": "울산 현대모비스 대 원주 db",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%E0%B8%95%E0%B8%A3%E0%B8%A7%E0%B8%88%E0%B8%AB%E0%B8%A7%E0%B8%A2"
+          "url": "https://www.google.com/search?q=%EC%9A%B8%EC%82%B0%20%ED%98%84%EB%8C%80%EB%AA%A8%EB%B9%84%EC%8A%A4%20%EB%8C%80%20%EC%9B%90%EC%A3%BC%20db"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "005930",
+      "keyword": "배두나",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=005930"
+          "url": "https://www.google.com/search?q=%EB%B0%B0%EB%91%90%EB%82%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "005930",
+          "title": "배두나",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=005930"
+          "url": "https://www.google.com/search?q=%EB%B0%B0%EB%91%90%EB%82%98"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "앤트로픽",
+      "keyword": "india national",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD"
+          "url": "https://www.google.com/search?q=india%20national%20cricket%20team%20vs%20sri%20lanka%20national%20cricket%20team"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "앤트로픽",
+          "title": "india national cricket team vs sri lanka national cricket team",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD"
+          "url": "https://www.google.com/search?q=india%20national%20cricket%20team%20vs%20sri%20lanka%20national%20cricket%20team"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "창",
+      "keyword": "ตรวจหวย",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%B0%BD"
+          "url": "https://www.google.com/search?q=%E0%B8%95%E0%B8%A3%E0%B8%A7%E0%B8%88%E0%B8%AB%E0%B8%A7%E0%B8%A2"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "창",
+          "title": "ตรวจหวย",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%B0%BD"
+          "url": "https://www.google.com/search?q=%E0%B8%95%E0%B8%A3%E0%B8%A7%E0%B8%88%E0%B8%AB%E0%B8%A7%E0%B8%A2"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "주식시장",
+      "keyword": "005930",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%A3%BC%EC%8B%9D%EC%8B%9C%EC%9E%A5"
+          "url": "https://www.google.com/search?q=005930"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "주식시장",
+          "title": "005930",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%A3%BC%EC%8B%9D%EC%8B%9C%EC%9E%A5"
+          "url": "https://www.google.com/search?q=005930"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "2030 년 fifa 월드",
+      "keyword": "앤트로픽",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=2030%20%EB%85%84%20fifa%20%EC%9B%94%EB%93%9C%EC%BB%B5"
+          "url": "https://www.google.com/search?q=%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "2030 년 fifa 월드컵",
+          "title": "앤트로픽",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=2030%20%EB%85%84%20fifa%20%EC%9B%94%EB%93%9C%EC%BB%B5"
+          "url": "https://www.google.com/search?q=%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "[사설] 탄핵 불신·반감 ",
+      "keyword": "‘시국선언 복붙’ 발언 김",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHTS1fMmFqVzNmWWprZEl0R0VmRG9nOGMzQldES00tWEhaSTl4Y052bWlkd3ZLTldDdGZiZVdaRmJ0NHpmc2ZIVWJtdi1BYmR3R0ZsUHBNOHU2bVBRcG43RG94OGxPMk1MT0E?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4xQTBXRE1nRWhzaVAxQy1oU05FZnpHVEFHVXZUWmN2a2dIamE2LW1sNTJiZ3o1cllZbVE3LWh5OF9jTjdpTGtDaldqeV9hQ0lpYlNpYjFFVlFmdEIwQlhFaXByMXRmamluT1VJT1VEUDY0WGZE?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "[사설] 탄핵 불신·반감 키우는 민주당의 거듭된 설화",
+          "title": "‘시국선언 복붙’ 발언 김동아 “진심 어린 마음 헤아리지 못해 송구”",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBHTS1fMmFqVzNmWWprZEl0R0VmRG9nOGMzQldES00tWEhaSTl4Y052bWlkd3ZLTldDdGZiZVdaRmJ0NHpmc2ZIVWJtdi1BYmR3R0ZsUHBNOHU2bVBRcG43RG94OGxPMk1MT0E?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4xQTBXRE1nRWhzaVAxQy1oU05FZnpHVEFHVXZUWmN2a2dIamE2LW1sNTJiZ3o1cllZbVE3LWh5OF9jTjdpTGtDaldqeV9hQ0lpYlNpYjFFVlFmdEIwQlhFaXByMXRmamluT1VJT1VEUDY0WGZE?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "조희대 탄핵심판 국회 대리",
+      "keyword": "‘조희대 대리인’ 이종석 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,16 +288,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE80SVhmUmYtUHN4aXJBbmo5NlppUjdHeE5sVlhoWlBoZV9XYmlEZ05MV3oxSWJKUnQ3VVF1Ri04ektBWENxcXZ3RVZnTHdrWng5N2dxUFl0Nzd3d2FRc2dOTllhb05BYVliU3BRdzB6YmpQekZE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBTcDhKcnpyQ3pBR0p0U2EyZU5VbWxuWDhtcUNQQVlTU0NvaUNfSHA4WDE0aldvX2tJZV9TVFZWQlc2UzhyM2Ewa2YwbTlJTTllQlRrQkktTVBta0VRR1VrdFUtS3FTWThuZkE5ZXNWc0lVUQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "조희대 탄핵심판 국회 대리인단에 한동수·서상범 유력 검토 중",
+          "title": "‘조희대 대리인’ 이종석 “탄핵, 파면 아닌 다른 목적 있었나 중점 검토”",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE80SVhmUmYtUHN4aXJBbmo5NlppUjdHeE5sVlhoWlBoZV9XYmlEZ05MV3oxSWJKUnQ3VVF1Ri04ektBWENxcXZ3RVZnTHdrWng5N2dxUFl0Nzd3d2FRc2dOTllhb05BYVliU3BRdzB6YmpQekZE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBTcDhKcnpyQ3pBR0p0U2EyZU5VbWxuWDhtcUNQQVlTU0NvaUNfSHA4WDE0aldvX2tJZV9TVFZWQlc2UzhyM2Ewa2YwbTlJTTllQlRrQkktTVBta0VRR1VrdFUtS3FTWThuZkE5ZXNWc0lVUQ?oc=5"
         }
       ]
     },
@@ -353,7 +353,7 @@
     },
     {
       "id": 15,
-      "keyword": "권익위 \"한준호, 중수청 ",
+      "keyword": "[세상 읽기]민주공화국을 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pOE10eV9nUVhqTTN2LVBFUGV1Y2c3T2d0OHVlNUMtSFphRkRUOE0tUVhUckEweE1xTmNwWm8zNkNKT2NrYWJLWEIxelpNdXAtZXlsS2tmeE45Q3o1SGdEODNBTzhULXM?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE04U1UtZi1HdkVvV1VMeUd2WFFCMERSdXctV1VaWi10b3RnNkw5alFkMzByOS1lcllncHNzUGs0dllHcV81Sld0cncwN3lDYndFLTE1bXBFQ1hQd9IBX0FVX3lxTE9lVHdDRXVlTWplbjJqQmZtbFFwYkZ6aXpmX2RwdlFKdl85YVE4R0JieFlQS3FFZnhuU3Uya3NkWjBVZmhVcVB3MHo5TXJQSEdUZU1ydjVJNndMeGw2M0Jj?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "권익위 \"한준호, 중수청 이해충돌시 2주내 직무회피해야\"",
+          "title": "[세상 읽기]민주공화국을 수호하는 말들",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pOE10eV9nUVhqTTN2LVBFUGV1Y2c3T2d0OHVlNUMtSFphRkRUOE0tUVhUckEweE1xTmNwWm8zNkNKT2NrYWJLWEIxelpNdXAtZXlsS2tmeE45Q3o1SGdEODNBTzhULXM?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE04U1UtZi1HdkVvV1VMeUd2WFFCMERSdXctV1VaWi10b3RnNkw5alFkMzByOS1lcllncHNzUGs0dllHcV81Sld0cncwN3lDYndFLTE1bXBFQ1hQd9IBX0FVX3lxTE9lVHdDRXVlTWplbjJqQmZtbFFwYkZ6aXpmX2RwdlFKdl85YVE4R0JieFlQS3FFZnhuU3Uya3NkWjBVZmhVcVB3MHo5TXJQSEdUZU1ydjVJNndMeGw2M0Jj?oc=5"
         }
       ]
     }
