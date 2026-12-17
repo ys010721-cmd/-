@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-17 09:24:04",
+  "updated_at": "2026-12-17 10:12:23",
   "trends": [
     {
       "id": 1,
-      "keyword": "앤트로픽",
+      "keyword": "india national",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD"
+          "url": "https://www.google.com/search?q=india%20national%20cricket%20team%20vs%20sri%20lanka%20national%20cricket%20team"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "앤트로픽",
+          "title": "india national cricket team vs sri lanka national cricket team",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD"
+          "url": "https://www.google.com/search?q=india%20national%20cricket%20team%20vs%20sri%20lanka%20national%20cricket%20team"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "주식시장",
+      "keyword": "ตรวจหวย",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%A3%BC%EC%8B%9D%EC%8B%9C%EC%9E%A5"
+          "url": "https://www.google.com/search?q=%E0%B8%95%E0%B8%A3%E0%B8%A7%E0%B8%88%E0%B8%AB%E0%B8%A7%E0%B8%A2"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "주식시장",
+          "title": "ตรวจหวย",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%A3%BC%EC%8B%9D%EC%8B%9C%EC%9E%A5"
+          "url": "https://www.google.com/search?q=%E0%B8%95%E0%B8%A3%E0%B8%A7%E0%B8%88%E0%B8%AB%E0%B8%A7%E0%B8%A2"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "2030 년 fifa 월드",
+      "keyword": "005930",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=2030%20%EB%85%84%20fifa%20%EC%9B%94%EB%93%9C%EC%BB%B5"
+          "url": "https://www.google.com/search?q=005930"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "2030 년 fifa 월드컵",
+          "title": "005930",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=2030%20%EB%85%84%20fifa%20%EC%9B%94%EB%93%9C%EC%BB%B5"
+          "url": "https://www.google.com/search?q=005930"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "김지민",
+      "keyword": "앤트로픽",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%A7%80%EB%AF%BC"
+          "url": "https://www.google.com/search?q=%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "김지민",
+          "title": "앤트로픽",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%A7%80%EB%AF%BC"
+          "url": "https://www.google.com/search?q=%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "노원구",
+      "keyword": "창",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%85%B8%EC%9B%90%EA%B5%AC"
+          "url": "https://www.google.com/search?q=%EC%B0%BD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "노원구",
+          "title": "창",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%85%B8%EC%9B%90%EA%B5%AC"
+          "url": "https://www.google.com/search?q=%EC%B0%BD"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "종정",
+      "keyword": "주식시장",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%A2%85%EC%A0%95"
+          "url": "https://www.google.com/search?q=%EC%A3%BC%EC%8B%9D%EC%8B%9C%EC%9E%A5"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "종정",
+          "title": "주식시장",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%A2%85%EC%A0%95"
+          "url": "https://www.google.com/search?q=%EC%A3%BC%EC%8B%9D%EC%8B%9C%EC%9E%A5"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "우리 은행 해킹",
+      "keyword": "2030 년 fifa 월드",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%9A%B0%EB%A6%AC%20%EC%9D%80%ED%96%89%20%ED%95%B4%ED%82%B9"
+          "url": "https://www.google.com/search?q=2030%20%EB%85%84%20fifa%20%EC%9B%94%EB%93%9C%EC%BB%B5"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "우리 은행 해킹",
+          "title": "2030 년 fifa 월드컵",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%9A%B0%EB%A6%AC%20%EC%9D%80%ED%96%89%20%ED%95%B4%ED%82%B9"
+          "url": "https://www.google.com/search?q=2030%20%EB%85%84%20fifa%20%EC%9B%94%EB%93%9C%EC%BB%B5"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "ngân hàng",
+      "keyword": "김지민",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=ng%C3%A2n%20h%C3%A0ng"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%A7%80%EB%AF%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "ngân hàng",
+          "title": "김지민",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=ng%C3%A2n%20h%C3%A0ng"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%A7%80%EB%AF%BC"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "전 청조",
+      "keyword": "노원구",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%A0%84%20%EC%B2%AD%EC%A1%B0"
+          "url": "https://www.google.com/search?q=%EB%85%B8%EC%9B%90%EA%B5%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "전 청조",
+          "title": "노원구",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%A0%84%20%EC%B2%AD%EC%A1%B0"
+          "url": "https://www.google.com/search?q=%EB%85%B8%EC%9B%90%EA%B5%AC"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "김도영",
+      "keyword": "종정",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EB%8F%84%EC%98%81"
+          "url": "https://www.google.com/search?q=%EC%A2%85%EC%A0%95"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "김도영",
+          "title": "종정",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EB%8F%84%EC%98%81"
+          "url": "https://www.google.com/search?q=%EC%A2%85%EC%A0%95"
         }
       ]
     },
@@ -278,7 +278,7 @@
     },
     {
       "id": 12,
-      "keyword": "‘100일내 성과’ 약속한",
+      "keyword": "‘복붙’ ‘경위 의심’ 잇",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9aVHRoZU1iSXBRX0JaYmZFSFBLaUZaN2otc0NOaWxKOHVnblBzZGx2OW5laHdDSGtsODE2NmE5Rnh1Q2l6RXp4eGZfeDdGZHFENlNacC1pT3BMb1lKb2tGcHlMZEZzRU0taEtGemR2S3FYdlhoMGFr0gFmQVVfeXFMT0FUbmw0WnZYMjdqVkJTRlo1cWZkMDNOUExHbERDQ05Xem40Z0UtUDJWd2dDN2ZoOUVOdGh2U0FuVHZKdVRhSnJ4MXpmT0ZNWVFMcXJMRjBuSURrODFQSVg1NTkwOU9B?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUb3ZJMFF3NG9pWE9pTlhROEdSQlFER0x3d0VMeWRvUFRyc1FkRG9IcDFTQ3hfaUxWNEwxdkltZU5jRkhiX09iRzRjaGZOWlVTd21BYWtrbXJXZ9IBX0FVX3lxTE9UUGIyblQ2a3ZhRVRWNmRyc3o5US1yYThrNjNmbkhWUmI1MW5wTjB0SEtkS1doODFlX3ZDX2dSSkhvZlBOODJKTHNmNkI1U1Q4dUNWVy02MTZ1V2tvVVkw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "‘100일내 성과’ 약속한 한준호 “기일 정하고 일하는 것 좋아해”",
+          "title": "‘복붙’ ‘경위 의심’ 잇단 실언 속 정청래 ‘탄핵소추는 내부결집용’ 발언에 또 당황",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9aVHRoZU1iSXBRX0JaYmZFSFBLaUZaN2otc0NOaWxKOHVnblBzZGx2OW5laHdDSGtsODE2NmE5Rnh1Q2l6RXp4eGZfeDdGZHFENlNacC1pT3BMb1lKb2tGcHlMZEZzRU0taEtGemR2S3FYdlhoMGFr0gFmQVVfeXFMT0FUbmw0WnZYMjdqVkJTRlo1cWZkMDNOUExHbERDQ05Xem40Z0UtUDJWd2dDN2ZoOUVOdGh2U0FuVHZKdVRhSnJ4MXpmT0ZNWVFMcXJMRjBuSURrODFQSVg1NTkwOU9B?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUb3ZJMFF3NG9pWE9pTlhROEdSQlFER0x3d0VMeWRvUFRyc1FkRG9IcDFTQ3hfaUxWNEwxdkltZU5jRkhiX09iRzRjaGZOWlVTd21BYWtrbXJXZ9IBX0FVX3lxTE9UUGIyblQ2a3ZhRVRWNmRyc3o5US1yYThrNjNmbkhWUmI1MW5wTjB0SEtkS1doODFlX3ZDX2dSSkhvZlBOODJKTHNmNkI1U1Q4dUNWVy02MTZ1V2tvVVkw?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "권익위 \"한준호, 중수청 ",
+      "keyword": "‘100일내 성과’ 약속한",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pOE10eV9nUVhqTTN2LVBFUGV1Y2c3T2d0OHVlNUMtSFphRkRUOE0tUVhUckEweE1xTmNwWm8zNkNKT2NrYWJLWEIxelpNdXAtZXlsS2tmeE45Q3o1SGdEODNBTzhULXM?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9aVHRoZU1iSXBRX0JaYmZFSFBLaUZaN2otc0NOaWxKOHVnblBzZGx2OW5laHdDSGtsODE2NmE5Rnh1Q2l6RXp4eGZfeDdGZHFENlNacC1pT3BMb1lKb2tGcHlMZEZzRU0taEtGemR2S3FYdlhoMGFr0gFmQVVfeXFMT0FUbmw0WnZYMjdqVkJTRlo1cWZkMDNOUExHbERDQ05Xem40Z0UtUDJWd2dDN2ZoOUVOdGh2U0FuVHZKdVRhSnJ4MXpmT0ZNWVFMcXJMRjBuSURrODFQSVg1NTkwOU9B?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "권익위 \"한준호, 중수청 이해충돌시 2주내 직무회피해야\"",
+          "title": "‘100일내 성과’ 약속한 한준호 “기일 정하고 일하는 것 좋아해”",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pOE10eV9nUVhqTTN2LVBFUGV1Y2c3T2d0OHVlNUMtSFphRkRUOE0tUVhUckEweE1xTmNwWm8zNkNKT2NrYWJLWEIxelpNdXAtZXlsS2tmeE45Q3o1SGdEODNBTzhULXM?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9aVHRoZU1iSXBRX0JaYmZFSFBLaUZaN2otc0NOaWxKOHVnblBzZGx2OW5laHdDSGtsODE2NmE5Rnh1Q2l6RXp4eGZfeDdGZHFENlNacC1pT3BMb1lKb2tGcHlMZEZzRU0taEtGemR2S3FYdlhoMGFr0gFmQVVfeXFMT0FUbmw0WnZYMjdqVkJTRlo1cWZkMDNOUExHbERDQ05Xem40Z0UtUDJWd2dDN2ZoOUVOdGh2U0FuVHZKdVRhSnJ4MXpmT0ZNWVFMcXJMRjBuSURrODFQSVg1NTkwOU9B?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "'尹 체포방해' 국힘 4인",
+      "keyword": "권익위 \"한준호, 중수청 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9TV2hkNlRDM09jTGxYbXZqS2ZIblRXSEFfU0RRenBSSzNoanJKdXRJeDBkTzdKRVMwaXNtajRFZFpqVHp2QVJDUVNmZ3o1ajJLbEpKOFVrYy1IMXE3ZU1nek9nbThEVEZETzFKMnREQU9PMG9wYUlKNtIBeEFVX3lxTE13NVZWSEJZQ2d0NExjUGtvWkhlVGxQejdybUFiTXBxUjcwM0RzQ0pOQ080TlJjbGdLRXY5aTNxUm1jWTVVZ0RXRGFSYnBlMXg0N2xCNXllY3VlU1JCMDM4RHBQWk9oZWdRYVFaZjN1VDktREgtQVg0Yg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pOE10eV9nUVhqTTN2LVBFUGV1Y2c3T2d0OHVlNUMtSFphRkRUOE0tUVhUckEweE1xTmNwWm8zNkNKT2NrYWJLWEIxelpNdXAtZXlsS2tmeE45Q3o1SGdEODNBTzhULXM?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "'尹 체포방해' 국힘 4인방 첫 재판서 혐의 부인‥\"엉터리 기소\"",
+          "title": "권익위 \"한준호, 중수청 이해충돌시 2주내 직무회피해야\"",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9TV2hkNlRDM09jTGxYbXZqS2ZIblRXSEFfU0RRenBSSzNoanJKdXRJeDBkTzdKRVMwaXNtajRFZFpqVHp2QVJDUVNmZ3o1ajJLbEpKOFVrYy1IMXE3ZU1nek9nbThEVEZETzFKMnREQU9PMG9wYUlKNtIBeEFVX3lxTE13NVZWSEJZQ2d0NExjUGtvWkhlVGxQejdybUFiTXBxUjcwM0RzQ0pOQ080TlJjbGdLRXY5aTNxUm1jWTVVZ0RXRGFSYnBlMXg0N2xCNXllY3VlU1JCMDM4RHBQWk9oZWdRYVFaZjN1VDktREgtQVg0Yg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pOE10eV9nUVhqTTN2LVBFUGV1Y2c3T2d0OHVlNUMtSFphRkRUOE0tUVhUckEweE1xTmNwWm8zNkNKT2NrYWJLWEIxelpNdXAtZXlsS2tmeE45Q3o1SGdEODNBTzhULXM?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "조희대 탄핵 후 첫 대법관",
+      "keyword": "민주당 탄핵 소통위원장 “",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JUTI0UGtpdUdYZ1U5aG5SblNFRGpZRFBLYlFtazBpbGtFRkxXS1Azd281ZVFxTlB6cGRTRGlKdjNxYi02SmV5UU8tWUppeHVyXy1SaWJESmxUUdIBX0FVX3lxTFBRVUdtb1E3R2ktU3NxOGlNdlE4RkVRbzVvT1Nmbi1XYWxsSnBDelB5T1Zkb1I5MVpMY2tPX0ZGQkNRLU1vaUxlZE52YlUwcUl0R0JZcWkxRlNiTmZrM3VJ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rQTZEWWJRNzI4ck1HQzV3a2RVUEJ1SDdvUmRSNXNLS3dFRlZEWFNhbS10Ri1TQ1pEZGxQXzhxYXlNRm84N01SVlp6TzNxNVJCcmVhV2ctbkxvNzA?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "조희대 탄핵 후 첫 대법관 정기회의 열려…천대엽 권한대행, 권한행사 어디까지",
+          "title": "민주당 탄핵 소통위원장 “탄핵으로 당 분위기 일신? 상상도 안 해”",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JUTI0UGtpdUdYZ1U5aG5SblNFRGpZRFBLYlFtazBpbGtFRkxXS1Azd281ZVFxTlB6cGRTRGlKdjNxYi02SmV5UU8tWUppeHVyXy1SaWJESmxUUdIBX0FVX3lxTFBRVUdtb1E3R2ktU3NxOGlNdlE4RkVRbzVvT1Nmbi1XYWxsSnBDelB5T1Zkb1I5MVpMY2tPX0ZGQkNRLU1vaUxlZE52YlUwcUl0R0JZcWkxRlNiTmZrM3VJ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rQTZEWWJRNzI4ck1HQzV3a2RVUEJ1SDdvUmRSNXNLS3dFRlZEWFNhbS10Ri1TQ1pEZGxQXzhxYXlNRm84N01SVlp6TzNxNVJCcmVhV2ctbkxvNzA?oc=5"
         }
       ]
     }
