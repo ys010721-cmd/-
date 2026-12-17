@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-17 12:52:13",
+  "updated_at": "2026-12-17 13:47:02",
   "trends": [
     {
       "id": 1,
-      "keyword": "가정폭력",
+      "keyword": "수익률",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EA%B0%80%EC%A0%95%ED%8F%AD%EB%A0%A5"
+          "url": "https://www.google.com/search?q=%EC%88%98%EC%9D%B5%EB%A5%A0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "가정폭력",
+          "title": "수익률",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EA%B0%80%EC%A0%95%ED%8F%AD%EB%A0%A5"
+          "url": "https://www.google.com/search?q=%EC%88%98%EC%9D%B5%EB%A5%A0"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "xsmb",
+      "keyword": "소방관",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=xsmb"
+          "url": "https://www.google.com/search?q=%EC%86%8C%EB%B0%A9%EA%B4%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "xsmb",
+          "title": "소방관",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=xsmb"
+          "url": "https://www.google.com/search?q=%EC%86%8C%EB%B0%A9%EA%B4%80"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "대한민국 국세청",
+      "keyword": "검단신도시",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20%EA%B5%AD%EC%84%B8%EC%B2%AD"
+          "url": "https://www.google.com/search?q=%EA%B2%80%EB%8B%A8%EC%8B%A0%EB%8F%84%EC%8B%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "대한민국 국세청",
+          "title": "검단신도시",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20%EA%B5%AD%EC%84%B8%EC%B2%AD"
+          "url": "https://www.google.com/search?q=%EA%B2%80%EB%8B%A8%EC%8B%A0%EB%8F%84%EC%8B%9C"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "추재현",
+      "keyword": "조혜련",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%B6%94%EC%9E%AC%ED%98%84"
+          "url": "https://www.google.com/search?q=%EC%A1%B0%ED%98%9C%EB%A0%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "추재현",
+          "title": "조혜련",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%B6%94%EC%9E%AC%ED%98%84"
+          "url": "https://www.google.com/search?q=%EC%A1%B0%ED%98%9C%EB%A0%A8"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "어린이",
+      "keyword": "모더나",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%96%B4%EB%A6%B0%EC%9D%B4"
+          "url": "https://www.google.com/search?q=%EB%AA%A8%EB%8D%94%EB%82%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "어린이",
+          "title": "모더나",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%96%B4%EB%A6%B0%EC%9D%B4"
+          "url": "https://www.google.com/search?q=%EB%AA%A8%EB%8D%94%EB%82%98"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "나 혼자 산다",
+      "keyword": "전인화",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%82%98%20%ED%98%BC%EC%9E%90%20%EC%82%B0%EB%8B%A4"
+          "url": "https://www.google.com/search?q=%EC%A0%84%EC%9D%B8%ED%99%94"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "나 혼자 산다",
+          "title": "전인화",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%82%98%20%ED%98%BC%EC%9E%90%20%EC%82%B0%EB%8B%A4"
+          "url": "https://www.google.com/search?q=%EC%A0%84%EC%9D%B8%ED%99%94"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "교통망",
+      "keyword": "가정폭력",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B5%90%ED%86%B5%EB%A7%9D"
+          "url": "https://www.google.com/search?q=%EA%B0%80%EC%A0%95%ED%8F%AD%EB%A0%A5"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "교통망",
+          "title": "가정폭력",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B5%90%ED%86%B5%EB%A7%9D"
+          "url": "https://www.google.com/search?q=%EA%B0%80%EC%A0%95%ED%8F%AD%EB%A0%A5"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "한파",
+      "keyword": "xsmb",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%ED%8C%8C"
+          "url": "https://www.google.com/search?q=xsmb"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "한파",
+          "title": "xsmb",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%ED%8C%8C"
+          "url": "https://www.google.com/search?q=xsmb"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "두산 베어스",
+      "keyword": "대한민국 국세청",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%91%90%EC%82%B0%20%EB%B2%A0%EC%96%B4%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20%EA%B5%AD%EC%84%B8%EC%B2%AD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "두산 베어스",
+          "title": "대한민국 국세청",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%91%90%EC%82%B0%20%EB%B2%A0%EC%96%B4%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20%EA%B5%AD%EC%84%B8%EC%B2%AD"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "윤석민",
+      "keyword": "추재현",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%9C%A4%EC%84%9D%EB%AF%BC"
+          "url": "https://www.google.com/search?q=%EC%B6%94%EC%9E%AC%ED%98%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "윤석민",
+          "title": "추재현",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%9C%A4%EC%84%9D%EB%AF%BC"
+          "url": "https://www.google.com/search?q=%EC%B6%94%EC%9E%AC%ED%98%84"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "조희대 측 “소추권 남용 ",
+      "keyword": "민주당, 대학생들 질의에 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBSenVvUmhQajVsRFB2MlJjRmxHQy1vTFEtdVh6WGFFSGdza3FLYXZnNm9MYnQ1LWZBVlNyUkJDTy1EOVEzam5kSFhKWlh6WEh1RVE5UnRESVM4Z9IBX0FVX3lxTE5IZHprT0Q3S3UwcEFDYmxQOEtUMGl4OElvTDlrN3EyTE9BM25WTmdXQldFejZidm13cW1qRU9VQWF1TXQ0OWR3RlRveFdMYjNudFlObjBIWTBwa1F6eTVr?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBXRVc4bGJZOFp5TVBFTTJUaExjVmloRUtmRWtKSGVEY1FxWGtRSi1CR0Q1NHp4YVZzM25PMzRvT1ZnaEVFQ0NHZEdjcVhqZjVndWpoWW1wN1JXZmtRNi1DNGo4Q0luZ1RaNXFnMFg4RlRhUQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "조희대 측 “소추권 남용 중점적 검토”…판사들은 “독립 침해 유감” 반발 지속",
+          "title": "민주당, 대학생들 질의에 “개인 책임 묻는 것…헌재 판단 승복할 것”",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBSenVvUmhQajVsRFB2MlJjRmxHQy1vTFEtdVh6WGFFSGdza3FLYXZnNm9MYnQ1LWZBVlNyUkJDTy1EOVEzam5kSFhKWlh6WEh1RVE5UnRESVM4Z9IBX0FVX3lxTE5IZHprT0Q3S3UwcEFDYmxQOEtUMGl4OElvTDlrN3EyTE9BM25WTmdXQldFejZidm13cW1qRU9VQWF1TXQ0OWR3RlRveFdMYjNudFlObjBIWTBwa1F6eTVr?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBXRVc4bGJZOFp5TVBFTTJUaExjVmloRUtmRWtKSGVEY1FxWGtRSi1CR0Q1NHp4YVZzM25PMzRvT1ZnaEVFQ0NHZEdjcVhqZjVndWpoWW1wN1JXZmtRNi1DNGo4Q0luZ1RaNXFnMFg4RlRhUQ?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "‘시국선언문 복붙 발언’ ",
+      "keyword": "조희대 측 “소추권 남용 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YZ1dtNmJSTG9ucXMwSkdUNF9VSGlObEJZZW5jNnBKQTlnQU5vdDl2SlF1THNRbjRuRUpzYzBMekdRXzVmaHp5N0RGR3l3Z0I5TEt1NlJiNmRjWW1ib3VUV2s2a3YwRUt4aEliUVZFVXh6bHRk?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBSenVvUmhQajVsRFB2MlJjRmxHQy1vTFEtdVh6WGFFSGdza3FLYXZnNm9MYnQ1LWZBVlNyUkJDTy1EOVEzam5kSFhKWlh6WEh1RVE5UnRESVM4Z9IBX0FVX3lxTE5IZHprT0Q3S3UwcEFDYmxQOEtUMGl4OElvTDlrN3EyTE9BM25WTmdXQldFejZidm13cW1qRU9VQWF1TXQ0OWR3RlRveFdMYjNudFlObjBIWTBwa1F6eTVr?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "‘시국선언문 복붙 발언’ 하루 만에 “사과”…탄핵 역풍에 몸낮춘 민주",
+          "title": "조희대 측 “소추권 남용 중점적 검토”…판사들은 “독립 침해 유감” 반발 지속",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YZ1dtNmJSTG9ucXMwSkdUNF9VSGlObEJZZW5jNnBKQTlnQU5vdDl2SlF1THNRbjRuRUpzYzBMekdRXzVmaHp5N0RGR3l3Z0I5TEt1NlJiNmRjWW1ib3VUV2s2a3YwRUt4aEliUVZFVXh6bHRk?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBSenVvUmhQajVsRFB2MlJjRmxHQy1vTFEtdVh6WGFFSGdza3FLYXZnNm9MYnQ1LWZBVlNyUkJDTy1EOVEzam5kSFhKWlh6WEh1RVE5UnRESVM4Z9IBX0FVX3lxTE5IZHprT0Q3S3UwcEFDYmxQOEtUMGl4OElvTDlrN3EyTE9BM25WTmdXQldFejZidm13cW1qRU9VQWF1TXQ0OWR3RlRveFdMYjNudFlObjBIWTBwa1F6eTVr?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "[단독]현직 부장판사, 대",
+      "keyword": "간담회 나온 與청년위원장 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,16 +313,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOa0tzM0xwRDV5ZTJTSUM1RTgzX0FXalRCSGRQQklNZ2ZEc0xyVGZmazF6eFpvbzFZdU5rUTdlX1JLMWw5NllsLVZkbFlEenh0c0NOSHZpR0h2eGRUbDJYaHVYMC1PMThmbUJ5OHRPZE5FVHFyai1MYjVtLVZEcllSQUlnbG9TYmM?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTG1ZcFFDYWxVOExlTFF1TVZ0azJJVVFTRDQwcXdrZXlFWGlGcDVmcVJndEFEc2JMdUd5RXYxZTZQRUVJMDhBeDBKTDBZcjM0b3VyRWNwQS1GLXJ3OWpzWkJ2WGNWd3BacHpaakNCQXRyTzBZYnhmN1ZwZUx2bFByMnZwdGFLQQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "[단독]현직 부장판사, 대법원장 탄핵소추 항의하며 사의...\"법관으로 일할 의욕 잃어\"",
+          "title": "간담회 나온 與청년위원장 \"탄핵 납득 청년 거의 없다\"",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOa0tzM0xwRDV5ZTJTSUM1RTgzX0FXalRCSGRQQklNZ2ZEc0xyVGZmazF6eFpvbzFZdU5rUTdlX1JLMWw5NllsLVZkbFlEenh0c0NOSHZpR0h2eGRUbDJYaHVYMC1PMThmbUJ5OHRPZE5FVHFyai1MYjVtLVZEcllSQUlnbG9TYmM?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTG1ZcFFDYWxVOExlTFF1TVZ0azJJVVFTRDQwcXdrZXlFWGlGcDVmcVJndEFEc2JMdUd5RXYxZTZQRUVJMDhBeDBKTDBZcjM0b3VyRWNwQS1GLXJ3OWpzWkJ2WGNWd3BacHpaakNCQXRyTzBZYnhmN1ZwZUx2bFByMnZwdGFLQQ?oc=5"
         }
       ]
     },
@@ -353,7 +353,7 @@
     },
     {
       "id": 15,
-      "keyword": "민주당, 대학생들 질의에 ",
+      "keyword": "광주지법 부장판사도 사직서",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBXRVc4bGJZOFp5TVBFTTJUaExjVmloRUtmRWtKSGVEY1FxWGtRSi1CR0Q1NHp4YVZzM25PMzRvT1ZnaEVFQ0NHZEdjcVhqZjVndWpoWW1wN1JXZmtRNi1DNGo4Q0luZ1RaNXFnMFg4RlRhUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4WTdpQ0taYkRjV3Nja29QUWJmbmhsZENrQXE3V2R6U0tvb3BIUDdUYnhSZFN2SlhJanlhdmlHYjZzYzVvZkp3MExPR0VneHdUbVE2OFk4Z3QyaS0wMmhDTw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "민주당, 대학생들 질의에 “개인 책임 묻는 것…헌재 판단 승복할 것”",
+          "title": "광주지법 부장판사도 사직서…조희대 탄핵 관련",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBXRVc4bGJZOFp5TVBFTTJUaExjVmloRUtmRWtKSGVEY1FxWGtRSi1CR0Q1NHp4YVZzM25PMzRvT1ZnaEVFQ0NHZEdjcVhqZjVndWpoWW1wN1JXZmtRNi1DNGo4Q0luZ1RaNXFnMFg4RlRhUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4WTdpQ0taYkRjV3Nja29QUWJmbmhsZENrQXE3V2R6U0tvb3BIUDdUYnhSZFN2SlhJanlhdmlHYjZzYzVvZkp3MExPR0VneHdUbVE2OFk4Z3QyaS0wMmhDTw?oc=5"
         }
       ]
     }
