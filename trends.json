@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-17 05:19:54",
+  "updated_at": "2026-12-17 05:59:03",
   "trends": [
     {
       "id": 1,
-      "keyword": "나경원",
+      "keyword": "자영업",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%82%98%EA%B2%BD%EC%9B%90"
+          "url": "https://www.google.com/search?q=%EC%9E%90%EC%98%81%EC%97%85"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "나경원",
+          "title": "자영업",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%82%98%EA%B2%BD%EC%9B%90"
+          "url": "https://www.google.com/search?q=%EC%9E%90%EC%98%81%EC%97%85"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "국가장학금",
+      "keyword": "아리엘 후라도",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EA%B5%AD%EA%B0%80%EC%9E%A5%ED%95%99%EA%B8%88"
+          "url": "https://www.google.com/search?q=%EC%95%84%EB%A6%AC%EC%97%98%20%ED%9B%84%EB%9D%BC%EB%8F%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "국가장학금",
+          "title": "아리엘 후라도",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EA%B5%AD%EA%B0%80%EC%9E%A5%ED%95%99%EA%B8%88"
+          "url": "https://www.google.com/search?q=%EC%95%84%EB%A6%AC%EC%97%98%20%ED%9B%84%EB%9D%BC%EB%8F%84"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "이자",
+      "keyword": "여객선",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%9E%90"
+          "url": "https://www.google.com/search?q=%EC%97%AC%EA%B0%9D%EC%84%A0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "이자",
+          "title": "여객선",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%9E%90"
+          "url": "https://www.google.com/search?q=%EC%97%AC%EA%B0%9D%EC%84%A0"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "권도형",
+      "keyword": "timberwolves v",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EA%B6%8C%EB%8F%84%ED%98%95"
+          "url": "https://www.google.com/search?q=timberwolves%20vs%20lakers"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "권도형",
+          "title": "timberwolves vs lakers",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EA%B6%8C%EB%8F%84%ED%98%95"
+          "url": "https://www.google.com/search?q=timberwolves%20vs%20lakers"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "조진웅",
+      "keyword": "신진 서",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%A1%B0%EC%A7%84%EC%9B%85"
+          "url": "https://www.google.com/search?q=%EC%8B%A0%EC%A7%84%20%EC%84%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "조진웅",
+          "title": "신진 서",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%A1%B0%EC%A7%84%EC%9B%85"
+          "url": "https://www.google.com/search?q=%EC%8B%A0%EC%A7%84%20%EC%84%9C"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "부부",
+      "keyword": "손 새은",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%B6%80%EB%B6%80"
+          "url": "https://www.google.com/search?q=%EC%86%90%20%EC%83%88%EC%9D%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "부부",
+          "title": "손 새은",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%B6%80%EB%B6%80"
+          "url": "https://www.google.com/search?q=%EC%86%90%20%EC%83%88%EC%9D%80"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "자화전자",
+      "keyword": "정부",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%9E%90%ED%99%94%EC%A0%84%EC%9E%90"
+          "url": "https://www.google.com/search?q=%EC%A0%95%EB%B6%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "자화전자",
+          "title": "정부",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%9E%90%ED%99%94%EC%A0%84%EC%9E%90"
+          "url": "https://www.google.com/search?q=%EC%A0%95%EB%B6%80"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "lg그룹",
+      "keyword": "나경원",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=lg%EA%B7%B8%EB%A3%B9"
+          "url": "https://www.google.com/search?q=%EB%82%98%EA%B2%BD%EC%9B%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "lg그룹",
+          "title": "나경원",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=lg%EA%B7%B8%EB%A3%B9"
+          "url": "https://www.google.com/search?q=%EB%82%98%EA%B2%BD%EC%9B%90"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "신진서",
+      "keyword": "국가장학금",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%8B%A0%EC%A7%84%EC%84%9C"
+          "url": "https://www.google.com/search?q=%EA%B5%AD%EA%B0%80%EC%9E%A5%ED%95%99%EA%B8%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "신진서",
+          "title": "국가장학금",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%8B%A0%EC%A7%84%EC%84%9C"
+          "url": "https://www.google.com/search?q=%EA%B5%AD%EA%B0%80%EC%9E%A5%ED%95%99%EA%B8%88"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "듄: 파트 3",
+      "keyword": "이자",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%93%84%3A%20%ED%8C%8C%ED%8A%B8%203"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%9E%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "듄: 파트 3",
+          "title": "이자",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%93%84%3A%20%ED%8C%8C%ED%8A%B8%203"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%9E%90"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "박상용, 조작기소 특검법 ",
+      "keyword": "친명 김영진 \"민심과 싸워",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FVDRPM0ZHcG5mT2M1b1FERHJJRERhUjd0ZjZVZVVLdE5DOEJfZ2lDaDFSWGE4d1c1N3FyWkZkWWQ4SXNHaTViMUFuT1ZXUVh3b2hQV0l3aVg3am8?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPR3BJek5VdTRpYjVBVVVtandIVlVwR3A0LXBUMFRLM1RYUWVGMjNuSl8zd2Z2YzZpU2tYTFNIaDI4VjBZMVEtck04Mk9vUk4wWnBkaWE2UG92Y01SVTgwdnRTbEVTUnFpdUN6Rml0aUhtOUs0TEVlZXRjTzk2TWc2SzdUaGNvUQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "박상용, 조작기소 특검법 헌법소원 “권력 위한 수사 위헌적”",
+          "title": "친명 김영진 \"민심과 싸워 이긴 정권 없어… 李 지지율 하락은 한준호 임명 때문\"",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FVDRPM0ZHcG5mT2M1b1FERHJJRERhUjd0ZjZVZVVLdE5DOEJfZ2lDaDFSWGE4d1c1N3FyWkZkWWQ4SXNHaTViMUFuT1ZXUVh3b2hQV0l3aVg3am8?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPR3BJek5VdTRpYjVBVVVtandIVlVwR3A0LXBUMFRLM1RYUWVGMjNuSl8zd2Z2YzZpU2tYTFNIaDI4VjBZMVEtck04Mk9vUk4wWnBkaWE2UG92Y01SVTgwdnRTbEVTUnFpdUN6Rml0aUhtOUs0TEVlZXRjTzk2TWc2SzdUaGNvUQ?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "‘조희대 탄핵’에 광주지법",
+      "keyword": "“쟁점 정리되면 논의 시작",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4WTdpQ0taYkRjV3Nja29QUWJmbmhsZENrQXE3V2R6U0tvb3BIUDdUYnhSZFN2SlhJanlhdmlHYjZzYzVvZkp3MExPR0VneHdUbVE2OFk4Z3QyaS0wMmhDTw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MZ21wM2ZrWXA0ai1OOGhKSFNMcEc2a2oxS1hnVHNJZWNrbWxJcWxnMWpsdUF2bzN3eWpyb01tOW44TkxrdExGSGYyLXpOdXJEQkZkTjdqVm9XR1k?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "‘조희대 탄핵’에 광주지법 부장판사도 사직서",
+          "title": "“쟁점 정리되면 논의 시작”…헌재, 첫 평의 ‘속도’",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4WTdpQ0taYkRjV3Nja29QUWJmbmhsZENrQXE3V2R6U0tvb3BIUDdUYnhSZFN2SlhJanlhdmlHYjZzYzVvZkp3MExPR0VneHdUbVE2OFk4Z3QyaS0wMmhDTw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MZ21wM2ZrWXA0ai1OOGhKSFNMcEc2a2oxS1hnVHNJZWNrbWxJcWxnMWpsdUF2bzN3eWpyb01tOW44TkxrdExGSGYyLXpOdXJEQkZkTjdqVm9XR1k?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "조희대 탄핵심판 재판관도 ",
+      "keyword": "국민의힘 “박상용 면직, ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1yWDBNMk5sYndxZDVLenhPVE9zX2tZd1BkZTg2U19YT1plYTBSbXlVSU5HRHZvNTNjUjgyejJEWlJZbW42Rmw5bkh2OW90NG53cXc3X19LM0RRTzZCR0E?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RMjg3WE12T3ZzdlJNWU9Tekd5QlNjclN3VUoxbkNtdmpFZGtOcmZSRy1uR1FZcFBzR3RHWXZTejlPUWZiSXBIWHdGSnNzX2xTTnF1anN6UWxYWWs?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "조희대 탄핵심판 재판관도 논란...2명 빠지면 어떻게 되나? [이슈톺]",
+          "title": "국민의힘 “박상용 면직, ‘보복 정치’의 민낯…목적지는 대통령 ‘공소 취소’”",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1yWDBNMk5sYndxZDVLenhPVE9zX2tZd1BkZTg2U19YT1plYTBSbXlVSU5HRHZvNTNjUjgyejJEWlJZbW42Rmw5bkh2OW90NG53cXc3X19LM0RRTzZCR0E?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RMjg3WE12T3ZzdlJNWU9Tekd5QlNjclN3VUoxbkNtdmpFZGtOcmZSRy1uR1FZcFBzR3RHWXZTejlPUWZiSXBIWHdGSnNzX2xTTnF1anN6UWxYWWs?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "한준호, 장관 취임 일성 ",
+      "keyword": "조희대 탄핵 후 첫 대법관",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1CQXM0YWhjOU96U2RaTXRzTHB4WFNKQWRNMVdDTmJ2ZUY4d1NxMkl3T3pucGk0OERMUWl1XzVIbV9OLWFFamU4TUZ1d2dXOWsyWUY0ZmQzVHdjcGJxWnBTd1N6cDFyd3gwVHIyQ2o3OA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JUTI0UGtpdUdYZ1U5aG5SblNFRGpZRFBLYlFtazBpbGtFRkxXS1Azd281ZVFxTlB6cGRTRGlKdjNxYi02SmV5UU8tWUppeHVyXy1SaWJESmxUUdIBX0FVX3lxTFBRVUdtb1E3R2ktU3NxOGlNdlE4RkVRbzVvT1Nmbi1XYWxsSnBDelB5T1Zkb1I5MVpMY2tPX0ZGQkNRLU1vaUxlZE52YlUwcUl0R0JZcWkxRlNiTmZrM3VJ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "한준호, 장관 취임 일성 “100일 내 민생과제 집중 해결”…2차 세종 이전 속도",
+          "title": "조희대 탄핵 후 첫 대법관 정기회의 열려…천대엽 권한대행, 권한행사 어디까지",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1CQXM0YWhjOU96U2RaTXRzTHB4WFNKQWRNMVdDTmJ2ZUY4d1NxMkl3T3pucGk0OERMUWl1XzVIbV9OLWFFamU4TUZ1d2dXOWsyWUY0ZmQzVHdjcGJxWnBTd1N6cDFyd3gwVHIyQ2o3OA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JUTI0UGtpdUdYZ1U5aG5SblNFRGpZRFBLYlFtazBpbGtFRkxXS1Azd281ZVFxTlB6cGRTRGlKdjNxYi02SmV5UU8tWUppeHVyXy1SaWJESmxUUdIBX0FVX3lxTFBRVUdtb1E3R2ktU3NxOGlNdlE4RkVRbzVvT1Nmbi1XYWxsSnBDelB5T1Zkb1I5MVpMY2tPX0ZGQkNRLU1vaUxlZE52YlUwcUl0R0JZcWkxRlNiTmZrM3VJ?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "조희대 탄핵 후 첫 대법관",
+      "keyword": "중국서 ‘반간첩법’ 혐의 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JUTI0UGtpdUdYZ1U5aG5SblNFRGpZRFBLYlFtazBpbGtFRkxXS1Azd281ZVFxTlB6cGRTRGlKdjNxYi02SmV5UU8tWUppeHVyXy1SaWJESmxUUdIBX0FVX3lxTFBRVUdtb1E3R2ktU3NxOGlNdlE4RkVRbzVvT1Nmbi1XYWxsSnBDelB5T1Zkb1I5MVpMY2tPX0ZGQkNRLU1vaUxlZE52YlUwcUl0R0JZcWkxRlNiTmZrM3VJ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5GcjZKLUc3cWpBZGIyXzh4amhLU0RkdjhLdndjUl9DM3hBYmJSY3Q0SC1jcGlseENHcEczY3BBb0JvN2RxXzR6NGFFazl4VXV6R0gxVFNwT2ZTV3ZSSUwzRHozYXE0VDRMenF6b0hYa21WOW93?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "조희대 탄핵 후 첫 대법관 정기회의 열려…천대엽 권한대행, 권한행사 어디까지",
+          "title": "중국서 ‘반간첩법’ 혐의 한국인 징역 8년…정부 “영사조력 계속”",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JUTI0UGtpdUdYZ1U5aG5SblNFRGpZRFBLYlFtazBpbGtFRkxXS1Azd281ZVFxTlB6cGRTRGlKdjNxYi02SmV5UU8tWUppeHVyXy1SaWJESmxUUdIBX0FVX3lxTFBRVUdtb1E3R2ktU3NxOGlNdlE4RkVRbzVvT1Nmbi1XYWxsSnBDelB5T1Zkb1I5MVpMY2tPX0ZGQkNRLU1vaUxlZE52YlUwcUl0R0JZcWkxRlNiTmZrM3VJ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5GcjZKLUc3cWpBZGIyXzh4amhLU0RkdjhLdndjUl9DM3hBYmJSY3Q0SC1jcGlseENHcEczY3BBb0JvN2RxXzR6NGFFazl4VXV6R0gxVFNwT2ZTV3ZSSUwzRHozYXE0VDRMenF6b0hYa21WOW93?oc=5"
         }
       ]
     }
