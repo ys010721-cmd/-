@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-17 03:54:22",
+  "updated_at": "2026-12-17 04:32:15",
   "trends": [
     {
       "id": 1,
-      "keyword": "듄: 파트 3",
+      "keyword": "부부",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%93%84%3A%20%ED%8C%8C%ED%8A%B8%203"
+          "url": "https://www.google.com/search?q=%EB%B6%80%EB%B6%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "듄: 파트 3",
+          "title": "부부",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%93%84%3A%20%ED%8C%8C%ED%8A%B8%203"
+          "url": "https://www.google.com/search?q=%EB%B6%80%EB%B6%80"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "실종자",
+      "keyword": "lg그룹",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%8B%A4%EC%A2%85%EC%9E%90"
+          "url": "https://www.google.com/search?q=lg%EA%B7%B8%EB%A3%B9"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "실종자",
+          "title": "lg그룹",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%8B%A4%EC%A2%85%EC%9E%90"
+          "url": "https://www.google.com/search?q=lg%EA%B7%B8%EB%A3%B9"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "산타",
+      "keyword": "자화전자",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%82%B0%ED%83%80"
+          "url": "https://www.google.com/search?q=%EC%9E%90%ED%99%94%EC%A0%84%EC%9E%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "산타",
+          "title": "자화전자",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%82%B0%ED%83%80"
+          "url": "https://www.google.com/search?q=%EC%9E%90%ED%99%94%EC%A0%84%EC%9E%90"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "유엔 결의",
+      "keyword": "신진서",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%9C%A0%EC%97%94%20%EA%B2%B0%EC%9D%98"
+          "url": "https://www.google.com/search?q=%EC%8B%A0%EC%A7%84%EC%84%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "유엔 결의",
+          "title": "신진서",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%9C%A0%EC%97%94%20%EA%B2%B0%EC%9D%98"
+          "url": "https://www.google.com/search?q=%EC%8B%A0%EC%A7%84%EC%84%9C"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "남편",
+      "keyword": "실종자",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%82%A8%ED%8E%B8"
+          "url": "https://www.google.com/search?q=%EC%8B%A4%EC%A2%85%EC%9E%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "남편",
+          "title": "실종자",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%82%A8%ED%8E%B8"
+          "url": "https://www.google.com/search?q=%EC%8B%A4%EC%A2%85%EC%9E%90"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "공장",
+      "keyword": "듄: 파트 3",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EA%B3%B5%EC%9E%A5"
+          "url": "https://www.google.com/search?q=%EB%93%84%3A%20%ED%8C%8C%ED%8A%B8%203"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "공장",
+          "title": "듄: 파트 3",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EA%B3%B5%EC%9E%A5"
+          "url": "https://www.google.com/search?q=%EB%93%84%3A%20%ED%8C%8C%ED%8A%B8%203"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "김",
+      "keyword": "산타",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B9%80"
+          "url": "https://www.google.com/search?q=%EC%82%B0%ED%83%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "김",
+          "title": "산타",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B9%80"
+          "url": "https://www.google.com/search?q=%EC%82%B0%ED%83%80"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "보스턴다이내믹스",
+      "keyword": "유엔 결의",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%B3%B4%EC%8A%A4%ED%84%B4%EB%8B%A4%EC%9D%B4%EB%82%B4%EB%AF%B9%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EC%9C%A0%EC%97%94%20%EA%B2%B0%EC%9D%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "보스턴다이내믹스",
+          "title": "유엔 결의",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%B3%B4%EC%8A%A4%ED%84%B4%EB%8B%A4%EC%9D%B4%EB%82%B4%EB%AF%B9%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EC%9C%A0%EC%97%94%20%EA%B2%B0%EC%9D%98"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "건설업",
+      "keyword": "남편",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EA%B1%B4%EC%84%A4%EC%97%85"
+          "url": "https://www.google.com/search?q=%EB%82%A8%ED%8E%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "건설업",
+          "title": "남편",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EA%B1%B4%EC%84%A4%EC%97%85"
+          "url": "https://www.google.com/search?q=%EB%82%A8%ED%8E%B8"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "안랩",
+      "keyword": "공장",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%95%88%EB%9E%A9"
+          "url": "https://www.google.com/search?q=%EA%B3%B5%EC%9E%A5"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "안랩",
+          "title": "공장",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%95%88%EB%9E%A9"
+          "url": "https://www.google.com/search?q=%EA%B3%B5%EC%9E%A5"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "박지원, 소추단에 쓴소리‥",
+      "keyword": "[단독] 대법원장 탄핵 가",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE82VnVlUnpKT3FoQkhQTTVjdE9md2pvTEQ2bXhoQlQteUtlWmVxb3hDdkdHaWxlRWpZOVRoaTZHN3lUUTZ5Q0xBa2pySl95WjkzUzNmdHc2ZnhzelZCR2tndl9GVXMweGJoRnJ6QlBDbjVUX1ZuSFNNV0ZR0gF6QVVfeXFMTXNhQ1ZEdHV4M0c5UmpyLVFrS1ZvZmpic2dnMEI1UGg5Sk9MNHA0ZVBWQi1vNnBJWHlvYlVMSFNkNl8xbXgzSkRkQnVZdmR4cGRqQi15dkt2MXVVemkyRm9GVVdiN1E0REdTV0JLZUd6OUxuTFA3ZWNQUEE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOa0tzM0xwRDV5ZTJTSUM1RTgzX0FXalRCSGRQQklNZ2ZEc0xyVGZmazF6eFpvbzFZdU5rUTdlX1JLMWw5NllsLVZkbFlEenh0c0NOSHZpR0h2eGRUbDJYaHVYMC1PMThmbUJ5OHRPZE5FVHFyai1MYjVtLVZEcllSQUlnbG9TYmM?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "박지원, 소추단에 쓴소리‥\"외신에 화내는 모습 바람직하지 않아\"",
+          "title": "[단독] 대법원장 탄핵 가결 당일, 부장판사 사표...\"법관으로 일할 의욕 잃어\"",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE82VnVlUnpKT3FoQkhQTTVjdE9md2pvTEQ2bXhoQlQteUtlWmVxb3hDdkdHaWxlRWpZOVRoaTZHN3lUUTZ5Q0xBa2pySl95WjkzUzNmdHc2ZnhzelZCR2tndl9GVXMweGJoRnJ6QlBDbjVUX1ZuSFNNV0ZR0gF6QVVfeXFMTXNhQ1ZEdHV4M0c5UmpyLVFrS1ZvZmpic2dnMEI1UGg5Sk9MNHA0ZVBWQi1vNnBJWHlvYlVMSFNkNl8xbXgzSkRkQnVZdmR4cGRqQi15dkt2MXVVemkyRm9GVVdiN1E0REdTV0JLZUd6OUxuTFA3ZWNQUEE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOa0tzM0xwRDV5ZTJTSUM1RTgzX0FXalRCSGRQQklNZ2ZEc0xyVGZmazF6eFpvbzFZdU5rUTdlX1JLMWw5NllsLVZkbFlEenh0c0NOSHZpR0h2eGRUbDJYaHVYMC1PMThmbUJ5OHRPZE5FVHFyai1MYjVtLVZEcllSQUlnbG9TYmM?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "광주지법 부장판사, 대법원",
+      "keyword": "헌재, 첫 전원재판부 평의",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LcHNPQk1BN0x3bEpvVmxOWmthOWRUNmhmNEhCVjhPZzJXVHpRVjJ5YjVnb0pobHpQQkxhTi03Q09GRXJMUk4zVG01Z0hyYUkxclVMMWdQbzU0eDFkYTB2ZDA5U2JSSEE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Jam80a0pNdnJJLTRZNFhkMkFIbm4yNFptbW1MNmFrQ0syNmtUNFFiX1F0WUZtYURvbjZReUc1NVF4QXlNRFhiOWloNEdMZnFCMWxrR0FxNWthd28?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "광주지법 부장판사, 대법원장 탄핵소추에 사의 표명",
+          "title": "헌재, 첫 전원재판부 평의 돌입…조희대 탄핵심판 논의 본격화",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LcHNPQk1BN0x3bEpvVmxOWmthOWRUNmhmNEhCVjhPZzJXVHpRVjJ5YjVnb0pobHpQQkxhTi03Q09GRXJMUk4zVG01Z0hyYUkxclVMMWdQbzU0eDFkYTB2ZDA5U2JSSEE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Jam80a0pNdnJJLTRZNFhkMkFIbm4yNFptbW1MNmFrQ0syNmtUNFFiX1F0WUZtYURvbjZReUc1NVF4QXlNRFhiOWloNEdMZnFCMWxrR0FxNWthd28?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "'면직' 박상용 전 검사,",
+      "keyword": "‘피고발’ 한준호, 취임사",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9fQmk1UHBSUzAycXV6SjdwM01XVkVYTXlERHBlQUNqVkxEbFdsQzk2dHgzVTNXYUU3YWh2X1VOc2IwSFJNN2dMWTNndnJmUFppeFZyRkpFc08tWF82Unc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9MSVUzWXdFd2NXSjhIMFRoVG5KR0F2LS1SeWZxZHZvdElKWjA1VzdMNjc3ajJrZC1HMjlibHNmald1V1hnZjkwa3FOTWE0cEZDWFBELWxDOHkzRWJUM0lELXB2VQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "'면직' 박상용 전 검사, 조작기소 특검법 헌법소원",
+          "title": "‘피고발’ 한준호, 취임사서 “수사기관 공정성·정치적 중립 보장”",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9fQmk1UHBSUzAycXV6SjdwM01XVkVYTXlERHBlQUNqVkxEbFdsQzk2dHgzVTNXYUU3YWh2X1VOc2IwSFJNN2dMWTNndnJmUFppeFZyRkpFc08tWF82Unc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9MSVUzWXdFd2NXSjhIMFRoVG5KR0F2LS1SeWZxZHZvdElKWjA1VzdMNjc3ajJrZC1HMjlibHNmald1V1hnZjkwa3FOTWE0cEZDWFBELWxDOHkzRWJUM0lELXB2VQ?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "헌재, 첫 전원재판부 평의",
+      "keyword": "조희대 탄핵 후 첫 대법관",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Jam80a0pNdnJJLTRZNFhkMkFIbm4yNFptbW1MNmFrQ0syNmtUNFFiX1F0WUZtYURvbjZReUc1NVF4QXlNRFhiOWloNEdMZnFCMWxrR0FxNWthd28?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JUTI0UGtpdUdYZ1U5aG5SblNFRGpZRFBLYlFtazBpbGtFRkxXS1Azd281ZVFxTlB6cGRTRGlKdjNxYi02SmV5UU8tWUppeHVyXy1SaWJESmxUUdIBX0FVX3lxTFBRVUdtb1E3R2ktU3NxOGlNdlE4RkVRbzVvT1Nmbi1XYWxsSnBDelB5T1Zkb1I5MVpMY2tPX0ZGQkNRLU1vaUxlZE52YlUwcUl0R0JZcWkxRlNiTmZrM3VJ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "헌재, 첫 전원재판부 평의 돌입…조희대 탄핵심판 논의 본격화",
+          "title": "조희대 탄핵 후 첫 대법관 정기회의 열려…천대엽 권한대행, 권한행사 어디까지",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Jam80a0pNdnJJLTRZNFhkMkFIbm4yNFptbW1MNmFrQ0syNmtUNFFiX1F0WUZtYURvbjZReUc1NVF4QXlNRFhiOWloNEdMZnFCMWxrR0FxNWthd28?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5JUTI0UGtpdUdYZ1U5aG5SblNFRGpZRFBLYlFtazBpbGtFRkxXS1Azd281ZVFxTlB6cGRTRGlKdjNxYi02SmV5UU8tWUppeHVyXy1SaWJESmxUUdIBX0FVX3lxTFBRVUdtb1E3R2ktU3NxOGlNdlE4RkVRbzVvT1Nmbi1XYWxsSnBDelB5T1Zkb1I5MVpMY2tPX0ZGQkNRLU1vaUxlZE52YlUwcUl0R0JZcWkxRlNiTmZrM3VJ?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "김민석, 정청래 겨냥 “조",
+      "keyword": "중국, ’반간첩법 위반 혐",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13dnZ1Y2dhTzZGbk9IdDdRVFA5TF80MUNMQnFqQUdlcFJSWmxITHliUEJkR05UYWNTQkp0bTN0bmtRd2hfd3V0czd2M2JjUEFtWUt4S2NRMHRkaU5ibE1sUEEzYXFyVW5HSGJXTTVzeHdJX1U4?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02blpqQmJscXRfZ2VxcG8wSHVsdmszWHFncFhQU1c5a2psNEFrS3hTMFVFNTlPTWpCMDU2NWt5Sjk5UjVaS3BQYV9COVdRNXNuMDhWdmlLUnRIbjNWQXRCZ2QyQV9KSFk?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "김민석, 정청래 겨냥 “조희대 탄핵은 분위기 형성 차원 아니다”",
+          "title": "중국, ’반간첩법 위반 혐의’ 한국 반도체 기술자에 징역 8년 선고",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE13dnZ1Y2dhTzZGbk9IdDdRVFA5TF80MUNMQnFqQUdlcFJSWmxITHliUEJkR05UYWNTQkp0bTN0bmtRd2hfd3V0czd2M2JjUEFtWUt4S2NRMHRkaU5ibE1sUEEzYXFyVW5HSGJXTTVzeHdJX1U4?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02blpqQmJscXRfZ2VxcG8wSHVsdmszWHFncFhQU1c5a2psNEFrS3hTMFVFNTlPTWpCMDU2NWt5Sjk5UjVaS3BQYV9COVdRNXNuMDhWdmlLUnRIbjNWQXRCZ2QyQV9KSFk?oc=5"
         }
       ]
     }
