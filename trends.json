@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-17 14:31:37",
+  "updated_at": "2026-12-17 15:20:20",
   "trends": [
     {
       "id": 1,
-      "keyword": "스타필드 빌리지 청주",
+      "keyword": "연구",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%8A%A4%ED%83%80%ED%95%84%EB%93%9C%20%EB%B9%8C%EB%A6%AC%EC%A7%80%20%EC%B2%AD%EC%A3%BC"
+          "url": "https://www.google.com/search?q=%EC%97%B0%EA%B5%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "스타필드 빌리지 청주",
+          "title": "연구",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%8A%A4%ED%83%80%ED%95%84%EB%93%9C%20%EB%B9%8C%EB%A6%AC%EC%A7%80%20%EC%B2%AD%EC%A3%BC"
+          "url": "https://www.google.com/search?q=%EC%97%B0%EA%B5%AC"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "정동원",
+      "keyword": "압구정동",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%A0%95%EB%8F%99%EC%9B%90"
+          "url": "https://www.google.com/search?q=%EC%95%95%EA%B5%AC%EC%A0%95%EB%8F%99"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "정동원",
+          "title": "압구정동",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%A0%95%EB%8F%99%EC%9B%90"
+          "url": "https://www.google.com/search?q=%EC%95%95%EA%B5%AC%EC%A0%95%EB%8F%99"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "수익률",
+      "keyword": "편의점",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%88%98%EC%9D%B5%EB%A5%A0"
+          "url": "https://www.google.com/search?q=%ED%8E%B8%EC%9D%98%EC%A0%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "수익률",
+          "title": "편의점",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%88%98%EC%9D%B5%EB%A5%A0"
+          "url": "https://www.google.com/search?q=%ED%8E%B8%EC%9D%98%EC%A0%90"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "소방관",
+      "keyword": "노무현",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%86%8C%EB%B0%A9%EA%B4%80"
+          "url": "https://www.google.com/search?q=%EB%85%B8%EB%AC%B4%ED%98%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "소방관",
+          "title": "노무현",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%86%8C%EB%B0%A9%EA%B4%80"
+          "url": "https://www.google.com/search?q=%EB%85%B8%EB%AC%B4%ED%98%84"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "검단신도시",
+      "keyword": "stray kids skz",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B2%80%EB%8B%A8%EC%8B%A0%EB%8F%84%EC%8B%9C"
+          "url": "https://www.google.com/search?q=stray%20kids%20skz-replay%202026%20pt.2"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "검단신도시",
+          "title": "stray kids skz-replay 2026 pt.2",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B2%80%EB%8B%A8%EC%8B%A0%EB%8F%84%EC%8B%9C"
+          "url": "https://www.google.com/search?q=stray%20kids%20skz-replay%202026%20pt.2"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "조혜련",
+      "keyword": "스타필드 빌리지 청주",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%A1%B0%ED%98%9C%EB%A0%A8"
+          "url": "https://www.google.com/search?q=%EC%8A%A4%ED%83%80%ED%95%84%EB%93%9C%20%EB%B9%8C%EB%A6%AC%EC%A7%80%20%EC%B2%AD%EC%A3%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "조혜련",
+          "title": "스타필드 빌리지 청주",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%A1%B0%ED%98%9C%EB%A0%A8"
+          "url": "https://www.google.com/search?q=%EC%8A%A4%ED%83%80%ED%95%84%EB%93%9C%20%EB%B9%8C%EB%A6%AC%EC%A7%80%20%EC%B2%AD%EC%A3%BC"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "모더나",
+      "keyword": "정동원",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%AA%A8%EB%8D%94%EB%82%98"
+          "url": "https://www.google.com/search?q=%EC%A0%95%EB%8F%99%EC%9B%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "모더나",
+          "title": "정동원",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%AA%A8%EB%8D%94%EB%82%98"
+          "url": "https://www.google.com/search?q=%EC%A0%95%EB%8F%99%EC%9B%90"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "전인화",
+      "keyword": "수익률",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%A0%84%EC%9D%B8%ED%99%94"
+          "url": "https://www.google.com/search?q=%EC%88%98%EC%9D%B5%EB%A5%A0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "전인화",
+          "title": "수익률",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%A0%84%EC%9D%B8%ED%99%94"
+          "url": "https://www.google.com/search?q=%EC%88%98%EC%9D%B5%EB%A5%A0"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "가정폭력",
+      "keyword": "검단신도시",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EA%B0%80%EC%A0%95%ED%8F%AD%EB%A0%A5"
+          "url": "https://www.google.com/search?q=%EA%B2%80%EB%8B%A8%EC%8B%A0%EB%8F%84%EC%8B%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "가정폭력",
+          "title": "검단신도시",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EA%B0%80%EC%A0%95%ED%8F%AD%EB%A0%A5"
+          "url": "https://www.google.com/search?q=%EA%B2%80%EB%8B%A8%EC%8B%A0%EB%8F%84%EC%8B%9C"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "xsmb",
+      "keyword": "소방관",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,141 +238,141 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=xsmb"
+          "url": "https://www.google.com/search?q=%EC%86%8C%EB%B0%A9%EA%B4%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "xsmb",
+          "title": "소방관",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=xsmb"
+          "url": "https://www.google.com/search?q=%EC%86%8C%EB%B0%A9%EA%B4%80"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "íë¡í¼ëì",
+      "keyword": "민주당, 대학생들 질의에 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "x": 67
+        "naver": 67
       },
       "badges": [
         {
-          "site": "x",
-          "label": "X 트렌드 1위",
-          "url": "https://x.com/search?q=%C3%AD%C2%94%C2%8C%C3%AB%C2%A1%C2%9C%C3%AD%C2%94%C2%BC%C3%AB%C2%94%C2%94%C3%AC%C2%8A%C2%A4%C3%AD%C2%81%C2%AC"
+          "site": "naver",
+          "label": "네이버·뉴스 1위",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBXRVc4bGJZOFp5TVBFTTJUaExjVmloRUtmRWtKSGVEY1FxWGtRSi1CR0Q1NHp4YVZzM25PMzRvT1ZnaEVFQ0NHZEdjcVhqZjVndWpoWW1wN1JXZmtRNi1DNGo4Q0luZ1RaNXFnMFg4RlRhUQ?oc=5"
         }
       ],
       "posts": [
         {
-          "site": "x",
-          "board": "X 트렌드 1위",
-          "title": "íë¡í¼ëì¤í¬",
-          "meta": "X 트렌드 1위",
-          "url": "https://x.com/search?q=%C3%AD%C2%94%C2%8C%C3%AB%C2%A1%C2%9C%C3%AD%C2%94%C2%BC%C3%AB%C2%94%C2%94%C3%AC%C2%8A%C2%A4%C3%AD%C2%81%C2%AC"
+          "site": "naver",
+          "board": "네이버·뉴스 1위",
+          "title": "민주당, 대학생들 질의에 “개인 책임 묻는 것…헌재 판단 승복할 것”",
+          "meta": "네이버·뉴스 1위",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBXRVc4bGJZOFp5TVBFTTJUaExjVmloRUtmRWtKSGVEY1FxWGtRSi1CR0Q1NHp4YVZzM25PMzRvT1ZnaEVFQ0NHZEdjcVhqZjVndWpoWW1wN1JXZmtRNi1DNGo4Q0luZ1RaNXFnMFg4RlRhUQ?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "#ëª¨ì§ë°ë ",
+      "keyword": "민주 청년당원 간담회 “지",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "x": 64
+        "naver": 64
       },
       "badges": [
         {
-          "site": "x",
-          "label": "X 트렌드 2위",
-          "url": "https://x.com/search?q=%23%C3%AB%C2%AA%C2%A8%C3%AC%C2%A7%C2%80%C3%AB%C2%B0%C2%94%C3%AB%C2%A0%C2%88"
+          "site": "naver",
+          "label": "네이버·뉴스 2위",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5BTDFRX3hJdUI4YkpPdDRuOUdjQVpDRlRISmhxLTNVUHhpOXJkTVRMcXZsNVNEYzFOV1BxLWdwdGxCY2w3UDVERHNwdGc4UWtyVldBQlZoQW1NN2pYLThoSnlQdHFMNk5mWEE?oc=5"
         }
       ],
       "posts": [
         {
-          "site": "x",
-          "board": "X 트렌드 2위",
-          "title": "#ëª¨ì§ë°ë ",
-          "meta": "X 트렌드 2위",
-          "url": "https://x.com/search?q=%23%C3%AB%C2%AA%C2%A8%C3%AC%C2%A7%C2%80%C3%AB%C2%B0%C2%94%C3%AB%C2%A0%C2%88"
+          "site": "naver",
+          "board": "네이버·뉴스 2위",
+          "title": "민주 청년당원 간담회 “지인들 다 탄핵 우려” 쓴소리만 마주했다",
+          "meta": "네이버·뉴스 2위",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5BTDFRX3hJdUI4YkpPdDRuOUdjQVpDRlRISmhxLTNVUHhpOXJkTVRMcXZsNVNEYzFOV1BxLWdwdGxCY2w3UDVERHNwdGc4UWtyVldBQlZoQW1NN2pYLThoSnlQdHFMNk5mWEE?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "AI íì ",
+      "keyword": "서영교 “전직 헌재소장이 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "x": 61
+        "naver": 61
       },
       "badges": [
         {
-          "site": "x",
-          "label": "X 트렌드 3위",
-          "url": "https://x.com/search?q=AI%20%C3%AD%C2%8C%C2%90%C3%AC%C2%A0%C2%95"
+          "site": "naver",
+          "label": "네이버·뉴스 3위",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Mbko1ZjFwNjNWbnZEYkFmSlNfbHRPbWNRdEZiRjdINEFua002QUo4cjFhM0lCYV9TUS00TlZLdGU5d19FTEI3cVU2dmFaUC0wWkl2SjN2dFUzS0JubUVQMUcwcWh4NjVHUmZXUWIxdlg1cUNyYnA4?oc=5"
         }
       ],
       "posts": [
         {
-          "site": "x",
-          "board": "X 트렌드 3위",
-          "title": "AI íì ",
-          "meta": "X 트렌드 3위",
-          "url": "https://x.com/search?q=AI%20%C3%AD%C2%8C%C2%90%C3%AC%C2%A0%C2%95"
+          "site": "naver",
+          "board": "네이버·뉴스 3위",
+          "title": "서영교 “전직 헌재소장이 曺 대리인이라니…전관 특혜”",
+          "meta": "네이버·뉴스 3위",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Mbko1ZjFwNjNWbnZEYkFmSlNfbHRPbWNRdEZiRjdINEFua002QUo4cjFhM0lCYV9TUS00TlZLdGU5d19FTEI3cVU2dmFaUC0wWkl2SjN2dFUzS0JubUVQMUcwcWh4NjVHUmZXUWIxdlg1cUNyYnA4?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "ì¤í°ì´ì¦",
+      "keyword": "‘피고발 상태’ 취임한 한",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "x": 58
+        "naver": 58
       },
       "badges": [
         {
-          "site": "x",
-          "label": "X 트렌드 4위",
-          "url": "https://x.com/search?q=%C3%AC%C2%8A%C2%A4%C3%AD%C2%86%C2%B0%C3%AC%C2%9D%C2%B4%C3%AC%C2%A6%C2%88"
+          "site": "naver",
+          "label": "네이버·뉴스 4위",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9KWlhSUFpkLW04Uk5NQ3JxaHY1U0d5NWZvUjQtclF5dm9iTnZ1dEdlNzJtT01XZ0FHc3FkcVpmMXdDRi1kaFgySzlZMm5US05scFhqMlVfY3paNm5hUnNmUlN4Z1VuNXJvbnc?oc=5"
         }
       ],
       "posts": [
         {
-          "site": "x",
-          "board": "X 트렌드 4위",
-          "title": "ì¤í°ì´ì¦",
-          "meta": "X 트렌드 4위",
-          "url": "https://x.com/search?q=%C3%AC%C2%8A%C2%A4%C3%AD%C2%86%C2%B0%C3%AC%C2%9D%C2%B4%C3%AC%C2%A6%C2%88"
+          "site": "naver",
+          "board": "네이버·뉴스 4위",
+          "title": "‘피고발 상태’ 취임한 한준호…권익위 “14일 내 신고·회피 신청해야”",
+          "meta": "네이버·뉴스 4위",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9KWlhSUFpkLW04Uk5NQ3JxaHY1U0d5NWZvUjQtclF5dm9iTnZ1dEdlNzJtT01XZ0FHc3FkcVpmMXdDRi1kaFgySzlZMm5US05scFhqMlVfY3paNm5hUnNmUlN4Z1VuNXJvbnc?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "ë¬ë¸ì¤í¼ì",
+      "keyword": "‘아침이슬’ 금지했던 19",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "x": 55
+        "naver": 55
       },
       "badges": [
         {
-          "site": "x",
-          "label": "X 트렌드 5위",
-          "url": "https://x.com/search?q=%C3%AB%C2%9F%C2%AC%C3%AB%C2%B8%C2%8C%C3%AC%C2%95%C2%A4%C3%AD%C2%94%C2%BC%C3%AC%C2%8A%C2%A4"
+          "site": "naver",
+          "label": "네이버·뉴스 5위",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FRWNIQU1SM2s2TGFzeWNXUGljek9FT2dlX3RFa2stM1FwQnhud1ZmZHpKRkh3eFFZbEp3Tm1OcmpNaWI1ZGZnOU9vU2t5WFQzZ292Rmx3QVl3QdIBX0FVX3lxTE1MN3pZNy1WYjVpOWJLc09iNkdhUFFkU3RvS2haUDQtYlBaUXNfMjlyazdDQUxPd25SVWNLTF9QZ0FMZ2k3UnZOMDJoR1lIRWRBbXRfVDJ1bDJIc0d1ZEdz?oc=5"
         }
       ],
       "posts": [
         {
-          "site": "x",
-          "board": "X 트렌드 5위",
-          "title": "ë¬ë¸ì¤í¼ì¤",
-          "meta": "X 트렌드 5위",
-          "url": "https://x.com/search?q=%C3%AB%C2%9F%C2%AC%C3%AB%C2%B8%C2%8C%C3%AC%C2%95%C2%A4%C3%AD%C2%94%C2%BC%C3%AC%C2%8A%C2%A4"
+          "site": "naver",
+          "board": "네이버·뉴스 5위",
+          "title": "‘아침이슬’ 금지했던 1960~70년대에 “정부가 한류 설계했다”?···‘파친코’ 이민진 발언 논란",
+          "meta": "네이버·뉴스 5위",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FRWNIQU1SM2s2TGFzeWNXUGljek9FT2dlX3RFa2stM1FwQnhud1ZmZHpKRkh3eFFZbEp3Tm1OcmpNaWI1ZGZnOU9vU2t5WFQzZ292Rmx3QVl3QdIBX0FVX3lxTE1MN3pZNy1WYjVpOWJLc09iNkdhUFFkU3RvS2haUDQtYlBaUXNfMjlyazdDQUxPd25SVWNLTF9QZ0FMZ2k3UnZOMDJoR1lIRWRBbXRfVDJ1bDJIc0d1ZEdz?oc=5"
         }
       ]
     }
