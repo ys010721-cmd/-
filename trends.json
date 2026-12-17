@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 16:33:19",
+  "updated_at": "2026-12-17 17:15:20",
   "trends": [
     {
       "id": 1,
@@ -103,7 +103,7 @@
     },
     {
       "id": 5,
-      "keyword": "오라클",
+      "keyword": "연구",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%98%A4%EB%9D%BC%ED%81%B4"
+          "url": "https://www.google.com/search?q=%EC%97%B0%EA%B5%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "오라클",
+          "title": "연구",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%98%A4%EB%9D%BC%ED%81%B4"
+          "url": "https://www.google.com/search?q=%EC%97%B0%EA%B5%AC"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "연구",
+      "keyword": "편의점",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,16 +138,16 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%97%B0%EA%B5%AC"
+          "url": "https://www.google.com/search?q=%ED%8E%B8%EC%9D%98%EC%A0%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "연구",
+          "title": "편의점",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%97%B0%EA%B5%AC"
+          "url": "https://www.google.com/search?q=%ED%8E%B8%EC%9D%98%EC%A0%90"
         }
       ]
     },
@@ -178,7 +178,7 @@
     },
     {
       "id": 8,
-      "keyword": "편의점",
+      "keyword": "노무현",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%ED%8E%B8%EC%9D%98%EC%A0%90"
+          "url": "https://www.google.com/search?q=%EB%85%B8%EB%AC%B4%ED%98%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "편의점",
+          "title": "노무현",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%ED%8E%B8%EC%9D%98%EC%A0%90"
+          "url": "https://www.google.com/search?q=%EB%85%B8%EB%AC%B4%ED%98%84"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "노무현",
+      "keyword": "stray kids skz",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%85%B8%EB%AC%B4%ED%98%84"
+          "url": "https://www.google.com/search?q=stray%20kids%20skz-replay%202026%20pt.2"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "노무현",
+          "title": "stray kids skz-replay 2026 pt.2",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%85%B8%EB%AC%B4%ED%98%84"
+          "url": "https://www.google.com/search?q=stray%20kids%20skz-replay%202026%20pt.2"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "stray kids skz",
+      "keyword": "스타필드 빌리지 청주",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=stray%20kids%20skz-replay%202026%20pt.2"
+          "url": "https://www.google.com/search?q=%EC%8A%A4%ED%83%80%ED%95%84%EB%93%9C%20%EB%B9%8C%EB%A6%AC%EC%A7%80%20%EC%B2%AD%EC%A3%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "stray kids skz-replay 2026 pt.2",
+          "title": "스타필드 빌리지 청주",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=stray%20kids%20skz-replay%202026%20pt.2"
+          "url": "https://www.google.com/search?q=%EC%8A%A4%ED%83%80%ED%95%84%EB%93%9C%20%EB%B9%8C%EB%A6%AC%EC%A7%80%20%EC%B2%AD%EC%A3%BC"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "민주 청년당원 간담회 “지",
+      "keyword": "고려대 ‘조희대 탄핵 규탄",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5BTDFRX3hJdUI4YkpPdDRuOUdjQVpDRlRISmhxLTNVUHhpOXJkTVRMcXZsNVNEYzFOV1BxLWdwdGxCY2w3UDVERHNwdGc4UWtyVldBQlZoQW1NN2pYLThoSnlQdHFMNk5mWEE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ObHRMbnVQRnNaN2lKYUlYVXhIZ0hDVXh2Zm9ETmhZQVcwcEVnaVFEaHJpNU9ES1h2bkVRbnVmN29obUU3V1JhWDN4c09NQTlKdXdPVXAzMHltLVg5MmZOeUlGY2lqV2w5cDcwcFRKZU15dw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "민주 청년당원 간담회 “지인들 다 탄핵 우려” 쓴소리만 마주했다",
+          "title": "고려대 ‘조희대 탄핵 규탄’ 학생총회, 1500여명…정족수 못 채워 대기 지속",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5BTDFRX3hJdUI4YkpPdDRuOUdjQVpDRlRISmhxLTNVUHhpOXJkTVRMcXZsNVNEYzFOV1BxLWdwdGxCY2w3UDVERHNwdGc4UWtyVldBQlZoQW1NN2pYLThoSnlQdHFMNk5mWEE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ObHRMbnVQRnNaN2lKYUlYVXhIZ0hDVXh2Zm9ETmhZQVcwcEVnaVFEaHJpNU9ES1h2bkVRbnVmN29obUU3V1JhWDN4c09NQTlKdXdPVXAzMHltLVg5MmZOeUlGY2lqV2w5cDcwcFRKZU15dw?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "중국 “미중 무역휴전 연장",
+      "keyword": "민주당 ‘탄핵 국민소통위’",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5OVUR2UTRBNDNETDNwMGxMcS0wOTRaRThyR1lPV3ZrYzNKU2FDcUExTGpoendySy1mNHVicXFpdnRpcjZ6RWxTWEJkdWZ6eDhMZlVTb3B5V1NpYkE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kWWxJSU1vVG1wUjBDbmVhNFJMQm1HY0MyelRNRHlHbU9pLUw0dThDakd4bEVwRHN4a3ZIdUxoSHhTQlY2VGRmajN5NFRWWk9IWFFIdHVyZnRFaEE?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "중국 “미중 무역휴전 연장할 것…양국 기업에 양호한 환경 제공”",
+          "title": "민주당 ‘탄핵 국민소통위’, 오늘 국회서 10개 대학 총학생회 면담",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5OVUR2UTRBNDNETDNwMGxMcS0wOTRaRThyR1lPV3ZrYzNKU2FDcUExTGpoendySy1mNHVicXFpdnRpcjZ6RWxTWEJkdWZ6eDhMZlVTb3B5V1NpYkE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kWWxJSU1vVG1wUjBDbmVhNFJMQm1HY0MyelRNRHlHbU9pLUw0dThDakd4bEVwRHN4a3ZIdUxoSHhTQlY2VGRmajN5NFRWWk9IWFFIdHVyZnRFaEE?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "서영교 “전직 헌재소장이 ",
+      "keyword": "민주 청년당원 간담회 “지",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Mbko1ZjFwNjNWbnZEYkFmSlNfbHRPbWNRdEZiRjdINEFua002QUo4cjFhM0lCYV9TUS00TlZLdGU5d19FTEI3cVU2dmFaUC0wWkl2SjN2dFUzS0JubUVQMUcwcWh4NjVHUmZXUWIxdlg1cUNyYnA4?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5BTDFRX3hJdUI4YkpPdDRuOUdjQVpDRlRISmhxLTNVUHhpOXJkTVRMcXZsNVNEYzFOV1BxLWdwdGxCY2w3UDVERHNwdGc4UWtyVldBQlZoQW1NN2pYLThoSnlQdHFMNk5mWEE?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "서영교 “전직 헌재소장이 曺 대리인이라니…전관 특혜”",
+          "title": "민주 청년당원 간담회 “지인들 다 탄핵 우려” 쓴소리만 마주했다",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Mbko1ZjFwNjNWbnZEYkFmSlNfbHRPbWNRdEZiRjdINEFua002QUo4cjFhM0lCYV9TUS00TlZLdGU5d19FTEI3cVU2dmFaUC0wWkl2SjN2dFUzS0JubUVQMUcwcWh4NjVHUmZXUWIxdlg1cUNyYnA4?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5BTDFRX3hJdUI4YkpPdDRuOUdjQVpDRlRISmhxLTNVUHhpOXJkTVRMcXZsNVNEYzFOV1BxLWdwdGxCY2w3UDVERHNwdGc4UWtyVldBQlZoQW1NN2pYLThoSnlQdHFMNk5mWEE?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "수사 대상 한준호…권익위 ",
+      "keyword": "조국혁신당 “정청래, 탄핵",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9KWlhSUFpkLW04Uk5NQ3JxaHY1U0d5NWZvUjQtclF5dm9iTnZ1dEdlNzJtT01XZ0FHc3FkcVpmMXdDRi1kaFgySzlZMm5US05scFhqMlVfY3paNm5hUnNmUlN4Z1VuNXJvbnc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBha3pudUc4c2xEUVpxSDd3WjBZYjctRlJULTJZcUVxZG44ZFVJZlFuSWd5WkN0b291cXE3aWpseTg0eE5keldZam80Q2IxODNwMWRCSHRiNmxTM2pKYXc?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "수사 대상 한준호…권익위 “14일 내 회피 신청해야”",
+          "title": "조국혁신당 “정청래, 탄핵도 정당 연대도 집안 단속용 도구 될 수 없어”",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9KWlhSUFpkLW04Uk5NQ3JxaHY1U0d5NWZvUjQtclF5dm9iTnZ1dEdlNzJtT01XZ0FHc3FkcVpmMXdDRi1kaFgySzlZMm5US05scFhqMlVfY3paNm5hUnNmUlN4Z1VuNXJvbnc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBha3pudUc4c2xEUVpxSDd3WjBZYjctRlJULTJZcUVxZG44ZFVJZlFuSWd5WkN0b291cXE3aWpseTg0eE5keldZam80Q2IxODNwMWRCSHRiNmxTM2pKYXc?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "\"민심과 싸워 이긴 정권 ",
+      "keyword": "중국 상무부 “미중, 무역",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1kQkRVQmM3VUp5RzJLT0lSU1o1YmVJMTBDeGVndFNmNTZtZlRYTVdTRVdMQXdZSkQtaGNRTHIzdlRiZjB5Q19CZ0RyV0FBTmZHckFWSFBwVk1wWkcwR3c?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBvVDZ6M0VyREhKZlFhMkwtZTNaekpid2NxdE50c3RMelMtS2JoN3N3dWMwTy1faHJCZ0lHQTF4WndlSk54Vlh5Q0xCa3p0MVpIdmZYSHd5ZWpxSjFYdEpVYi04ZExSUQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "\"민심과 싸워 이긴 정권 없어\"...한준호 여진도 계속",
+          "title": "중국 상무부 “미중, 무역 휴전 합의 연장할 것”",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1kQkRVQmM3VUp5RzJLT0lSU1o1YmVJMTBDeGVndFNmNTZtZlRYTVdTRVdMQXdZSkQtaGNRTHIzdlRiZjB5Q19CZ0RyV0FBTmZHckFWSFBwVk1wWkcwR3c?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBvVDZ6M0VyREhKZlFhMkwtZTNaekpid2NxdE50c3RMelMtS2JoN3N3dWMwTy1faHJCZ0lHQTF4WndlSk54Vlh5Q0xCa3p0MVpIdmZYSHd5ZWpxSjFYdEpVYi04ZExSUQ?oc=5"
         }
       ]
     }
