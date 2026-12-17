@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 19:06:44",
+  "updated_at": "2026-12-17 19:43:24",
   "trends": [
     {
       "id": 1,
@@ -78,7 +78,7 @@
     },
     {
       "id": 4,
-      "keyword": "이창용",
+      "keyword": "혼인",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%B0%BD%EC%9A%A9"
+          "url": "https://www.google.com/search?q=%ED%98%BC%EC%9D%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "이창용",
+          "title": "혼인",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%B0%BD%EC%9A%A9"
+          "url": "https://www.google.com/search?q=%ED%98%BC%EC%9D%B8"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "혼인",
+      "keyword": "김우석",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%ED%98%BC%EC%9D%B8"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%9A%B0%EC%84%9D"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "혼인",
+          "title": "김우석",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%ED%98%BC%EC%9D%B8"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%9A%B0%EC%84%9D"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "김우석",
+      "keyword": "연합뉴스",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,16 +138,16 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%9A%B0%EC%84%9D"
+          "url": "https://www.google.com/search?q=%EC%97%B0%ED%95%A9%EB%89%B4%EC%8A%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "김우석",
+          "title": "연합뉴스",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%9A%B0%EC%84%9D"
+          "url": "https://www.google.com/search?q=%EC%97%B0%ED%95%A9%EB%89%B4%EC%8A%A4"
         }
       ]
     },
@@ -278,7 +278,7 @@
     },
     {
       "id": 12,
-      "keyword": "중국 “미중 무역휴전 연장",
+      "keyword": "韓-페루, 잠수함 공동개발",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5OVUR2UTRBNDNETDNwMGxMcS0wOTRaRThyR1lPV3ZrYzNKU2FDcUExTGpoendySy1mNHVicXFpdnRpcjZ6RWxTWEJkdWZ6eDhMZlVTb3B5V1NpYkE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Kc04zOW5kN2t5Qmg1N3ZMeFFXYjZHRDFicW9HOTFuVmpsUTVrM2xRVWdvVVZiX29ETm9CR3ZxTTl3UGpPV3IwZ0lxM2VjRHlka0ZnSDJyQWhMR2puUUN0YVpoQVltTkU?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "중국 “미중 무역휴전 연장할 것…양국 기업에 양호한 환경 제공”",
+          "title": "韓-페루, 잠수함 공동개발…방산·핵심광물 협력 확대",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5OVUR2UTRBNDNETDNwMGxMcS0wOTRaRThyR1lPV3ZrYzNKU2FDcUExTGpoendySy1mNHVicXFpdnRpcjZ6RWxTWEJkdWZ6eDhMZlVTb3B5V1NpYkE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Kc04zOW5kN2t5Qmg1N3ZMeFFXYjZHRDFicW9HOTFuVmpsUTVrM2xRVWdvVVZiX29ETm9CR3ZxTTl3UGpPV3IwZ0lxM2VjRHlka0ZnSDJyQWhMR2puUUN0YVpoQVltTkU?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "서영교 “전직 헌재소장이 ",
+      "keyword": "수사 대상 한준호…권익위 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Mbko1ZjFwNjNWbnZEYkFmSlNfbHRPbWNRdEZiRjdINEFua002QUo4cjFhM0lCYV9TUS00TlZLdGU5d19FTEI3cVU2dmFaUC0wWkl2SjN2dFUzS0JubUVQMUcwcWh4NjVHUmZXUWIxdlg1cUNyYnA40gFmQVVfeXFMTkNDWlVHN2kzWHFmZ0gxalk0RkVEQl8yVmV2VC1vMHkxeVlLODFCOEVZUWF2Y0hpc21QQi1TTjJBdFNCdm0xRVRfTmVnY0wxRldYWlgtamJOcGhBMFJkYTAtdXhRWWZR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9KWlhSUFpkLW04Uk5NQ3JxaHY1U0d5NWZvUjQtclF5dm9iTnZ1dEdlNzJtT01XZ0FHc3FkcVpmMXdDRi1kaFgySzlZMm5US05scFhqMlVfY3paNm5hUnNmUlN4Z1VuNXJvbnc?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "서영교 “전직 헌재소장이 曺 대리인이라니…전관 특혜”",
+          "title": "수사 대상 한준호…권익위 “14일 내 회피 신청해야”",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Mbko1ZjFwNjNWbnZEYkFmSlNfbHRPbWNRdEZiRjdINEFua002QUo4cjFhM0lCYV9TUS00TlZLdGU5d19FTEI3cVU2dmFaUC0wWkl2SjN2dFUzS0JubUVQMUcwcWh4NjVHUmZXUWIxdlg1cUNyYnA40gFmQVVfeXFMTkNDWlVHN2kzWHFmZ0gxalk0RkVEQl8yVmV2VC1vMHkxeVlLODFCOEVZUWF2Y0hpc21QQi1TTjJBdFNCdm0xRVRfTmVnY0wxRldYWlgtamJOcGhBMFJkYTAtdXhRWWZR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9KWlhSUFpkLW04Uk5NQ3JxaHY1U0d5NWZvUjQtclF5dm9iTnZ1dEdlNzJtT01XZ0FHc3FkcVpmMXdDRi1kaFgySzlZMm5US05scFhqMlVfY3paNm5hUnNmUlN4Z1VuNXJvbnc?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "수사 대상 한준호…권익위 ",
+      "keyword": "서영교 “전직 헌재소장이 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,16 +338,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9KWlhSUFpkLW04Uk5NQ3JxaHY1U0d5NWZvUjQtclF5dm9iTnZ1dEdlNzJtT01XZ0FHc3FkcVpmMXdDRi1kaFgySzlZMm5US05scFhqMlVfY3paNm5hUnNmUlN4Z1VuNXJvbnc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Mbko1ZjFwNjNWbnZEYkFmSlNfbHRPbWNRdEZiRjdINEFua002QUo4cjFhM0lCYV9TUS00TlZLdGU5d19FTEI3cVU2dmFaUC0wWkl2SjN2dFUzS0JubUVQMUcwcWh4NjVHUmZXUWIxdlg1cUNyYnA40gFmQVVfeXFMTkNDWlVHN2kzWHFmZ0gxalk0RkVEQl8yVmV2VC1vMHkxeVlLODFCOEVZUWF2Y0hpc21QQi1TTjJBdFNCdm0xRVRfTmVnY0wxRldYWlgtamJOcGhBMFJkYTAtdXhRWWZR?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "수사 대상 한준호…권익위 “14일 내 회피 신청해야”",
+          "title": "서영교 “전직 헌재소장이 曺 대리인이라니…전관 특혜”",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9KWlhSUFpkLW04Uk5NQ3JxaHY1U0d5NWZvUjQtclF5dm9iTnZ1dEdlNzJtT01XZ0FHc3FkcVpmMXdDRi1kaFgySzlZMm5US05scFhqMlVfY3paNm5hUnNmUlN4Z1VuNXJvbnc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Mbko1ZjFwNjNWbnZEYkFmSlNfbHRPbWNRdEZiRjdINEFua002QUo4cjFhM0lCYV9TUS00TlZLdGU5d19FTEI3cVU2dmFaUC0wWkl2SjN2dFUzS0JubUVQMUcwcWh4NjVHUmZXUWIxdlg1cUNyYnA40gFmQVVfeXFMTkNDWlVHN2kzWHFmZ0gxalk0RkVEQl8yVmV2VC1vMHkxeVlLODFCOEVZUWF2Y0hpc21QQi1TTjJBdFNCdm0xRVRfTmVnY0wxRldYWlgtamJOcGhBMFJkYTAtdXhRWWZR?oc=5"
         }
       ]
     },
