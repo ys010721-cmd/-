@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-17 15:20:20",
+  "updated_at": "2026-12-17 15:58:25",
   "trends": [
     {
       "id": 1,
-      "keyword": "연구",
+      "keyword": "혼인",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%97%B0%EA%B5%AC"
+          "url": "https://www.google.com/search?q=%ED%98%BC%EC%9D%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "연구",
+          "title": "혼인",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%97%B0%EA%B5%AC"
+          "url": "https://www.google.com/search?q=%ED%98%BC%EC%9D%B8"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "압구정동",
+      "keyword": "김우석",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%95%95%EA%B5%AC%EC%A0%95%EB%8F%99"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%9A%B0%EC%84%9D"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "압구정동",
+          "title": "김우석",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%95%95%EA%B5%AC%EC%A0%95%EB%8F%99"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%9A%B0%EC%84%9D"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "편의점",
+      "keyword": "마이크론 실적발표",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%ED%8E%B8%EC%9D%98%EC%A0%90"
+          "url": "https://www.google.com/search?q=%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%A0%20%EC%8B%A4%EC%A0%81%EB%B0%9C%ED%91%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "편의점",
+          "title": "마이크론 실적발표",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%ED%8E%B8%EC%9D%98%EC%A0%90"
+          "url": "https://www.google.com/search?q=%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%A0%20%EC%8B%A4%EC%A0%81%EB%B0%9C%ED%91%9C"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "노무현",
+      "keyword": "연구",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%85%B8%EB%AC%B4%ED%98%84"
+          "url": "https://www.google.com/search?q=%EC%97%B0%EA%B5%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "노무현",
+          "title": "연구",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%85%B8%EB%AC%B4%ED%98%84"
+          "url": "https://www.google.com/search?q=%EC%97%B0%EA%B5%AC"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "stray kids skz",
+      "keyword": "압구정동",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=stray%20kids%20skz-replay%202026%20pt.2"
+          "url": "https://www.google.com/search?q=%EC%95%95%EA%B5%AC%EC%A0%95%EB%8F%99"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "stray kids skz-replay 2026 pt.2",
+          "title": "압구정동",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=stray%20kids%20skz-replay%202026%20pt.2"
+          "url": "https://www.google.com/search?q=%EC%95%95%EA%B5%AC%EC%A0%95%EB%8F%99"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "스타필드 빌리지 청주",
+      "keyword": "편의점",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%8A%A4%ED%83%80%ED%95%84%EB%93%9C%20%EB%B9%8C%EB%A6%AC%EC%A7%80%20%EC%B2%AD%EC%A3%BC"
+          "url": "https://www.google.com/search?q=%ED%8E%B8%EC%9D%98%EC%A0%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "스타필드 빌리지 청주",
+          "title": "편의점",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%8A%A4%ED%83%80%ED%95%84%EB%93%9C%20%EB%B9%8C%EB%A6%AC%EC%A7%80%20%EC%B2%AD%EC%A3%BC"
+          "url": "https://www.google.com/search?q=%ED%8E%B8%EC%9D%98%EC%A0%90"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "정동원",
+      "keyword": "노무현",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%A0%95%EB%8F%99%EC%9B%90"
+          "url": "https://www.google.com/search?q=%EB%85%B8%EB%AC%B4%ED%98%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "정동원",
+          "title": "노무현",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%A0%95%EB%8F%99%EC%9B%90"
+          "url": "https://www.google.com/search?q=%EB%85%B8%EB%AC%B4%ED%98%84"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "수익률",
+      "keyword": "stray kids skz",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%88%98%EC%9D%B5%EB%A5%A0"
+          "url": "https://www.google.com/search?q=stray%20kids%20skz-replay%202026%20pt.2"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "수익률",
+          "title": "stray kids skz-replay 2026 pt.2",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%88%98%EC%9D%B5%EB%A5%A0"
+          "url": "https://www.google.com/search?q=stray%20kids%20skz-replay%202026%20pt.2"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "검단신도시",
+      "keyword": "스타필드 빌리지 청주",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EA%B2%80%EB%8B%A8%EC%8B%A0%EB%8F%84%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EC%8A%A4%ED%83%80%ED%95%84%EB%93%9C%20%EB%B9%8C%EB%A6%AC%EC%A7%80%20%EC%B2%AD%EC%A3%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "검단신도시",
+          "title": "스타필드 빌리지 청주",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EA%B2%80%EB%8B%A8%EC%8B%A0%EB%8F%84%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EC%8A%A4%ED%83%80%ED%95%84%EB%93%9C%20%EB%B9%8C%EB%A6%AC%EC%A7%80%20%EC%B2%AD%EC%A3%BC"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "소방관",
+      "keyword": "정동원",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%86%8C%EB%B0%A9%EA%B4%80"
+          "url": "https://www.google.com/search?q=%EC%A0%95%EB%8F%99%EC%9B%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "소방관",
+          "title": "정동원",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%86%8C%EB%B0%A9%EA%B4%80"
+          "url": "https://www.google.com/search?q=%EC%A0%95%EB%8F%99%EC%9B%90"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "민주당, 대학생들 질의에 ",
+      "keyword": "서울중앙지법, 23일 전체",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBXRVc4bGJZOFp5TVBFTTJUaExjVmloRUtmRWtKSGVEY1FxWGtRSi1CR0Q1NHp4YVZzM25PMzRvT1ZnaEVFQ0NHZEdjcVhqZjVndWpoWW1wN1JXZmtRNi1DNGo4Q0luZ1RaNXFnMFg4RlRhUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50R2JjYXdjZW9GTWgySFRQSFBidVNjM2N5LU1heDdhdnJXYzVZUUNvTnM3ZWZOSFVXcVJQRlB6MkVET09PMnFlUEpFTXBxYjVuTXZNMXh3Y1hNNFU?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "민주당, 대학생들 질의에 “개인 책임 묻는 것…헌재 판단 승복할 것”",
+          "title": "서울중앙지법, 23일 전체판사회의 소집…대법원장 탄핵 대응 논의",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBXRVc4bGJZOFp5TVBFTTJUaExjVmloRUtmRWtKSGVEY1FxWGtRSi1CR0Q1NHp4YVZzM25PMzRvT1ZnaEVFQ0NHZEdjcVhqZjVndWpoWW1wN1JXZmtRNi1DNGo4Q0luZ1RaNXFnMFg4RlRhUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50R2JjYXdjZW9GTWgySFRQSFBidVNjM2N5LU1heDdhdnJXYzVZUUNvTnM3ZWZOSFVXcVJQRlB6MkVET09PMnFlUEpFTXBxYjVuTXZNMXh3Y1hNNFU?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "민주 청년당원 간담회 “지",
+      "keyword": "중국도 \"미국과 무역 휴전",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,16 +288,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5BTDFRX3hJdUI4YkpPdDRuOUdjQVpDRlRISmhxLTNVUHhpOXJkTVRMcXZsNVNEYzFOV1BxLWdwdGxCY2w3UDVERHNwdGc4UWtyVldBQlZoQW1NN2pYLThoSnlQdHFMNk5mWEE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9wb09OdjVNelg1NzF1N0l4UVNNOFFLdDdmc2FaVlNNbmtvckhHR3pBOTN1YkdHR0pPMXZuWW1OZXdTSHY3dGJjTEcyZ2lSN2tlTUZYbDVnRm1rVFBKV0E?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "민주 청년당원 간담회 “지인들 다 탄핵 우려” 쓴소리만 마주했다",
+          "title": "중국도 \"미국과 무역 휴전 합의 연장할 것\"",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5BTDFRX3hJdUI4YkpPdDRuOUdjQVpDRlRISmhxLTNVUHhpOXJkTVRMcXZsNVNEYzFOV1BxLWdwdGxCY2w3UDVERHNwdGc4UWtyVldBQlZoQW1NN2pYLThoSnlQdHFMNk5mWEE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9wb09OdjVNelg1NzF1N0l4UVNNOFFLdDdmc2FaVlNNbmtvckhHR3pBOTN1YkdHR0pPMXZuWW1OZXdTSHY3dGJjTEcyZ2lSN2tlTUZYbDVnRm1rVFBKV0E?oc=5"
         }
       ]
     },
@@ -353,7 +353,7 @@
     },
     {
       "id": 15,
-      "keyword": "‘아침이슬’ 금지했던 19",
+      "keyword": "[속보]‘조희대 탄핵소추 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FRWNIQU1SM2s2TGFzeWNXUGljek9FT2dlX3RFa2stM1FwQnhud1ZmZHpKRkh3eFFZbEp3Tm1OcmpNaWI1ZGZnOU9vU2t5WFQzZ292Rmx3QVl3QdIBX0FVX3lxTE1MN3pZNy1WYjVpOWJLc09iNkdhUFFkU3RvS2haUDQtYlBaUXNfMjlyazdDQUxPd25SVWNLTF9QZ0FMZ2k3UnZOMDJoR1lIRWRBbXRfVDJ1bDJIc0d1ZEdz?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lUHJ0OUszMkhWS3lzZmozUzY1b1pYckItUTZTbE9uTkg0Ml82azNvdkRlMmp1WU44S1A5RGE0VEJ0bzh1ODlXY1NxVHVoMlQwZVZpNUtRZENOZ9IBX0FVX3lxTE9fU0I2cWpjLWg0Y2daczdLQnZBX25uUURRUXoxSmxjaGw0dmk0Rk9ibEstSXEyd0JzOUFOUHVUcGVaLTR3bi1ZaXZmSkNnQUFkbk1nckpEM201THFYRlZB?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "‘아침이슬’ 금지했던 1960~70년대에 “정부가 한류 설계했다”?···‘파친코’ 이민진 발언 논란",
+          "title": "[속보]‘조희대 탄핵소추 규탄’ 고려대 학생총회 무산되나···8시30분 기준 개의 정족수 미달",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FRWNIQU1SM2s2TGFzeWNXUGljek9FT2dlX3RFa2stM1FwQnhud1ZmZHpKRkh3eFFZbEp3Tm1OcmpNaWI1ZGZnOU9vU2t5WFQzZ292Rmx3QVl3QdIBX0FVX3lxTE1MN3pZNy1WYjVpOWJLc09iNkdhUFFkU3RvS2haUDQtYlBaUXNfMjlyazdDQUxPd25SVWNLTF9QZ0FMZ2k3UnZOMDJoR1lIRWRBbXRfVDJ1bDJIc0d1ZEdz?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lUHJ0OUszMkhWS3lzZmozUzY1b1pYckItUTZTbE9uTkg0Ml82azNvdkRlMmp1WU44S1A5RGE0VEJ0bzh1ODlXY1NxVHVoMlQwZVZpNUtRZENOZ9IBX0FVX3lxTE9fU0I2cWpjLWg0Y2daczdLQnZBX25uUURRUXoxSmxjaGw0dmk0Rk9ibEstSXEyd0JzOUFOUHVUcGVaLTR3bi1ZaXZmSkNnQUFkbk1nckpEM201THFYRlZB?oc=5"
         }
       ]
     }
