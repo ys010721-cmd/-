@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-18 06:31:19",
+  "updated_at": "2026-12-18 07:42:57",
   "trends": [
     {
       "id": 1,
-      "keyword": "문화일보",
+      "keyword": "경기도교육청",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%AC%B8%ED%99%94%EC%9D%BC%EB%B3%B4"
+          "url": "https://www.google.com/search?q=%EA%B2%BD%EA%B8%B0%EB%8F%84%EA%B5%90%EC%9C%A1%EC%B2%AD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "문화일보",
+          "title": "경기도교육청",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%AC%B8%ED%99%94%EC%9D%BC%EB%B3%B4"
+          "url": "https://www.google.com/search?q=%EA%B2%BD%EA%B8%B0%EB%8F%84%EA%B5%90%EC%9C%A1%EC%B2%AD"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "고속도로",
+      "keyword": "전용기",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EA%B3%A0%EC%86%8D%EB%8F%84%EB%A1%9C"
+          "url": "https://www.google.com/search?q=%EC%A0%84%EC%9A%A9%EA%B8%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "고속도로",
+          "title": "전용기",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EA%B3%A0%EC%86%8D%EB%8F%84%EB%A1%9C"
+          "url": "https://www.google.com/search?q=%EC%A0%84%EC%9A%A9%EA%B8%B0"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "디에고 로페스",
+      "keyword": "골프",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%94%94%EC%97%90%EA%B3%A0%20%EB%A1%9C%ED%8E%98%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EA%B3%A8%ED%94%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "디에고 로페스",
+          "title": "골프",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%94%94%EC%97%90%EA%B3%A0%20%EB%A1%9C%ED%8E%98%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EA%B3%A8%ED%94%84"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "치이 카와",
+      "keyword": "류이서",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%B9%98%EC%9D%B4%20%EC%B9%B4%EC%99%80"
+          "url": "https://www.google.com/search?q=%EB%A5%98%EC%9D%B4%EC%84%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "치이 카와",
+          "title": "류이서",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%B9%98%EC%9D%B4%20%EC%B9%B4%EC%99%80"
+          "url": "https://www.google.com/search?q=%EB%A5%98%EC%9D%B4%EC%84%9C"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "금",
+      "keyword": "이화여대",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B8%88"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%ED%99%94%EC%97%AC%EB%8C%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "금",
+          "title": "이화여대",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B8%88"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%ED%99%94%EC%97%AC%EB%8C%80"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "잠수함",
+      "keyword": "괴물 컵",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%9E%A0%EC%88%98%ED%95%A8"
+          "url": "https://www.google.com/search?q=%EA%B4%B4%EB%AC%BC%20%EC%BB%B5"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "잠수함",
+          "title": "괴물 컵",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%9E%A0%EC%88%98%ED%95%A8"
+          "url": "https://www.google.com/search?q=%EA%B4%B4%EB%AC%BC%20%EC%BB%B5"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "부채비율",
+      "keyword": "문화일보",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%B6%80%EC%B1%84%EB%B9%84%EC%9C%A8"
+          "url": "https://www.google.com/search?q=%EB%AC%B8%ED%99%94%EC%9D%BC%EB%B3%B4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "부채비율",
+          "title": "문화일보",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%B6%80%EC%B1%84%EB%B9%84%EC%9C%A8"
+          "url": "https://www.google.com/search?q=%EB%AC%B8%ED%99%94%EC%9D%BC%EB%B3%B4"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "이규한",
+      "keyword": "고속도로",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EA%B7%9C%ED%95%9C"
+          "url": "https://www.google.com/search?q=%EA%B3%A0%EC%86%8D%EB%8F%84%EB%A1%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "이규한",
+          "title": "고속도로",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EA%B7%9C%ED%95%9C"
+          "url": "https://www.google.com/search?q=%EA%B3%A0%EC%86%8D%EB%8F%84%EB%A1%9C"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "중동신도시",
+      "keyword": "디에고 로페스",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%A4%91%EB%8F%99%EC%8B%A0%EB%8F%84%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EB%94%94%EC%97%90%EA%B3%A0%20%EB%A1%9C%ED%8E%98%EC%8A%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "중동신도시",
+          "title": "디에고 로페스",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%A4%91%EB%8F%99%EC%8B%A0%EB%8F%84%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EB%94%94%EC%97%90%EA%B3%A0%20%EB%A1%9C%ED%8E%98%EC%8A%A4"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "리노베이션",
+      "keyword": "치이 카와",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%A6%AC%EB%85%B8%EB%B2%A0%EC%9D%B4%EC%85%98"
+          "url": "https://www.google.com/search?q=%EC%B9%98%EC%9D%B4%20%EC%B9%B4%EC%99%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "리노베이션",
+          "title": "치이 카와",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%A6%AC%EB%85%B8%EB%B2%A0%EC%9D%B4%EC%85%98"
+          "url": "https://www.google.com/search?q=%EC%B9%98%EC%9D%B4%20%EC%B9%B4%EC%99%80"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "‘조희대 탄핵’ 찬성 32",
+      "keyword": "‘한준호 임명·조희대 탄핵",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE81Y1JMZzU3Q0RNUmdLeUg5TnEtZm40V1FwM1lWc19XNzJINU91Qk9xdXNONG9rOVRSLTExUFFDUlR0QkFReTBLMzR1cmFxZlNEUmxmWTBvajc5RjFybVN6MmtMbmsxSDZMd0ZlN3VMeHlZZkFG?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9tYl9PMUo5WmZyZTFYS0hQMUQ3ZGpDQTdwWnFjVFVHaDhlQ1ZfQXVwVHRBdlF6RnoyZmpaSUVfWWFrOHprNHdzQVpzRWtydVBuekZCNlhfMV9pVERCT0lMekxYZ29vYnJjRFBjTXpkOERURTZa?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "‘조희대 탄핵’ 찬성 32% …반대 54%, 가결 뒤 늘어 [갤럽]",
+          "title": "‘한준호 임명·조희대 탄핵’ 지지율 급락 결정타…호남·3040 등 돌렸다",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE81Y1JMZzU3Q0RNUmdLeUg5TnEtZm40V1FwM1lWc19XNzJINU91Qk9xdXNONG9rOVRSLTExUFFDUlR0QkFReTBLMzR1cmFxZlNEUmxmWTBvajc5RjFybVN6MmtMbmsxSDZMd0ZlN3VMeHlZZkFG?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9tYl9PMUo5WmZyZTFYS0hQMUQ3ZGpDQTdwWnFjVFVHaDhlQ1ZfQXVwVHRBdlF6RnoyZmpaSUVfWWFrOHprNHdzQVpzRWtydVBuekZCNlhfMV9pVERCT0lMekxYZ29vYnJjRFBjTXpkOERURTZa?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "[속보]李 부정평가 61%",
+      "keyword": "“난관 극복 메시지도 없이",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,16 +288,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAyZExiMzhSblBPZXRZbjhXeVBucXhjM1BoZV9RVU45NjVGSmd2Zm9pd0g5WGotNS16NmxEb3p3Yl9zY2VodXQ4cFRyQy1nbHh4ZkRyRElPUmZILURweGRMenBhdFVDOXUyQXBlM3U2OGRqWnR1c2xr0gFmQVVfeXFMUGlZTzRmZ3JMa191WVhmUF84Smp5SVd2R2tGT1kxdDlOcEc3aEpXTm5JNTdnWURBOThTTkZCdnRKc1U4Z0ZXNkplOFpOSkNiSVhuSWlFRGNCNkxZUTY3emhGY1FVbWNR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE44RjBMSlFwLWt6bjZkanRKbVFCand0MDdFeXpHMkVLRURDSW8wQmRja3BCTG5FY0RSQVc3MmEwZ3N3LU5aOGhMSnBidkZpYVpLb0IxQ0NKMjczTmsxQ1h2bXdMalQ0cnhEb0FmejA3SEdYeUxDQUVN?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "[속보]李 부정평가 61%…긍정은 31% 그쳐 ‘더블스코어’ 벌어져",
+          "title": "“난관 극복 메시지도 없이 예산만 자랑하나” 與중진도 지도부에 쓴소리",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAyZExiMzhSblBPZXRZbjhXeVBucXhjM1BoZV9RVU45NjVGSmd2Zm9pd0g5WGotNS16NmxEb3p3Yl9zY2VodXQ4cFRyQy1nbHh4ZkRyRElPUmZILURweGRMenBhdFVDOXUyQXBlM3U2OGRqWnR1c2xr0gFmQVVfeXFMUGlZTzRmZ3JMa191WVhmUF84Smp5SVd2R2tGT1kxdDlOcEc3aEpXTm5JNTdnWURBOThTTkZCdnRKc1U4Z0ZXNkplOFpOSkNiSVhuSWlFRGNCNkxZUTY3emhGY1FVbWNR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE44RjBMSlFwLWt6bjZkanRKbVFCand0MDdFeXpHMkVLRURDSW8wQmRja3BCTG5FY0RSQVc3MmEwZ3N3LU5aOGhMSnBidkZpYVpLb0IxQ0NKMjczTmsxQ1h2bXdMalQ0cnhEb0FmejA3SEdYeUxDQUVN?oc=5"
         }
       ]
     },
@@ -328,7 +328,7 @@
     },
     {
       "id": 14,
-      "keyword": "박지원, 김민석 면전 비판",
+      "keyword": "'제2차 엡스타인 파일 투",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBSdHB3MGhkYzZlSU5PdjZiTXZlc3JmZXRsdmhUMGtvbVRPQ0VLVmE2UHlpREV5RkluelBDc1VCQjFuMm5WWE1sdlZDbzhVVG5hek5XRjdIdHNCdi1TWkQ4cFlGTGtpakd0cXRSNzFuUGVYdDFETDk5cDdR0gF6QVVfeXFMTi1iS2hCWmo5REQxWnpoV1VQZmpfZWxMZVVKVFdFc3VzY0h4aEJfZHB1WGVlSmg2TjUwYkdHd3UyUnBFMzFlYkd0VjIyOFdXZkhRaUJYWmF5U3RKd2E0SllOelhUYVpfbkFwRDlQd3VlNV9ybjdoekhrZWc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBySUx1Mjl4NENnWWg4eTJVOVBpYXl6YVdpSS1pcU0zLXBCS0VoOC1WenFlLV9xNDc1eDAwSlZBaEF4US1HSzlJM1pGbmlnNm9iUE5pdndSWGxmZW42N3fSAWNBVV95cUxQU3ZvTzh4Z3pTLWY1aXVwaGd6Qk8yNFBSM25HZU53cE1iblpaRG1BODZzNEFIV3YtQzFmV2JjVU1fOWFlSVJxRXNUZUhJNlZjZ2d0U3NwQUUyNlA5eGplSHF5ZEk?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "박지원, 김민석 면전 비판‥\"지도부에서 왜 자꾸 말썽 생기나\"",
+          "title": "'제2차 엡스타인 파일 투명성법'이란 무엇이고, 언제 공개되나?",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBSdHB3MGhkYzZlSU5PdjZiTXZlc3JmZXRsdmhUMGtvbVRPQ0VLVmE2UHlpREV5RkluelBDc1VCQjFuMm5WWE1sdlZDbzhVVG5hek5XRjdIdHNCdi1TWkQ4cFlGTGtpakd0cXRSNzFuUGVYdDFETDk5cDdR0gF6QVVfeXFMTi1iS2hCWmo5REQxWnpoV1VQZmpfZWxMZVVKVFdFc3VzY0h4aEJfZHB1WGVlSmg2TjUwYkdHd3UyUnBFMzFlYkd0VjIyOFdXZkhRaUJYWmF5U3RKd2E0SllOelhUYVpfbkFwRDlQd3VlNV9ybjdoekhrZWc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBySUx1Mjl4NENnWWg4eTJVOVBpYXl6YVdpSS1pcU0zLXBCS0VoOC1WenFlLV9xNDc1eDAwSlZBaEF4US1HSzlJM1pGbmlnNm9iUE5pdndSWGxmZW42N3fSAWNBVV95cUxQU3ZvTzh4Z3pTLWY1aXVwaGd6Qk8yNFBSM25HZU53cE1iblpaRG1BODZzNEFIV3YtQzFmV2JjVU1fOWFlSVJxRXNUZUhJNlZjZ2d0U3NwQUUyNlA5eGplSHF5ZEk?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "'제2차 엡스타인 파일 투",
+      "keyword": "대학생들 “민주당, 조희대",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBySUx1Mjl4NENnWWg4eTJVOVBpYXl6YVdpSS1pcU0zLXBCS0VoOC1WenFlLV9xNDc1eDAwSlZBaEF4US1HSzlJM1pGbmlnNm9iUE5pdndSWGxmZW42N3fSAWNBVV95cUxQU3ZvTzh4Z3pTLWY1aXVwaGd6Qk8yNFBSM25HZU53cE1iblpaRG1BODZzNEFIV3YtQzFmV2JjVU1fOWFlSVJxRXNUZUhJNlZjZ2d0U3NwQUUyNlA5eGplSHF5ZEk?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xZnMzc2pwOGp5SmhXaERwYVpSZVZ2YWpVZzBmVlpYTXo0Zl9XM0dKVENlUnh2dld0OUZNVXRvV1hPV0hlZzNTaGpjcmN3c0RqMDhFdUwyZVg1Z9IBX0FVX3lxTE5BeU56MkxMcmpIRlpZSmljLXpiektGWDViVXVWZEdPQW5ObHdCVGZ3YjlkeTJCNkxSaFJzV3E0QlFMaTk3MEZIbWNodXExM2txbjdWQ1FZOWQ5Yk02M3Zj?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "'제2차 엡스타인 파일 투명성법'이란 무엇이고, 언제 공개되나?",
+          "title": "대학생들 “민주당, 조희대 탄핵 기각 시 어떤 정치적 책임 질건지 약속하라”",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBySUx1Mjl4NENnWWg4eTJVOVBpYXl6YVdpSS1pcU0zLXBCS0VoOC1WenFlLV9xNDc1eDAwSlZBaEF4US1HSzlJM1pGbmlnNm9iUE5pdndSWGxmZW42N3fSAWNBVV95cUxQU3ZvTzh4Z3pTLWY1aXVwaGd6Qk8yNFBSM25HZU53cE1iblpaRG1BODZzNEFIV3YtQzFmV2JjVU1fOWFlSVJxRXNUZUhJNlZjZ2d0U3NwQUUyNlA5eGplSHF5ZEk?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xZnMzc2pwOGp5SmhXaERwYVpSZVZ2YWpVZzBmVlpYTXo0Zl9XM0dKVENlUnh2dld0OUZNVXRvV1hPV0hlZzNTaGpjcmN3c0RqMDhFdUwyZVg1Z9IBX0FVX3lxTE5BeU56MkxMcmpIRlpZSmljLXpiektGWDViVXVWZEdPQW5ObHdCVGZ3YjlkeTJCNkxSaFJzV3E0QlFMaTk3MEZIbWNodXExM2txbjdWQ1FZOWQ5Yk02M3Zj?oc=5"
         }
       ]
     }
