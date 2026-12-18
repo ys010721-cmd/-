@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-18 14:30:06",
+  "updated_at": "2026-12-18 15:14:20",
   "trends": [
     {
       "id": 1,
-      "keyword": "나영희",
+      "keyword": "roblox replay",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%82%98%EC%98%81%ED%9D%AC"
+          "url": "https://www.google.com/search?q=roblox%20replay"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "나영희",
+          "title": "roblox replay",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%82%98%EC%98%81%ED%9D%AC"
+          "url": "https://www.google.com/search?q=roblox%20replay"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "스타필드 하남",
+      "keyword": "해병대 교육훈련단",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%8A%A4%ED%83%80%ED%95%84%EB%93%9C%20%ED%95%98%EB%82%A8"
+          "url": "https://www.google.com/search?q=%ED%95%B4%EB%B3%91%EB%8C%80%20%EA%B5%90%EC%9C%A1%ED%9B%88%EB%A0%A8%EB%8B%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "스타필드 하남",
+          "title": "해병대 교육훈련단",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%8A%A4%ED%83%80%ED%95%84%EB%93%9C%20%ED%95%98%EB%82%A8"
+          "url": "https://www.google.com/search?q=%ED%95%B4%EB%B3%91%EB%8C%80%20%EA%B5%90%EC%9C%A1%ED%9B%88%EB%A0%A8%EB%8B%A8"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "기성용",
+      "keyword": "일본 지진",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EA%B8%B0%EC%84%B1%EC%9A%A9"
+          "url": "https://www.google.com/search?q=%EC%9D%BC%EB%B3%B8%20%EC%A7%80%EC%A7%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "기성용",
+          "title": "일본 지진",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EA%B8%B0%EC%84%B1%EC%9A%A9"
+          "url": "https://www.google.com/search?q=%EC%9D%BC%EB%B3%B8%20%EC%A7%80%EC%A7%84"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "포항시",
+      "keyword": "이하늬",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%ED%8F%AC%ED%95%AD%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%ED%95%98%EB%8A%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "포항시",
+          "title": "이하늬",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%ED%8F%AC%ED%95%AD%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%ED%95%98%EB%8A%AC"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "시장",
+      "keyword": "경상북도",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%8B%9C%EC%9E%A5"
+          "url": "https://www.google.com/search?q=%EA%B2%BD%EC%83%81%EB%B6%81%EB%8F%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "시장",
+          "title": "경상북도",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%8B%9C%EC%9E%A5"
+          "url": "https://www.google.com/search?q=%EA%B2%BD%EC%83%81%EB%B6%81%EB%8F%84"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "도박",
+      "keyword": "보그",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%8F%84%EB%B0%95"
+          "url": "https://www.google.com/search?q=%EB%B3%B4%EA%B7%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "도박",
+          "title": "보그",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%8F%84%EB%B0%95"
+          "url": "https://www.google.com/search?q=%EB%B3%B4%EA%B7%B8"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "스테파니",
+      "keyword": "나영희",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%8A%A4%ED%85%8C%ED%8C%8C%EB%8B%88"
+          "url": "https://www.google.com/search?q=%EB%82%98%EC%98%81%ED%9D%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "스테파니",
+          "title": "나영희",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%8A%A4%ED%85%8C%ED%8C%8C%EB%8B%88"
+          "url": "https://www.google.com/search?q=%EB%82%98%EC%98%81%ED%9D%AC"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "베스티",
+      "keyword": "스타필드 하남",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%B2%A0%EC%8A%A4%ED%8B%B0"
+          "url": "https://www.google.com/search?q=%EC%8A%A4%ED%83%80%ED%95%84%EB%93%9C%20%ED%95%98%EB%82%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "베스티",
+          "title": "스타필드 하남",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%B2%A0%EC%8A%A4%ED%8B%B0"
+          "url": "https://www.google.com/search?q=%EC%8A%A4%ED%83%80%ED%95%84%EB%93%9C%20%ED%95%98%EB%82%A8"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "xsmb",
+      "keyword": "기성용",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=xsmb"
+          "url": "https://www.google.com/search?q=%EA%B8%B0%EC%84%B1%EC%9A%A9"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "xsmb",
+          "title": "기성용",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=xsmb"
+          "url": "https://www.google.com/search?q=%EA%B8%B0%EC%84%B1%EC%9A%A9"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "평창군",
+      "keyword": "포항시",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%ED%8F%89%EC%B0%BD%EA%B5%B0"
+          "url": "https://www.google.com/search?q=%ED%8F%AC%ED%95%AD%EC%8B%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "평창군",
+          "title": "포항시",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%ED%8F%89%EC%B0%BD%EA%B5%B0"
+          "url": "https://www.google.com/search?q=%ED%8F%AC%ED%95%AD%EC%8B%9C"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "‘조희대 탄핵 반대’ 뜻 ",
+      "keyword": "‘핫팩’ 쥐고 버틴 고려대",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,16 +263,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5panZ5VVVlNEhXcVhwSVlNVkVKVDltWmJXTmY2aFJpZnZiam9kQ3ozNHZ1azluVXBPdXg2SXl1SmJSTTYtekZHVEI4VDRFYkk3c2cxTURlbmFscmppNzdWRHhpeEZDYU5tUTNmOU9QZS1BZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NckdUWjZPY0QzTERoNmhfckpSMkpkeU54d2wtQ2p0MnRtTURGenZETTdMbnRQTHBxeV9mUm1meWJYVk1ZNUYxY2w5QWxIcV9PSzd3dVlaUG5UWnhVUGlXMDl5UjhUczlHV2ZjRUNyY01JcUZYelHSAWZBVV95cUxOdkdVYkt3RjI1S2xEMEFtTUNkempVNElYQXAyNjctSFk1UFFOU0NrWU1WVnhteWxfUHk4ZDU0MFRwb2tiNzREYlF1VG1LTVJLWExoQWRnUUg5cS1zcU1nSjk0S3V6TEE?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "‘조희대 탄핵 반대’ 뜻 모으는 대학생들…공동행동 이어지나",
+          "title": "‘핫팩’ 쥐고 버틴 고려대생들 모습에…서울대-연세대도 움직였다",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5panZ5VVVlNEhXcVhwSVlNVkVKVDltWmJXTmY2aFJpZnZiam9kQ3ozNHZ1azluVXBPdXg2SXl1SmJSTTYtekZHVEI4VDRFYkk3c2cxTURlbmFscmppNzdWRHhpeEZDYU5tUTNmOU9QZS1BZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NckdUWjZPY0QzTERoNmhfckpSMkpkeU54d2wtQ2p0MnRtTURGenZETTdMbnRQTHBxeV9mUm1meWJYVk1ZNUYxY2w5QWxIcV9PSzd3dVlaUG5UWnhVUGlXMDl5UjhUczlHV2ZjRUNyY01JcUZYelHSAWZBVV95cUxOdkdVYkt3RjI1S2xEMEFtTUNkempVNElYQXAyNjctSFk1UFFOU0NrWU1WVnhteWxfUHk4ZDU0MFRwb2tiNzREYlF1VG1LTVJLWExoQWRnUUg5cS1zcU1nSjk0S3V6TEE?oc=5"
         }
       ]
     },
@@ -303,7 +303,7 @@
     },
     {
       "id": 13,
-      "keyword": "일본, ‘비핵 3원칙’ 예",
+      "keyword": "\"포근했던 12월 끝\"..",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOV0lZSTFuWTIwNW8tODQwZGxaRXp6OElYb3VGM1NGVVZlNE5JM2JZZDJJcEozbXFSVm5UdUl1aDJsWHcwZHBIOFltUEFCOVFhQ3Y4ZFlIWlFacmRJa05SZ0JPSWZVTUNLaDNqYUF6Rnd3MXlEY3pqYkdKeV9zMFRiaUlR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1paGRTdFZwN2t3b0Z3NDV0enVxZlEwbFhJYnlQQjFQd2V1RlpNYW5rbWtDY1BJeGFNbWZ6Qkp6ekZJaDNwZWJLTzBRc2VpelRiYVhReGpwYkdfWEdfY3c?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "일본, ‘비핵 3원칙’ 예외 명문화 무산…군사력 강화는 가속",
+          "title": "\"포근했던 12월 끝\"...주말 체감 -10℃, 일요일엔 눈",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOV0lZSTFuWTIwNW8tODQwZGxaRXp6OElYb3VGM1NGVVZlNE5JM2JZZDJJcEozbXFSVm5UdUl1aDJsWHcwZHBIOFltUEFCOVFhQ3Y4ZFlIWlFacmRJa05SZ0JPSWZVTUNLaDNqYUF6Rnd3MXlEY3pqYkdKeV9zMFRiaUlR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1paGRTdFZwN2t3b0Z3NDV0enVxZlEwbFhJYnlQQjFQd2V1RlpNYW5rbWtDY1BJeGFNbWZ6Qkp6ekZJaDNwZWJLTzBRc2VpelRiYVhReGpwYkdfWEdfY3c?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "\"포근했던 12월 끝\"..",
+      "keyword": "이 대통령, 페루 해군기지",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1paGRTdFZwN2t3b0Z3NDV0enVxZlEwbFhJYnlQQjFQd2V1RlpNYW5rbWtDY1BJeGFNbWZ6Qkp6ekZJaDNwZWJLTzBRc2VpelRiYVhReGpwYkdfWEdfY3c?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GVXotdXY5Tko2XzNkYjNpVHlNbHMxdGtBUXVyck9vZDFfRWI3UjltMDZNMzFrdkRKS00zS2lDcnFLU3lYcTZFSFc1bVdKVWxLcU1OX3UwU2dFZ3JBMXRVckw4SkNVdXp3Qm4tUw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "\"포근했던 12월 끝\"...주말 체감 -10℃, 일요일엔 눈",
+          "title": "이 대통령, 페루 해군기지 방문…양국 공동건조 상륙지원함 인도 축하",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1paGRTdFZwN2t3b0Z3NDV0enVxZlEwbFhJYnlQQjFQd2V1RlpNYW5rbWtDY1BJeGFNbWZ6Qkp6ekZJaDNwZWJLTzBRc2VpelRiYVhReGpwYkdfWEdfY3c?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GVXotdXY5Tko2XzNkYjNpVHlNbHMxdGtBUXVyck9vZDFfRWI3UjltMDZNMzFrdkRKS00zS2lDcnFLU3lYcTZFSFc1bVdKVWxLcU1OX3UwU2dFZ3JBMXRVckw4SkNVdXp3Qm4tUw?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "이 대통령, 페루 해군기지",
+      "keyword": "조희대 대리인단 “탄핵은 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GVXotdXY5Tko2XzNkYjNpVHlNbHMxdGtBUXVyck9vZDFfRWI3UjltMDZNMzFrdkRKS00zS2lDcnFLU3lYcTZFSFc1bVdKVWxLcU1OX3UwU2dFZ3JBMXRVckw4SkNVdXp3Qm4tUw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1mMDJ1VEh1ek5lYWEyYkdsOGhDVWk4bGNtVUFqLW5PSTlqRWhqNnFMS2tLS2ZlSFNzcWtNLXpTemlYQ2h1b0JSWWU1MGVZU1E5TkE0dXJua0F0dU9QSW9MRjJTM2dFZFFNaGt2X0JieVF2UQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "이 대통령, 페루 해군기지 방문…양국 공동건조 상륙지원함 인도 축하",
+          "title": "조희대 대리인단 “탄핵은 대법원장 개인 아닌 민주주의 문제”",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GVXotdXY5Tko2XzNkYjNpVHlNbHMxdGtBUXVyck9vZDFfRWI3UjltMDZNMzFrdkRKS00zS2lDcnFLU3lYcTZFSFc1bVdKVWxLcU1OX3UwU2dFZ3JBMXRVckw4SkNVdXp3Qm4tUw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1mMDJ1VEh1ek5lYWEyYkdsOGhDVWk4bGNtVUFqLW5PSTlqRWhqNnFMS2tLS2ZlSFNzcWtNLXpTemlYQ2h1b0JSWWU1MGVZU1E5TkE0dXJua0F0dU9QSW9MRjJTM2dFZFFNaGt2X0JieVF2UQ?oc=5"
         }
       ]
     }
