@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-18 00:28:59",
+  "updated_at": "2026-12-18 01:31:20",
   "trends": [
     {
       "id": 1,
-      "keyword": "멧돼지",
+      "keyword": "항공대",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%A9%A7%EB%8F%BC%EC%A7%80"
+          "url": "https://www.google.com/search?q=%ED%95%AD%EA%B3%B5%EB%8C%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "멧돼지",
+          "title": "항공대",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%A9%A7%EB%8F%BC%EC%A7%80"
+          "url": "https://www.google.com/search?q=%ED%95%AD%EA%B3%B5%EB%8C%80"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "마이크론 테크놀로지",
+      "keyword": "해약환급금",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%A0%20%ED%85%8C%ED%81%AC%EB%86%80%EB%A1%9C%EC%A7%80"
+          "url": "https://www.google.com/search?q=%ED%95%B4%EC%95%BD%ED%99%98%EA%B8%89%EA%B8%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "마이크론 테크놀로지",
+          "title": "해약환급금",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%A0%20%ED%85%8C%ED%81%AC%EB%86%80%EB%A1%9C%EC%A7%80"
+          "url": "https://www.google.com/search?q=%ED%95%B4%EC%95%BD%ED%99%98%EA%B8%89%EA%B8%88"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "규탄",
+      "keyword": "분리수거",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EA%B7%9C%ED%83%84"
+          "url": "https://www.google.com/search?q=%EB%B6%84%EB%A6%AC%EC%88%98%EA%B1%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "규탄",
+          "title": "분리수거",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EA%B7%9C%ED%83%84"
+          "url": "https://www.google.com/search?q=%EB%B6%84%EB%A6%AC%EC%88%98%EA%B1%B0"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "김병주",
+      "keyword": "필라데피아 대 댈러스",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EB%B3%91%EC%A3%BC"
+          "url": "https://www.google.com/search?q=%ED%95%84%EB%9D%BC%EB%8D%B0%ED%94%BC%EC%95%84%20%EB%8C%80%20%EB%8C%88%EB%9F%AC%EC%8A%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "김병주",
+          "title": "필라데피아 대 댈러스",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EB%B3%91%EC%A3%BC"
+          "url": "https://www.google.com/search?q=%ED%95%84%EB%9D%BC%EB%8D%B0%ED%94%BC%EC%95%84%20%EB%8C%80%20%EB%8C%88%EB%9F%AC%EC%8A%A4"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "가상자산",
+      "keyword": "김연경",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B0%80%EC%83%81%EC%9E%90%EC%82%B0"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%97%B0%EA%B2%BD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "가상자산",
+          "title": "김연경",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B0%80%EC%83%81%EC%9E%90%EC%82%B0"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%97%B0%EA%B2%BD"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "환희",
+      "keyword": "한국마사회",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%ED%99%98%ED%9D%AC"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EB%A7%88%EC%82%AC%ED%9A%8C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "환희",
+          "title": "한국마사회",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%ED%99%98%ED%9D%AC"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EB%A7%88%EC%82%AC%ED%9A%8C"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "한화그룹",
+      "keyword": "고용노동부",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%ED%99%94%EA%B7%B8%EB%A3%B9"
+          "url": "https://www.google.com/search?q=%EA%B3%A0%EC%9A%A9%EB%85%B8%EB%8F%99%EB%B6%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "한화그룹",
+          "title": "고용노동부",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%ED%99%94%EA%B7%B8%EB%A3%B9"
+          "url": "https://www.google.com/search?q=%EA%B3%A0%EC%9A%A9%EB%85%B8%EB%8F%99%EB%B6%80"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "임금",
+      "keyword": "독서로",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%9E%84%EA%B8%88"
+          "url": "https://www.google.com/search?q=%EB%8F%85%EC%84%9C%EB%A1%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "임금",
+          "title": "독서로",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%9E%84%EA%B8%88"
+          "url": "https://www.google.com/search?q=%EB%8F%85%EC%84%9C%EB%A1%9C"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "운세",
+      "keyword": "노소영",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%9A%B4%EC%84%B8"
+          "url": "https://www.google.com/search?q=%EB%85%B8%EC%86%8C%EC%98%81"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "운세",
+          "title": "노소영",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%9A%B4%EC%84%B8"
+          "url": "https://www.google.com/search?q=%EB%85%B8%EC%86%8C%EC%98%81"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "셀트리온",
+      "keyword": "자화전자",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%85%80%ED%8A%B8%EB%A6%AC%EC%98%A8"
+          "url": "https://www.google.com/search?q=%EC%9E%90%ED%99%94%EC%A0%84%EC%9E%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "셀트리온",
+          "title": "자화전자",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%85%80%ED%8A%B8%EB%A6%AC%EC%98%A8"
+          "url": "https://www.google.com/search?q=%EC%9E%90%ED%99%94%EC%A0%84%EC%9E%90"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "민주 청년당원 간담회 “지",
+      "keyword": "‘조희대 탄핵 규탄’ 고려",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5BTDFRX3hJdUI4YkpPdDRuOUdjQVpDRlRISmhxLTNVUHhpOXJkTVRMcXZsNVNEYzFOV1BxLWdwdGxCY2w3UDVERHNwdGc4UWtyVldBQlZoQW1NN2pYLThoSnlQdHFMNk5mWEE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1UMDZBd0FhVFZvcGNTTi1yQ0JKcTROX3NtRmZtWXc3b0tZZTd1a3ZxQUlfd3ZtQmFqWFhJLUZ6eGl1YlNIcXgyQ2ZWalZHbENLNEhreGJsU1huUEoyYzUtRXZ2VzZVTU8zRVUtUGw4MmFsUQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "민주 청년당원 간담회 “지인들 다 탄핵 우려” 쓴소리만 마주했다",
+          "title": "‘조희대 탄핵 규탄’ 고려대 학생총회 개의…소집 6시간여 만에",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5BTDFRX3hJdUI4YkpPdDRuOUdjQVpDRlRISmhxLTNVUHhpOXJkTVRMcXZsNVNEYzFOV1BxLWdwdGxCY2w3UDVERHNwdGc4UWtyVldBQlZoQW1NN2pYLThoSnlQdHFMNk5mWEE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1UMDZBd0FhVFZvcGNTTi1yQ0JKcTROX3NtRmZtWXc3b0tZZTd1a3ZxQUlfd3ZtQmFqWFhJLUZ6eGl1YlNIcXgyQ2ZWalZHbENLNEhreGJsU1huUEoyYzUtRXZ2VzZVTU8zRVUtUGw4MmFsUQ?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "정성호 \"曺 탄핵 기각 땐",
+      "keyword": "청년들 “몰라서 탄핵 반대",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02Q2dOMUo4QUVJT2JVcndPRk0yNVdTcUxhTW1zSGx1Q1ZVbEN3cFJXTUVIQ1VrQWZpZXBRWTFiR0NNX3VjLVVGb0xqUGJhSDU5S1dvVUx3eWtpMVVPRkRwMHZCOFBXZkU?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBmYzhhdlFabUEwLWFkRTZYU3VPenlER1lPbmExaUhza3lySG8tUEZSbnhieGNKWW1fSnBrQm9MdklGWDBLVjVwWWFFenFVZmhNNjYtVUR1MWUwUdIBX0FVX3lxTFB4WTVEdXlRMTA5WE90WkR1cjZmU3AtSmZNZXJzTklOSWl3cWtDWXhkaHk1dDVoRDFvajBiVl9mRGkzR2hhZ285QVlyeGJxd1hKbnFQNlNMOXZaLUZsSllZ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "정성호 \"曺 탄핵 기각 땐 김민석 책임 불가피…정청래 발언은 부적절\"",
+          "title": "청년들 “몰라서 탄핵 반대하는 것 아냐”…여당에 ‘쓴소리’",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02Q2dOMUo4QUVJT2JVcndPRk0yNVdTcUxhTW1zSGx1Q1ZVbEN3cFJXTUVIQ1VrQWZpZXBRWTFiR0NNX3VjLVVGb0xqUGJhSDU5S1dvVUx3eWtpMVVPRkRwMHZCOFBXZkU?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBmYzhhdlFabUEwLWFkRTZYU3VPenlER1lPbmExaUhza3lySG8tUEZSbnhieGNKWW1fSnBrQm9MdklGWDBLVjVwWWFFenFVZmhNNjYtVUR1MWUwUdIBX0FVX3lxTFB4WTVEdXlRMTA5WE90WkR1cjZmU3AtSmZNZXJzTklOSWl3cWtDWXhkaHk1dDVoRDFvajBiVl9mRGkzR2hhZ285QVlyeGJxd1hKbnFQNlNMOXZaLUZsSllZ?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "“욕먹더라도 보내겠다”던 ",
+      "keyword": "“한준호, 직무수행 잘 못",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wZGJ5aWFnUjdIVjhkU2dTdDFzMVhUMWYza1k2bzRCNV9TMU5ZenBaY08xOFFoZ0lVZ0hSeXlhWV9fUHpTUG80d1R5VEYwaTJVeWRWSlJMMTJPUdIBX0FVX3lxTFBhRmJnQzZvMHAtNXFEX2NCN2Z4Zk9ITXNHRjRkcFVQOXkyZjFlbFpaNFpETURiaks3enpzcWZELXlaRWlxYmdwRmF0RFZwaEItU2UyaFFnN2JkdGEwNVJv?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LY3FBR3V5R3oxNTFrYmJXRUVNa0psNW1malY1akpUYVhLSU55YlZqWHJ2YTZTWXpGb0Y0UFhrdlpibEVXT0RoQmFMZWp3YjhxWmd3WE13elBJd9IBX0FVX3lxTE11OFpyUmJHMkxzT3VuQTlVTTIzZElRX3FpQkgxVEJaeWNaX1RkQkU4dE5OdjgydG53bmFCTzI1R0k4VmVya2J5NElsRm1oSlNrNjlHS0xZTXdlYVJ1WWxZ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "“욕먹더라도 보내겠다”던 공공기관 2차 이전 계획, 23일 공개…한은 포함될까",
+          "title": "“한준호, 직무수행 잘 못할 것” 68% [리얼미터]",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wZGJ5aWFnUjdIVjhkU2dTdDFzMVhUMWYza1k2bzRCNV9TMU5ZenBaY08xOFFoZ0lVZ0hSeXlhWV9fUHpTUG80d1R5VEYwaTJVeWRWSlJMMTJPUdIBX0FVX3lxTFBhRmJnQzZvMHAtNXFEX2NCN2Z4Zk9ITXNHRjRkcFVQOXkyZjFlbFpaNFpETURiaks3enpzcWZELXlaRWlxYmdwRmF0RFZwaEItU2UyaFFnN2JkdGEwNVJv?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LY3FBR3V5R3oxNTFrYmJXRUVNa0psNW1malY1akpUYVhLSU55YlZqWHJ2YTZTWXpGb0Y0UFhrdlpibEVXT0RoQmFMZWp3YjhxWmd3WE13elBJd9IBX0FVX3lxTE11OFpyUmJHMkxzT3VuQTlVTTIzZElRX3FpQkgxVEJaeWNaX1RkQkU4dE5OdjgydG53bmFCTzI1R0k4VmVya2J5NElsRm1oSlNrNjlHS0xZTXdlYVJ1WWxZ?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "이 대통령, 한-페루 공동",
+      "keyword": "정성호, 정청래 ‘탄핵 내",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFByX2EwZ1pRbEloNmNEaGhfVkFBMjBaZWdmVUladjE4VjhJUkFuSDJjLWhKeHQ4dmw5MXU4Snc5c0E3aUZMSXdGTmVTN3JWX3RPLTQwZEdDc1pxYi1WZUZ3TlpkV2lqNFdZSHJn?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ERXh2OGRhWDlFTU5fNUk4cTI4amlEVWVKOWliZDNsMTk0b2x2NUE2REdaSTFiSkh2UC1jaGJRQ1FwSlJRcVczTWNQdkgwZXVHa2RfMmxiN1p0d9IBX0FVX3lxTE5OSU4yajlxRGZFMTF0dm85cVpvTzRxM2JHVi1uZ1pCbXVFZXBtdEVxeDRZZVdEU010OW5pZERwNl9fMFduWS12d0JZMDJhbkhEME9fbVp0ZWVPbmtsaUs4?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "이 대통령, 한-페루 공동건조 함정 인도 축하…“잠수함 협력도”",
+          "title": "정성호, 정청래 ‘탄핵 내부결집용’ 발언에 “매우 부적절, 헌법재판에도 악영향”",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFByX2EwZ1pRbEloNmNEaGhfVkFBMjBaZWdmVUladjE4VjhJUkFuSDJjLWhKeHQ4dmw5MXU4Snc5c0E3aUZMSXdGTmVTN3JWX3RPLTQwZEdDc1pxYi1WZUZ3TlpkV2lqNFdZSHJn?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ERXh2OGRhWDlFTU5fNUk4cTI4amlEVWVKOWliZDNsMTk0b2x2NUE2REdaSTFiSkh2UC1jaGJRQ1FwSlJRcVczTWNQdkgwZXVHa2RfMmxiN1p0d9IBX0FVX3lxTE5OSU4yajlxRGZFMTF0dm85cVpvTzRxM2JHVi1uZ1pCbXVFZXBtdEVxeDRZZVdEU010OW5pZERwNl9fMFduWS12d0JZMDJhbkhEME9fbVp0ZWVPbmtsaUs4?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "이란 “호르무즈서 유조선 ",
+      "keyword": "한-페루 정상회담...\"방",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1IdkMzWi1IZ0I3TTFGLVpobU5OUFRhSjVrS2hXWlR4OExMN2N3VThFSnktZzNjbG5YQjRnbjY0em5uWWNUMkR6bUFZSVJyczRycG5jNDdDRTFwb2Q3X3B3YnJSTkRkaEE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE93d0JKZGlTMWkwblpmeFBPNEtuNWp5TnBnNzZ4TEVGWmgwU2VwQXVwNXNzbUpWYXBIcGMyYURhQUtrYVlGbWtXVlBFd3NsS2QydnoyNnFOX2hVTEMzNFE?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "이란 “호르무즈서 유조선 폭발…’지능형 감시’ 새 단계“",
+          "title": "한-페루 정상회담...\"방산·핵심광물 협력 확대\"",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1IdkMzWi1IZ0I3TTFGLVpobU5OUFRhSjVrS2hXWlR4OExMN2N3VThFSnktZzNjbG5YQjRnbjY0em5uWWNUMkR6bUFZSVJyczRycG5jNDdDRTFwb2Q3X3B3YnJSTkRkaEE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE93d0JKZGlTMWkwblpmeFBPNEtuNWp5TnBnNzZ4TEVGWmgwU2VwQXVwNXNzbUpWYXBIcGMyYURhQUtrYVlGbWtXVlBFd3NsS2QydnoyNnFOX2hVTEMzNFE?oc=5"
         }
       ]
     }
