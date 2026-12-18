@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-18 23:13:48",
+  "updated_at": "2026-12-18 23:44:11",
   "trends": [
     {
       "id": 1,
-      "keyword": "ionq",
+      "keyword": "매일경제신문",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=ionq"
+          "url": "https://www.google.com/search?q=%EB%A7%A4%EC%9D%BC%EA%B2%BD%EC%A0%9C%EC%8B%A0%EB%AC%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "ionq",
+          "title": "매일경제신문",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=ionq"
+          "url": "https://www.google.com/search?q=%EB%A7%A4%EC%9D%BC%EA%B2%BD%EC%A0%9C%EC%8B%A0%EB%AC%B8"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "tqqq",
+      "keyword": "연금",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=tqqq"
+          "url": "https://www.google.com/search?q=%EC%97%B0%EA%B8%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "tqqq",
+          "title": "연금",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=tqqq"
+          "url": "https://www.google.com/search?q=%EC%97%B0%EA%B8%88"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "나스닥 지수",
+      "keyword": "안재현",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%82%98%EC%8A%A4%EB%8B%A5%20%EC%A7%80%EC%88%98"
+          "url": "https://www.google.com/search?q=%EC%95%88%EC%9E%AC%ED%98%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "나스닥 지수",
+          "title": "안재현",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%82%98%EC%8A%A4%EB%8B%A5%20%EC%A7%80%EC%88%98"
+          "url": "https://www.google.com/search?q=%EC%95%88%EC%9E%AC%ED%98%84"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "사직야구장",
+      "keyword": "한준호",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%82%AC%EC%A7%81%EC%95%BC%EA%B5%AC%EC%9E%A5"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EC%A4%80%ED%98%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "사직야구장",
+          "title": "한준호",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%82%AC%EC%A7%81%EC%95%BC%EA%B5%AC%EC%9E%A5"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EC%A4%80%ED%98%B8"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "골프",
+      "keyword": "s&p 500",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B3%A8%ED%94%84"
+          "url": "https://www.google.com/search?q=s%26p%20500"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "골프",
+          "title": "s&p 500",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B3%A8%ED%94%84"
+          "url": "https://www.google.com/search?q=s%26p%20500"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "하정우",
+      "keyword": "개",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%ED%95%98%EC%A0%95%EC%9A%B0"
+          "url": "https://www.google.com/search?q=%EA%B0%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "하정우",
+          "title": "개",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%ED%95%98%EC%A0%95%EC%9A%B0"
+          "url": "https://www.google.com/search?q=%EA%B0%9C"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "김하성",
+      "keyword": "ionq",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%ED%95%98%EC%84%B1"
+          "url": "https://www.google.com/search?q=ionq"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "김하성",
+          "title": "ionq",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%ED%95%98%EC%84%B1"
+          "url": "https://www.google.com/search?q=ionq"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "현대 싼타페",
+      "keyword": "tqqq",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%ED%98%84%EB%8C%80%20%EC%8B%BC%ED%83%80%ED%8E%98"
+          "url": "https://www.google.com/search?q=tqqq"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "현대 싼타페",
+          "title": "tqqq",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%ED%98%84%EB%8C%80%20%EC%8B%BC%ED%83%80%ED%8E%98"
+          "url": "https://www.google.com/search?q=tqqq"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "두산에너빌리티",
+      "keyword": "나스닥 지수",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0"
+          "url": "https://www.google.com/search?q=%EB%82%98%EC%8A%A4%EB%8B%A5%20%EC%A7%80%EC%88%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "두산에너빌리티",
+          "title": "나스닥 지수",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0"
+          "url": "https://www.google.com/search?q=%EB%82%98%EC%8A%A4%EB%8B%A5%20%EC%A7%80%EC%88%98"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "임찬규",
+      "keyword": "사직야구장",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%9E%84%EC%B0%AC%EA%B7%9C"
+          "url": "https://www.google.com/search?q=%EC%82%AC%EC%A7%81%EC%95%BC%EA%B5%AC%EC%9E%A5"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "임찬규",
+          "title": "사직야구장",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%9E%84%EC%B0%AC%EA%B7%9C"
+          "url": "https://www.google.com/search?q=%EC%82%AC%EC%A7%81%EC%95%BC%EA%B5%AC%EC%9E%A5"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "李 \"모든 국가, 자기 국",
+      "keyword": "트럼프 “무역적자 용납 못",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWDJWTlBJTktkSmtNRnhUdkswLUJkRjBMUUhwc3RpQ2J5cXJENXU0aEhnMmNOY0Zya1lWMHVvTC03bHFJaWlHOUNHV2t4NzkwNng1NHRxVFM5bzN1ZHBkVVgzd19NVHJ1TGlTdjVZMVlGSmtfVjk1b3otWmhJWkJqdk1RRjVVTWdXcmwyWkFfVWo?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YQWNQNmdaY0t3YS1WU0t3cDVBMnZDZ09rYzRRc2N4QjJWT0kzZWxxYkhfNlF5RFFKVVVydnEwUG00RGUxMWFuZmJGZDVFYlBNV0hSVjZaaWZVdUE2U3d5bG9oVUJmNUgwcldMM1FFbw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "李 \"모든 국가, 자기 국방 책임져야\", 트럼프 \"주한미군 대가 받겠다\"",
+          "title": "트럼프 “무역적자 용납 못 해”…주한미군 철수 가능성 시사",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWDJWTlBJTktkSmtNRnhUdkswLUJkRjBMUUhwc3RpQ2J5cXJENXU0aEhnMmNOY0Zya1lWMHVvTC03bHFJaWlHOUNHV2t4NzkwNng1NHRxVFM5bzN1ZHBkVVgzd19NVHJ1TGlTdjVZMVlGSmtfVjk1b3otWmhJWkJqdk1RRjVVTWdXcmwyWkFfVWo?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YQWNQNmdaY0t3YS1WU0t3cDVBMnZDZ09rYzRRc2N4QjJWT0kzZWxxYkhfNlF5RFFKVVVydnEwUG00RGUxMWFuZmJGZDVFYlBNV0hSVjZaaWZVdUE2U3d5bG9oVUJmNUgwcldMM1FFbw?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "서울대도 ‘탄핵 규탄’ 학",
+      "keyword": "핫팩 쥐고 광장 지킨 고대",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBHTW95U29RbFFoQ2VnUUFVV1dPMzVKSWYyWVFKbUstRmotMjQzNW4zeEZlWHBTLWg4RnRqbFJBeUhKcVF1dmhteHRSdzJWNTU1RUhMcFZFWVhjZElFU3VIcjVTdm14ZEJLTDRacDg0dWl4dw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZldHRU1lRzlNak45aFh6WnB1UVhuQktaTlctSmRLWmkwblFRblJkRE90Ny01U0ZMSVd2cVphM1N4MHUwSjJDUHZmZl9aWkJZVE5mcUNDdTZhV0pIVm51WnR2RkVEdG8zOGhwamJucC1xYWlib0kwRjJuVlAteUNTclZaWFJLNXd2MUNIZDFaVnc?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "서울대도 ‘탄핵 규탄’ 학생총회 소집 연서명…로스쿨 학생들은 시국선언",
+          "title": "핫팩 쥐고 광장 지킨 고대 학생들… 찬반 의견에 똑같이 박수 보냈다",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBHTW95U29RbFFoQ2VnUUFVV1dPMzVKSWYyWVFKbUstRmotMjQzNW4zeEZlWHBTLWg4RnRqbFJBeUhKcVF1dmhteHRSdzJWNTU1RUhMcFZFWVhjZElFU3VIcjVTdm14ZEJLTDRacDg0dWl4dw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZldHRU1lRzlNak45aFh6WnB1UVhuQktaTlctSmRLWmkwblFRblJkRE90Ny01U0ZMSVd2cVphM1N4MHUwSjJDUHZmZl9aWkJZVE5mcUNDdTZhV0pIVm51WnR2RkVEdG8zOGhwamJucC1xYWlib0kwRjJuVlAteUNTclZaWFJLNXd2MUNIZDFaVnc?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "“국민 뜻 거슬러 매 맞는",
+      "keyword": "李 부정평가 61%…긍정은",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE14d1doR3dwZFRPeU9FVGkxcVBLT0l5V2lDSTVHLUpiSGxiS1l4a3JuaXB6UjFfN1dWbC1qWXUyR0NkMkxxLUlIZ1NPLVUyV3RKdHQzdEJiODZwUklJTk5nY0d0N2hIREVyaUNuYmZTc2xyMGF2?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAyZExiMzhSblBPZXRZbjhXeVBucXhjM1BoZV9RVU45NjVGSmd2Zm9pd0g5WGotNS16NmxEb3p3Yl9zY2VodXQ4cFRyQy1nbHh4ZkRyRElPUmZILURweGRMenBhdFVDOXUyQXBlM3U2OGRqWnR1c2xr0gFmQVVfeXFMUGlZTzRmZ3JMa191WVhmUF84Smp5SVd2R2tGT1kxdDlOcEc3aEpXTm5JNTdnWURBOThTTkZCdnRKc1U4Z0ZXNkplOFpOSkNiSVhuSWlFRGNCNkxZUTY3emhGY1FVbWNR?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "“국민 뜻 거슬러 매 맞는 수밖에”…민주당 지지율 추락, 퇴로가 없다",
+          "title": "李 부정평가 61%…긍정은 31% 그쳐 ‘더블스코어’ 벌어져",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE14d1doR3dwZFRPeU9FVGkxcVBLT0l5V2lDSTVHLUpiSGxiS1l4a3JuaXB6UjFfN1dWbC1qWXUyR0NkMkxxLUlIZ1NPLVUyV3RKdHQzdEJiODZwUklJTk5nY0d0N2hIREVyaUNuYmZTc2xyMGF2?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAyZExiMzhSblBPZXRZbjhXeVBucXhjM1BoZV9RVU45NjVGSmd2Zm9pd0g5WGotNS16NmxEb3p3Yl9zY2VodXQ4cFRyQy1nbHh4ZkRyRElPUmZILURweGRMenBhdFVDOXUyQXBlM3U2OGRqWnR1c2xr0gFmQVVfeXFMUGlZTzRmZ3JMa191WVhmUF84Smp5SVd2R2tGT1kxdDlOcEc3aEpXTm5JNTdnWURBOThTTkZCdnRKc1U4Z0ZXNkplOFpOSkNiSVhuSWlFRGNCNkxZUTY3emhGY1FVbWNR?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "이 대통령, 페루 해군기지",
+      "keyword": "‘조희대 탄핵’ 공론장 연",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GVXotdXY5Tko2XzNkYjNpVHlNbHMxdGtBUXVyck9vZDFfRWI3UjltMDZNMzFrdkRKS00zS2lDcnFLU3lYcTZFSFc1bVdKVWxLcU1OX3UwU2dFZ3JBMXRVckw4SkNVdXp3Qm4tUw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5MnpPeUM0NGpuSW1HREd0cTlLYm1tUExIWHUtWnFNQWhReVZDRzFnYzFsVmpEWGlSX1VaR1JpUF92N3FrSWJBY0t0VGVjSXFSUnpGLVhPWXVKQdIBX0FVX3lxTE5rUGhoU1o5cXY2STg0SHJlQ2FpSGJUQUtlaFpWWV9vclhqWkt4RlZHc25OSjlZazAzYXJYWTJIMjY3ZlRsbDhzc1p1cHNfYnJuMzVIM0IwNm5SNTNuOE00?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "이 대통령, 페루 해군기지 방문…양국 공동건조 상륙지원함 인도 축하",
+          "title": "‘조희대 탄핵’ 공론장 연 이화여대, “탄핵소추 규탄” 직행한 고려대",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GVXotdXY5Tko2XzNkYjNpVHlNbHMxdGtBUXVyck9vZDFfRWI3UjltMDZNMzFrdkRKS00zS2lDcnFLU3lYcTZFSFc1bVdKVWxLcU1OX3UwU2dFZ3JBMXRVckw4SkNVdXp3Qm4tUw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5MnpPeUM0NGpuSW1HREd0cTlLYm1tUExIWHUtWnFNQWhReVZDRzFnYzFsVmpEWGlSX1VaR1JpUF92N3FrSWJBY0t0VGVjSXFSUnpGLVhPWXVKQdIBX0FVX3lxTE5rUGhoU1o5cXY2STg0SHJlQ2FpSGJUQUtlaFpWWV9vclhqWkt4RlZHc25OSjlZazAzYXJYWTJIMjY3ZlRsbDhzc1p1cHNfYnJuMzVIM0IwNm5SNTNuOE00?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "\"포근했던 12월 끝\"..",
+      "keyword": "이번 겨울 들어 가장 추운",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1paGRTdFZwN2t3b0Z3NDV0enVxZlEwbFhJYnlQQjFQd2V1RlpNYW5rbWtDY1BJeGFNbWZ6Qkp6ekZJaDNwZWJLTzBRc2VpelRiYVhReGpwYkdfWEdfY3c?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xVExWR3N4bE1BSy1TZkJqdUF5Yy1xV3VyNTlYRUhMLWpWN3l2dVdHSzZ1ZnhPWkdOUVdiSlpRMDZITDJuRmtxNF92WnZ2aWVKUWhHSmgxTjVzejU4OHc?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "\"포근했던 12월 끝\"...주말 체감 -10℃, 일요일엔 눈",
+          "title": "이번 겨울 들어 가장 추운 아침...서울 -4℃·체감 -9℃",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1paGRTdFZwN2t3b0Z3NDV0enVxZlEwbFhJYnlQQjFQd2V1RlpNYW5rbWtDY1BJeGFNbWZ6Qkp6ekZJaDNwZWJLTzBRc2VpelRiYVhReGpwYkdfWEdfY3c?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xVExWR3N4bE1BSy1TZkJqdUF5Yy1xV3VyNTlYRUhMLWpWN3l2dVdHSzZ1ZnhPWkdOUVdiSlpRMDZITDJuRmtxNF92WnZ2aWVKUWhHSmgxTjVzejU4OHc?oc=5"
         }
       ]
     }
