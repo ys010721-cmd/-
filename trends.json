@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-18 12:01:55",
+  "updated_at": "2026-12-18 12:53:01",
   "trends": [
     {
       "id": 1,
-      "keyword": "치지직",
+      "keyword": "xsmb",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%B9%98%EC%A7%80%EC%A7%81"
+          "url": "https://www.google.com/search?q=xsmb"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "치지직",
+          "title": "xsmb",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%B9%98%EC%A7%80%EC%A7%81"
+          "url": "https://www.google.com/search?q=xsmb"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "사업",
+      "keyword": "평창군",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%82%AC%EC%97%85"
+          "url": "https://www.google.com/search?q=%ED%8F%89%EC%B0%BD%EA%B5%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "사업",
+          "title": "평창군",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%82%AC%EC%97%85"
+          "url": "https://www.google.com/search?q=%ED%8F%89%EC%B0%BD%EA%B5%B0"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "배우자",
+      "keyword": "김도현",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%B0%B0%EC%9A%B0%EC%9E%90"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EB%8F%84%ED%98%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "배우자",
+          "title": "김도현",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%B0%B0%EC%9A%B0%EC%9E%90"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EB%8F%84%ED%98%84"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "로벤",
+      "keyword": "키키",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%A1%9C%EB%B2%A4"
+          "url": "https://www.google.com/search?q=%ED%82%A4%ED%82%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "로벤",
+          "title": "키키",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%A1%9C%EB%B2%A4"
+          "url": "https://www.google.com/search?q=%ED%82%A4%ED%82%A4"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "kbs",
+      "keyword": "치지직",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=kbs"
+          "url": "https://www.google.com/search?q=%EC%B9%98%EC%A7%80%EC%A7%81"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "kbs",
+          "title": "치지직",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=kbs"
+          "url": "https://www.google.com/search?q=%EC%B9%98%EC%A7%80%EC%A7%81"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "박동원",
+      "keyword": "설현",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%B0%95%EB%8F%99%EC%9B%90"
+          "url": "https://www.google.com/search?q=%EC%84%A4%ED%98%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "박동원",
+          "title": "설현",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%B0%95%EB%8F%99%EC%9B%90"
+          "url": "https://www.google.com/search?q=%EC%84%A4%ED%98%84"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "천천히 강렬하게",
+      "keyword": "배우자",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%B2%9C%EC%B2%9C%ED%9E%88%20%EA%B0%95%EB%A0%AC%ED%95%98%EA%B2%8C"
+          "url": "https://www.google.com/search?q=%EB%B0%B0%EC%9A%B0%EC%9E%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "천천히 강렬하게",
+          "title": "배우자",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%B2%9C%EC%B2%9C%ED%9E%88%20%EA%B0%95%EB%A0%AC%ED%95%98%EA%B2%8C"
+          "url": "https://www.google.com/search?q=%EB%B0%B0%EC%9A%B0%EC%9E%90"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "남희석",
+      "keyword": "사업",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%82%A8%ED%9D%AC%EC%84%9D"
+          "url": "https://www.google.com/search?q=%EC%82%AC%EC%97%85"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "남희석",
+          "title": "사업",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%82%A8%ED%9D%AC%EC%84%9D"
+          "url": "https://www.google.com/search?q=%EC%82%AC%EC%97%85"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "가요대축제",
+      "keyword": "로벤",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EA%B0%80%EC%9A%94%EB%8C%80%EC%B6%95%EC%A0%9C"
+          "url": "https://www.google.com/search?q=%EB%A1%9C%EB%B2%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "가요대축제",
+          "title": "로벤",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EA%B0%80%EC%9A%94%EB%8C%80%EC%B6%95%EC%A0%9C"
+          "url": "https://www.google.com/search?q=%EB%A1%9C%EB%B2%A4"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "임은정",
+      "keyword": "kbs",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%9E%84%EC%9D%80%EC%A0%95"
+          "url": "https://www.google.com/search?q=kbs"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "임은정",
+          "title": "kbs",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%9E%84%EC%9D%80%EC%A0%95"
+          "url": "https://www.google.com/search?q=kbs"
         }
       ]
     },
@@ -278,7 +278,7 @@
     },
     {
       "id": 12,
-      "keyword": "‘조희대 탄핵’ 공론장 연",
+      "keyword": "“與, 시국선언 당해보니 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5MnpPeUM0NGpuSW1HREd0cTlLYm1tUExIWHUtWnFNQWhReVZDRzFnYzFsVmpEWGlSX1VaR1JpUF92N3FrSWJBY0t0VGVjSXFSUnpGLVhPWXVKQdIBX0FVX3lxTE5rUGhoU1o5cXY2STg0SHJlQ2FpSGJUQUtlaFpWWV9vclhqWkt4RlZHc25OSjlZazAzYXJYWTJIMjY3ZlRsbDhzc1p1cHNfYnJuMzVIM0IwNm5SNTNuOE00?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE95bGVETGRCSnRGMTM5dG5fN0NiT0kzazdBbkp4bDhOM212LS1mcFo0b3RXcThZUU9lUHNhemprZGFuZEZBRENyWEQ4Skd5SDVERGxmNmNLRmxWY3dMQ3lDVEYzYm5aVFlfb3l2dzlpek4wMmZDMURJ0gFmQVVfeXFMT2xxY2tRWHB5NXFZZkMzOTdzOXFIN0NFWlpja0VwVUZNODhfZThiNWFwU19nRThuR3dFQWpJYU95S1hGdUlkZ1J2NzJOdFQ2MHRfSEtYdWVuaERjYWtNV2M1b1dxdDZ3?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "‘조희대 탄핵’ 공론장 연 이화여대, “탄핵소추 규탄” 직행한 고려대",
+          "title": "“與, 시국선언 당해보니 세상 다르게 보이나”…뼈 때린 학생들",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5MnpPeUM0NGpuSW1HREd0cTlLYm1tUExIWHUtWnFNQWhReVZDRzFnYzFsVmpEWGlSX1VaR1JpUF92N3FrSWJBY0t0VGVjSXFSUnpGLVhPWXVKQdIBX0FVX3lxTE5rUGhoU1o5cXY2STg0SHJlQ2FpSGJUQUtlaFpWWV9vclhqWkt4RlZHc25OSjlZazAzYXJYWTJIMjY3ZlRsbDhzc1p1cHNfYnJuMzVIM0IwNm5SNTNuOE00?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE95bGVETGRCSnRGMTM5dG5fN0NiT0kzazdBbkp4bDhOM212LS1mcFo0b3RXcThZUU9lUHNhemprZGFuZEZBRENyWEQ4Skd5SDVERGxmNmNLRmxWY3dMQ3lDVEYzYm5aVFlfb3l2dzlpek4wMmZDMURJ0gFmQVVfeXFMT2xxY2tRWHB5NXFZZkMzOTdzOXFIN0NFWlpja0VwVUZNODhfZThiNWFwU19nRThuR3dFQWpJYU95S1hGdUlkZ1J2NzJOdFQ2MHRfSEtYdWVuaERjYWtNV2M1b1dxdDZ3?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "“독도 일본 땅” 일, 안",
+      "keyword": "[속보]일본, 핵 추진 잠",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Qd0pIQzhockVSS1M2c19Tb1RpcFRwSlVjV0t6c055eGFnR2FyQzNmMkhDc3VmclUtQm1Hd1YwUE9oMUFsai1zUG85QmRTbzREd0gyTW85UEhMdDV1SV9sYjRQS3VkTHNHMUpXMVJONk9IcWFH?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02MDVOZDJXWUc2dEd0a09Qay1FbHExQXlXTnpPZUtqdWRDbDUwUVoxdlg3V2pfTF9IVEtQS0VqNTlic3doZjFKd3BNUXBVXzVaQ2tleXFNMTg2QdIBX0FVX3lxTE8zb0NBZzlTTjhKcDJLcDN0TnZ5amVlbGJCNzE4a2JRdDRPMmRheU9CSm5jbnJlcFhzaDJiLVM5MzR2T0JwQ1hMYWx6WmItbXEyUm1hU09vMU5NekN6bkFJ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "“독도 일본 땅” 일, 안보전략서 또 주장…정부 “즉각 철회 촉구”",
+          "title": "[속보]일본, 핵 추진 잠수함 도입 검토 공식화…2028년 3월까지 결론",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Qd0pIQzhockVSS1M2c19Tb1RpcFRwSlVjV0t6c055eGFnR2FyQzNmMkhDc3VmclUtQm1Hd1YwUE9oMUFsai1zUG85QmRTbzREd0gyTW85UEhMdDV1SV9sYjRQS3VkTHNHMUpXMVJONk9IcWFH?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE02MDVOZDJXWUc2dEd0a09Qay1FbHExQXlXTnpPZUtqdWRDbDUwUVoxdlg3V2pfTF9IVEtQS0VqNTlic3doZjFKd3BNUXBVXzVaQ2tleXFNMTg2QdIBX0FVX3lxTE8zb0NBZzlTTjhKcDJLcDN0TnZ5amVlbGJCNzE4a2JRdDRPMmRheU9CSm5jbnJlcFhzaDJiLVM5MzR2T0JwQ1hMYWx6WmItbXEyUm1hU09vMU5NekN6bkFJ?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "박지원 “고대생 감동적 토",
+      "keyword": "김민석 직격한 박지원 “예",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,16 +338,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE44RjBMSlFwLWt6bjZkanRKbVFCand0MDdFeXpHMkVLRURDSW8wQmRja3BCTG5FY0RSQVc3MmEwZ3N3LU5aOGhMSnBidkZpYVpLb0IxQ0NKMjczTmsxQ1h2bXdMalQ0cnhEb0FmejA3SEdYeUxDQUVN0gFmQVVfeXFMTzFidEtTUTh4dFM0eUVERXhsTXNGS0ZLQXZrWU5MQV9udHE1b2o0T1dCc2xxWDhTb2NzUWlZLVdjZUV4RG4zclIzRWpaYmNUczFTZFJndmRIOTRfN01xNXhtOU9JMURB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15dDFFZGlXaHNhYUJxdkt5M3pmODNEdFV2ODdhMXZkQzFZVFlrTEM4UWxZMFZ6Tkg5UzNJRlZBQjJKT2FZMXFYLVFTeE9DcWZ1dzJOSFlQNmsxeEVVRi12dVd0d0FXbHphZDRmWU5uemhxVnR0?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "박지원 “고대생 감동적 토론뒤 성명…우린 죽쑤고 있어” 쓴소리",
+          "title": "김민석 직격한 박지원 “예산 자랑하러 왔어요? 난관 극복 메시지도 없이”",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE44RjBMSlFwLWt6bjZkanRKbVFCand0MDdFeXpHMkVLRURDSW8wQmRja3BCTG5FY0RSQVc3MmEwZ3N3LU5aOGhMSnBidkZpYVpLb0IxQ0NKMjczTmsxQ1h2bXdMalQ0cnhEb0FmejA3SEdYeUxDQUVN0gFmQVVfeXFMTzFidEtTUTh4dFM0eUVERXhsTXNGS0ZLQXZrWU5MQV9udHE1b2o0T1dCc2xxWDhTb2NzUWlZLVdjZUV4RG4zclIzRWpaYmNUczFTZFJndmRIOTRfN01xNXhtOU9JMURB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15dDFFZGlXaHNhYUJxdkt5M3pmODNEdFV2ODdhMXZkQzFZVFlrTEM4UWxZMFZ6Tkg5UzNJRlZBQjJKT2FZMXFYLVFTeE9DcWZ1dzJOSFlQNmsxeEVVRi12dVd0d0FXbHphZDRmWU5uemhxVnR0?oc=5"
         }
       ]
     },
