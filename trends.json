@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-18 10:48:53",
+  "updated_at": "2026-12-18 11:22:17",
   "trends": [
     {
       "id": 1,
-      "keyword": "천천히 강렬하게",
+      "keyword": "kbs",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%B2%9C%EC%B2%9C%ED%9E%88%20%EA%B0%95%EB%A0%AC%ED%95%98%EA%B2%8C"
+          "url": "https://www.google.com/search?q=kbs"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "천천히 강렬하게",
+          "title": "kbs",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%B2%9C%EC%B2%9C%ED%9E%88%20%EA%B0%95%EB%A0%AC%ED%95%98%EA%B2%8C"
+          "url": "https://www.google.com/search?q=kbs"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "남희석",
+      "keyword": "박동원",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%82%A8%ED%9D%AC%EC%84%9D"
+          "url": "https://www.google.com/search?q=%EB%B0%95%EB%8F%99%EC%9B%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "남희석",
+          "title": "박동원",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%82%A8%ED%9D%AC%EC%84%9D"
+          "url": "https://www.google.com/search?q=%EB%B0%95%EB%8F%99%EC%9B%90"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "임은정",
+      "keyword": "천천히 강렬하게",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%9E%84%EC%9D%80%EC%A0%95"
+          "url": "https://www.google.com/search?q=%EC%B2%9C%EC%B2%9C%ED%9E%88%20%EA%B0%95%EB%A0%AC%ED%95%98%EA%B2%8C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "임은정",
+          "title": "천천히 강렬하게",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%9E%84%EC%9D%80%EC%A0%95"
+          "url": "https://www.google.com/search?q=%EC%B2%9C%EC%B2%9C%ED%9E%88%20%EA%B0%95%EB%A0%AC%ED%95%98%EA%B2%8C"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "2호선",
+      "keyword": "남희석",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=2%ED%98%B8%EC%84%A0"
+          "url": "https://www.google.com/search?q=%EB%82%A8%ED%9D%AC%EC%84%9D"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "2호선",
+          "title": "남희석",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=2%ED%98%B8%EC%84%A0"
+          "url": "https://www.google.com/search?q=%EB%82%A8%ED%9D%AC%EC%84%9D"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "가요대축제",
+      "keyword": "임은정",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B0%80%EC%9A%94%EB%8C%80%EC%B6%95%EC%A0%9C"
+          "url": "https://www.google.com/search?q=%EC%9E%84%EC%9D%80%EC%A0%95"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "가요대축제",
+          "title": "임은정",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B0%80%EC%9A%94%EB%8C%80%EC%B6%95%EC%A0%9C"
+          "url": "https://www.google.com/search?q=%EC%9E%84%EC%9D%80%EC%A0%95"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "토지거래허가제",
+      "keyword": "가요대축제",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%ED%86%A0%EC%A7%80%EA%B1%B0%EB%9E%98%ED%97%88%EA%B0%80%EC%A0%9C"
+          "url": "https://www.google.com/search?q=%EA%B0%80%EC%9A%94%EB%8C%80%EC%B6%95%EC%A0%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "토지거래허가제",
+          "title": "가요대축제",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%ED%86%A0%EC%A7%80%EA%B1%B0%EB%9E%98%ED%97%88%EA%B0%80%EC%A0%9C"
+          "url": "https://www.google.com/search?q=%EA%B0%80%EC%9A%94%EB%8C%80%EC%B6%95%EC%A0%9C"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "백정현",
+      "keyword": "2호선",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%B0%B1%EC%A0%95%ED%98%84"
+          "url": "https://www.google.com/search?q=2%ED%98%B8%EC%84%A0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "백정현",
+          "title": "2호선",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%B0%B1%EC%A0%95%ED%98%84"
+          "url": "https://www.google.com/search?q=2%ED%98%B8%EC%84%A0"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "설날",
+      "keyword": "토지거래허가제",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%84%A4%EB%82%A0"
+          "url": "https://www.google.com/search?q=%ED%86%A0%EC%A7%80%EA%B1%B0%EB%9E%98%ED%97%88%EA%B0%80%EC%A0%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "설날",
+          "title": "토지거래허가제",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%84%A4%EB%82%A0"
+          "url": "https://www.google.com/search?q=%ED%86%A0%EC%A7%80%EA%B1%B0%EB%9E%98%ED%97%88%EA%B0%80%EC%A0%9C"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "이청아",
+      "keyword": "백정현",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%B2%AD%EC%95%84"
+          "url": "https://www.google.com/search?q=%EB%B0%B1%EC%A0%95%ED%98%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "이청아",
+          "title": "백정현",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%B2%AD%EC%95%84"
+          "url": "https://www.google.com/search?q=%EB%B0%B1%EC%A0%95%ED%98%84"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "방시혁",
+      "keyword": "설날",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%B0%A9%EC%8B%9C%ED%98%81"
+          "url": "https://www.google.com/search?q=%EC%84%A4%EB%82%A0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "방시혁",
+          "title": "설날",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%B0%A9%EC%8B%9C%ED%98%81"
+          "url": "https://www.google.com/search?q=%EC%84%A4%EB%82%A0"
         }
       ]
     },
@@ -303,7 +303,7 @@
     },
     {
       "id": 13,
-      "keyword": "정부, 일본 총괄공사·방위",
+      "keyword": "“독도 일본 땅” 일, 안",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnLVc3UWNFMWlhTjZIbTBTU19EY1ZkQkdkNmhLYVo5eW1VWUw2LV9lRzNxNHQwaFJlYXAwNGFNWUNaeVBMNVp5UmluZ1lET3YtVUlaTVl0U1dKd9IBX0FVX3lxTFBQOUpTOHh4bVAzUzJwT1UzNWM4SHBqbXludkFOcUNlYkxzWUI3dDRYQnQ1U0ZDV3pKQ2VZNDJDSlJOZmpJTkFmbVg1QktuazhqTmhIU3U1Q2ZjR0pWQm1n?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Qd0pIQzhockVSS1M2c19Tb1RpcFRwSlVjV0t6c055eGFnR2FyQzNmMkhDc3VmclUtQm1Hd1YwUE9oMUFsai1zUG85QmRTbzREd0gyTW85UEhMdDV1SV9sYjRQS3VkTHNHMUpXMVJONk9IcWFH?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "정부, 일본 총괄공사·방위주재관 초치···일본 안보 지침서에 “독도, 일본 고유의 영토”",
+          "title": "“독도 일본 땅” 일, 안보전략서 또 주장…정부 “즉각 철회 촉구”",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnLVc3UWNFMWlhTjZIbTBTU19EY1ZkQkdkNmhLYVo5eW1VWUw2LV9lRzNxNHQwaFJlYXAwNGFNWUNaeVBMNVp5UmluZ1lET3YtVUlaTVl0U1dKd9IBX0FVX3lxTFBQOUpTOHh4bVAzUzJwT1UzNWM4SHBqbXludkFOcUNlYkxzWUI3dDRYQnQ1U0ZDV3pKQ2VZNDJDSlJOZmpJTkFmbVg1QktuazhqTmhIU3U1Q2ZjR0pWQm1n?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Qd0pIQzhockVSS1M2c19Tb1RpcFRwSlVjV0t6c055eGFnR2FyQzNmMkhDc3VmclUtQm1Hd1YwUE9oMUFsai1zUG85QmRTbzREd0gyTW85UEhMdDV1SV9sYjRQS3VkTHNHMUpXMVJONk9IcWFH?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "박지원 “고대생 감동적 토",
+      "keyword": "“난관 극복 메시지도 없이",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -345,7 +345,7 @@
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "박지원 “고대생 감동적 토론뒤 성명…우린 죽쑤고 있어” 쓴소리",
+          "title": "“난관 극복 메시지도 없이 예산만 자랑하나” 與중진도 지도부에 쓴소리",
           "meta": "네이버·뉴스 4위",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE44RjBMSlFwLWt6bjZkanRKbVFCand0MDdFeXpHMkVLRURDSW8wQmRja3BCTG5FY0RSQVc3MmEwZ3N3LU5aOGhMSnBidkZpYVpLb0IxQ0NKMjczTmsxQ1h2bXdMalQ0cnhEb0FmejA3SEdYeUxDQUVN?oc=5"
         }
@@ -353,7 +353,7 @@
     },
     {
       "id": 15,
-      "keyword": "'제2차 엡스타인 파일 투",
+      "keyword": "장동혁 “‘당게 사건’ 동",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBySUx1Mjl4NENnWWg4eTJVOVBpYXl6YVdpSS1pcU0zLXBCS0VoOC1WenFlLV9xNDc1eDAwSlZBaEF4US1HSzlJM1pGbmlnNm9iUE5pdndSWGxmZW42N3fSAWNBVV95cUxQU3ZvTzh4Z3pTLWY1aXVwaGd6Qk8yNFBSM25HZU53cE1iblpaRG1BODZzNEFIV3YtQzFmV2JjVU1fOWFlSVJxRXNUZUhJNlZjZ2d0U3NwQUUyNlA5eGplSHF5ZEk?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96eEc2b3JHWWpqMjVHc0tKam5ibldlY204bVFHdEZDakhKMzNVZHdCQmUyZ09XNmdzd2NkeWxFQk13NExoeGtKY2J2UDhzdGxfV3BIV0dwNjhqQdIBX0FVX3lxTE9kUDl0dnMzRkhSVHp2OHQ1NnlhUnlUMENva1JXaGRnOXRBTVBieHhMdTN5Y2tSOEVQZjhmQTVEaWxReS1tN2p0d2N3Q0dsLWZEUkY2cjZxdS1WQzNZWkxB?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "'제2차 엡스타인 파일 투명성법'이란 무엇이고, 언제 공개되나?",
+          "title": "장동혁 “‘당게 사건’ 동일 IP에 한동훈 가족 외 3명 더 팀으로 움직여…글 쓴 한동훈은 70년대생”",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBySUx1Mjl4NENnWWg4eTJVOVBpYXl6YVdpSS1pcU0zLXBCS0VoOC1WenFlLV9xNDc1eDAwSlZBaEF4US1HSzlJM1pGbmlnNm9iUE5pdndSWGxmZW42N3fSAWNBVV95cUxQU3ZvTzh4Z3pTLWY1aXVwaGd6Qk8yNFBSM25HZU53cE1iblpaRG1BODZzNEFIV3YtQzFmV2JjVU1fOWFlSVJxRXNUZUhJNlZjZ2d0U3NwQUUyNlA5eGplSHF5ZEk?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96eEc2b3JHWWpqMjVHc0tKam5ibldlY204bVFHdEZDakhKMzNVZHdCQmUyZ09XNmdzd2NkeWxFQk13NExoeGtKY2J2UDhzdGxfV3BIV0dwNjhqQdIBX0FVX3lxTE9kUDl0dnMzRkhSVHp2OHQ1NnlhUnlUMENva1JXaGRnOXRBTVBieHhMdTN5Y2tSOEVQZjhmQTVEaWxReS1tN2p0d2N3Q0dsLWZEUkY2cjZxdS1WQzNZWkxB?oc=5"
         }
       ]
     }
