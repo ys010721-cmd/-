@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-18 21:12:58",
+  "updated_at": "2026-12-18 21:48:26",
   "trends": [
     {
       "id": 1,
-      "keyword": "마우리시오 포체티노",
+      "keyword": "한파",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%A7%88%EC%9A%B0%EB%A6%AC%EC%8B%9C%EC%98%A4%20%ED%8F%AC%EC%B2%B4%ED%8B%B0%EB%85%B8"
+          "url": "https://www.google.com/search?q=%ED%95%9C%ED%8C%8C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "마우리시오 포체티노",
+          "title": "한파",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%A7%88%EC%9A%B0%EB%A6%AC%EC%8B%9C%EC%98%A4%20%ED%8F%AC%EC%B2%B4%ED%8B%B0%EB%85%B8"
+          "url": "https://www.google.com/search?q=%ED%95%9C%ED%8C%8C"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "트럼프",
+      "keyword": "마우리시오 포체티노",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%ED%8A%B8%EB%9F%BC%ED%94%84"
+          "url": "https://www.google.com/search?q=%EB%A7%88%EC%9A%B0%EB%A6%AC%EC%8B%9C%EC%98%A4%20%ED%8F%AC%EC%B2%B4%ED%8B%B0%EB%85%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "트럼프",
+          "title": "마우리시오 포체티노",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%ED%8A%B8%EB%9F%BC%ED%94%84"
+          "url": "https://www.google.com/search?q=%EB%A7%88%EC%9A%B0%EB%A6%AC%EC%8B%9C%EC%98%A4%20%ED%8F%AC%EC%B2%B4%ED%8B%B0%EB%85%B8"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "바이에른 대 베르더",
+      "keyword": "트럼프",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%B0%94%EC%9D%B4%EC%97%90%EB%A5%B8%20%EB%8C%80%20%EB%B2%A0%EB%A5%B4%EB%8D%94"
+          "url": "https://www.google.com/search?q=%ED%8A%B8%EB%9F%BC%ED%94%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "바이에른 대 베르더",
+          "title": "트럼프",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%B0%94%EC%9D%B4%EC%97%90%EB%A5%B8%20%EB%8C%80%20%EB%B2%A0%EB%A5%B4%EB%8D%94"
+          "url": "https://www.google.com/search?q=%ED%8A%B8%EB%9F%BC%ED%94%84"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "프로시노네 대 라치오",
+      "keyword": "바이에른 대 베르더",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%ED%94%84%EB%A1%9C%EC%8B%9C%EB%85%B8%EB%84%A4%20%EB%8C%80%20%EB%9D%BC%EC%B9%98%EC%98%A4"
+          "url": "https://www.google.com/search?q=%EB%B0%94%EC%9D%B4%EC%97%90%EB%A5%B8%20%EB%8C%80%20%EB%B2%A0%EB%A5%B4%EB%8D%94"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "프로시노네 대 라치오",
+          "title": "바이에른 대 베르더",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%ED%94%84%EB%A1%9C%EC%8B%9C%EB%85%B8%EB%84%A4%20%EB%8C%80%20%EB%9D%BC%EC%B9%98%EC%98%A4"
+          "url": "https://www.google.com/search?q=%EB%B0%94%EC%9D%B4%EC%97%90%EB%A5%B8%20%EB%8C%80%20%EB%B2%A0%EB%A5%B4%EB%8D%94"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "라치오",
+      "keyword": "프로시노네 대 라치오",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%9D%BC%EC%B9%98%EC%98%A4"
+          "url": "https://www.google.com/search?q=%ED%94%84%EB%A1%9C%EC%8B%9C%EB%85%B8%EB%84%A4%20%EB%8C%80%20%EB%9D%BC%EC%B9%98%EC%98%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "라치오",
+          "title": "프로시노네 대 라치오",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%9D%BC%EC%B9%98%EC%98%A4"
+          "url": "https://www.google.com/search?q=%ED%94%84%EB%A1%9C%EC%8B%9C%EB%85%B8%EB%84%A4%20%EB%8C%80%20%EB%9D%BC%EC%B9%98%EC%98%A4"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "황인범",
+      "keyword": "라치오",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%ED%99%A9%EC%9D%B8%EB%B2%94"
+          "url": "https://www.google.com/search?q=%EB%9D%BC%EC%B9%98%EC%98%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "황인범",
+          "title": "라치오",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%ED%99%A9%EC%9D%B8%EB%B2%94"
+          "url": "https://www.google.com/search?q=%EB%9D%BC%EC%B9%98%EC%98%A4"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "앤트로픽 주가",
+      "keyword": "황인범",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD%20%EC%A3%BC%EA%B0%80"
+          "url": "https://www.google.com/search?q=%ED%99%A9%EC%9D%B8%EB%B2%94"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "앤트로픽 주가",
+          "title": "황인범",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD%20%EC%A3%BC%EA%B0%80"
+          "url": "https://www.google.com/search?q=%ED%99%A9%EC%9D%B8%EB%B2%94"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "아들",
+      "keyword": "앤트로픽 주가",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%95%84%EB%93%A4"
+          "url": "https://www.google.com/search?q=%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD%20%EC%A3%BC%EA%B0%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "아들",
+          "title": "앤트로픽 주가",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%95%84%EB%93%A4"
+          "url": "https://www.google.com/search?q=%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD%20%EC%A3%BC%EA%B0%80"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "김포시",
+      "keyword": "아들",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%ED%8F%AC%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EC%95%84%EB%93%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "김포시",
+          "title": "아들",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%ED%8F%AC%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EC%95%84%EB%93%A4"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "공유",
+      "keyword": "김포시",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EA%B3%B5%EC%9C%A0"
+          "url": "https://www.google.com/search?q=%EA%B9%80%ED%8F%AC%EC%8B%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "공유",
+          "title": "김포시",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EA%B3%B5%EC%9C%A0"
+          "url": "https://www.google.com/search?q=%EA%B9%80%ED%8F%AC%EC%8B%9C"
         }
       ]
     },
@@ -328,7 +328,7 @@
     },
     {
       "id": 14,
-      "keyword": "‘조희대 탄핵’ 공론장 연",
+      "keyword": "李대통령 영접 나온 트럼프",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5MnpPeUM0NGpuSW1HREd0cTlLYm1tUExIWHUtWnFNQWhReVZDRzFnYzFsVmpEWGlSX1VaR1JpUF92N3FrSWJBY0t0VGVjSXFSUnpGLVhPWXVKQdIBX0FVX3lxTE5rUGhoU1o5cXY2STg0SHJlQ2FpSGJUQUtlaFpWWV9vclhqWkt4RlZHc25OSjlZazAzYXJYWTJIMjY3ZlRsbDhzc1p1cHNfYnJuMzVIM0IwNm5SNTNuOE00?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBNb0wwMU03UEltWjNVdW1FR2M3aXotUWVmZFZabHY2UlNfSlM2NnIzVnlYYTZUVUwwRUJCMFlGbmJHX0MxYk1XUTYtdnJfNmUwdDgwalVPMS1UVGpPMHctNEd2TWo0MHBleU4tYzc4dU3SAXRBVV95cUxOVWVEd05wblNhaXhFRnNnd3JobUZSMzZ6M0tnN1YtaVd3Qk01Q20yNkZCZURsVVZLaV9oaXlqTmF6NTBmLXhRbExYQWR3RkV1N1pyUXBxVU1uT01FMl9USzBxckl2SUMtSThUelhnRDZ0M2llRQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "‘조희대 탄핵’ 공론장 연 이화여대, “탄핵소추 규탄” 직행한 고려대",
+          "title": "李대통령 영접 나온 트럼프 \"김정은과 좋은 관계\"",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5MnpPeUM0NGpuSW1HREd0cTlLYm1tUExIWHUtWnFNQWhReVZDRzFnYzFsVmpEWGlSX1VaR1JpUF92N3FrSWJBY0t0VGVjSXFSUnpGLVhPWXVKQdIBX0FVX3lxTE5rUGhoU1o5cXY2STg0SHJlQ2FpSGJUQUtlaFpWWV9vclhqWkt4RlZHc25OSjlZazAzYXJYWTJIMjY3ZlRsbDhzc1p1cHNfYnJuMzVIM0IwNm5SNTNuOE00?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBNb0wwMU03UEltWjNVdW1FR2M3aXotUWVmZFZabHY2UlNfSlM2NnIzVnlYYTZUVUwwRUJCMFlGbmJHX0MxYk1XUTYtdnJfNmUwdDgwalVPMS1UVGpPMHctNEd2TWo0MHBleU4tYzc4dU3SAXRBVV95cUxOVWVEd05wblNhaXhFRnNnd3JobUZSMzZ6M0tnN1YtaVd3Qk01Q20yNkZCZURsVVZLaV9oaXlqTmF6NTBmLXhRbExYQWR3RkV1N1pyUXBxVU1uT01FMl9USzBxckl2SUMtSThUelhnRDZ0M2llRQ?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "\"포근했던 12월 끝\"..",
+      "keyword": "‘조희대 탄핵’ 공론장 연",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1paGRTdFZwN2t3b0Z3NDV0enVxZlEwbFhJYnlQQjFQd2V1RlpNYW5rbWtDY1BJeGFNbWZ6Qkp6ekZJaDNwZWJLTzBRc2VpelRiYVhReGpwYkdfWEdfY3c?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5MnpPeUM0NGpuSW1HREd0cTlLYm1tUExIWHUtWnFNQWhReVZDRzFnYzFsVmpEWGlSX1VaR1JpUF92N3FrSWJBY0t0VGVjSXFSUnpGLVhPWXVKQdIBX0FVX3lxTE5rUGhoU1o5cXY2STg0SHJlQ2FpSGJUQUtlaFpWWV9vclhqWkt4RlZHc25OSjlZazAzYXJYWTJIMjY3ZlRsbDhzc1p1cHNfYnJuMzVIM0IwNm5SNTNuOE00?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "\"포근했던 12월 끝\"...주말 체감 -10℃, 일요일엔 눈",
+          "title": "‘조희대 탄핵’ 공론장 연 이화여대, “탄핵소추 규탄” 직행한 고려대",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1paGRTdFZwN2t3b0Z3NDV0enVxZlEwbFhJYnlQQjFQd2V1RlpNYW5rbWtDY1BJeGFNbWZ6Qkp6ekZJaDNwZWJLTzBRc2VpelRiYVhReGpwYkdfWEdfY3c?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5MnpPeUM0NGpuSW1HREd0cTlLYm1tUExIWHUtWnFNQWhReVZDRzFnYzFsVmpEWGlSX1VaR1JpUF92N3FrSWJBY0t0VGVjSXFSUnpGLVhPWXVKQdIBX0FVX3lxTE5rUGhoU1o5cXY2STg0SHJlQ2FpSGJUQUtlaFpWWV9vclhqWkt4RlZHc25OSjlZazAzYXJYWTJIMjY3ZlRsbDhzc1p1cHNfYnJuMzVIM0IwNm5SNTNuOE00?oc=5"
         }
       ]
     }
