@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-18 01:31:20",
+  "updated_at": "2026-12-18 02:17:33",
   "trends": [
     {
       "id": 1,
-      "keyword": "항공대",
+      "keyword": "래미안원베일리",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%ED%95%AD%EA%B3%B5%EB%8C%80"
+          "url": "https://www.google.com/search?q=%EB%9E%98%EB%AF%B8%EC%95%88%EC%9B%90%EB%B2%A0%EC%9D%BC%EB%A6%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "항공대",
+          "title": "래미안원베일리",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%ED%95%AD%EA%B3%B5%EB%8C%80"
+          "url": "https://www.google.com/search?q=%EB%9E%98%EB%AF%B8%EC%95%88%EC%9B%90%EB%B2%A0%EC%9D%BC%EB%A6%AC"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "해약환급금",
+      "keyword": "병무청",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%ED%95%B4%EC%95%BD%ED%99%98%EA%B8%89%EA%B8%88"
+          "url": "https://www.google.com/search?q=%EB%B3%91%EB%AC%B4%EC%B2%AD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "해약환급금",
+          "title": "병무청",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%ED%95%B4%EC%95%BD%ED%99%98%EA%B8%89%EA%B8%88"
+          "url": "https://www.google.com/search?q=%EB%B3%91%EB%AC%B4%EC%B2%AD"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "분리수거",
+      "keyword": "오늘의운세",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%B6%84%EB%A6%AC%EC%88%98%EA%B1%B0"
+          "url": "https://www.google.com/search?q=%EC%98%A4%EB%8A%98%EC%9D%98%EC%9A%B4%EC%84%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "분리수거",
+          "title": "오늘의운세",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%B6%84%EB%A6%AC%EC%88%98%EA%B1%B0"
+          "url": "https://www.google.com/search?q=%EC%98%A4%EB%8A%98%EC%9D%98%EC%9A%B4%EC%84%B8"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "필라데피아 대 댈러스",
+      "keyword": "쵸비",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%ED%95%84%EB%9D%BC%EB%8D%B0%ED%94%BC%EC%95%84%20%EB%8C%80%20%EB%8C%88%EB%9F%AC%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EC%B5%B8%EB%B9%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "필라데피아 대 댈러스",
+          "title": "쵸비",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%ED%95%84%EB%9D%BC%EB%8D%B0%ED%94%BC%EC%95%84%20%EB%8C%80%20%EB%8C%88%EB%9F%AC%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EC%B5%B8%EB%B9%84"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "김연경",
+      "keyword": "감사",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%97%B0%EA%B2%BD"
+          "url": "https://www.google.com/search?q=%EA%B0%90%EC%82%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "김연경",
+          "title": "감사",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%97%B0%EA%B2%BD"
+          "url": "https://www.google.com/search?q=%EA%B0%90%EC%82%AC"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "한국마사회",
+      "keyword": "산타",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EB%A7%88%EC%82%AC%ED%9A%8C"
+          "url": "https://www.google.com/search?q=%EC%82%B0%ED%83%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "한국마사회",
+          "title": "산타",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EB%A7%88%EC%82%AC%ED%9A%8C"
+          "url": "https://www.google.com/search?q=%EC%82%B0%ED%83%80"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "고용노동부",
+      "keyword": "anthropic",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B3%A0%EC%9A%A9%EB%85%B8%EB%8F%99%EB%B6%80"
+          "url": "https://www.google.com/search?q=anthropic"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "고용노동부",
+          "title": "anthropic",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B3%A0%EC%9A%A9%EB%85%B8%EB%8F%99%EB%B6%80"
+          "url": "https://www.google.com/search?q=anthropic"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "독서로",
+      "keyword": "항공대",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%8F%85%EC%84%9C%EB%A1%9C"
+          "url": "https://www.google.com/search?q=%ED%95%AD%EA%B3%B5%EB%8C%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "독서로",
+          "title": "항공대",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%8F%85%EC%84%9C%EB%A1%9C"
+          "url": "https://www.google.com/search?q=%ED%95%AD%EA%B3%B5%EB%8C%80"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "노소영",
+      "keyword": "현대차",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%85%B8%EC%86%8C%EC%98%81"
+          "url": "https://www.google.com/search?q=%ED%98%84%EB%8C%80%EC%B0%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "노소영",
+          "title": "현대차",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%85%B8%EC%86%8C%EC%98%81"
+          "url": "https://www.google.com/search?q=%ED%98%84%EB%8C%80%EC%B0%A8"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "자화전자",
+      "keyword": "해약환급금",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%9E%90%ED%99%94%EC%A0%84%EC%9E%90"
+          "url": "https://www.google.com/search?q=%ED%95%B4%EC%95%BD%ED%99%98%EA%B8%89%EA%B8%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "자화전자",
+          "title": "해약환급금",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%9E%90%ED%99%94%EC%A0%84%EC%9E%90"
+          "url": "https://www.google.com/search?q=%ED%95%B4%EC%95%BD%ED%99%98%EA%B8%89%EA%B8%88"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "‘조희대 탄핵 규탄’ 고려",
+      "keyword": "[속보] 민주 32%, 국",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1UMDZBd0FhVFZvcGNTTi1yQ0JKcTROX3NtRmZtWXc3b0tZZTd1a3ZxQUlfd3ZtQmFqWFhJLUZ6eGl1YlNIcXgyQ2ZWalZHbENLNEhreGJsU1huUEoyYzUtRXZ2VzZVTU8zRVUtUGw4MmFsUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9xemhCVC1aUFhqbzVPek5aMFhWdlNsOU5CRHJWd3dlRHFIc0c0cGM1d0Y3NERjamowdWVrRkN2cUhsZ1hoaDlEeGYyUHF5bHpzRWR1QkEtTEMtTDFPOGh6WWxPaDhlckgyc1M2VGhwMEh3ZUZV?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "‘조희대 탄핵 규탄’ 고려대 학생총회 개의…소집 6시간여 만에",
+          "title": "[속보] 민주 32%, 국힘 33% ‘지지율 역전’…현 정부 들어 처음 [갤럽]",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1UMDZBd0FhVFZvcGNTTi1yQ0JKcTROX3NtRmZtWXc3b0tZZTd1a3ZxQUlfd3ZtQmFqWFhJLUZ6eGl1YlNIcXgyQ2ZWalZHbENLNEhreGJsU1huUEoyYzUtRXZ2VzZVTU8zRVUtUGw4MmFsUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9xemhCVC1aUFhqbzVPek5aMFhWdlNsOU5CRHJWd3dlRHFIc0c0cGM1d0Y3NERjamowdWVrRkN2cUhsZ1hoaDlEeGYyUHF5bHpzRWR1QkEtTEMtTDFPOGh6WWxPaDhlckgyc1M2VGhwMEh3ZUZV?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "청년들 “몰라서 탄핵 반대",
+      "keyword": "고대 학생총회 새벽 종료…",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBmYzhhdlFabUEwLWFkRTZYU3VPenlER1lPbmExaUhza3lySG8tUEZSbnhieGNKWW1fSnBrQm9MdklGWDBLVjVwWWFFenFVZmhNNjYtVUR1MWUwUdIBX0FVX3lxTFB4WTVEdXlRMTA5WE90WkR1cjZmU3AtSmZNZXJzTklOSWl3cWtDWXhkaHk1dDVoRDFvajBiVl9mRGkzR2hhZ285QVlyeGJxd1hKbnFQNlNMOXZaLUZsSllZ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1wcHdsY24wd3JiOTRWZUFLLTgxcUJGRms1QjI4S2xFd3NvMXhjZ1gzXzU0RThSSWh2dVFHenUzeWtkbU1CQl9WUU8tSHkzSWRpTFljNWJ6YUYzdWg5bUtkWllLVWNFVTZPT1RBQkNsZVplRi1VTXc40gFmQVVfeXFMTmRwQXAwMEJTdU9ZTHRlVHlqSmRTelVwMDhvMzFKMTd1d2RPYWNtS0drTEU5NEMxemZabmZ2eUtkeGJZLTZtc2ZjMmNhZzAwb1hZMW5ieVJjb0NvdWk3aEJUa0hSVlp3?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "청년들 “몰라서 탄핵 반대하는 것 아냐”…여당에 ‘쓴소리’",
+          "title": "고대 학생총회 새벽 종료…‘曺탄핵 규탄’ 98.4% 찬성으로 의결",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBmYzhhdlFabUEwLWFkRTZYU3VPenlER1lPbmExaUhza3lySG8tUEZSbnhieGNKWW1fSnBrQm9MdklGWDBLVjVwWWFFenFVZmhNNjYtVUR1MWUwUdIBX0FVX3lxTFB4WTVEdXlRMTA5WE90WkR1cjZmU3AtSmZNZXJzTklOSWl3cWtDWXhkaHk1dDVoRDFvajBiVl9mRGkzR2hhZ285QVlyeGJxd1hKbnFQNlNMOXZaLUZsSllZ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1wcHdsY24wd3JiOTRWZUFLLTgxcUJGRms1QjI4S2xFd3NvMXhjZ1gzXzU0RThSSWh2dVFHenUzeWtkbU1CQl9WUU8tSHkzSWRpTFljNWJ6YUYzdWg5bUtkWllLVWNFVTZPT1RBQkNsZVplRi1VTXc40gFmQVVfeXFMTmRwQXAwMEJTdU9ZTHRlVHlqSmRTelVwMDhvMzFKMTd1d2RPYWNtS0drTEU5NEMxemZabmZ2eUtkeGJZLTZtc2ZjMmNhZzAwb1hZMW5ieVJjb0NvdWk3aEJUa0hSVlp3?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "“한준호, 직무수행 잘 못",
+      "keyword": "‘면직’ 박상용 등 전현직",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LY3FBR3V5R3oxNTFrYmJXRUVNa0psNW1malY1akpUYVhLSU55YlZqWHJ2YTZTWXpGb0Y0UFhrdlpibEVXT0RoQmFMZWp3YjhxWmd3WE13elBJd9IBX0FVX3lxTE11OFpyUmJHMkxzT3VuQTlVTTIzZElRX3FpQkgxVEJaeWNaX1RkQkU4dE5OdjgydG53bmFCTzI1R0k4VmVya2J5NElsRm1oSlNrNjlHS0xZTXdlYVJ1WWxZ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1jLTQtZHBMNDdTY1NJakRkNkx5SWpvd3d0aXhaUVNmQWljd3YtWm9IUDFSY3FObmtPZ29URW5hRExtMVdDOU9VWV9wTElGcTBoQ3RIOUx2ZW8xZ9IBX0FVX3lxTE5SR2hIRFhVY1ljc2Ryb0tBbnJhOW5LZlNSQUFqSkZzbEl1TnNFUy0zbC1zYVNlQk9SMUdBelRKbWgtdG8zeW9YemJkNEpDOE00RUs3aGNtQ1RhWmlYTVlz?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "“한준호, 직무수행 잘 못할 것” 68% [리얼미터]",
+          "title": "‘면직’ 박상용 등 전현직 검사들, 조작기소 특검법 헌법소원 냈다",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LY3FBR3V5R3oxNTFrYmJXRUVNa0psNW1malY1akpUYVhLSU55YlZqWHJ2YTZTWXpGb0Y0UFhrdlpibEVXT0RoQmFMZWp3YjhxWmd3WE13elBJd9IBX0FVX3lxTE11OFpyUmJHMkxzT3VuQTlVTTIzZElRX3FpQkgxVEJaeWNaX1RkQkU4dE5OdjgydG53bmFCTzI1R0k4VmVya2J5NElsRm1oSlNrNjlHS0xZTXdlYVJ1WWxZ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1jLTQtZHBMNDdTY1NJakRkNkx5SWpvd3d0aXhaUVNmQWljd3YtWm9IUDFSY3FObmtPZ29URW5hRExtMVdDOU9VWV9wTElGcTBoQ3RIOUx2ZW8xZ9IBX0FVX3lxTE5SR2hIRFhVY1ljc2Ryb0tBbnJhOW5LZlNSQUFqSkZzbEl1TnNFUy0zbC1zYVNlQk9SMUdBelRKbWgtdG8zeW9YemJkNEpDOE00RUs3aGNtQ1RhWmlYTVlz?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "정성호, 정청래 ‘탄핵 내",
+      "keyword": "이란 “호르무즈서 유조선 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ERXh2OGRhWDlFTU5fNUk4cTI4amlEVWVKOWliZDNsMTk0b2x2NUE2REdaSTFiSkh2UC1jaGJRQ1FwSlJRcVczTWNQdkgwZXVHa2RfMmxiN1p0d9IBX0FVX3lxTE5OSU4yajlxRGZFMTF0dm85cVpvTzRxM2JHVi1uZ1pCbXVFZXBtdEVxeDRZZVdEU010OW5pZERwNl9fMFduWS12d0JZMDJhbkhEME9fbVp0ZWVPbmtsaUs4?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1IdkMzWi1IZ0I3TTFGLVpobU5OUFRhSjVrS2hXWlR4OExMN2N3VThFSnktZzNjbG5YQjRnbjY0em5uWWNUMkR6bUFZSVJyczRycG5jNDdDRTFwb2Q3X3B3YnJSTkRkaEE?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "정성호, 정청래 ‘탄핵 내부결집용’ 발언에 “매우 부적절, 헌법재판에도 악영향”",
+          "title": "이란 “호르무즈서 유조선 폭발…’지능형 감시’ 새 단계“",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ERXh2OGRhWDlFTU5fNUk4cTI4amlEVWVKOWliZDNsMTk0b2x2NUE2REdaSTFiSkh2UC1jaGJRQ1FwSlJRcVczTWNQdkgwZXVHa2RfMmxiN1p0d9IBX0FVX3lxTE5OSU4yajlxRGZFMTF0dm85cVpvTzRxM2JHVi1uZ1pCbXVFZXBtdEVxeDRZZVdEU010OW5pZERwNl9fMFduWS12d0JZMDJhbkhEME9fbVp0ZWVPbmtsaUs4?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1IdkMzWi1IZ0I3TTFGLVpobU5OUFRhSjVrS2hXWlR4OExMN2N3VThFSnktZzNjbG5YQjRnbjY0em5uWWNUMkR6bUFZSVJyczRycG5jNDdDRTFwb2Q3X3B3YnJSTkRkaEE?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "한-페루 정상회담...\"방",
+      "keyword": "아침 기온 5∼10도 ‘뚝",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE93d0JKZGlTMWkwblpmeFBPNEtuNWp5TnBnNzZ4TEVGWmgwU2VwQXVwNXNzbUpWYXBIcGMyYURhQUtrYVlGbWtXVlBFd3NsS2QydnoyNnFOX2hVTEMzNFE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ocTktWTI4bWoySDZvOFN0SmVmR2lrdXdhRUlUMHRXaV9xT21LRktfMlA1ZkJ0a3hmUXhLTGpYLUdNNWM4YlI4SzZ4LUdaTUI5T3FrRVlUSkh6NXh6TnlPT0ZVTk1HU3p6WC1CV3VmTVFBZw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "한-페루 정상회담...\"방산·핵심광물 협력 확대\"",
+          "title": "아침 기온 5∼10도 ‘뚝’…금요일 출근길 영하권 ‘빙판 주의’",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE93d0JKZGlTMWkwblpmeFBPNEtuNWp5TnBnNzZ4TEVGWmgwU2VwQXVwNXNzbUpWYXBIcGMyYURhQUtrYVlGbWtXVlBFd3NsS2QydnoyNnFOX2hVTEMzNFE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ocTktWTI4bWoySDZvOFN0SmVmR2lrdXdhRUlUMHRXaV9xT21LRktfMlA1ZkJ0a3hmUXhLTGpYLUdNNWM4YlI4SzZ4LUdaTUI5T3FrRVlUSkh6NXh6TnlPT0ZVTk1HU3p6WC1CV3VmTVFBZw?oc=5"
         }
       ]
     }
