@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-18 09:23:01",
+  "updated_at": "2026-12-18 10:09:29",
   "trends": [
     {
       "id": 1,
-      "keyword": "설날",
+      "keyword": "백정현",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%84%A4%EB%82%A0"
+          "url": "https://www.google.com/search?q=%EB%B0%B1%EC%A0%95%ED%98%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "설날",
+          "title": "백정현",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%84%A4%EB%82%A0"
+          "url": "https://www.google.com/search?q=%EB%B0%B1%EC%A0%95%ED%98%84"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "이청아",
+      "keyword": "설날",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%B2%AD%EC%95%84"
+          "url": "https://www.google.com/search?q=%EC%84%A4%EB%82%A0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "이청아",
+          "title": "설날",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%B2%AD%EC%95%84"
+          "url": "https://www.google.com/search?q=%EC%84%A4%EB%82%A0"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "여론",
+      "keyword": "이청아",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,16 +63,16 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%97%AC%EB%A1%A0"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%B2%AD%EC%95%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "여론",
+          "title": "이청아",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%97%AC%EB%A1%A0"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%B2%AD%EC%95%84"
         }
       ]
     },
@@ -103,7 +103,7 @@
     },
     {
       "id": 5,
-      "keyword": "세리나 윌리엄스",
+      "keyword": "여론",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%84%B8%EB%A6%AC%EB%82%98%20%EC%9C%8C%EB%A6%AC%EC%97%84%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EC%97%AC%EB%A1%A0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "세리나 윌리엄스",
+          "title": "여론",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%84%B8%EB%A6%AC%EB%82%98%20%EC%9C%8C%EB%A6%AC%EC%97%84%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EC%97%AC%EB%A1%A0"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "국가장학금",
+      "keyword": "세리나 윌리엄스",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EA%B5%AD%EA%B0%80%EC%9E%A5%ED%95%99%EA%B8%88"
+          "url": "https://www.google.com/search?q=%EC%84%B8%EB%A6%AC%EB%82%98%20%EC%9C%8C%EB%A6%AC%EC%97%84%EC%8A%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "국가장학금",
+          "title": "세리나 윌리엄스",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EA%B5%AD%EA%B0%80%EC%9E%A5%ED%95%99%EA%B8%88"
+          "url": "https://www.google.com/search?q=%EC%84%B8%EB%A6%AC%EB%82%98%20%EC%9C%8C%EB%A6%AC%EC%97%84%EC%8A%A4"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "골 때리는 그녀들",
+      "keyword": "국가장학금",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B3%A8%20%EB%95%8C%EB%A6%AC%EB%8A%94%20%EA%B7%B8%EB%85%80%EB%93%A4"
+          "url": "https://www.google.com/search?q=%EA%B5%AD%EA%B0%80%EC%9E%A5%ED%95%99%EA%B8%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "골 때리는 그녀들",
+          "title": "국가장학금",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B3%A8%20%EB%95%8C%EB%A6%AC%EB%8A%94%20%EA%B7%B8%EB%85%80%EB%93%A4"
+          "url": "https://www.google.com/search?q=%EA%B5%AD%EA%B0%80%EC%9E%A5%ED%95%99%EA%B8%88"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "논현동빌딩",
+      "keyword": "골 때리는 그녀들",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%85%BC%ED%98%84%EB%8F%99%EB%B9%8C%EB%94%A9"
+          "url": "https://www.google.com/search?q=%EA%B3%A8%20%EB%95%8C%EB%A6%AC%EB%8A%94%20%EA%B7%B8%EB%85%80%EB%93%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "논현동빌딩",
+          "title": "골 때리는 그녀들",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%85%BC%ED%98%84%EB%8F%99%EB%B9%8C%EB%94%A9"
+          "url": "https://www.google.com/search?q=%EA%B3%A8%20%EB%95%8C%EB%A6%AC%EB%8A%94%20%EA%B7%B8%EB%85%80%EB%93%A4"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "uganda vs uae",
+      "keyword": "논현동빌딩",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=uganda%20vs%20uae"
+          "url": "https://www.google.com/search?q=%EB%85%BC%ED%98%84%EB%8F%99%EB%B9%8C%EB%94%A9"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "uganda vs uae",
+          "title": "논현동빌딩",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=uganda%20vs%20uae"
+          "url": "https://www.google.com/search?q=%EB%85%BC%ED%98%84%EB%8F%99%EB%B9%8C%EB%94%A9"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "허가",
+      "keyword": "uganda vs uae",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,141 +238,141 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%ED%97%88%EA%B0%80"
+          "url": "https://www.google.com/search?q=uganda%20vs%20uae"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "허가",
+          "title": "uganda vs uae",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%ED%97%88%EA%B0%80"
+          "url": "https://www.google.com/search?q=uganda%20vs%20uae"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "ê±¸ì¤ëì",
+      "keyword": "‘조희대 탄핵’ 공론장 연",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "x": 67
+        "naver": 67
       },
       "badges": [
         {
-          "site": "x",
-          "label": "X 트렌드 1위",
-          "url": "https://x.com/search?q=%C3%AA%C2%B1%C2%B8%C3%AC%C2%8A%C2%A4%C3%AB%C2%82%C2%98%C3%AC%C2%9E%C2%87"
+          "site": "naver",
+          "label": "네이버·뉴스 1위",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5MnpPeUM0NGpuSW1HREd0cTlLYm1tUExIWHUtWnFNQWhReVZDRzFnYzFsVmpEWGlSX1VaR1JpUF92N3FrSWJBY0t0VGVjSXFSUnpGLVhPWXVKQdIBX0FVX3lxTE5rUGhoU1o5cXY2STg0SHJlQ2FpSGJUQUtlaFpWWV9vclhqWkt4RlZHc25OSjlZazAzYXJYWTJIMjY3ZlRsbDhzc1p1cHNfYnJuMzVIM0IwNm5SNTNuOE00?oc=5"
         }
       ],
       "posts": [
         {
-          "site": "x",
-          "board": "X 트렌드 1위",
-          "title": "ê±¸ì¤ëì",
-          "meta": "X 트렌드 1위",
-          "url": "https://x.com/search?q=%C3%AA%C2%B1%C2%B8%C3%AC%C2%8A%C2%A4%C3%AB%C2%82%C2%98%C3%AC%C2%9E%C2%87"
+          "site": "naver",
+          "board": "네이버·뉴스 1위",
+          "title": "‘조희대 탄핵’ 공론장 연 이화여대, “탄핵소추 규탄” 직행한 고려대",
+          "meta": "네이버·뉴스 1위",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5MnpPeUM0NGpuSW1HREd0cTlLYm1tUExIWHUtWnFNQWhReVZDRzFnYzFsVmpEWGlSX1VaR1JpUF92N3FrSWJBY0t0VGVjSXFSUnpGLVhPWXVKQdIBX0FVX3lxTE5rUGhoU1o5cXY2STg0SHJlQ2FpSGJUQUtlaFpWWV9vclhqWkt4RlZHc25OSjlZazAzYXJYWTJIMjY3ZlRsbDhzc1p1cHNfYnJuMzVIM0IwNm5SNTNuOE00?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "í¬ë¦¬ì¤ë§ì",
+      "keyword": "호남·3040 돌아섰다…지",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "x": 64
+        "naver": 64
       },
       "badges": [
         {
-          "site": "x",
-          "label": "X 트렌드 2위",
-          "url": "https://x.com/search?q=%C3%AD%C2%81%C2%AC%C3%AB%C2%A6%C2%AC%C3%AC%C2%8A%C2%A4%C3%AB%C2%A7%C2%88%C3%AC%C2%8A%C2%A4%20%C3%AD%C2%91%C2%9C%C3%AC%C2%A7%C2%80"
+          "site": "naver",
+          "label": "네이버·뉴스 2위",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9tYl9PMUo5WmZyZTFYS0hQMUQ3ZGpDQTdwWnFjVFVHaDhlQ1ZfQXVwVHRBdlF6RnoyZmpaSUVfWWFrOHprNHdzQVpzRWtydVBuekZCNlhfMV9pVERCT0lMekxYZ29vYnJjRFBjTXpkOERURTZa?oc=5"
         }
       ],
       "posts": [
         {
-          "site": "x",
-          "board": "X 트렌드 2위",
-          "title": "í¬ë¦¬ì¤ë§ì¤ íì§",
-          "meta": "X 트렌드 2위",
-          "url": "https://x.com/search?q=%C3%AD%C2%81%C2%AC%C3%AB%C2%A6%C2%AC%C3%AC%C2%8A%C2%A4%C3%AB%C2%A7%C2%88%C3%AC%C2%8A%C2%A4%20%C3%AD%C2%91%C2%9C%C3%AC%C2%A7%C2%80"
+          "site": "naver",
+          "board": "네이버·뉴스 2위",
+          "title": "호남·3040 돌아섰다…지지율 최저 결정타 ‘한준호 임명·조희대 탄핵’",
+          "meta": "네이버·뉴스 2위",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9tYl9PMUo5WmZyZTFYS0hQMUQ3ZGpDQTdwWnFjVFVHaDhlQ1ZfQXVwVHRBdlF6RnoyZmpaSUVfWWFrOHprNHdzQVpzRWtydVBuekZCNlhfMV9pVERCT0lMekxYZ29vYnJjRFBjTXpkOERURTZa?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "ì¤ííë¡",
+      "keyword": "국방부, 일본 방위주재관 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "x": 61
+        "naver": 61
       },
       "badges": [
         {
-          "site": "x",
-          "label": "X 트렌드 3위",
-          "url": "https://x.com/search?q=%C3%AC%C2%8A%C2%A4%C3%AD%C2%83%C2%80%C3%AD%C2%94%C2%84%C3%AB%C2%A1%C2%9C"
+          "site": "naver",
+          "label": "네이버·뉴스 3위",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qWk1QbTc5S2I5UEtRN1J0UnBBQ3BBSnRHeGt4ZWVRQ2gzNk1ZNWN1VkJtOGlYNDdseTcwU2YwUHZfN2U0NEI4ZEJpUE8tanJJY3RpeDlqSVo4X0E?oc=5"
         }
       ],
       "posts": [
         {
-          "site": "x",
-          "board": "X 트렌드 3위",
-          "title": "ì¤ííë¡",
-          "meta": "X 트렌드 3위",
-          "url": "https://x.com/search?q=%C3%AC%C2%8A%C2%A4%C3%AD%C2%83%C2%80%C3%AD%C2%94%C2%84%C3%AB%C2%A1%C2%9C"
+          "site": "naver",
+          "board": "네이버·뉴스 3위",
+          "title": "국방부, 일본 방위주재관 초치…“부당한 독도 영유권 주장, 단호히 대응할 것”",
+          "meta": "네이버·뉴스 3위",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qWk1QbTc5S2I5UEtRN1J0UnBBQ3BBSnRHeGt4ZWVRQ2gzNk1ZNWN1VkJtOGlYNDdseTcwU2YwUHZfN2U0NEI4ZEJpUE8tanJJY3RpeDlqSVo4X0E?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "êµ­ì´ ì´íë",
+      "keyword": "호남 온 김민석 앞에서..",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "x": 58
+        "naver": 58
       },
       "badges": [
         {
-          "site": "x",
-          "label": "X 트렌드 4위",
-          "url": "https://x.com/search?q=%C3%AA%C2%B5%C2%AD%C3%AC%C2%96%C2%B4%20%C3%AC%C2%96%C2%B4%C3%AD%C2%9C%C2%98%C3%AB%C2%A0%C2%A5%20%C3%AD%C2%85%C2%8C%C3%AC%C2%8A%C2%A4%C3%AD%C2%8A%C2%B8%20%C3%AA%C2%B2%C2%B0%C3%AA%C2%B3%C2%BC"
+          "site": "naver",
+          "label": "네이버·뉴스 4위",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRXlxR1RoaGx1MVlaX1F5OFc5Wjl2TFdfUzU2anFlNG1lMFF3ZENDXzM3Y29IVWhSTkVzMVlaMUhOLVZpdVduaUdnY3BzRTFqbGNUZWVzQ3dnbmVHU2ZodzMxU2ZHc2VBM09waE0zd2ZRQ0x6elNDZ3B3MnBBVlEtREdhZ1paY1hiWkxIckdiODk?oc=5"
         }
       ],
       "posts": [
         {
-          "site": "x",
-          "board": "X 트렌드 4위",
-          "title": "êµ­ì´ ì´íë ¥ íì¤í¸ ê²°ê³¼",
-          "meta": "X 트렌드 4위",
-          "url": "https://x.com/search?q=%C3%AA%C2%B5%C2%AD%C3%AC%C2%96%C2%B4%20%C3%AC%C2%96%C2%B4%C3%AD%C2%9C%C2%98%C3%AB%C2%A0%C2%A5%20%C3%AD%C2%85%C2%8C%C3%AC%C2%8A%C2%A4%C3%AD%C2%8A%C2%B8%20%C3%AA%C2%B2%C2%B0%C3%AA%C2%B3%C2%BC"
+          "site": "naver",
+          "board": "네이버·뉴스 4위",
+          "title": "호남 온 김민석 앞에서... 박지원 \"예산 자랑할 때냐\"",
+          "meta": "네이버·뉴스 4위",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRXlxR1RoaGx1MVlaX1F5OFc5Wjl2TFdfUzU2anFlNG1lMFF3ZENDXzM3Y29IVWhSTkVzMVlaMUhOLVZpdVduaUdnY3BzRTFqbGNUZWVzQ3dnbmVHU2ZodzMxU2ZHc2VBM09waE0zd2ZRQ0x6elNDZ3B3MnBBVlEtREdhZ1paY1hiWkxIckdiODk?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "ì°íì¡°ë¦¬ì",
+      "keyword": "한미정상회담: 한미 정상,",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "x": 55
+        "naver": 55
       },
       "badges": [
         {
-          "site": "x",
-          "label": "X 트렌드 5위",
-          "url": "https://x.com/search?q=%C3%AC%C2%82%C2%B0%C3%AD%C2%9B%C2%84%C3%AC%C2%A1%C2%B0%C3%AB%C2%A6%C2%AC%C3%AC%C2%9B%C2%90"
+          "site": "naver",
+          "label": "네이버·뉴스 5위",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBabDZkTWR5SnNPaFZWTVpSblNVMnAtLUNzU3BzeVR5UDcteFNiYl9idVpLNjd1eGdvV21SdFZGZzFkbE01cWx4YlpYMFJETFBXcUYwOUIwa3NXNFRiOFHSAWNBVV95cUxPRk9VMVN3ZHRDZXlPbDhUZnQtMFdqRkluMWZoRE9sWnFtUV9QbWJWeE1rLVc0dmxDOEI5X3Y5eFFjRnE4OEdtNE5wR3BTY2NoaThIZ1JIaThOV0tEMmxUZWtJR0U?oc=5"
         }
       ],
       "posts": [
         {
-          "site": "x",
-          "board": "X 트렌드 5위",
-          "title": "ì°íì¡°ë¦¬ì",
-          "meta": "X 트렌드 5위",
-          "url": "https://x.com/search?q=%C3%AC%C2%82%C2%B0%C3%AD%C2%9B%C2%84%C3%AC%C2%A1%C2%B0%C3%AB%C2%A6%C2%AC%C3%AC%C2%9B%C2%90"
+          "site": "naver",
+          "board": "네이버·뉴스 5위",
+          "title": "한미정상회담: 한미 정상, 마러라고서 마주 앉는다... 회담 테이블에 오를 의제는?",
+          "meta": "네이버·뉴스 5위",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBabDZkTWR5SnNPaFZWTVpSblNVMnAtLUNzU3BzeVR5UDcteFNiYl9idVpLNjd1eGdvV21SdFZGZzFkbE01cWx4YlpYMFJETFBXcUYwOUIwa3NXNFRiOFHSAWNBVV95cUxPRk9VMVN3ZHRDZXlPbDhUZnQtMFdqRkluMWZoRE9sWnFtUV9QbWJWeE1rLVc0dmxDOEI5X3Y5eFFjRnE4OEdtNE5wR3BTY2NoaThIZ1JIaThOV0tEMmxUZWtJR0U?oc=5"
         }
       ]
     }
