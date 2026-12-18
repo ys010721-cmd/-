@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 17:29:06",
+  "updated_at": "2026-12-18 17:58:54",
   "trends": [
     {
       "id": 1,
@@ -153,7 +153,7 @@
     },
     {
       "id": 7,
-      "keyword": "일본 지진",
+      "keyword": "이하늬",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%9D%BC%EB%B3%B8%20%EC%A7%80%EC%A7%84"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%ED%95%98%EB%8A%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "일본 지진",
+          "title": "이하늬",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%9D%BC%EB%B3%B8%20%EC%A7%80%EC%A7%84"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%ED%95%98%EB%8A%AC"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "이하늬",
+      "keyword": "일본 지진",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,16 +188,16 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%ED%95%98%EB%8A%AC"
+          "url": "https://www.google.com/search?q=%EC%9D%BC%EB%B3%B8%20%EC%A7%80%EC%A7%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "이하늬",
+          "title": "일본 지진",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%ED%95%98%EB%8A%AC"
+          "url": "https://www.google.com/search?q=%EC%9D%BC%EB%B3%B8%20%EC%A7%80%EC%A7%84"
         }
       ]
     },
@@ -303,7 +303,7 @@
     },
     {
       "id": 13,
-      "keyword": "미 의원들 \"한국은 핵심 ",
+      "keyword": "다시 마이애미 돌아온 李대",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,16 +313,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9OSVlEZzVHejI4eWppR0o1S1EzaDByUEpqRU80dlU4bGhxRjNZdnVJUkotSWJrZDhmVDg3MHFjaEZDWmJESWJva0dpQ2F2ZjVS0gFTQVVfeXFMTVpmUk9qNTM5WVNyNGpzSG5pd25EeUNXZ2FTeUx5NEJvaWpFc2I2RENmOEgwUHN2Y29GX2RNWmEwOFIxRjZ3Z0VNV2c4X1E5ekxCVEE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWkFxaU8zVXJHN1lXdFZCVWZDUGtqaTJJRGNzNDhleG1EWUtVNnd0WG1semhtMmNMNy1sbWpMcjBaUGQ3Q0VGSll6OGUyVEhOdmlUcU9rWm1rNlBUT2tYZHNVVnRDT0dlVXU1aEhsd3hIYWFObmZjYWRrTkdqQjItMlhTZWJQTTR5QmN2bVl3c3A?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "미 의원들 \"한국은 핵심 동맹\"…핵잠·농축 열쇠는 의회",
+          "title": "다시 마이애미 돌아온 李대통령... 靑 \"트럼프와 골프회동, 계획 없다\"",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9OSVlEZzVHejI4eWppR0o1S1EzaDByUEpqRU80dlU4bGhxRjNZdnVJUkotSWJrZDhmVDg3MHFjaEZDWmJESWJva0dpQ2F2ZjVS0gFTQVVfeXFMTVpmUk9qNTM5WVNyNGpzSG5pd25EeUNXZ2FTeUx5NEJvaWpFc2I2RENmOEgwUHN2Y29GX2RNWmEwOFIxRjZ3Z0VNV2c4X1E5ekxCVEE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWkFxaU8zVXJHN1lXdFZCVWZDUGtqaTJJRGNzNDhleG1EWUtVNnd0WG1semhtMmNMNy1sbWpMcjBaUGQ3Q0VGSll6OGUyVEhOdmlUcU9rWm1rNlBUT2tYZHNVVnRDT0dlVXU1aEhsd3hIYWFObmZjYWRrTkdqQjItMlhTZWJQTTR5QmN2bVl3c3A?oc=5"
         }
       ]
     },
@@ -353,7 +353,7 @@
     },
     {
       "id": 15,
-      "keyword": "일본, ‘비핵 3원칙’ 예",
+      "keyword": "이 대통령, 페루 해군기지",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOV0lZSTFuWTIwNW8tODQwZGxaRXp6OElYb3VGM1NGVVZlNE5JM2JZZDJJcEozbXFSVm5UdUl1aDJsWHcwZHBIOFltUEFCOVFhQ3Y4ZFlIWlFacmRJa05SZ0JPSWZVTUNLaDNqYUF6Rnd3MXlEY3pqYkdKeV9zMFRiaUlR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GVXotdXY5Tko2XzNkYjNpVHlNbHMxdGtBUXVyck9vZDFfRWI3UjltMDZNMzFrdkRKS00zS2lDcnFLU3lYcTZFSFc1bVdKVWxLcU1OX3UwU2dFZ3JBMXRVckw4SkNVdXp3Qm4tUw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "일본, ‘비핵 3원칙’ 예외 명문화 무산…군사력 강화는 가속",
+          "title": "이 대통령, 페루 해군기지 방문…양국 공동건조 상륙지원함 인도 축하",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOV0lZSTFuWTIwNW8tODQwZGxaRXp6OElYb3VGM1NGVVZlNE5JM2JZZDJJcEozbXFSVm5UdUl1aDJsWHcwZHBIOFltUEFCOVFhQ3Y4ZFlIWlFacmRJa05SZ0JPSWZVTUNLaDNqYUF6Rnd3MXlEY3pqYkdKeV9zMFRiaUlR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GVXotdXY5Tko2XzNkYjNpVHlNbHMxdGtBUXVyck9vZDFfRWI3UjltMDZNMzFrdkRKS00zS2lDcnFLU3lYcTZFSFc1bVdKVWxLcU1OX3UwU2dFZ3JBMXRVckw4SkNVdXp3Qm4tUw?oc=5"
         }
       ]
     }
