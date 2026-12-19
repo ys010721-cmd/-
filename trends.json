@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-19 12:24:46",
+  "updated_at": "2026-12-19 13:14:53",
   "trends": [
     {
       "id": 1,
-      "keyword": "대한민국 행정안전부 장관",
+      "keyword": "정청래",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20%ED%96%89%EC%A0%95%EC%95%88%EC%A0%84%EB%B6%80%20%EC%9E%A5%EA%B4%80"
+          "url": "https://www.google.com/search?q=%EC%A0%95%EC%B2%AD%EB%9E%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "대한민국 행정안전부 장관",
+          "title": "정청래",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20%ED%96%89%EC%A0%95%EC%95%88%EC%A0%84%EB%B6%80%20%EC%9E%A5%EA%B4%80"
+          "url": "https://www.google.com/search?q=%EC%A0%95%EC%B2%AD%EB%9E%98"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "모스탄",
+      "keyword": "이정재",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%AA%A8%EC%8A%A4%ED%83%84"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%A0%95%EC%9E%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "모스탄",
+          "title": "이정재",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%AA%A8%EC%8A%A4%ED%83%84"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%A0%95%EC%9E%AC"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "권오을",
+      "keyword": "소득세",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EA%B6%8C%EC%98%A4%EC%9D%84"
+          "url": "https://www.google.com/search?q=%EC%86%8C%EB%93%9D%EC%84%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "권오을",
+          "title": "소득세",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EA%B6%8C%EC%98%A4%EC%9D%84"
+          "url": "https://www.google.com/search?q=%EC%86%8C%EB%93%9D%EC%84%B8"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "로이킴",
+      "keyword": "브렌트퍼드 대 뉴캐슬",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%A1%9C%EC%9D%B4%ED%82%B4"
+          "url": "https://www.google.com/search?q=%EB%B8%8C%EB%A0%8C%ED%8A%B8%ED%8D%BC%EB%93%9C%20%EB%8C%80%20%EB%89%B4%EC%BA%90%EC%8A%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "로이킴",
+          "title": "브렌트퍼드 대 뉴캐슬",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%A1%9C%EC%9D%B4%ED%82%B4"
+          "url": "https://www.google.com/search?q=%EB%B8%8C%EB%A0%8C%ED%8A%B8%ED%8D%BC%EB%93%9C%20%EB%8C%80%20%EB%89%B4%EC%BA%90%EC%8A%AC"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "김민석",
+      "keyword": "weather tomorr",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EB%AF%BC%EC%84%9D"
+          "url": "https://www.google.com/search?q=weather%20tomorrow"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "김민석",
+          "title": "weather tomorrow",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EB%AF%BC%EC%84%9D"
+          "url": "https://www.google.com/search?q=weather%20tomorrow"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "이선민",
+      "keyword": "погода завтра",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%84%A0%EB%AF%BC"
+          "url": "https://www.google.com/search?q=%D0%BF%D0%BE%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B7%D0%B0%D0%B2%D1%82%D1%80%D0%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "이선민",
+          "title": "погода завтра",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%84%A0%EB%AF%BC"
+          "url": "https://www.google.com/search?q=%D0%BF%D0%BE%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B7%D0%B0%D0%B2%D1%82%D1%80%D0%B0"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "장재인",
+      "keyword": "xsmb",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%9E%A5%EC%9E%AC%EC%9D%B8"
+          "url": "https://www.google.com/search?q=xsmb"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "장재인",
+          "title": "xsmb",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%9E%A5%EC%9E%AC%EC%9D%B8"
+          "url": "https://www.google.com/search?q=xsmb"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "김정현 아나운서",
+      "keyword": "띠",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%A0%95%ED%98%84%20%EC%95%84%EB%82%98%EC%9A%B4%EC%84%9C"
+          "url": "https://www.google.com/search?q=%EB%9D%A0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "김정현 아나운서",
+          "title": "띠",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%A0%95%ED%98%84%20%EC%95%84%EB%82%98%EC%9A%B4%EC%84%9C"
+          "url": "https://www.google.com/search?q=%EB%9D%A0"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "구성환",
+      "keyword": "thời tiết ngày",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EA%B5%AC%EC%84%B1%ED%99%98"
+          "url": "https://www.google.com/search?q=th%E1%BB%9Di%20ti%E1%BA%BFt%20ng%C3%A0y%20mai"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "구성환",
+          "title": "thời tiết ngày mai",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EA%B5%AC%EC%84%B1%ED%99%98"
+          "url": "https://www.google.com/search?q=th%E1%BB%9Di%20ti%E1%BA%BFt%20ng%C3%A0y%20mai"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "sri lanka nati",
+      "keyword": "cuaca besok",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=sri%20lanka%20national%20cricket%20team%20vs%20india%20national%20cricket%20team%20match%20scorecard"
+          "url": "https://www.google.com/search?q=cuaca%20besok"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "sri lanka national cricket team vs india national cricket team match scorecard",
+          "title": "cuaca besok",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=sri%20lanka%20national%20cricket%20team%20vs%20india%20national%20cricket%20team%20match%20scorecard"
+          "url": "https://www.google.com/search?q=cuaca%20besok"
         }
       ]
     },
@@ -328,7 +328,7 @@
     },
     {
       "id": 14,
-      "keyword": "전작권 전환 논의할 정상회",
+      "keyword": "날마다 추락하는 이 대통령",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2VEZNOW1YQ28yM3F6SWIxOG5SaVlnZjQ3X2E2MmpUakI5NkU0MU5ySERNWDktb0tyYlplaWctN2tFNWFrWElBakVUbUtoc1c0dE9WU3FBaklkUdIBX0FVX3lxTE9ldTV0QjE0QVdUR3k3RmFCUjZHMXhpRzV6eURldS1NcnJfRDgycHdkTWZlUXdmRTRTTnFpVk5RY3Q4Y25LbUFqZlhtU19MRGxlMldkMkhXVGV6eDVnUlUw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHanE0WVJ4T1VzSlZCTDVOS0toZ0tJQ1h0NTVjX0lhOUd6d25Ia0kwOWx2dzBSdVRIcUJDS2t1X1VhTXpzZmhHcG9fQlY3NDFhajhETWJn?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "전작권 전환 논의할 정상회담에 미 국방부 장관은 불참···청구서 먼저 내민 트럼프",
+          "title": "날마다 추락하는 이 대통령 지지율…한준호 임명 강행까지 ‘악화일로’",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2VEZNOW1YQ28yM3F6SWIxOG5SaVlnZjQ3X2E2MmpUakI5NkU0MU5ySERNWDktb0tyYlplaWctN2tFNWFrWElBakVUbUtoc1c0dE9WU3FBaklkUdIBX0FVX3lxTE9ldTV0QjE0QVdUR3k3RmFCUjZHMXhpRzV6eURldS1NcnJfRDgycHdkTWZlUXdmRTRTTnFpVk5RY3Q4Y25LbUFqZlhtU19MRGxlMldkMkhXVGV6eDVnUlUw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHanE0WVJ4T1VzSlZCTDVOS0toZ0tJQ1h0NTVjX0lhOUd6d25Ia0kwOWx2dzBSdVRIcUJDS2t1X1VhTXpzZmhHcG9fQlY3NDFhajhETWJn?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "하루 새 기온 7~9도 ‘",
+      "keyword": "전작권 전환 논의할 정상회",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZS2RwVms2dlFvMTduY0dkaFI2Q2Jlcm91VnRnTWtpSDRaQU1kSmJud1A2UWhtZzJwS2k4Yk5KYU5IcFN1ZEZwVkFieHJqQjRNTzhnZnFLVWNkdTdya2pnM2VTa3p2bjhJRGpUMA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2VEZNOW1YQ28yM3F6SWIxOG5SaVlnZjQ3X2E2MmpUakI5NkU0MU5ySERNWDktb0tyYlplaWctN2tFNWFrWElBakVUbUtoc1c0dE9WU3FBaklkUdIBX0FVX3lxTE9ldTV0QjE0QVdUR3k3RmFCUjZHMXhpRzV6eURldS1NcnJfRDgycHdkTWZlUXdmRTRTTnFpVk5RY3Q4Y25LbUFqZlhtU19MRGxlMldkMkhXVGV6eDVnUlUw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "하루 새 기온 7~9도 ‘뚝’…전국 영하권 추위",
+          "title": "전작권 전환 논의할 정상회담에 미 국방부 장관은 불참···청구서 먼저 내민 트럼프",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZS2RwVms2dlFvMTduY0dkaFI2Q2Jlcm91VnRnTWtpSDRaQU1kSmJud1A2UWhtZzJwS2k4Yk5KYU5IcFN1ZEZwVkFieHJqQjRNTzhnZnFLVWNkdTdya2pnM2VTa3p2bjhJRGpUMA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2VEZNOW1YQ28yM3F6SWIxOG5SaVlnZjQ3X2E2MmpUakI5NkU0MU5ySERNWDktb0tyYlplaWctN2tFNWFrWElBakVUbUtoc1c0dE9WU3FBaklkUdIBX0FVX3lxTE9ldTV0QjE0QVdUR3k3RmFCUjZHMXhpRzV6eURldS1NcnJfRDgycHdkTWZlUXdmRTRTTnFpVk5RY3Q4Y25LbUFqZlhtU19MRGxlMldkMkhXVGV6eDVnUlUw?oc=5"
         }
       ]
     }
