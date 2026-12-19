@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-19 06:09:59",
+  "updated_at": "2026-12-19 06:54:10",
   "trends": [
     {
       "id": 1,
-      "keyword": "부산 kcc 대 울산 현대",
+      "keyword": "정년",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%B6%80%EC%82%B0%20kcc%20%EB%8C%80%20%EC%9A%B8%EC%82%B0%20%ED%98%84%EB%8C%80%EB%AA%A8%EB%B9%84%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EC%A0%95%EB%85%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "부산 kcc 대 울산 현대모비스",
+          "title": "정년",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%B6%80%EC%82%B0%20kcc%20%EB%8C%80%20%EC%9A%B8%EC%82%B0%20%ED%98%84%EB%8C%80%EB%AA%A8%EB%B9%84%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EC%A0%95%EB%85%84"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "다크 웹",
+      "keyword": "kbl",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%8B%A4%ED%81%AC%20%EC%9B%B9"
+          "url": "https://www.google.com/search?q=kbl"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "다크 웹",
+          "title": "kbl",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%8B%A4%ED%81%AC%20%EC%9B%B9"
+          "url": "https://www.google.com/search?q=kbl"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "donald trump",
+      "keyword": "헌법재판소",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=donald%20trump"
+          "url": "https://www.google.com/search?q=%ED%97%8C%EB%B2%95%EC%9E%AC%ED%8C%90%EC%86%8C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "donald trump",
+          "title": "헌법재판소",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=donald%20trump"
+          "url": "https://www.google.com/search?q=%ED%97%8C%EB%B2%95%EC%9E%AC%ED%8C%90%EC%86%8C"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "칼 루이스",
+      "keyword": "양산 도시철도",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%B9%BC%20%EB%A3%A8%EC%9D%B4%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EC%96%91%EC%82%B0%20%EB%8F%84%EC%8B%9C%EC%B2%A0%EB%8F%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "칼 루이스",
+          "title": "양산 도시철도",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%B9%BC%20%EB%A3%A8%EC%9D%B4%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EC%96%91%EC%82%B0%20%EB%8F%84%EC%8B%9C%EC%B2%A0%EB%8F%84"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "임영웅",
+      "keyword": "두산 베어스",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%9E%84%EC%98%81%EC%9B%85"
+          "url": "https://www.google.com/search?q=%EB%91%90%EC%82%B0%20%EB%B2%A0%EC%96%B4%EC%8A%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "임영웅",
+          "title": "두산 베어스",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%9E%84%EC%98%81%EC%9B%85"
+          "url": "https://www.google.com/search?q=%EB%91%90%EC%82%B0%20%EB%B2%A0%EC%96%B4%EC%8A%A4"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "테라 노스",
+      "keyword": "오은영",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%ED%85%8C%EB%9D%BC%20%EB%85%B8%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EC%98%A4%EC%9D%80%EC%98%81"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "테라 노스",
+          "title": "오은영",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%ED%85%8C%EB%9D%BC%20%EB%85%B8%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EC%98%A4%EC%9D%80%EC%98%81"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "이언주",
+      "keyword": "부산 kcc 대 울산 현대",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%96%B8%EC%A3%BC"
+          "url": "https://www.google.com/search?q=%EB%B6%80%EC%82%B0%20kcc%20%EB%8C%80%20%EC%9A%B8%EC%82%B0%20%ED%98%84%EB%8C%80%EB%AA%A8%EB%B9%84%EC%8A%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "이언주",
+          "title": "부산 kcc 대 울산 현대모비스",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%96%B8%EC%A3%BC"
+          "url": "https://www.google.com/search?q=%EB%B6%80%EC%82%B0%20kcc%20%EB%8C%80%20%EC%9A%B8%EC%82%B0%20%ED%98%84%EB%8C%80%EB%AA%A8%EB%B9%84%EC%8A%A4"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "포로",
+      "keyword": "다크 웹",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%ED%8F%AC%EB%A1%9C"
+          "url": "https://www.google.com/search?q=%EB%8B%A4%ED%81%AC%20%EC%9B%B9"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "포로",
+          "title": "다크 웹",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%ED%8F%AC%EB%A1%9C"
+          "url": "https://www.google.com/search?q=%EB%8B%A4%ED%81%AC%20%EC%9B%B9"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "경기남부",
+      "keyword": "donald trump",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EA%B2%BD%EA%B8%B0%EB%82%A8%EB%B6%80"
+          "url": "https://www.google.com/search?q=donald%20trump"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "경기남부",
+          "title": "donald trump",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EA%B2%BD%EA%B8%B0%EB%82%A8%EB%B6%80"
+          "url": "https://www.google.com/search?q=donald%20trump"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "나성범",
+      "keyword": "임영웅",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%82%98%EC%84%B1%EB%B2%94"
+          "url": "https://www.google.com/search?q=%EC%9E%84%EC%98%81%EC%9B%85"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "나성범",
+          "title": "임영웅",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%82%98%EC%84%B1%EB%B2%94"
+          "url": "https://www.google.com/search?q=%EC%9E%84%EC%98%81%EC%9B%85"
         }
       ]
     },
@@ -328,7 +328,7 @@
     },
     {
       "id": 14,
-      "keyword": "민주당 김남희 “이제 와서",
+      "keyword": "국힘, ’강금실·홍익표 임",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBmcm1CdHBFcVhZVm9KVkgyQzJybGlMVk04YnVZb1QtM0pzelRkNzNHandvSjh5VUowSGM0ckptYThaQjZYb2xhYU1OX3B3Y0ItV3F5cDdWbFRpUdIBX0FVX3lxTE1SeEpjTVR3Y3V2MmRhT2FNNk1EMVJpT2pWZkg4WG9pRkpMMFR4OUhNTkF1VXRPNzIyZl90MDQxUE9wM2VQWE5ObGtiTlFmVGF4ZDdBX0U5YkViYzF6UHVj?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DOEJYb0dyWTRxSm5udnV1RHRhLVR6VE5BNkNoQktiSjV1V2R4VlpsaEp4S29OSVFOcThyZkI0WUJta2ZtSWdzY2FvN0tFSGhpM0VLVkhSQkw0Y3haNzREOVFvSGl1RXc?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "민주당 김남희 “이제 와서 책임 돌려”···‘조희대 탄핵 추진’ 당내 강경파 비판",
+          "title": "국힘, ’강금실·홍익표 임명’에 “5명째 ’사이버 임명’…사감 정치 개탄“",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBmcm1CdHBFcVhZVm9KVkgyQzJybGlMVk04YnVZb1QtM0pzelRkNzNHandvSjh5VUowSGM0ckptYThaQjZYb2xhYU1OX3B3Y0ItV3F5cDdWbFRpUdIBX0FVX3lxTE1SeEpjTVR3Y3V2MmRhT2FNNk1EMVJpT2pWZkg4WG9pRkpMMFR4OUhNTkF1VXRPNzIyZl90MDQxUE9wM2VQWE5ObGtiTlFmVGF4ZDdBX0U5YkViYzF6UHVj?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DOEJYb0dyWTRxSm5udnV1RHRhLVR6VE5BNkNoQktiSjV1V2R4VlpsaEp4S29OSVFOcThyZkI0WUJta2ZtSWdzY2FvN0tFSGhpM0VLVkhSQkw0Y3haNzREOVFvSGl1RXc?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "2200명이 외친 ‘자유·",
+      "keyword": "與, 내일 탄핵 법률대리인",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObUtnXzFfdFFiM3pzYU9VNS16THpSMGIwME9kQXZ2TnU0SkRELTRSUXZpTGJZcU1lbXlpeWRtYzNzQWpwbEJLSk4tV2Y0SXZXZkJQa0NNNDJka2NvdXh4U09fU2NzNVlKTmxYdjY4MG5CZFNqZUpRZVNzYXNSOWpHSk5MRzZfR1E?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE55NjhrOU5fQno5YXljeHktR2JXSjdzeXYyWjgtdlFpY0dvVFZkUTNkQmNWTHRRdDRSaUxfdjA0dk0ySGVkYkFtMXNZclNkNFpsT0xZaFFtN1dSb25RV3c2Z2JVbk02Szg?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "2200명이 외친 ‘자유·정의·진리’... 고대생들 9시간, 고개 숙인 정치",
+          "title": "與, 내일 탄핵 법률대리인단 발표…조희대 대리인에 \"전관예우 고집\"",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObUtnXzFfdFFiM3pzYU9VNS16THpSMGIwME9kQXZ2TnU0SkRELTRSUXZpTGJZcU1lbXlpeWRtYzNzQWpwbEJLSk4tV2Y0SXZXZkJQa0NNNDJka2NvdXh4U09fU2NzNVlKTmxYdjY4MG5CZFNqZUpRZVNzYXNSOWpHSk5MRzZfR1E?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE55NjhrOU5fQno5YXljeHktR2JXSjdzeXYyWjgtdlFpY0dvVFZkUTNkQmNWTHRRdDRSaUxfdjA0dk0ySGVkYkFtMXNZclNkNFpsT0xZaFFtN1dSb25RV3c2Z2JVbk02Szg?oc=5"
         }
       ]
     }
