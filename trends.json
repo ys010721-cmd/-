@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-19 19:53:36",
+  "updated_at": "2026-12-19 20:18:04",
   "trends": [
     {
       "id": 1,
-      "keyword": "토트넘",
+      "keyword": "바르셀로나 대 레알 소시에",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,16 +13,16 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%ED%86%A0%ED%8A%B8%EB%84%98"
+          "url": "https://www.google.com/search?q=%EB%B0%94%EB%A5%B4%EC%85%80%EB%A1%9C%EB%82%98%20%EB%8C%80%20%EB%A0%88%EC%95%8C%20%EC%86%8C%EC%8B%9C%EC%97%90%EB%8B%A4%EB%93%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "토트넘",
+          "title": "바르셀로나 대 레알 소시에다드",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%ED%86%A0%ED%8A%B8%EB%84%98"
+          "url": "https://www.google.com/search?q=%EB%B0%94%EB%A5%B4%EC%85%80%EB%A1%9C%EB%82%98%20%EB%8C%80%20%EB%A0%88%EC%95%8C%20%EC%86%8C%EC%8B%9C%EC%97%90%EB%8B%A4%EB%93%9C"
         }
       ]
     },
@@ -78,7 +78,7 @@
     },
     {
       "id": 4,
-      "keyword": "리버풀 토트넘",
+      "keyword": "티비",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%A6%AC%EB%B2%84%ED%92%80%20%ED%86%A0%ED%8A%B8%EB%84%98"
+          "url": "https://www.google.com/search?q=%ED%8B%B0%EB%B9%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "리버풀 토트넘",
+          "title": "티비",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%A6%AC%EB%B2%84%ED%92%80%20%ED%86%A0%ED%8A%B8%EB%84%98"
+          "url": "https://www.google.com/search?q=%ED%8B%B0%EB%B9%84"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "티비",
+      "keyword": "리버풀 대 토트넘",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%ED%8B%B0%EB%B9%84"
+          "url": "https://www.google.com/search?q=%EB%A6%AC%EB%B2%84%ED%92%80%20%EB%8C%80%20%ED%86%A0%ED%8A%B8%EB%84%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "티비",
+          "title": "리버풀 대 토트넘",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%ED%8B%B0%EB%B9%84"
+          "url": "https://www.google.com/search?q=%EB%A6%AC%EB%B2%84%ED%92%80%20%EB%8C%80%20%ED%86%A0%ED%8A%B8%EB%84%98"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "리버풀 대 토트넘",
+      "keyword": "밀란 대 코모",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%A6%AC%EB%B2%84%ED%92%80%20%EB%8C%80%20%ED%86%A0%ED%8A%B8%EB%84%98"
+          "url": "https://www.google.com/search?q=%EB%B0%80%EB%9E%80%20%EB%8C%80%20%EC%BD%94%EB%AA%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "리버풀 대 토트넘",
+          "title": "밀란 대 코모",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%A6%AC%EB%B2%84%ED%92%80%20%EB%8C%80%20%ED%86%A0%ED%8A%B8%EB%84%98"
+          "url": "https://www.google.com/search?q=%EB%B0%80%EB%9E%80%20%EB%8C%80%20%EC%BD%94%EB%AA%A8"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "밀란 대 코모",
+      "keyword": "브렌트퍼드 fc 대 뉴캐슬",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,16 +163,16 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%B0%80%EB%9E%80%20%EB%8C%80%20%EC%BD%94%EB%AA%A8"
+          "url": "https://www.google.com/search?q=%EB%B8%8C%EB%A0%8C%ED%8A%B8%ED%8D%BC%EB%93%9C%20fc%20%EB%8C%80%20%EB%89%B4%EC%BA%90%EC%8A%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "밀란 대 코모",
+          "title": "브렌트퍼드 fc 대 뉴캐슬",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%B0%80%EB%9E%80%20%EB%8C%80%20%EC%BD%94%EB%AA%A8"
+          "url": "https://www.google.com/search?q=%EB%B8%8C%EB%A0%8C%ED%8A%B8%ED%8D%BC%EB%93%9C%20fc%20%EB%8C%80%20%EB%89%B4%EC%BA%90%EC%8A%AC"
         }
       ]
     },
@@ -303,7 +303,7 @@
     },
     {
       "id": 13,
-      "keyword": "김상환 헌재소장, ‘무분별",
+      "keyword": "민주당, 내일 탄핵 법률대",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1acVVITWJpaklaMXh0VjRfcUt3clhVaVBON2pRWnByZjlmdlctUEhEQ3VsRWhMbjloU0JUTnJkNm9yaXc2QUc2U3hMSXNUUmhlWXR2VkRxUjRQUdIBX0FVX3lxTE9lWnhCVE4tbnlnU2dVeEFESWNINm5qb3ZyRTlnVjVKeW1aUmRaTXRycGlOSkdxSDBTcXJWUE4xUWQ4WTM0SlRRNkdtYzg1M3BZYzh3d2Vjdld4c3p2XzUw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iNEg3MmdSZlNUXzU4azNaOHNyblAxSHpuTDYwN1ZFbnJkejlWWmV6eF9uM0JEQzdiZnkzdms5NjFiWmI2NHFPckloSlJieUZXcHc5T2JpUUgzSXM?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "김상환 헌재소장, ‘무분별한 탄핵소추 방지책’ 묻는 고교생에 “답변할 수 없는 상황”",
+          "title": "민주당, 내일 탄핵 법률대리인단 발표…“조희대, ‘전관예우 대리인단’ 선임”",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1acVVITWJpaklaMXh0VjRfcUt3clhVaVBON2pRWnByZjlmdlctUEhEQ3VsRWhMbjloU0JUTnJkNm9yaXc2QUc2U3hMSXNUUmhlWXR2VkRxUjRQUdIBX0FVX3lxTE9lWnhCVE4tbnlnU2dVeEFESWNINm5qb3ZyRTlnVjVKeW1aUmRaTXRycGlOSkdxSDBTcXJWUE4xUWQ4WTM0SlRRNkdtYzg1M3BZYzh3d2Vjdld4c3p2XzUw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iNEg3MmdSZlNUXzU4azNaOHNyblAxSHpuTDYwN1ZFbnJkejlWWmV6eF9uM0JEQzdiZnkzdms5NjFiWmI2NHFPckloSlJieUZXcHc5T2JpUUgzSXM?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "민주당, 내일 탄핵 법률대",
+      "keyword": "김민석 \"어려운 시기‥DJ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iNEg3MmdSZlNUXzU4azNaOHNyblAxSHpuTDYwN1ZFbnJkejlWWmV6eF9uM0JEQzdiZnkzdms5NjFiWmI2NHFPckloSlJieUZXcHc5T2JpUUgzSXM?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE44LTFJd1kzaGx4NkpZX1J6Mk1xY0V2UWpoQW9SYWxxdTU2V00tMW1NZFdDd2tHejFfNVJpdlRlVEVjYUZNQ0RIYzhNMEpCOHdVZF9HT3RsMXMtYk1CMUFVRGJCUUlhcnc1RndZNHRzdFNfQXhDRXpIZkt30gF6QVVfeXFMUF9vY3JXSDhZcUhjWlh6QThBWWFiMWZhUy0tQ2luQXNRVDdKUVhTMndaMVM2M0NXd2pBelBzV09NMTJ4SVZhLUxwOW1hVHVRUFozTTlhTjItWkN5VTZyX2RfZHRBeVV4YW9Rd1N0TlVRSUtITllfb3lWNkE?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "민주당, 내일 탄핵 법률대리인단 발표…“조희대, ‘전관예우 대리인단’ 선임”",
+          "title": "김민석 \"어려운 시기‥DJ 같은 지혜·단단함으로 헤쳐나가야\"",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iNEg3MmdSZlNUXzU4azNaOHNyblAxSHpuTDYwN1ZFbnJkejlWWmV6eF9uM0JEQzdiZnkzdms5NjFiWmI2NHFPckloSlJieUZXcHc5T2JpUUgzSXM?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE44LTFJd1kzaGx4NkpZX1J6Mk1xY0V2UWpoQW9SYWxxdTU2V00tMW1NZFdDd2tHejFfNVJpdlRlVEVjYUZNQ0RIYzhNMEpCOHdVZF9HT3RsMXMtYk1CMUFVRGJCUUlhcnc1RndZNHRzdFNfQXhDRXpIZkt30gF6QVVfeXFMUF9vY3JXSDhZcUhjWlh6QThBWWFiMWZhUy0tQ2luQXNRVDdKUVhTMndaMVM2M0NXd2pBelBzV09NMTJ4SVZhLUxwOW1hVHVRUFozTTlhTjItWkN5VTZyX2RfZHRBeVV4YW9Rd1N0TlVRSUtITllfb3lWNkE?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "김민석 \"어려운 시기‥DJ",
+      "keyword": "내일 더 춥다, 서울 아침",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE44LTFJd1kzaGx4NkpZX1J6Mk1xY0V2UWpoQW9SYWxxdTU2V00tMW1NZFdDd2tHejFfNVJpdlRlVEVjYUZNQ0RIYzhNMEpCOHdVZF9HT3RsMXMtYk1CMUFVRGJCUUlhcnc1RndZNHRzdFNfQXhDRXpIZkt30gF6QVVfeXFMUF9vY3JXSDhZcUhjWlh6QThBWWFiMWZhUy0tQ2luQXNRVDdKUVhTMndaMVM2M0NXd2pBelBzV09NMTJ4SVZhLUxwOW1hVHVRUFozTTlhTjItWkN5VTZyX2RfZHRBeVV4YW9Rd1N0TlVRSUtITllfb3lWNkE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBqX2NpZFAydUFJVzhFeG5nSVA1WjZrVXhFWnc2dUM1LVhia040LTVOWnJTdUZzNmtIVE1XTVNIWTF0NHRHRFhFWnBuYXctQXFsNUZXMEh6YWU0bHNwOVR3TmlXTXAzZ0NWeFE?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "김민석 \"어려운 시기‥DJ 같은 지혜·단단함으로 헤쳐나가야\"",
+          "title": "내일 더 춥다, 서울 아침 영하 6도…강원·경북에는 눈·비",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE44LTFJd1kzaGx4NkpZX1J6Mk1xY0V2UWpoQW9SYWxxdTU2V00tMW1NZFdDd2tHejFfNVJpdlRlVEVjYUZNQ0RIYzhNMEpCOHdVZF9HT3RsMXMtYk1CMUFVRGJCUUlhcnc1RndZNHRzdFNfQXhDRXpIZkt30gF6QVVfeXFMUF9vY3JXSDhZcUhjWlh6QThBWWFiMWZhUy0tQ2luQXNRVDdKUVhTMndaMVM2M0NXd2pBelBzV09NMTJ4SVZhLUxwOW1hVHVRUFozTTlhTjItWkN5VTZyX2RfZHRBeVV4YW9Rd1N0TlVRSUtITllfb3lWNkE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBqX2NpZFAydUFJVzhFeG5nSVA1WjZrVXhFWnc2dUM1LVhia040LTVOWnJTdUZzNmtIVE1XTVNIWTF0NHRHRFhFWnBuYXctQXFsNUZXMEh6YWU0bHNwOVR3TmlXTXAzZ0NWeFE?oc=5"
         }
       ]
     }
