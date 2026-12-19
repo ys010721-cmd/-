@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-19 09:25:38",
+  "updated_at": "2026-12-19 09:58:07",
   "trends": [
     {
       "id": 1,
-      "keyword": "sri lanka nati",
+      "keyword": "구성환",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=sri%20lanka%20national%20cricket%20team%20vs%20india%20national%20cricket%20team%20match%20scorecard"
+          "url": "https://www.google.com/search?q=%EA%B5%AC%EC%84%B1%ED%99%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "sri lanka national cricket team vs india national cricket team match scorecard",
+          "title": "구성환",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=sri%20lanka%20national%20cricket%20team%20vs%20india%20national%20cricket%20team%20match%20scorecard"
+          "url": "https://www.google.com/search?q=%EA%B5%AC%EC%84%B1%ED%99%98"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "sri lanka vs i",
+      "keyword": "sri lanka nati",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=sri%20lanka%20vs%20india"
+          "url": "https://www.google.com/search?q=sri%20lanka%20national%20cricket%20team%20vs%20india%20national%20cricket%20team%20match%20scorecard"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "sri lanka vs india",
+          "title": "sri lanka national cricket team vs india national cricket team match scorecard",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=sri%20lanka%20vs%20india"
+          "url": "https://www.google.com/search?q=sri%20lanka%20national%20cricket%20team%20vs%20india%20national%20cricket%20team%20match%20scorecard"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "수원 kt 대 창원 lg",
+      "keyword": "sri lanka vs i",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%88%98%EC%9B%90%20kt%20%EB%8C%80%20%EC%B0%BD%EC%9B%90%20lg"
+          "url": "https://www.google.com/search?q=sri%20lanka%20vs%20india"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "수원 kt 대 창원 lg",
+          "title": "sri lanka vs india",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%88%98%EC%9B%90%20kt%20%EB%8C%80%20%EC%B0%BD%EC%9B%90%20lg"
+          "url": "https://www.google.com/search?q=sri%20lanka%20vs%20india"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "대구 도시철도 1호선",
+      "keyword": "수원 kt 대 창원 lg",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B5%AC%20%EB%8F%84%EC%8B%9C%EC%B2%A0%EB%8F%84%201%ED%98%B8%EC%84%A0"
+          "url": "https://www.google.com/search?q=%EC%88%98%EC%9B%90%20kt%20%EB%8C%80%20%EC%B0%BD%EC%9B%90%20lg"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "대구 도시철도 1호선",
+          "title": "수원 kt 대 창원 lg",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B5%AC%20%EB%8F%84%EC%8B%9C%EC%B2%A0%EB%8F%84%201%ED%98%B8%EC%84%A0"
+          "url": "https://www.google.com/search?q=%EC%88%98%EC%9B%90%20kt%20%EB%8C%80%20%EC%B0%BD%EC%9B%90%20lg"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "메르스",
+      "keyword": "대구 도시철도 1호선",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%A9%94%EB%A5%B4%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B5%AC%20%EB%8F%84%EC%8B%9C%EC%B2%A0%EB%8F%84%201%ED%98%B8%EC%84%A0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "메르스",
+          "title": "대구 도시철도 1호선",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%A9%94%EB%A5%B4%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B5%AC%20%EB%8F%84%EC%8B%9C%EC%B2%A0%EB%8F%84%201%ED%98%B8%EC%84%A0"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "태양광 발전",
+      "keyword": "메르스",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%ED%83%9C%EC%96%91%EA%B4%91%20%EB%B0%9C%EC%A0%84"
+          "url": "https://www.google.com/search?q=%EB%A9%94%EB%A5%B4%EC%8A%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "태양광 발전",
+          "title": "메르스",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%ED%83%9C%EC%96%91%EA%B4%91%20%EB%B0%9C%EC%A0%84"
+          "url": "https://www.google.com/search?q=%EB%A9%94%EB%A5%B4%EC%8A%A4"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "치지직",
+      "keyword": "태양광 발전",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%B9%98%EC%A7%80%EC%A7%81"
+          "url": "https://www.google.com/search?q=%ED%83%9C%EC%96%91%EA%B4%91%20%EB%B0%9C%EC%A0%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "치지직",
+          "title": "태양광 발전",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%B9%98%EC%A7%80%EC%A7%81"
+          "url": "https://www.google.com/search?q=%ED%83%9C%EC%96%91%EA%B4%91%20%EB%B0%9C%EC%A0%84"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "방어진",
+      "keyword": "치지직",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%B0%A9%EC%96%B4%EC%A7%84"
+          "url": "https://www.google.com/search?q=%EC%B9%98%EC%A7%80%EC%A7%81"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "방어진",
+          "title": "치지직",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%B0%A9%EC%96%B4%EC%A7%84"
+          "url": "https://www.google.com/search?q=%EC%B9%98%EC%A7%80%EC%A7%81"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "서든어택",
+      "keyword": "방어진",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%84%9C%EB%93%A0%EC%96%B4%ED%83%9D"
+          "url": "https://www.google.com/search?q=%EB%B0%A9%EC%96%B4%EC%A7%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "서든어택",
+          "title": "방어진",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%84%9C%EB%93%A0%EC%96%B4%ED%83%9D"
+          "url": "https://www.google.com/search?q=%EB%B0%A9%EC%96%B4%EC%A7%84"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "테니스 선수",
+      "keyword": "서든어택",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%ED%85%8C%EB%8B%88%EC%8A%A4%20%EC%84%A0%EC%88%98"
+          "url": "https://www.google.com/search?q=%EC%84%9C%EB%93%A0%EC%96%B4%ED%83%9D"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "테니스 선수",
+          "title": "서든어택",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%ED%85%8C%EB%8B%88%EC%8A%A4%20%EC%84%A0%EC%88%98"
+          "url": "https://www.google.com/search?q=%EC%84%9C%EB%93%A0%EC%96%B4%ED%83%9D"
         }
       ]
     },
@@ -303,7 +303,7 @@
     },
     {
       "id": 13,
-      "keyword": "헌재소장, '무분별한 탄핵",
+      "keyword": "김민석 \"어려운 시기…DJ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ZenpmT2dUR3d2ck9Rd284MUpFWHFIeXo0ZktMYWdpVk1mWTZsWmV5dmdnXzJGV1hkQmtqb1dhUE00b3J2MzcyaGNQV2N0eFNfZWFTa3NUSU9WdFlnRXl5eEJtN1ZLT1RyM1NUTlJQdGNwTG1QVTNyQtIBeEFVX3lxTE5NV0hhLUdxYXFJamZxa2RqUWxFcUc1TXlBR2ZCOXRuR1M4LWJHVEFoaGNqSmxpb1VfUTdvYlRfRXhNa01mcGo3aVNBVXQwS0hCVy1VVzdHZlg3QVhFUmdTUDJVOGZ2MUJJM1ZhelBxYTdMQWt4N3VkeQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPMVBnNWRscVUxQmJ2NF9xMXZWSTRHaW0yTjFiektJNWhXLWJYMDZvbGQtcUF2akxJT01aNEZnR2Rfb2lXendGdVE0UGdZQ2xOUUdkUzB4ZU9UWXZCNHVLTDF5R0VGTjg?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "헌재소장, '무분별한 탄핵 방지제도 필요한가' 고교생 질문에 답변 피해",
+          "title": "김민석 \"어려운 시기…DJ 같은 지혜·단단함으로 문제 해결\"",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ZenpmT2dUR3d2ck9Rd284MUpFWHFIeXo0ZktMYWdpVk1mWTZsWmV5dmdnXzJGV1hkQmtqb1dhUE00b3J2MzcyaGNQV2N0eFNfZWFTa3NUSU9WdFlnRXl5eEJtN1ZLT1RyM1NUTlJQdGNwTG1QVTNyQtIBeEFVX3lxTE5NV0hhLUdxYXFJamZxa2RqUWxFcUc1TXlBR2ZCOXRuR1M4LWJHVEFoaGNqSmxpb1VfUTdvYlRfRXhNa01mcGo3aVNBVXQwS0hCVy1VVzdHZlg3QVhFUmdTUDJVOGZ2MUJJM1ZhelBxYTdMQWt4N3VkeQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPMVBnNWRscVUxQmJ2NF9xMXZWSTRHaW0yTjFiektJNWhXLWJYMDZvbGQtcUF2akxJT01aNEZnR2Rfb2lXendGdVE0UGdZQ2xOUUdkUzB4ZU9UWXZCNHVLTDF5R0VGTjg?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "하루 새 기온 7~9도 ‘",
+      "keyword": "헌재소장, '무분별한 탄핵",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZS2RwVms2dlFvMTduY0dkaFI2Q2Jlcm91VnRnTWtpSDRaQU1kSmJud1A2UWhtZzJwS2k4Yk5KYU5IcFN1ZEZwVkFieHJqQjRNTzhnZnFLVWNkdTdya2pnM2VTa3p2bjhJRGpUMA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ZenpmT2dUR3d2ck9Rd284MUpFWHFIeXo0ZktMYWdpVk1mWTZsWmV5dmdnXzJGV1hkQmtqb1dhUE00b3J2MzcyaGNQV2N0eFNfZWFTa3NUSU9WdFlnRXl5eEJtN1ZLT1RyM1NUTlJQdGNwTG1QVTNyQtIBeEFVX3lxTE5NV0hhLUdxYXFJamZxa2RqUWxFcUc1TXlBR2ZCOXRuR1M4LWJHVEFoaGNqSmxpb1VfUTdvYlRfRXhNa01mcGo3aVNBVXQwS0hCVy1VVzdHZlg3QVhFUmdTUDJVOGZ2MUJJM1ZhelBxYTdMQWt4N3VkeQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "하루 새 기온 7~9도 ‘뚝’…전국 영하권 추위",
+          "title": "헌재소장, '무분별한 탄핵 방지제도 필요한가' 고교생 질문에 답변 피해",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZS2RwVms2dlFvMTduY0dkaFI2Q2Jlcm91VnRnTWtpSDRaQU1kSmJud1A2UWhtZzJwS2k4Yk5KYU5IcFN1ZEZwVkFieHJqQjRNTzhnZnFLVWNkdTdya2pnM2VTa3p2bjhJRGpUMA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ZenpmT2dUR3d2ck9Rd284MUpFWHFIeXo0ZktMYWdpVk1mWTZsWmV5dmdnXzJGV1hkQmtqb1dhUE00b3J2MzcyaGNQV2N0eFNfZWFTa3NUSU9WdFlnRXl5eEJtN1ZLT1RyM1NUTlJQdGNwTG1QVTNyQtIBeEFVX3lxTE5NV0hhLUdxYXFJamZxa2RqUWxFcUc1TXlBR2ZCOXRuR1M4LWJHVEFoaGNqSmxpb1VfUTdvYlRfRXhNa01mcGo3aVNBVXQwS0hCVy1VVzdHZlg3QVhFUmdTUDJVOGZ2MUJJM1ZhelBxYTdMQWt4N3VkeQ?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "與, 이 대통령 ’강금실·",
+      "keyword": "[단독]美 “전작권, 조건",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtclRUYzFYckN4eXFURVpYZVdwbUN3YW9aY25jZDlSb0ZmUVN3NmJCVXpUOEEzU0NuQk1pTXB6X0JtUllXTVkzNTNYMXoxczVJMnVSUWNLekpEUlFYbDVPMGZjRkZpTlE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBDOE55dThndkhJeFFDSFVHcDBuMXdnLUxmMmFoMnplWk9rTkZ4bV9NVTJoWnpOWU1uYkdWN0JqMFYtMERnXzZ2WUliYm94Nml3cGJKb3lDUHZ2S2xpM1ZVc19OUGN5OFVJMG5xNzV4MzZxMzBGdGNj0gFmQVVfeXFMTWU2eUloSzhjWTJaRWNfRGxUcDBaaGk4V3dCb1VCNTc3UFE5ZHl4Ql9MNmV2M2F3aWtzVFgwbGxWRUl1SDRzRWJULW5JQTFUVGdSWjk0anZHTE9xR2FXTkc5SHUtZDV3?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "與, 이 대통령 ’강금실·홍익표 임명’에 “환영…성과 기대“",
+          "title": "[단독]美 “전작권, 조건 충족돼야 전환”… 韓 “시기 이견 없다”와 온도차",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtclRUYzFYckN4eXFURVpYZVdwbUN3YW9aY25jZDlSb0ZmUVN3NmJCVXpUOEEzU0NuQk1pTXB6X0JtUllXTVkzNTNYMXoxczVJMnVSUWNLekpEUlFYbDVPMGZjRkZpTlE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBDOE55dThndkhJeFFDSFVHcDBuMXdnLUxmMmFoMnplWk9rTkZ4bV9NVTJoWnpOWU1uYkdWN0JqMFYtMERnXzZ2WUliYm94Nml3cGJKb3lDUHZ2S2xpM1ZVc19OUGN5OFVJMG5xNzV4MzZxMzBGdGNj0gFmQVVfeXFMTWU2eUloSzhjWTJaRWNfRGxUcDBaaGk4V3dCb1VCNTc3UFE5ZHl4Ql9MNmV2M2F3aWtzVFgwbGxWRUl1SDRzRWJULW5JQTFUVGdSWjk0anZHTE9xR2FXTkc5SHUtZDV3?oc=5"
         }
       ]
     }
