@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-19 07:37:56",
+  "updated_at": "2026-12-19 08:15:52",
   "trends": [
     {
       "id": 1,
-      "keyword": "홍창기 응원가",
+      "keyword": "태양광 발전",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%ED%99%8D%EC%B0%BD%EA%B8%B0%20%EC%9D%91%EC%9B%90%EA%B0%80"
+          "url": "https://www.google.com/search?q=%ED%83%9C%EC%96%91%EA%B4%91%20%EB%B0%9C%EC%A0%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "홍창기 응원가",
+          "title": "태양광 발전",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%ED%99%8D%EC%B0%BD%EA%B8%B0%20%EC%9D%91%EC%9B%90%EA%B0%80"
+          "url": "https://www.google.com/search?q=%ED%83%9C%EC%96%91%EA%B4%91%20%EB%B0%9C%EC%A0%84"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "정년",
+      "keyword": "치지직",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%A0%95%EB%85%84"
+          "url": "https://www.google.com/search?q=%EC%B9%98%EC%A7%80%EC%A7%81"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "정년",
+          "title": "치지직",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%A0%95%EB%85%84"
+          "url": "https://www.google.com/search?q=%EC%B9%98%EC%A7%80%EC%A7%81"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "kbl",
+      "keyword": "방어진",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=kbl"
+          "url": "https://www.google.com/search?q=%EB%B0%A9%EC%96%B4%EC%A7%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "kbl",
+          "title": "방어진",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=kbl"
+          "url": "https://www.google.com/search?q=%EB%B0%A9%EC%96%B4%EC%A7%84"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "헌법재판소",
+      "keyword": "서든어택",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%ED%97%8C%EB%B2%95%EC%9E%AC%ED%8C%90%EC%86%8C"
+          "url": "https://www.google.com/search?q=%EC%84%9C%EB%93%A0%EC%96%B4%ED%83%9D"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "헌법재판소",
+          "title": "서든어택",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%ED%97%8C%EB%B2%95%EC%9E%AC%ED%8C%90%EC%86%8C"
+          "url": "https://www.google.com/search?q=%EC%84%9C%EB%93%A0%EC%96%B4%ED%83%9D"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "양산 도시철도",
+      "keyword": "테니스 선수",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%96%91%EC%82%B0%20%EB%8F%84%EC%8B%9C%EC%B2%A0%EB%8F%84"
+          "url": "https://www.google.com/search?q=%ED%85%8C%EB%8B%88%EC%8A%A4%20%EC%84%A0%EC%88%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "양산 도시철도",
+          "title": "테니스 선수",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%96%91%EC%82%B0%20%EB%8F%84%EC%8B%9C%EC%B2%A0%EB%8F%84"
+          "url": "https://www.google.com/search?q=%ED%85%8C%EB%8B%88%EC%8A%A4%20%EC%84%A0%EC%88%98"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "두산 베어스",
+      "keyword": "홍창기 응원가",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%91%90%EC%82%B0%20%EB%B2%A0%EC%96%B4%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%ED%99%8D%EC%B0%BD%EA%B8%B0%20%EC%9D%91%EC%9B%90%EA%B0%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "두산 베어스",
+          "title": "홍창기 응원가",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%91%90%EC%82%B0%20%EB%B2%A0%EC%96%B4%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%ED%99%8D%EC%B0%BD%EA%B8%B0%20%EC%9D%91%EC%9B%90%EA%B0%80"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "오은영",
+      "keyword": "정년",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%98%A4%EC%9D%80%EC%98%81"
+          "url": "https://www.google.com/search?q=%EC%A0%95%EB%85%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "오은영",
+          "title": "정년",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%98%A4%EC%9D%80%EC%98%81"
+          "url": "https://www.google.com/search?q=%EC%A0%95%EB%85%84"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "서울 sk 대 원주 db",
+      "keyword": "헌법재판소",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%84%9C%EC%9A%B8%20sk%20%EB%8C%80%20%EC%9B%90%EC%A3%BC%20db"
+          "url": "https://www.google.com/search?q=%ED%97%8C%EB%B2%95%EC%9E%AC%ED%8C%90%EC%86%8C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "서울 sk 대 원주 db",
+          "title": "헌법재판소",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%84%9C%EC%9A%B8%20sk%20%EB%8C%80%20%EC%9B%90%EC%A3%BC%20db"
+          "url": "https://www.google.com/search?q=%ED%97%8C%EB%B2%95%EC%9E%AC%ED%8C%90%EC%86%8C"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "부산 kcc 대 울산 현대",
+      "keyword": "양산 도시철도",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%B6%80%EC%82%B0%20kcc%20%EB%8C%80%20%EC%9A%B8%EC%82%B0%20%ED%98%84%EB%8C%80%EB%AA%A8%EB%B9%84%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EC%96%91%EC%82%B0%20%EB%8F%84%EC%8B%9C%EC%B2%A0%EB%8F%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "부산 kcc 대 울산 현대모비스",
+          "title": "양산 도시철도",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%B6%80%EC%82%B0%20kcc%20%EB%8C%80%20%EC%9A%B8%EC%82%B0%20%ED%98%84%EB%8C%80%EB%AA%A8%EB%B9%84%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EC%96%91%EC%82%B0%20%EB%8F%84%EC%8B%9C%EC%B2%A0%EB%8F%84"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "다크 웹",
+      "keyword": "두산 베어스",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,141 +238,141 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%8B%A4%ED%81%AC%20%EC%9B%B9"
+          "url": "https://www.google.com/search?q=%EB%91%90%EC%82%B0%20%EB%B2%A0%EC%96%B4%EC%8A%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "다크 웹",
+          "title": "두산 베어스",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%8B%A4%ED%81%AC%20%EC%9B%B9"
+          "url": "https://www.google.com/search?q=%EB%91%90%EC%82%B0%20%EB%B2%A0%EC%96%B4%EC%8A%A4"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "골프 대신 ‘라이브러리 바",
+      "keyword": "ë ì¤ë°ì´",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "naver": 67
+        "x": 67
       },
       "badges": [
         {
-          "site": "naver",
-          "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1uVjgxblpuVXhqZzZvcGFGVGhsaHgtTVkxdmNwanliRy11RWtyLVdjZW91WGRsZG5XOVFCSThzellhUFJYSEFzbGs5Um1EZmtXMVVWbFNpMG9zczBzVzl3NUtVN3ZobUxzX0Vn?oc=5"
+          "site": "x",
+          "label": "X 트렌드 1위",
+          "url": "https://x.com/search?q=%C3%AB%C2%91%C2%A0%C3%AC%C2%8A%C2%A4%C3%AB%C2%8D%C2%B0%C3%AC%C2%9D%C2%B4"
         }
       ],
       "posts": [
         {
-          "site": "naver",
-          "board": "네이버·뉴스 1위",
-          "title": "골프 대신 ‘라이브러리 바’…한미, 트럼프 사적 공간서 ‘즉흥 회담’",
-          "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1uVjgxblpuVXhqZzZvcGFGVGhsaHgtTVkxdmNwanliRy11RWtyLVdjZW91WGRsZG5XOVFCSThzellhUFJYSEFzbGs5Um1EZmtXMVVWbFNpMG9zczBzVzl3NUtVN3ZobUxzX0Vn?oc=5"
+          "site": "x",
+          "board": "X 트렌드 1위",
+          "title": "ë ì¤ë°ì´",
+          "meta": "X 트렌드 1위",
+          "url": "https://x.com/search?q=%C3%AB%C2%91%C2%A0%C3%AC%C2%8A%C2%A4%C3%AB%C2%8D%C2%B0%C3%AC%C2%9D%C2%B4"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "주말 내내 추위···일요일",
+      "keyword": "#Our_Winter_Yo",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "naver": 64
+        "x": 64
       },
       "badges": [
         {
-          "site": "naver",
-          "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10akY4cl85R280dmFwOWl6WFREaU1IWkdKMmY2dm9falVFSjQ0emgwOGUzeWo0c0RGYldRRnF1OWtXOVBRYzQxY0FDNTNXRWhiSlZUMmpDSFJEQdIBX0FVX3lxTE4zNkpka0NjRnBOaFFDSnprR19JMUI0TXBVM1h6SFNjU1kzZnYwc0N3WmN2RXlxY1dCR2dhMmVPQVdTSmVud2xPR0NmUUpqTlhtMFFaT1N4bFFjR0RKUlE4?oc=5"
+          "site": "x",
+          "label": "X 트렌드 2위",
+          "url": "https://x.com/search?q=%23Our_Winter_YoungK"
         }
       ],
       "posts": [
         {
-          "site": "naver",
-          "board": "네이버·뉴스 2위",
-          "title": "주말 내내 추위···일요일 수도권 제외 전국 곳곳 비·눈",
-          "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10akY4cl85R280dmFwOWl6WFREaU1IWkdKMmY2dm9falVFSjQ0emgwOGUzeWo0c0RGYldRRnF1OWtXOVBRYzQxY0FDNTNXRWhiSlZUMmpDSFJEQdIBX0FVX3lxTE4zNkpka0NjRnBOaFFDSnprR19JMUI0TXBVM1h6SFNjU1kzZnYwc0N3WmN2RXlxY1dCR2dhMmVPQVdTSmVud2xPR0NmUUpqTlhtMFFaT1N4bFFjR0RKUlE4?oc=5"
+          "site": "x",
+          "board": "X 트렌드 2위",
+          "title": "#Our_Winter_YoungK",
+          "meta": "X 트렌드 2위",
+          "url": "https://x.com/search?q=%23Our_Winter_YoungK"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "고교생 \"탄핵 남용 막으려",
+      "keyword": "ê¼¬ë¤ 1813",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "naver": 61
+        "x": 61
       },
       "badges": [
         {
-          "site": "naver",
-          "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdUFOQXR3a2lvb3hOaW4xbHRzU0Y4TWsyd0ZVZ2ZhTnpLSTQxRDU1OHgtcVU0QmtNNE5Wbmt1aURtN2gzRi1HeXgwOGEtOU1EOE9UQ3VlS3N2d0d0dWZwUkQ0S1poZ0luRVNEQ1ZPckRFNGlid3U2eTFGWURxMG9fQWVKa2xFOUk?oc=5"
+          "site": "x",
+          "label": "X 트렌드 3위",
+          "url": "https://x.com/search?q=%C3%AA%C2%BC%C2%AC%C3%AB%C2%93%C2%A4%201813"
         }
       ],
       "posts": [
         {
-          "site": "naver",
-          "board": "네이버·뉴스 3위",
-          "title": "고교생 \"탄핵 남용 막으려면?\"… 김상환 헌재소장 답변 피했다",
-          "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdUFOQXR3a2lvb3hOaW4xbHRzU0Y4TWsyd0ZVZ2ZhTnpLSTQxRDU1OHgtcVU0QmtNNE5Wbmt1aURtN2gzRi1HeXgwOGEtOU1EOE9UQ3VlS3N2d0d0dWZwUkQ0S1poZ0luRVNEQ1ZPckRFNGlid3U2eTFGWURxMG9fQWVKa2xFOUk?oc=5"
+          "site": "x",
+          "board": "X 트렌드 3위",
+          "title": "ê¼¬ë¤ 1813",
+          "meta": "X 트렌드 3위",
+          "url": "https://x.com/search?q=%C3%AA%C2%BC%C2%AC%C3%AB%C2%93%C2%A4%201813"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "체면구긴 與 … 野 자중지",
+      "keyword": "#ê²¨ì¸ì_ì ",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "naver": 58
+        "x": 58
       },
       "badges": [
         {
-          "site": "naver",
-          "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BcWNycnhmOEp1XzBVV1E1LUljaGQ2TmlsRUY5VDZQWGxMTjdiMUhuU2o0TWpGN1VmMkJ3dHkwN3V2R3MtcmxFQXVEZEMwS3M1eWRlQTRR?oc=5"
+          "site": "x",
+          "label": "X 트렌드 4위",
+          "url": "https://x.com/search?q=%23%C3%AA%C2%B2%C2%A8%C3%AC%C2%9A%C2%B8%C3%AC%C2%9D%C2%98_%C3%AC%C2%84%C2%A0%C3%AB%C2%AC%C2%BC_%C3%AC%C2%98%C2%81%C3%AC%C2%BC%C2%80%C3%AC%C2%9D%C2%B4"
         }
       ],
       "posts": [
         {
-          "site": "naver",
-          "board": "네이버·뉴스 4위",
-          "title": "체면구긴 與 … 野 자중지란에도 지지율 밀려",
-          "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BcWNycnhmOEp1XzBVV1E1LUljaGQ2TmlsRUY5VDZQWGxMTjdiMUhuU2o0TWpGN1VmMkJ3dHkwN3V2R3MtcmxFQXVEZEMwS3M1eWRlQTRR?oc=5"
+          "site": "x",
+          "board": "X 트렌드 4위",
+          "title": "#ê²¨ì¸ì_ì ë¬¼_ìì¼ì´",
+          "meta": "X 트렌드 4위",
+          "url": "https://x.com/search?q=%23%C3%AA%C2%B2%C2%A8%C3%AC%C2%9A%C2%B8%C3%AC%C2%9D%C2%98_%C3%AC%C2%84%C2%A0%C3%AB%C2%AC%C2%BC_%C3%AC%C2%98%C2%81%C3%AC%C2%BC%C2%80%C3%AC%C2%9D%C2%B4"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "2200명이 외친 ‘자유·",
+      "keyword": "ì£¼íë¯¸êµ°",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "naver": 55
+        "x": 55
       },
       "badges": [
         {
-          "site": "naver",
-          "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObUtnXzFfdFFiM3pzYU9VNS16THpSMGIwME9kQXZ2TnU0SkRELTRSUXZpTGJZcU1lbXlpeWRtYzNzQWpwbEJLSk4tV2Y0SXZXZkJQa0NNNDJka2NvdXh4U09fU2NzNVlKTmxYdjY4MG5CZFNqZUpRZVNzYXNSOWpHSk5MRzZfR1E?oc=5"
+          "site": "x",
+          "label": "X 트렌드 5위",
+          "url": "https://x.com/search?q=%C3%AC%C2%A3%C2%BC%C3%AD%C2%95%C2%9C%C3%AB%C2%AF%C2%B8%C3%AA%C2%B5%C2%B0"
         }
       ],
       "posts": [
         {
-          "site": "naver",
-          "board": "네이버·뉴스 5위",
-          "title": "2200명이 외친 ‘자유·정의·진리’... 고대생들 9시간, 고개 숙인 정치",
-          "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObUtnXzFfdFFiM3pzYU9VNS16THpSMGIwME9kQXZ2TnU0SkRELTRSUXZpTGJZcU1lbXlpeWRtYzNzQWpwbEJLSk4tV2Y0SXZXZkJQa0NNNDJka2NvdXh4U09fU2NzNVlKTmxYdjY4MG5CZFNqZUpRZVNzYXNSOWpHSk5MRzZfR1E?oc=5"
+          "site": "x",
+          "board": "X 트렌드 5위",
+          "title": "ì£¼íë¯¸êµ°",
+          "meta": "X 트렌드 5위",
+          "url": "https://x.com/search?q=%C3%AC%C2%A3%C2%BC%C3%AD%C2%95%C2%9C%C3%AB%C2%AF%C2%B8%C3%AA%C2%B5%C2%B0"
         }
       ]
     }
