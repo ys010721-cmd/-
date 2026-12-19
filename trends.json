@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 16:50:47",
+  "updated_at": "2026-12-19 17:17:17",
   "trends": [
     {
       "id": 1,
@@ -28,7 +28,7 @@
     },
     {
       "id": 2,
-      "keyword": "엄지성",
+      "keyword": "남현희",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%97%84%EC%A7%80%EC%84%B1"
+          "url": "https://www.google.com/search?q=%EB%82%A8%ED%98%84%ED%9D%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "엄지성",
+          "title": "남현희",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%97%84%EC%A7%80%EC%84%B1"
+          "url": "https://www.google.com/search?q=%EB%82%A8%ED%98%84%ED%9D%AC"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "남현희",
+      "keyword": "엄지성",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,16 +63,16 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%82%A8%ED%98%84%ED%9D%AC"
+          "url": "https://www.google.com/search?q=%EC%97%84%EC%A7%80%EC%84%B1"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "남현희",
+          "title": "엄지성",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%82%A8%ED%98%84%ED%9D%AC"
+          "url": "https://www.google.com/search?q=%EC%97%84%EC%A7%80%EC%84%B1"
         }
       ]
     },
@@ -253,7 +253,7 @@
     },
     {
       "id": 11,
-      "keyword": "한·미 정상회담에 여당 “",
+      "keyword": "핵잠·전작권 ‘속도’ 공감",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5mSDVpRTZReVowc201VDBILWNOS2tCVDQxTTl6S043cUtudVVQQW9lN21oOFBXTXFEQ1ZtUDBXald1MVdZWjdoejlhLS1EeE4xQ2xTbW9jaXdwdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5rbmM5SE44Mkd0WHh1cGVHV0VRUklQREZxSTJPNmkxd1dka3B6eWhuMnNZT3Bzd3pBelh3U3ZHeWUzN3RJTFh4dEJrTkU0VUc1dkJMUThEZUlGLTk3OEhKWXdaVkV4MU1mUzNn?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "한·미 정상회담에 여당 “핵잠·원자력·조선 등 경제·안보 협력 구체화”",
+          "title": "핵잠·전작권 ‘속도’ 공감했지만, 트럼프, ‘무역적자’ 새 청구서 내밀었다",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5mSDVpRTZReVowc201VDBILWNOS2tCVDQxTTl6S043cUtudVVQQW9lN21oOFBXTXFEQ1ZtUDBXald1MVdZWjdoejlhLS1EeE4xQ2xTbW9jaXdwdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5rbmM5SE44Mkd0WHh1cGVHV0VRUklQREZxSTJPNmkxd1dka3B6eWhuMnNZT3Bzd3pBelh3U3ZHeWUzN3RJTFh4dEJrTkU0VUc1dkJMUThEZUlGLTk3OEhKWXdaVkV4MU1mUzNn?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "시국선언 넘어 광장으로 나",
+      "keyword": "내일 더 춥다, 서울 아침",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,16 +288,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBYUUNucEppT0FfNU5YaUVfMWtZYWk3SmZqQ3RFdnQwZExUb1NyZ2dGQnBHdUJlbENjdmk3d1AyN2d5NVVyV1VON29Gd0JnU01ZOWVOUy0takJvRTFNMk1OeTA3bGtyelRrQkNOaGx1QWFOcDFIMllR0gFmQVVfeXFMUG1lNzhydUxRQk15aVdfdS0xVC0yTDc1cGFNTHQ0Q0VZVlA4eTl2YUtHWVZKOXkzQUIyY2R0Mjh0blZVN290cGMzR0tuQ21mckx2WHNiN3RWclVvdGN4WVlER0FSWkhB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBqX2NpZFAydUFJVzhFeG5nSVA1WjZrVXhFWnc2dUM1LVhia040LTVOWnJTdUZzNmtIVE1XTVNIWTF0NHRHRFhFWnBuYXctQXFsNUZXMEh6YWU0bHNwOVR3TmlXTXAzZ0NWeFE?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "시국선언 넘어 광장으로 나오는 학생들…與 우려가 현실로",
+          "title": "내일 더 춥다, 서울 아침 영하 6도…강원·경북에는 눈·비",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBYUUNucEppT0FfNU5YaUVfMWtZYWk3SmZqQ3RFdnQwZExUb1NyZ2dGQnBHdUJlbENjdmk3d1AyN2d5NVVyV1VON29Gd0JnU01ZOWVOUy0takJvRTFNMk1OeTA3bGtyelRrQkNOaGx1QWFOcDFIMllR0gFmQVVfeXFMUG1lNzhydUxRQk15aVdfdS0xVC0yTDc1cGFNTHQ0Q0VZVlA4eTl2YUtHWVZKOXkzQUIyY2R0Mjh0blZVN290cGMzR0tuQ21mckx2WHNiN3RWclVvdGN4WVlER0FSWkhB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBqX2NpZFAydUFJVzhFeG5nSVA1WjZrVXhFWnc2dUM1LVhia040LTVOWnJTdUZzNmtIVE1XTVNIWTF0NHRHRFhFWnBuYXctQXFsNUZXMEh6YWU0bHNwOVR3TmlXTXAzZ0NWeFE?oc=5"
         }
       ]
     },
@@ -328,7 +328,7 @@
     },
     {
       "id": 14,
-      "keyword": "내일 더 춥다, 서울 아침",
+      "keyword": "시국선언 넘어 광장으로 나",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,16 +338,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBqX2NpZFAydUFJVzhFeG5nSVA1WjZrVXhFWnc2dUM1LVhia040LTVOWnJTdUZzNmtIVE1XTVNIWTF0NHRHRFhFWnBuYXctQXFsNUZXMEh6YWU0bHNwOVR3TmlXTXAzZ0NWeFE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBYUUNucEppT0FfNU5YaUVfMWtZYWk3SmZqQ3RFdnQwZExUb1NyZ2dGQnBHdUJlbENjdmk3d1AyN2d5NVVyV1VON29Gd0JnU01ZOWVOUy0takJvRTFNMk1OeTA3bGtyelRrQkNOaGx1QWFOcDFIMllR0gFmQVVfeXFMUG1lNzhydUxRQk15aVdfdS0xVC0yTDc1cGFNTHQ0Q0VZVlA4eTl2YUtHWVZKOXkzQUIyY2R0Mjh0blZVN290cGMzR0tuQ21mckx2WHNiN3RWclVvdGN4WVlER0FSWkhB?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "내일 더 춥다, 서울 아침 영하 6도…강원·경북에는 눈·비",
+          "title": "시국선언 넘어 광장으로 나오는 학생들…與 우려가 현실로",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBqX2NpZFAydUFJVzhFeG5nSVA1WjZrVXhFWnc2dUM1LVhia040LTVOWnJTdUZzNmtIVE1XTVNIWTF0NHRHRFhFWnBuYXctQXFsNUZXMEh6YWU0bHNwOVR3TmlXTXAzZ0NWeFE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBYUUNucEppT0FfNU5YaUVfMWtZYWk3SmZqQ3RFdnQwZExUb1NyZ2dGQnBHdUJlbENjdmk3d1AyN2d5NVVyV1VON29Gd0JnU01ZOWVOUy0takJvRTFNMk1OeTA3bGtyelRrQkNOaGx1QWFOcDFIMllR0gFmQVVfeXFMUG1lNzhydUxRQk15aVdfdS0xVC0yTDc1cGFNTHQ0Q0VZVlA4eTl2YUtHWVZKOXkzQUIyY2R0Mjh0blZVN290cGMzR0tuQ21mckx2WHNiN3RWclVvdGN4WVlER0FSWkhB?oc=5"
         }
       ]
     },
