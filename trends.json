@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-19 00:14:07",
+  "updated_at": "2026-12-19 01:15:09",
   "trends": [
     {
       "id": 1,
-      "keyword": "kt",
+      "keyword": "설인아",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=kt"
+          "url": "https://www.google.com/search?q=%EC%84%A4%EC%9D%B8%EC%95%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "kt",
+          "title": "설인아",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=kt"
+          "url": "https://www.google.com/search?q=%EC%84%A4%EC%9D%B8%EC%95%84"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "2025 kbs 연예대상",
+      "keyword": "전북특별자치도교육청",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=2025%20kbs%20%EC%97%B0%EC%98%88%EB%8C%80%EC%83%81"
+          "url": "https://www.google.com/search?q=%EC%A0%84%EB%B6%81%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%EA%B5%90%EC%9C%A1%EC%B2%AD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "2025 kbs 연예대상",
+          "title": "전북특별자치도교육청",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=2025%20kbs%20%EC%97%B0%EC%98%88%EB%8C%80%EC%83%81"
+          "url": "https://www.google.com/search?q=%EC%A0%84%EB%B6%81%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%EA%B5%90%EC%9C%A1%EC%B2%AD"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "한국배구연맹",
+      "keyword": "박기량",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EB%B0%B0%EA%B5%AC%EC%97%B0%EB%A7%B9"
+          "url": "https://www.google.com/search?q=%EB%B0%95%EA%B8%B0%EB%9F%89"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "한국배구연맹",
+          "title": "박기량",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EB%B0%B0%EA%B5%AC%EC%97%B0%EB%A7%B9"
+          "url": "https://www.google.com/search?q=%EB%B0%95%EA%B8%B0%EB%9F%89"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "이현중",
+      "keyword": "함양울산고속도로",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%ED%98%84%EC%A4%91"
+          "url": "https://www.google.com/search?q=%ED%95%A8%EC%96%91%EC%9A%B8%EC%82%B0%EA%B3%A0%EC%86%8D%EB%8F%84%EB%A1%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "이현중",
+          "title": "함양울산고속도로",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%ED%98%84%EC%A4%91"
+          "url": "https://www.google.com/search?q=%ED%95%A8%EC%96%91%EC%9A%B8%EC%82%B0%EA%B3%A0%EC%86%8D%EB%8F%84%EB%A1%9C"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "매일경제신문",
+      "keyword": "대구광역시",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%A7%A4%EC%9D%BC%EA%B2%BD%EC%A0%9C%EC%8B%A0%EB%AC%B8"
+          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "매일경제신문",
+          "title": "대구광역시",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%A7%A4%EC%9D%BC%EA%B2%BD%EC%A0%9C%EC%8B%A0%EB%AC%B8"
+          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "안재현",
+      "keyword": "버스",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%95%88%EC%9E%AC%ED%98%84"
+          "url": "https://www.google.com/search?q=%EB%B2%84%EC%8A%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "안재현",
+          "title": "버스",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%95%88%EC%9E%AC%ED%98%84"
+          "url": "https://www.google.com/search?q=%EB%B2%84%EC%8A%A4"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "연금",
+      "keyword": "정치",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%97%B0%EA%B8%88"
+          "url": "https://www.google.com/search?q=%EC%A0%95%EC%B9%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "연금",
+          "title": "정치",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%97%B0%EA%B8%88"
+          "url": "https://www.google.com/search?q=%EC%A0%95%EC%B9%98"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "한준호",
+      "keyword": "kt",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EC%A4%80%ED%98%B8"
+          "url": "https://www.google.com/search?q=kt"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "한준호",
+          "title": "kt",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EC%A4%80%ED%98%B8"
+          "url": "https://www.google.com/search?q=kt"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "s&p 500",
+      "keyword": "2025 kbs 연예대상",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=s%26p%20500"
+          "url": "https://www.google.com/search?q=2025%20kbs%20%EC%97%B0%EC%98%88%EB%8C%80%EC%83%81"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "s&p 500",
+          "title": "2025 kbs 연예대상",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=s%26p%20500"
+          "url": "https://www.google.com/search?q=2025%20kbs%20%EC%97%B0%EC%98%88%EB%8C%80%EC%83%81"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "개",
+      "keyword": "이현중",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,141 +238,141 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EA%B0%9C"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%ED%98%84%EC%A4%91"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "개",
+          "title": "이현중",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EA%B0%9C"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%ED%98%84%EC%A4%91"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "ì¤íìì¬",
+      "keyword": "트럼프 “무역적자 용납 못",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "x": 67
+        "naver": 67
       },
       "badges": [
         {
-          "site": "x",
-          "label": "X 트렌드 1위",
-          "url": "https://x.com/search?q=%C3%AC%C2%98%C2%A4%C3%AD%C2%95%C2%98%C3%AC%C2%9A%C2%98%C3%AC%C2%82%C2%AC"
+          "site": "naver",
+          "label": "네이버·뉴스 1위",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YQWNQNmdaY0t3YS1WU0t3cDVBMnZDZ09rYzRRc2N4QjJWT0kzZWxxYkhfNlF5RFFKVVVydnEwUG00RGUxMWFuZmJGZDVFYlBNV0hSVjZaaWZVdUE2U3d5bG9oVUJmNUgwcldMM1FFbw?oc=5"
         }
       ],
       "posts": [
         {
-          "site": "x",
-          "board": "X 트렌드 1위",
-          "title": "ì¤íìì¬",
-          "meta": "X 트렌드 1위",
-          "url": "https://x.com/search?q=%C3%AC%C2%98%C2%A4%C3%AD%C2%95%C2%98%C3%AC%C2%9A%C2%98%C3%AC%C2%82%C2%AC"
+          "site": "naver",
+          "board": "네이버·뉴스 1위",
+          "title": "트럼프 “무역적자 용납 못 해”…주한미군 철수 가능성 시사",
+          "meta": "네이버·뉴스 1위",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YQWNQNmdaY0t3YS1WU0t3cDVBMnZDZ09rYzRRc2N4QjJWT0kzZWxxYkhfNlF5RFFKVVVydnEwUG00RGUxMWFuZmJGZDVFYlBNV0hSVjZaaWZVdUE2U3d5bG9oVUJmNUgwcldMM1FFbw?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "ë¬´ì­ì ì",
+      "keyword": "핫팩 쥐고 광장 지킨 고대",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "x": 64
+        "naver": 64
       },
       "badges": [
         {
-          "site": "x",
-          "label": "X 트렌드 2위",
-          "url": "https://x.com/search?q=%C3%AB%C2%AC%C2%B4%C3%AC%C2%97%C2%AD%C3%AC%C2%A0%C2%81%C3%AC%C2%9E%C2%90"
+          "site": "naver",
+          "label": "네이버·뉴스 2위",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZldHRU1lRzlNak45aFh6WnB1UVhuQktaTlctSmRLWmkwblFRblJkRE90Ny01U0ZMSVd2cVphM1N4MHUwSjJDUHZmZl9aWkJZVE5mcUNDdTZhV0pIVm51WnR2RkVEdG8zOGhwamJucC1xYWlib0kwRjJuVlAteUNTclZaWFJLNXd2MUNIZDFaVnc?oc=5"
         }
       ],
       "posts": [
         {
-          "site": "x",
-          "board": "X 트렌드 2위",
-          "title": "ë¬´ì­ì ì",
-          "meta": "X 트렌드 2위",
-          "url": "https://x.com/search?q=%C3%AB%C2%AC%C2%B4%C3%AC%C2%97%C2%AD%C3%AC%C2%A0%C2%81%C3%AC%C2%9E%C2%90"
+          "site": "naver",
+          "board": "네이버·뉴스 2위",
+          "title": "핫팩 쥐고 광장 지킨 고대 학생들… 찬반 의견에 똑같이 박수 보냈다",
+          "meta": "네이버·뉴스 2위",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZldHRU1lRzlNak45aFh6WnB1UVhuQktaTlctSmRLWmkwblFRblJkRE90Ny01U0ZMSVd2cVphM1N4MHUwSjJDUHZmZl9aWkJZVE5mcUNDdTZhV0pIVm51WnR2RkVEdG8zOGhwamJucC1xYWlib0kwRjJuVlAteUNTclZaWFJLNXd2MUNIZDFaVnc?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "#Our_Winter_Yo",
+      "keyword": "‘조희대 탄핵’ 공론장 연",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "x": 61
+        "naver": 61
       },
       "badges": [
         {
-          "site": "x",
-          "label": "X 트렌드 3위",
-          "url": "https://x.com/search?q=%23Our_Winter_YoungK"
+          "site": "naver",
+          "label": "네이버·뉴스 3위",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5MnpPeUM0NGpuSW1HREd0cTlLYm1tUExIWHUtWnFNQWhReVZDRzFnYzFsVmpEWGlSX1VaR1JpUF92N3FrSWJBY0t0VGVjSXFSUnpGLVhPWXVKQdIBX0FVX3lxTE5rUGhoU1o5cXY2STg0SHJlQ2FpSGJUQUtlaFpWWV9vclhqWkt4RlZHc25OSjlZazAzYXJYWTJIMjY3ZlRsbDhzc1p1cHNfYnJuMzVIM0IwNm5SNTNuOE00?oc=5"
         }
       ],
       "posts": [
         {
-          "site": "x",
-          "board": "X 트렌드 3위",
-          "title": "#Our_Winter_YoungK",
-          "meta": "X 트렌드 3위",
-          "url": "https://x.com/search?q=%23Our_Winter_YoungK"
+          "site": "naver",
+          "board": "네이버·뉴스 3위",
+          "title": "‘조희대 탄핵’ 공론장 연 이화여대, “탄핵소추 규탄” 직행한 고려대",
+          "meta": "네이버·뉴스 3위",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5MnpPeUM0NGpuSW1HREd0cTlLYm1tUExIWHUtWnFNQWhReVZDRzFnYzFsVmpEWGlSX1VaR1JpUF92N3FrSWJBY0t0VGVjSXFSUnpGLVhPWXVKQdIBX0FVX3lxTE5rUGhoU1o5cXY2STg0SHJlQ2FpSGJUQUtlaFpWWV9vclhqWkt4RlZHc25OSjlZazAzYXJYWTJIMjY3ZlRsbDhzc1p1cHNfYnJuMzVIM0IwNm5SNTNuOE00?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "ì£¼íë¯¸êµ°",
+      "keyword": "호남·3040 돌아섰다…지",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "x": 58
+        "naver": 58
       },
       "badges": [
         {
-          "site": "x",
-          "label": "X 트렌드 4위",
-          "url": "https://x.com/search?q=%C3%AC%C2%A3%C2%BC%C3%AD%C2%95%C2%9C%C3%AB%C2%AF%C2%B8%C3%AA%C2%B5%C2%B0"
+          "site": "naver",
+          "label": "네이버·뉴스 4위",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9tYl9PMUo5WmZyZTFYS0hQMUQ3ZGpDQTdwWnFjVFVHaDhlQ1ZfQXVwVHRBdlF6RnoyZmpaSUVfWWFrOHprNHdzQVpzRWtydVBuekZCNlhfMV9pVERCT0lMekxYZ29vYnJjRFBjTXpkOERURTZa?oc=5"
         }
       ],
       "posts": [
         {
-          "site": "x",
-          "board": "X 트렌드 4위",
-          "title": "ì£¼íë¯¸êµ°",
-          "meta": "X 트렌드 4위",
-          "url": "https://x.com/search?q=%C3%AC%C2%A3%C2%BC%C3%AD%C2%95%C2%9C%C3%AB%C2%AF%C2%B8%C3%AA%C2%B5%C2%B0"
+          "site": "naver",
+          "board": "네이버·뉴스 4위",
+          "title": "호남·3040 돌아섰다…지지율 최저 결정타 ‘한준호 임명·조희대 탄핵’",
+          "meta": "네이버·뉴스 4위",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9tYl9PMUo5WmZyZTFYS0hQMUQ3ZGpDQTdwWnFjVFVHaDhlQ1ZfQXVwVHRBdlF6RnoyZmpaSUVfWWFrOHprNHdzQVpzRWtydVBuekZCNlhfMV9pVERCT0lMekxYZ29vYnJjRFBjTXpkOERURTZa?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "ë ì¤ë°ì´",
+      "keyword": "이 대통령, 페루 해군기지",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "x": 55
+        "naver": 55
       },
       "badges": [
         {
-          "site": "x",
-          "label": "X 트렌드 5위",
-          "url": "https://x.com/search?q=%C3%AB%C2%91%C2%A0%C3%AC%C2%8A%C2%A4%C3%AB%C2%8D%C2%B0%C3%AC%C2%9D%C2%B4"
+          "site": "naver",
+          "label": "네이버·뉴스 5위",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GVXotdXY5Tko2XzNkYjNpVHlNbHMxdGtBUXVyck9vZDFfRWI3UjltMDZNMzFrdkRKS00zS2lDcnFLU3lYcTZFSFc1bVdKVWxLcU1OX3UwU2dFZ3JBMXRVckw4SkNVdXp3Qm4tUw?oc=5"
         }
       ],
       "posts": [
         {
-          "site": "x",
-          "board": "X 트렌드 5위",
-          "title": "ë ì¤ë°ì´",
-          "meta": "X 트렌드 5위",
-          "url": "https://x.com/search?q=%C3%AB%C2%91%C2%A0%C3%AC%C2%8A%C2%A4%C3%AB%C2%8D%C2%B0%C3%AC%C2%9D%C2%B4"
+          "site": "naver",
+          "board": "네이버·뉴스 5위",
+          "title": "이 대통령, 페루 해군기지 방문…양국 공동건조 상륙지원함 인도 축하",
+          "meta": "네이버·뉴스 5위",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GVXotdXY5Tko2XzNkYjNpVHlNbHMxdGtBUXVyck9vZDFfRWI3UjltMDZNMzFrdkRKS00zS2lDcnFLU3lYcTZFSFc1bVdKVWxLcU1OX3UwU2dFZ3JBMXRVckw4SkNVdXp3Qm4tUw?oc=5"
         }
       ]
     }
