@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-19 11:20:31",
+  "updated_at": "2026-12-19 11:54:53",
   "trends": [
     {
       "id": 1,
-      "keyword": "이선민",
+      "keyword": "권오을",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%84%A0%EB%AF%BC"
+          "url": "https://www.google.com/search?q=%EA%B6%8C%EC%98%A4%EC%9D%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "이선민",
+          "title": "권오을",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%84%A0%EB%AF%BC"
+          "url": "https://www.google.com/search?q=%EA%B6%8C%EC%98%A4%EC%9D%84"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "장재인",
+      "keyword": "로이킴",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%9E%A5%EC%9E%AC%EC%9D%B8"
+          "url": "https://www.google.com/search?q=%EB%A1%9C%EC%9D%B4%ED%82%B4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "장재인",
+          "title": "로이킴",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%9E%A5%EC%9E%AC%EC%9D%B8"
+          "url": "https://www.google.com/search?q=%EB%A1%9C%EC%9D%B4%ED%82%B4"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "김정현 아나운서",
+      "keyword": "김민석",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%A0%95%ED%98%84%20%EC%95%84%EB%82%98%EC%9A%B4%EC%84%9C"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EB%AF%BC%EC%84%9D"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "김정현 아나운서",
+          "title": "김민석",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%A0%95%ED%98%84%20%EC%95%84%EB%82%98%EC%9A%B4%EC%84%9C"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EB%AF%BC%EC%84%9D"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "구성환",
+      "keyword": "이선민",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EA%B5%AC%EC%84%B1%ED%99%98"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%84%A0%EB%AF%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "구성환",
+          "title": "이선민",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EA%B5%AC%EC%84%B1%ED%99%98"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%84%A0%EB%AF%BC"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "민혜연",
+      "keyword": "장재인",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%AF%BC%ED%98%9C%EC%97%B0"
+          "url": "https://www.google.com/search?q=%EC%9E%A5%EC%9E%AC%EC%9D%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "민혜연",
+          "title": "장재인",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%AF%BC%ED%98%9C%EC%97%B0"
+          "url": "https://www.google.com/search?q=%EC%9E%A5%EC%9E%AC%EC%9D%B8"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "sri lanka nati",
+      "keyword": "김정현 아나운서",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=sri%20lanka%20national%20cricket%20team%20vs%20india%20national%20cricket%20team%20match%20scorecard"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%A0%95%ED%98%84%20%EC%95%84%EB%82%98%EC%9A%B4%EC%84%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "sri lanka national cricket team vs india national cricket team match scorecard",
+          "title": "김정현 아나운서",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=sri%20lanka%20national%20cricket%20team%20vs%20india%20national%20cricket%20team%20match%20scorecard"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%A0%95%ED%98%84%20%EC%95%84%EB%82%98%EC%9A%B4%EC%84%9C"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "sri lanka vs i",
+      "keyword": "구성환",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=sri%20lanka%20vs%20india"
+          "url": "https://www.google.com/search?q=%EA%B5%AC%EC%84%B1%ED%99%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "sri lanka vs india",
+          "title": "구성환",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=sri%20lanka%20vs%20india"
+          "url": "https://www.google.com/search?q=%EA%B5%AC%EC%84%B1%ED%99%98"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "리센느",
+      "keyword": "민혜연",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%A6%AC%EC%84%BC%EB%8A%90"
+          "url": "https://www.google.com/search?q=%EB%AF%BC%ED%98%9C%EC%97%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "리센느",
+          "title": "민혜연",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%A6%AC%EC%84%BC%EB%8A%90"
+          "url": "https://www.google.com/search?q=%EB%AF%BC%ED%98%9C%EC%97%B0"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "수원 kt 대 창원 lg",
+      "keyword": "sri lanka nati",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%88%98%EC%9B%90%20kt%20%EB%8C%80%20%EC%B0%BD%EC%9B%90%20lg"
+          "url": "https://www.google.com/search?q=sri%20lanka%20national%20cricket%20team%20vs%20india%20national%20cricket%20team%20match%20scorecard"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "수원 kt 대 창원 lg",
+          "title": "sri lanka national cricket team vs india national cricket team match scorecard",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%88%98%EC%9B%90%20kt%20%EB%8C%80%20%EC%B0%BD%EC%9B%90%20lg"
+          "url": "https://www.google.com/search?q=sri%20lanka%20national%20cricket%20team%20vs%20india%20national%20cricket%20team%20match%20scorecard"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "메르스",
+      "keyword": "sri lanka vs i",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%A9%94%EB%A5%B4%EC%8A%A4"
+          "url": "https://www.google.com/search?q=sri%20lanka%20vs%20india"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "메르스",
+          "title": "sri lanka vs india",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%A9%94%EB%A5%B4%EC%8A%A4"
+          "url": "https://www.google.com/search?q=sri%20lanka%20vs%20india"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "李, 트럼프에 \"핵잠 협력",
+      "keyword": "트럼프 이번엔 ‘무역적자 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbnFZSGJfNDlBMFJrVUpQN19oUXotWG1rcnUxV3J0Z3NTRUlJV2FzVXBsSUdLNWtWaEg4NFUzbmNicnY2LVgyenBJNnRldGhRTXAxV1hma2dJNXluRW5xVTdyMjI1T0Iza1ExRlluZWhIYkJGX0FORkpXRkdXX3V6eFJ3QXZSQ2YyQ05JV3dvY3E?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52X1ZhMXlyYlFUOGdEdnZULWRYSlhUVUU4c1lubGliLWtDcVFOckVIZGdNQmdxTFY4bThlcVFyVTVKWUg1VXhHRFFwSWN2UTRCTkZTLU9jallpR2IxRFEyRURwRFN0SDhWbi1JcVVIaDR5VF92?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "李, 트럼프에 \"핵잠 협력 당부\"... 공동선언 없고, 골프 회동 불발",
+          "title": "트럼프 이번엔 ‘무역적자 해소’ 압박…전문가 “결과 없이 각자 할 얘기만”",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbnFZSGJfNDlBMFJrVUpQN19oUXotWG1rcnUxV3J0Z3NTRUlJV2FzVXBsSUdLNWtWaEg4NFUzbmNicnY2LVgyenBJNnRldGhRTXAxV1hma2dJNXluRW5xVTdyMjI1T0Iza1ExRlluZWhIYkJGX0FORkpXRkdXX3V6eFJ3QXZSQ2YyQ05JV3dvY3E?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52X1ZhMXlyYlFUOGdEdnZULWRYSlhUVUU4c1lubGliLWtDcVFOckVIZGdNQmdxTFY4bThlcVFyVTVKWUg1VXhHRFFwSWN2UTRCTkZTLU9jallpR2IxRFEyRURwRFN0SDhWbi1JcVVIaDR5VF92?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "“김민석 야위었네” 호떡-",
+      "keyword": "새벽 3시 보여준 민주주의",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5qa2pnSC1BQ1F5aG5mbGtSMjdQYkxURXhLNER0dUdDYTdiZlFBQUpNa2xmbFRTQVZzdHM1b3o5YkNjVEZFanktbzVrRU5KR2FRR015WHlZSnNoWGJETktVN25sLTBBVHZncllweVBSTUhxMEZNakRJ0gFmQVVfeXFMTnlDRjU5R3kxMHotYWthdWNwYWd0VXF3Tl8zUGNqSV9UMWhYSnFBVWM3bzJPRVpPSEV3WDdaMl9ZdS1HS1daYnFnZEdkRFd0cFJPX0N6MGhtRldoYzgxOFlKOG1vd1JB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYXFtN1E5QklPb3hEWFBnbGxiM3Q3SUJybkQxWVhBU29WRXlKRFJOXzByUEZEX1dqNjk4R091UHBaUFZud1dqY3BZVDNBNDBZd2NVdHlraG1Sc252OVltXzRqVE9xWThXampQQS1BX0JPVFhEMUVsa1RNVzJfVHVwNWFZSmFEVjNJOGxFTzRmbzU?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "“김민석 야위었네” 호떡-꽈배기 입에 넣어준 전남광주 상인들",
+          "title": "새벽 3시 보여준 민주주의, 쓰레기 한점 남기지 않았다",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5qa2pnSC1BQ1F5aG5mbGtSMjdQYkxURXhLNER0dUdDYTdiZlFBQUpNa2xmbFRTQVZzdHM1b3o5YkNjVEZFanktbzVrRU5KR2FRR015WHlZSnNoWGJETktVN25sLTBBVHZncllweVBSTUhxMEZNakRJ0gFmQVVfeXFMTnlDRjU5R3kxMHotYWthdWNwYWd0VXF3Tl8zUGNqSV9UMWhYSnFBVWM3bzJPRVpPSEV3WDdaMl9ZdS1HS1daYnFnZEdkRFd0cFJPX0N6MGhtRldoYzgxOFlKOG1vd1JB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYXFtN1E5QklPb3hEWFBnbGxiM3Q3SUJybkQxWVhBU29WRXlKRFJOXzByUEZEX1dqNjk4R091UHBaUFZud1dqY3BZVDNBNDBZd2NVdHlraG1Sc252OVltXzRqVE9xWThXampQQS1BX0JPVFhEMUVsa1RNVzJfVHVwNWFZSmFEVjNJOGxFTzRmbzU?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "2200명이 외친 ‘자유·",
+      "keyword": "김민석 \"어려운 시기‥DJ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObUtnXzFfdFFiM3pzYU9VNS16THpSMGIwME9kQXZ2TnU0SkRELTRSUXZpTGJZcU1lbXlpeWRtYzNzQWpwbEJLSk4tV2Y0SXZXZkJQa0NNNDJka2NvdXh4U09fU2NzNVlKTmxYdjY4MG5CZFNqZUpRZVNzYXNSOWpHSk5MRzZfR1E?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE44LTFJd1kzaGx4NkpZX1J6Mk1xY0V2UWpoQW9SYWxxdTU2V00tMW1NZFdDd2tHejFfNVJpdlRlVEVjYUZNQ0RIYzhNMEpCOHdVZF9HT3RsMXMtYk1CMUFVRGJCUUlhcnc1RndZNHRzdFNfQXhDRXpIZkt30gF6QVVfeXFMUF9vY3JXSDhZcUhjWlh6QThBWWFiMWZhUy0tQ2luQXNRVDdKUVhTMndaMVM2M0NXd2pBelBzV09NMTJ4SVZhLUxwOW1hVHVRUFozTTlhTjItWkN5VTZyX2RfZHRBeVV4YW9Rd1N0TlVRSUtITllfb3lWNkE?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "2200명이 외친 ‘자유·정의·진리’... 고대생들 9시간, 고개 숙인 정치",
+          "title": "김민석 \"어려운 시기‥DJ 같은 지혜·단단함으로 헤쳐나가야\"",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObUtnXzFfdFFiM3pzYU9VNS16THpSMGIwME9kQXZ2TnU0SkRELTRSUXZpTGJZcU1lbXlpeWRtYzNzQWpwbEJLSk4tV2Y0SXZXZkJQa0NNNDJka2NvdXh4U09fU2NzNVlKTmxYdjY4MG5CZFNqZUpRZVNzYXNSOWpHSk5MRzZfR1E?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE44LTFJd1kzaGx4NkpZX1J6Mk1xY0V2UWpoQW9SYWxxdTU2V00tMW1NZFdDd2tHejFfNVJpdlRlVEVjYUZNQ0RIYzhNMEpCOHdVZF9HT3RsMXMtYk1CMUFVRGJCUUlhcnc1RndZNHRzdFNfQXhDRXpIZkt30gF6QVVfeXFMUF9vY3JXSDhZcUhjWlh6QThBWWFiMWZhUy0tQ2luQXNRVDdKUVhTMndaMVM2M0NXd2pBelBzV09NMTJ4SVZhLUxwOW1hVHVRUFozTTlhTjItWkN5VTZyX2RfZHRBeVV4YW9Rd1N0TlVRSUtITllfb3lWNkE?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "학생이 헌재소장에 ‘조희대",
+      "keyword": "전작권 전환 논의할 정상회",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9xUXczeHE1QVlPX2NjWk1ON3M1T2dBV0RLcWs5MnVpeDRJalFTNHZ4dDI5WmNaS0EyWVpYSmVVcDlpRFNyLXpKQ2pXQ3RBZXdTMVFtZ2FGeEJXRTFBOWtkc1BEQy1MYzFtSm10LTZCbEQ1QQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2VEZNOW1YQ28yM3F6SWIxOG5SaVlnZjQ3X2E2MmpUakI5NkU0MU5ySERNWDktb0tyYlplaWctN2tFNWFrWElBakVUbUtoc1c0dE9WU3FBaklkUdIBX0FVX3lxTE9ldTV0QjE0QVdUR3k3RmFCUjZHMXhpRzV6eURldS1NcnJfRDgycHdkTWZlUXdmRTRTTnFpVk5RY3Q4Y25LbUFqZlhtU19MRGxlMldkMkhXVGV6eDVnUlUw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "학생이 헌재소장에 ‘조희대 탄핵 평가’ 묻자…“답 못하는 상황”",
+          "title": "전작권 전환 논의할 정상회담에 미 국방부 장관은 불참···청구서 먼저 내민 트럼프",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9xUXczeHE1QVlPX2NjWk1ON3M1T2dBV0RLcWs5MnVpeDRJalFTNHZ4dDI5WmNaS0EyWVpYSmVVcDlpRFNyLXpKQ2pXQ3RBZXdTMVFtZ2FGeEJXRTFBOWtkc1BEQy1MYzFtSm10LTZCbEQ1QQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2VEZNOW1YQ28yM3F6SWIxOG5SaVlnZjQ3X2E2MmpUakI5NkU0MU5ySERNWDktb0tyYlplaWctN2tFNWFrWElBakVUbUtoc1c0dE9WU3FBaklkUdIBX0FVX3lxTE9ldTV0QjE0QVdUR3k3RmFCUjZHMXhpRzV6eURldS1NcnJfRDgycHdkTWZlUXdmRTRTTnFpVk5RY3Q4Y25LbUFqZlhtU19MRGxlMldkMkhXVGV6eDVnUlUw?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "내일 강원 최대 30cm ",
+      "keyword": "하루 새 기온 7~9도 ‘",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FV2JaTktpR0V6MS1PcVNtZnBsSll1ZE1rd2tnTVF6MmsxcDhWaTN4S0hCbmxjQ0tuZHhhdzJpNHhhN3QwVVMycnp4NE5uelRkYVVpNlNWbnZRTFE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZS2RwVms2dlFvMTduY0dkaFI2Q2Jlcm91VnRnTWtpSDRaQU1kSmJud1A2UWhtZzJwS2k4Yk5KYU5IcFN1ZEZwVkFieHJqQjRNTzhnZnFLVWNkdTdya2pnM2VTa3p2bjhJRGpUMA?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "내일 강원 최대 30cm 폭설…한반도 동쪽에 눈·비",
+          "title": "하루 새 기온 7~9도 ‘뚝’…전국 영하권 추위",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FV2JaTktpR0V6MS1PcVNtZnBsSll1ZE1rd2tnTVF6MmsxcDhWaTN4S0hCbmxjQ0tuZHhhdzJpNHhhN3QwVVMycnp4NE5uelRkYVVpNlNWbnZRTFE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZS2RwVms2dlFvMTduY0dkaFI2Q2Jlcm91VnRnTWtpSDRaQU1kSmJud1A2UWhtZzJwS2k4Yk5KYU5IcFN1ZEZwVkFieHJqQjRNTzhnZnFLVWNkdTdya2pnM2VTa3p2bjhJRGpUMA?oc=5"
         }
       ]
     }
