@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-19 03:16:47",
+  "updated_at": "2026-12-19 03:55:59",
   "trends": [
     {
       "id": 1,
-      "keyword": "강민호",
+      "keyword": "공무원",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EA%B0%95%EB%AF%BC%ED%98%B8"
+          "url": "https://www.google.com/search?q=%EA%B3%B5%EB%AC%B4%EC%9B%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "강민호",
+          "title": "공무원",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EA%B0%95%EB%AF%BC%ED%98%B8"
+          "url": "https://www.google.com/search?q=%EA%B3%B5%EB%AC%B4%EC%9B%90"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "셀트리온",
+      "keyword": "경주시",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%85%80%ED%8A%B8%EB%A6%AC%EC%98%A8"
+          "url": "https://www.google.com/search?q=%EA%B2%BD%EC%A3%BC%EC%8B%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "셀트리온",
+          "title": "경주시",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%85%80%ED%8A%B8%EB%A6%AC%EC%98%A8"
+          "url": "https://www.google.com/search?q=%EA%B2%BD%EC%A3%BC%EC%8B%9C"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "벌금",
+      "keyword": "south korea",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%B2%8C%EA%B8%88"
+          "url": "https://www.google.com/search?q=south%20korea"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "벌금",
+          "title": "south korea",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%B2%8C%EA%B8%88"
+          "url": "https://www.google.com/search?q=south%20korea"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "지제역",
+      "keyword": "강민호",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%A7%80%EC%A0%9C%EC%97%AD"
+          "url": "https://www.google.com/search?q=%EA%B0%95%EB%AF%BC%ED%98%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "지제역",
+          "title": "강민호",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%A7%80%EC%A0%9C%EC%97%AD"
+          "url": "https://www.google.com/search?q=%EA%B0%95%EB%AF%BC%ED%98%B8"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "노경필",
+      "keyword": "cj제일제당",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%85%B8%EA%B2%BD%ED%95%84"
+          "url": "https://www.google.com/search?q=cj%EC%A0%9C%EC%9D%BC%EC%A0%9C%EB%8B%B9"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "노경필",
+          "title": "cj제일제당",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%85%B8%EA%B2%BD%ED%95%84"
+          "url": "https://www.google.com/search?q=cj%EC%A0%9C%EC%9D%BC%EC%A0%9C%EB%8B%B9"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "박정훈",
+      "keyword": "셀트리온",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%B0%95%EC%A0%95%ED%9B%88"
+          "url": "https://www.google.com/search?q=%EC%85%80%ED%8A%B8%EB%A6%AC%EC%98%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "박정훈",
+          "title": "셀트리온",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%B0%95%EC%A0%95%ED%9B%88"
+          "url": "https://www.google.com/search?q=%EC%85%80%ED%8A%B8%EB%A6%AC%EC%98%A8"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "삼성 라이온즈",
+      "keyword": "김용민",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1%20%EB%9D%BC%EC%9D%B4%EC%98%A8%EC%A6%88"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%9A%A9%EB%AF%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "삼성 라이온즈",
+          "title": "김용민",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1%20%EB%9D%BC%EC%9D%B4%EC%98%A8%EC%A6%88"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%9A%A9%EB%AF%BC"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "정하원",
+      "keyword": "벌금",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%A0%95%ED%95%98%EC%9B%90"
+          "url": "https://www.google.com/search?q=%EB%B2%8C%EA%B8%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "정하원",
+          "title": "벌금",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%A0%95%ED%95%98%EC%9B%90"
+          "url": "https://www.google.com/search?q=%EB%B2%8C%EA%B8%88"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "주한 미군",
+      "keyword": "지제역",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%A3%BC%ED%95%9C%20%EB%AF%B8%EA%B5%B0"
+          "url": "https://www.google.com/search?q=%EC%A7%80%EC%A0%9C%EC%97%AD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "주한 미군",
+          "title": "지제역",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%A3%BC%ED%95%9C%20%EB%AF%B8%EA%B5%B0"
+          "url": "https://www.google.com/search?q=%EC%A7%80%EC%A0%9C%EC%97%AD"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "이명박",
+      "keyword": "노경필",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EB%AA%85%EB%B0%95"
+          "url": "https://www.google.com/search?q=%EB%85%B8%EA%B2%BD%ED%95%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "이명박",
+          "title": "노경필",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EB%AA%85%EB%B0%95"
+          "url": "https://www.google.com/search?q=%EB%85%B8%EA%B2%BD%ED%95%84"
         }
       ]
     },
@@ -278,7 +278,7 @@
     },
     {
       "id": 12,
-      "keyword": "‘조희대 탄핵’ 공론장 연",
+      "keyword": "박원석 \"한준호 임명 강행",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5MnpPeUM0NGpuSW1HREd0cTlLYm1tUExIWHUtWnFNQWhReVZDRzFnYzFsVmpEWGlSX1VaR1JpUF92N3FrSWJBY0t0VGVjSXFSUnpGLVhPWXVKQdIBX0FVX3lxTE5rUGhoU1o5cXY2STg0SHJlQ2FpSGJUQUtlaFpWWV9vclhqWkt4RlZHc25OSjlZazAzYXJYWTJIMjY3ZlRsbDhzc1p1cHNfYnJuMzVIM0IwNm5SNTNuOE00?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSzQyVUViOVlpb1lnSUpRcE9YcjVmZi13UGRzUWNUQ0VTcXZJLXpocktYbk0weEE4UWh3MlA1cWpObkVQRVlXZWNuUW1jN0NhM2RoM3pNNHRZMnJyVTFtRDl5dm1kaDVVLTNwZXZpS1JRWFJqcFBETDFVay1pa2pZQkR0bVhlMERBSG4xMHU1REw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "‘조희대 탄핵’ 공론장 연 이화여대, “탄핵소추 규탄” 직행한 고려대",
+          "title": "박원석 \"한준호 임명 강행 오판... 호남 회초리 드는 순간 파장 커\"",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5MnpPeUM0NGpuSW1HREd0cTlLYm1tUExIWHUtWnFNQWhReVZDRzFnYzFsVmpEWGlSX1VaR1JpUF92N3FrSWJBY0t0VGVjSXFSUnpGLVhPWXVKQdIBX0FVX3lxTE5rUGhoU1o5cXY2STg0SHJlQ2FpSGJUQUtlaFpWWV9vclhqWkt4RlZHc25OSjlZazAzYXJYWTJIMjY3ZlRsbDhzc1p1cHNfYnJuMzVIM0IwNm5SNTNuOE00?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSzQyVUViOVlpb1lnSUpRcE9YcjVmZi13UGRzUWNUQ0VTcXZJLXpocktYbk0weEE4UWh3MlA1cWpObkVQRVlXZWNuUW1jN0NhM2RoM3pNNHRZMnJyVTFtRDl5dm1kaDVVLTNwZXZpS1JRWFJqcFBETDFVay1pa2pZQkR0bVhlMERBSG4xMHU1REw?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "주말 내내 추위···일요일",
+      "keyword": "[속보] 이 대통령, 강금",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10akY4cl85R280dmFwOWl6WFREaU1IWkdKMmY2dm9falVFSjQ0emgwOGUzeWo0c0RGYldRRnF1OWtXOVBRYzQxY0FDNTNXRWhiSlZUMmpDSFJEQdIBX0FVX3lxTE4zNkpka0NjRnBOaFFDSnprR19JMUI0TXBVM1h6SFNjU1kzZnYwc0N3WmN2RXlxY1dCR2dhMmVPQVdTSmVud2xPR0NmUUpqTlhtMFFaT1N4bFFjR0RKUlE4?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1HcE5JeFU2UENONENUa3h0bktJN3E3R215TzZLWDFweTQ3TXJkaHlocmIzUklJN0Z2clJSaS1kZEdqSUJnNVJQMkFrTmRvakVQZFBPalVmUmZaZW9DRTJ5UWYtNzZJdUVvbkstQktlNHNPQkZsR21sZnR30gF6QVVfeXFMTzdsc01sNmF6b01ySVlWallIQldpd0lsaFRlX082dkhHSjZPd3gxTHhsRU9Sa01fMjRVOHFmYW44YWQtNF81cXZJdEpJSktOT0g4YTNGcWRoX2piSGY5Rkx2NUtaX3dpYUl3TzQ0aVIxbFJaYWprRFJ3S0E?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "주말 내내 추위···일요일 수도권 제외 전국 곳곳 비·눈",
+          "title": "[속보] 이 대통령, 강금실 국정원장·홍익표 통일장관 임명안 재가",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10akY4cl85R280dmFwOWl6WFREaU1IWkdKMmY2dm9falVFSjQ0emgwOGUzeWo0c0RGYldRRnF1OWtXOVBRYzQxY0FDNTNXRWhiSlZUMmpDSFJEQdIBX0FVX3lxTE4zNkpka0NjRnBOaFFDSnprR19JMUI0TXBVM1h6SFNjU1kzZnYwc0N3WmN2RXlxY1dCR2dhMmVPQVdTSmVud2xPR0NmUUpqTlhtMFFaT1N4bFFjR0RKUlE4?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1HcE5JeFU2UENONENUa3h0bktJN3E3R215TzZLWDFweTQ3TXJkaHlocmIzUklJN0Z2clJSaS1kZEdqSUJnNVJQMkFrTmRvakVQZFBPalVmUmZaZW9DRTJ5UWYtNzZJdUVvbkstQktlNHNPQkZsR21sZnR30gF6QVVfeXFMTzdsc01sNmF6b01ySVlWallIQldpd0lsaFRlX082dkhHSjZPd3gxTHhsRU9Sa01fMjRVOHFmYW44YWQtNF81cXZJdEpJSktOT0g4YTNGcWRoX2piSGY5Rkx2NUtaX3dpYUl3TzQ0aVIxbFJaYWprRFJ3S0E?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "MB “지금은 싸울 때…이",
+      "keyword": "‘조희대 탄핵’ 공론장 연",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6VDZ4MXRYLUh1SGtNUVlPZ1hZdUk3cXlqNVhNbnVETFJCQzZBRFRGaUxwdWVsT2ZwMmFXUXRSaktST0xfUC1CUzZsMVJ5Y2NpamRQTW9R?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5MnpPeUM0NGpuSW1HREd0cTlLYm1tUExIWHUtWnFNQWhReVZDRzFnYzFsVmpEWGlSX1VaR1JpUF92N3FrSWJBY0t0VGVjSXFSUnpGLVhPWXVKQdIBX0FVX3lxTE5rUGhoU1o5cXY2STg0SHJlQ2FpSGJUQUtlaFpWWV9vclhqWkt4RlZHc25OSjlZazAzYXJYWTJIMjY3ZlRsbDhzc1p1cHNfYnJuMzVIM0IwNm5SNTNuOE00?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "MB “지금은 싸울 때…이재명 정부 맞서 총공격 나서달라”",
+          "title": "‘조희대 탄핵’ 공론장 연 이화여대, “탄핵소추 규탄” 직행한 고려대",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6VDZ4MXRYLUh1SGtNUVlPZ1hZdUk3cXlqNVhNbnVETFJCQzZBRFRGaUxwdWVsT2ZwMmFXUXRSaktST0xfUC1CUzZsMVJ5Y2NpamRQTW9R?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5MnpPeUM0NGpuSW1HREd0cTlLYm1tUExIWHUtWnFNQWhReVZDRzFnYzFsVmpEWGlSX1VaR1JpUF92N3FrSWJBY0t0VGVjSXFSUnpGLVhPWXVKQdIBX0FVX3lxTE5rUGhoU1o5cXY2STg0SHJlQ2FpSGJUQUtlaFpWWV9vclhqWkt4RlZHc25OSjlZazAzYXJYWTJIMjY3ZlRsbDhzc1p1cHNfYnJuMzVIM0IwNm5SNTNuOE00?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "호남·3040 돌아섰다…지",
+      "keyword": "하루 새 기온 7~9도 ‘",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9tYl9PMUo5WmZyZTFYS0hQMUQ3ZGpDQTdwWnFjVFVHaDhlQ1ZfQXVwVHRBdlF6RnoyZmpaSUVfWWFrOHprNHdzQVpzRWtydVBuekZCNlhfMV9pVERCT0lMekxYZ29vYnJjRFBjTXpkOERURTZa?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZS2RwVms2dlFvMTduY0dkaFI2Q2Jlcm91VnRnTWtpSDRaQU1kSmJud1A2UWhtZzJwS2k4Yk5KYU5IcFN1ZEZwVkFieHJqQjRNTzhnZnFLVWNkdTdya2pnM2VTa3p2bjhJRGpUMA?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "호남·3040 돌아섰다…지지율 최저 결정타 ‘한준호 임명·조희대 탄핵’",
+          "title": "하루 새 기온 7~9도 ‘뚝’…전국 영하권 추위",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9tYl9PMUo5WmZyZTFYS0hQMUQ3ZGpDQTdwWnFjVFVHaDhlQ1ZfQXVwVHRBdlF6RnoyZmpaSUVfWWFrOHprNHdzQVpzRWtydVBuekZCNlhfMV9pVERCT0lMekxYZ29vYnJjRFBjTXpkOERURTZa?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZS2RwVms2dlFvMTduY0dkaFI2Q2Jlcm91VnRnTWtpSDRaQU1kSmJud1A2UWhtZzJwS2k4Yk5KYU5IcFN1ZEZwVkFieHJqQjRNTzhnZnFLVWNkdTdya2pnM2VTa3p2bjhJRGpUMA?oc=5"
         }
       ]
     }
