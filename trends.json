@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-20 00:04:57",
+  "updated_at": "2026-12-20 00:54:24",
   "trends": [
     {
       "id": 1,
-      "keyword": "fc barcelona v",
+      "keyword": "키움 히어로즈",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=fc%20barcelona%20vs%20real%20sociedad%20standings"
+          "url": "https://www.google.com/search?q=%ED%82%A4%EC%9B%80%20%ED%9E%88%EC%96%B4%EB%A1%9C%EC%A6%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "fc barcelona vs real sociedad standings",
+          "title": "키움 히어로즈",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=fc%20barcelona%20vs%20real%20sociedad%20standings"
+          "url": "https://www.google.com/search?q=%ED%82%A4%EC%9B%80%20%ED%9E%88%EC%96%B4%EB%A1%9C%EC%A6%88"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "용인시",
+      "keyword": "경마",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%9A%A9%EC%9D%B8%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EA%B2%BD%EB%A7%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "용인시",
+          "title": "경마",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%9A%A9%EC%9D%B8%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EA%B2%BD%EB%A7%88"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "오현규",
+      "keyword": "도경완",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%98%A4%ED%98%84%EA%B7%9C"
+          "url": "https://www.google.com/search?q=%EB%8F%84%EA%B2%BD%EC%99%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "오현규",
+          "title": "도경완",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%98%A4%ED%98%84%EA%B7%9C"
+          "url": "https://www.google.com/search?q=%EB%8F%84%EA%B2%BD%EC%99%84"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "신진서",
+      "keyword": "편의점",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%8B%A0%EC%A7%84%EC%84%9C"
+          "url": "https://www.google.com/search?q=%ED%8E%B8%EC%9D%98%EC%A0%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "신진서",
+          "title": "편의점",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%8B%A0%EC%A7%84%EC%84%9C"
+          "url": "https://www.google.com/search?q=%ED%8E%B8%EC%9D%98%EC%A0%90"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "롯데백화점",
+      "keyword": "nfl",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%A1%AF%EB%8D%B0%EB%B0%B1%ED%99%94%EC%A0%90"
+          "url": "https://www.google.com/search?q=nfl"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "롯데백화점",
+          "title": "nfl",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%A1%AF%EB%8D%B0%EB%B0%B1%ED%99%94%EC%A0%90"
+          "url": "https://www.google.com/search?q=nfl"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "나는 solo, 그 후 사",
+      "keyword": "수도권 광역급행철도",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%82%98%EB%8A%94%20solo%2C%20%EA%B7%B8%20%ED%9B%84%20%EC%82%AC%EB%9E%91%EC%9D%80%20%EA%B3%84%EC%86%8D%EB%90%9C%EB%8B%A4"
+          "url": "https://www.google.com/search?q=%EC%88%98%EB%8F%84%EA%B6%8C%20%EA%B4%91%EC%97%AD%EA%B8%89%ED%96%89%EC%B2%A0%EB%8F%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "나는 solo, 그 후 사랑은 계속된다",
+          "title": "수도권 광역급행철도",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%82%98%EB%8A%94%20solo%2C%20%EA%B7%B8%20%ED%9B%84%20%EC%82%AC%EB%9E%91%EC%9D%80%20%EA%B3%84%EC%86%8D%EB%90%9C%EB%8B%A4"
+          "url": "https://www.google.com/search?q=%EC%88%98%EB%8F%84%EA%B6%8C%20%EA%B4%91%EC%97%AD%EA%B8%89%ED%96%89%EC%B2%A0%EB%8F%84"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "크리스티아누 호날두",
+      "keyword": "대구신문",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%8B%B0%EC%95%84%EB%88%84%20%ED%98%B8%EB%82%A0%EB%91%90"
+          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B5%AC%EC%8B%A0%EB%AC%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "크리스티아누 호날두",
+          "title": "대구신문",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%8B%B0%EC%95%84%EB%88%84%20%ED%98%B8%EB%82%A0%EB%91%90"
+          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B5%AC%EC%8B%A0%EB%AC%B8"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "키움증권",
+      "keyword": "숙박",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%ED%82%A4%EC%9B%80%EC%A6%9D%EA%B6%8C"
+          "url": "https://www.google.com/search?q=%EC%88%99%EB%B0%95"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "키움증권",
+          "title": "숙박",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%ED%82%A4%EC%9B%80%EC%A6%9D%EA%B6%8C"
+          "url": "https://www.google.com/search?q=%EC%88%99%EB%B0%95"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "도로",
+      "keyword": "조선민주주의인민공화국",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%8F%84%EB%A1%9C"
+          "url": "https://www.google.com/search?q=%EC%A1%B0%EC%84%A0%EB%AF%BC%EC%A3%BC%EC%A3%BC%EC%9D%98%EC%9D%B8%EB%AF%BC%EA%B3%B5%ED%99%94%EA%B5%AD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "도로",
+          "title": "조선민주주의인민공화국",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%8F%84%EB%A1%9C"
+          "url": "https://www.google.com/search?q=%EC%A1%B0%EC%84%A0%EB%AF%BC%EC%A3%BC%EC%A3%BC%EC%9D%98%EC%9D%B8%EB%AF%BC%EA%B3%B5%ED%99%94%EA%B5%AD"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "엔비디아",
+      "keyword": "fc barcelona v",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%97%94%EB%B9%84%EB%94%94%EC%95%84"
+          "url": "https://www.google.com/search?q=fc%20barcelona%20vs%20real%20sociedad%20standings"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "엔비디아",
+          "title": "fc barcelona vs real sociedad standings",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%97%94%EB%B9%84%EB%94%94%EC%95%84"
+          "url": "https://www.google.com/search?q=fc%20barcelona%20vs%20real%20sociedad%20standings"
         }
       ]
     },
@@ -278,7 +278,7 @@
     },
     {
       "id": 12,
-      "keyword": "최재형 전 감사원장 \"與,",
+      "keyword": "[일요진단 라이브] 대법원",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5LTXAxb0kxc3hqd3BFSURfb0dmY3pVODhuVjF6OWpxdGwzczhFTV9iSThGMnYyeDg3eGJDMFRldjlIUElWbl9aeWU2RlpPc055UjhxTC1wSmlOYjV4WWs1TXhWMEFPNlVlbTE3b0VYaXJ4Ul90enktQUN3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBybDRISm5EMUxDT1M4cnNGemZneHN4YXdJUXFpbldjZ3ZlTUwtWjM0ck5lUnE3YUl4eGx3VnRGMGk3bjdmYzVyT2p4SUVmZm4zUkcwYzRRS2R2Ym8?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "최재형 전 감사원장 \"與, 조희대 파면 생각 안 해… 2월 대법관 인사 의식한 것\"",
+          "title": "[일요진단 라이브] 대법원장 탄핵…헌법학자 판단은?",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5LTXAxb0kxc3hqd3BFSURfb0dmY3pVODhuVjF6OWpxdGwzczhFTV9iSThGMnYyeDg3eGJDMFRldjlIUElWbl9aeWU2RlpPc055UjhxTC1wSmlOYjV4WWs1TXhWMEFPNlVlbTE3b0VYaXJ4Ul90enktQUN3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBybDRISm5EMUxDT1M4cnNGemZneHN4YXdJUXFpbldjZ3ZlTUwtWjM0ck5lUnE3YUl4eGx3VnRGMGk3bjdmYzVyT2p4SUVmZm4zUkcwYzRRS2R2Ym8?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "[속보]대전 숙박업소 화재",
+      "keyword": "최재형 전 감사원장 \"與,",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZbzhpUkpXbW5FaFBBOHJRYlNuM2ZBRkFHenJDTWRWak9aNHJQZHZvNENZREx1QVFjdmcxSExMekJqaldUa3Nyd1RQT29xZjlycUVwcnBCRDVBQdIBX0FVX3lxTE1SQXBhbTFic0pQYnEzN3hRRlIyNnotMG5zbVpSWjFUZVhkZzJSbzMyYzJybW5ISVFXaXZJcnZOOTZBNnBYLTBCQ05pbUF1eVZZY01TbDFzYS1WU1kxczRv?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5LTXAxb0kxc3hqd3BFSURfb0dmY3pVODhuVjF6OWpxdGwzczhFTV9iSThGMnYyeDg3eGJDMFRldjlIUElWbl9aeWU2RlpPc055UjhxTC1wSmlOYjV4WWs1TXhWMEFPNlVlbTE3b0VYaXJ4Ul90enktQUN3?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "[속보]대전 숙박업소 화재로 32명 부상···30대 여성 의식불명",
+          "title": "최재형 전 감사원장 \"與, 조희대 파면 생각 안 해… 2월 대법관 인사 의식한 것\"",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZbzhpUkpXbW5FaFBBOHJRYlNuM2ZBRkFHenJDTWRWak9aNHJQZHZvNENZREx1QVFjdmcxSExMekJqaldUa3Nyd1RQT29xZjlycUVwcnBCRDVBQdIBX0FVX3lxTE1SQXBhbTFic0pQYnEzN3hRRlIyNnotMG5zbVpSWjFUZVhkZzJSbzMyYzJybW5ISVFXaXZJcnZOOTZBNnBYLTBCQ05pbUF1eVZZY01TbDFzYS1WU1kxczRv?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5LTXAxb0kxc3hqd3BFSURfb0dmY3pVODhuVjF6OWpxdGwzczhFTV9iSThGMnYyeDg3eGJDMFRldjlIUElWbl9aeWU2RlpPc055UjhxTC1wSmlOYjV4WWs1TXhWMEFPNlVlbTE3b0VYaXJ4Ul90enktQUN3?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "미, 일본 안보문서 개정에",
+      "keyword": "[속보]대전 숙박업소 화재",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ZVEdDdjd6dmJnU2tKdGhSdHQ1SEljY0tVM1VsRWZWVVRrOGlHYkU4aHBQOFZaN2tZZzM1SGJwcTg4TklCMEZCdXUzSHpVaWp1OFBCZVQwMGVnQnYtN0RVNzNaQVBmRlE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZbzhpUkpXbW5FaFBBOHJRYlNuM2ZBRkFHenJDTWRWak9aNHJQZHZvNENZREx1QVFjdmcxSExMekJqaldUa3Nyd1RQT29xZjlycUVwcnBCRDVBQdIBX0FVX3lxTE1SQXBhbTFic0pQYnEzN3hRRlIyNnotMG5zbVpSWjFUZVhkZzJSbzMyYzJybW5ISVFXaXZJcnZOOTZBNnBYLTBCQ05pbUF1eVZZY01TbDFzYS1WU1kxczRv?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "미, 일본 안보문서 개정에 \"미일동맹 강화에 진전\" 환영",
+          "title": "[속보]대전 숙박업소 화재로 32명 부상···30대 여성 의식불명",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ZVEdDdjd6dmJnU2tKdGhSdHQ1SEljY0tVM1VsRWZWVVRrOGlHYkU4aHBQOFZaN2tZZzM1SGJwcTg4TklCMEZCdXUzSHpVaWp1OFBCZVQwMGVnQnYtN0RVNzNaQVBmRlE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZbzhpUkpXbW5FaFBBOHJRYlNuM2ZBRkFHenJDTWRWak9aNHJQZHZvNENZREx1QVFjdmcxSExMekJqaldUa3Nyd1RQT29xZjlycUVwcnBCRDVBQdIBX0FVX3lxTE1SQXBhbTFic0pQYnEzN3hRRlIyNnotMG5zbVpSWjFUZVhkZzJSbzMyYzJybW5ISVFXaXZJcnZOOTZBNnBYLTBCQ05pbUF1eVZZY01TbDFzYS1WU1kxczRv?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "민주당, 내일 탄핵 법률대",
+      "keyword": "美 \"日 안보문서 개정은 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iNEg3MmdSZlNUXzU4azNaOHNyblAxSHpuTDYwN1ZFbnJkejlWWmV6eF9uM0JEQzdiZnkzdms5NjFiWmI2NHFPckloSlJieUZXcHc5T2JpUUgzSXM?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FOG5lYlI2THpYT25yeERZZ1RwandzTTc3U3A4UUZiLTNvYkJ5MG5ZZEFzUVYzdmtkTVdVMFM0V3RNRktKUEl0eEt2dXFVMTVDYTdoY1dHWVhjRXR1ZGNnRUVuV2FaTXNIcG9rRHJuQVUycTJuT3fSAXZBVV95cUxPY1VVNEtGWm4xa2lhSU9PTFdxM0p0UGRJRVliNm5xMHBYcjY4MG43WTNQR1BncXUtN3FVQlZVRkpUZkNZMlhwNFF1dEdGUGo1a0ljY253WTVwaGhacXc4LVBHaGZ3X1F6SXlFT0ppYWhfUF91SEd3?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "민주당, 내일 탄핵 법률대리인단 발표…“조희대, ‘전관예우 대리인단’ 선임”",
+          "title": "美 \"日 안보문서 개정은 미일 동맹 강화에 긍정적 진전\"",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iNEg3MmdSZlNUXzU4azNaOHNyblAxSHpuTDYwN1ZFbnJkejlWWmV6eF9uM0JEQzdiZnkzdms5NjFiWmI2NHFPckloSlJieUZXcHc5T2JpUUgzSXM?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FOG5lYlI2THpYT25yeERZZ1RwandzTTc3U3A4UUZiLTNvYkJ5MG5ZZEFzUVYzdmtkTVdVMFM0V3RNRktKUEl0eEt2dXFVMTVDYTdoY1dHWVhjRXR1ZGNnRUVuV2FaTXNIcG9rRHJuQVUycTJuT3fSAXZBVV95cUxPY1VVNEtGWm4xa2lhSU9PTFdxM0p0UGRJRVliNm5xMHBYcjY4MG43WTNQR1BncXUtN3FVQlZVRkpUZkNZMlhwNFF1dEdGUGo1a0ljY253WTVwaGhacXc4LVBHaGZ3X1F6SXlFT0ppYWhfUF91SEd3?oc=5"
         }
       ]
     }
