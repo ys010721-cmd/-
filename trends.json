@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-20 19:15:09",
+  "updated_at": "2026-12-20 19:49:19",
   "trends": [
     {
       "id": 1,
-      "keyword": "pl",
+      "keyword": "프리미어리그 순위",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=pl"
+          "url": "https://www.google.com/search?q=%ED%94%84%EB%A6%AC%EB%AF%B8%EC%96%B4%EB%A6%AC%EA%B7%B8%20%EC%88%9C%EC%9C%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "pl",
+          "title": "프리미어리그 순위",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=pl"
+          "url": "https://www.google.com/search?q=%ED%94%84%EB%A6%AC%EB%AF%B8%EC%96%B4%EB%A6%AC%EA%B7%B8%20%EC%88%9C%EC%9C%84"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "숲",
+      "keyword": "샬케 대 묀헨글라트바흐",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%88%B2"
+          "url": "https://www.google.com/search?q=%EC%83%AC%EC%BC%80%20%EB%8C%80%20%EB%AC%80%ED%97%A8%EA%B8%80%EB%9D%BC%ED%8A%B8%EB%B0%94%ED%9D%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "숲",
+          "title": "샬케 대 묀헨글라트바흐",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%88%B2"
+          "url": "https://www.google.com/search?q=%EC%83%AC%EC%BC%80%20%EB%8C%80%20%EB%AC%80%ED%97%A8%EA%B8%80%EB%9D%BC%ED%8A%B8%EB%B0%94%ED%9D%90"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "อาร์เซนอล พบ แ",
+      "keyword": "손태영",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%E0%B8%AD%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B9%80%E0%B8%8B%E0%B8%99%E0%B8%AD%E0%B8%A5%20%E0%B8%9E%E0%B8%9A%20%E0%B9%81%E0%B8%A1%E0%B8%99%E0%B8%A2%E0%B8%B9"
+          "url": "https://www.google.com/search?q=%EC%86%90%ED%83%9C%EC%98%81"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "อาร์เซนอล พบ แมนยู",
+          "title": "손태영",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%E0%B8%AD%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B9%80%E0%B8%8B%E0%B8%99%E0%B8%AD%E0%B8%A5%20%E0%B8%9E%E0%B8%9A%20%E0%B9%81%E0%B8%A1%E0%B8%99%E0%B8%A2%E0%B8%B9"
+          "url": "https://www.google.com/search?q=%EC%86%90%ED%83%9C%EC%98%81"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "arsenal đấu vớ",
+      "keyword": "pl",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=arsenal%20%C4%91%E1%BA%A5u%20v%E1%BB%9Bi%20man%20utd"
+          "url": "https://www.google.com/search?q=pl"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "arsenal đấu với man utd",
+          "title": "pl",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=arsenal%20%C4%91%E1%BA%A5u%20v%E1%BB%9Bi%20man%20utd"
+          "url": "https://www.google.com/search?q=pl"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "al-nassr vs al",
+      "keyword": "숲",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=al-nassr%20vs%20al%20kholood"
+          "url": "https://www.google.com/search?q=%EC%88%B2"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "al-nassr vs al kholood",
+          "title": "숲",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=al-nassr%20vs%20al%20kholood"
+          "url": "https://www.google.com/search?q=%EC%88%B2"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "우니온 베를린 대 호펜하임",
+      "keyword": "อาร์เซนอล พบ แ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%9A%B0%EB%8B%88%EC%98%A8%20%EB%B2%A0%EB%A5%BC%EB%A6%B0%20%EB%8C%80%20%ED%98%B8%ED%8E%9C%ED%95%98%EC%9E%84"
+          "url": "https://www.google.com/search?q=%E0%B8%AD%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B9%80%E0%B8%8B%E0%B8%99%E0%B8%AD%E0%B8%A5%20%E0%B8%9E%E0%B8%9A%20%E0%B9%81%E0%B8%A1%E0%B8%99%E0%B8%A2%E0%B8%B9"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "우니온 베를린 대 호펜하임",
+          "title": "อาร์เซนอล พบ แมนยู",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%9A%B0%EB%8B%88%EC%98%A8%20%EB%B2%A0%EB%A5%BC%EB%A6%B0%20%EB%8C%80%20%ED%98%B8%ED%8E%9C%ED%95%98%EC%9E%84"
+          "url": "https://www.google.com/search?q=%E0%B8%AD%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B9%80%E0%B8%8B%E0%B8%99%E0%B8%AD%E0%B8%A5%20%E0%B8%9E%E0%B8%9A%20%E0%B9%81%E0%B8%A1%E0%B8%99%E0%B8%A2%E0%B8%B9"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "celta vs atlét",
+      "keyword": "al-nassr vs al",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=celta%20vs%20atl%C3%A9tico"
+          "url": "https://www.google.com/search?q=al-nassr%20vs%20al%20kholood"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "celta vs atlético",
+          "title": "al-nassr vs al kholood",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=celta%20vs%20atl%C3%A9tico"
+          "url": "https://www.google.com/search?q=al-nassr%20vs%20al%20kholood"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "대진연",
+      "keyword": "arsenal đấu vớ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%EC%A7%84%EC%97%B0"
+          "url": "https://www.google.com/search?q=arsenal%20%C4%91%E1%BA%A5u%20v%E1%BB%9Bi%20man%20utd"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "대진연",
+          "title": "arsenal đấu với man utd",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%EC%A7%84%EC%97%B0"
+          "url": "https://www.google.com/search?q=arsenal%20%C4%91%E1%BA%A5u%20v%E1%BB%9Bi%20man%20utd"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "arsenal vs man",
+      "keyword": "우니온 베를린 대 호펜하임",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=arsenal%20vs%20man%20utd"
+          "url": "https://www.google.com/search?q=%EC%9A%B0%EB%8B%88%EC%98%A8%20%EB%B2%A0%EB%A5%BC%EB%A6%B0%20%EB%8C%80%20%ED%98%B8%ED%8E%9C%ED%95%98%EC%9E%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "arsenal vs man utd",
+          "title": "우니온 베를린 대 호펜하임",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=arsenal%20vs%20man%20utd"
+          "url": "https://www.google.com/search?q=%EC%9A%B0%EB%8B%88%EC%98%A8%20%EB%B2%A0%EB%A5%BC%EB%A6%B0%20%EB%8C%80%20%ED%98%B8%ED%8E%9C%ED%95%98%EC%9E%84"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "알나스르 대 알콜루드 클럽",
+      "keyword": "celta vs atlét",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%95%8C%EB%82%98%EC%8A%A4%EB%A5%B4%20%EB%8C%80%20%EC%95%8C%EC%BD%9C%EB%A3%A8%EB%93%9C%20%ED%81%B4%EB%9F%BD"
+          "url": "https://www.google.com/search?q=celta%20vs%20atl%C3%A9tico"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "알나스르 대 알콜루드 클럽",
+          "title": "celta vs atlético",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%95%8C%EB%82%98%EC%8A%A4%EB%A5%B4%20%EB%8C%80%20%EC%95%8C%EC%BD%9C%EB%A3%A8%EB%93%9C%20%ED%81%B4%EB%9F%BD"
+          "url": "https://www.google.com/search?q=celta%20vs%20atl%C3%A9tico"
         }
       ]
     },
@@ -303,7 +303,7 @@
     },
     {
       "id": 13,
-      "keyword": "트럼프, 안보 현안 올려놓",
+      "keyword": "[사설] 리더십 손상된 한",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Jb1VIVWxOOUs2ei1tUXRVVjNEUnJ2UnhXSUJiNFJLSnNYbjBYTmdKQ3BLTm9VTGxwV3hSY0I0dWVGUkNEZ19LNkh2Y2NVMWhkdnpzUkZpSVB5d9IBX0FVX3lxTE1GaW1zd1NGM2ZvNExLckVfdmtvUkNRMjZhcnhoa3ZVMHNEckNuLUV5X3NudUpoa3R6R3FoeVJMMmxIMWR1WE11bjR3MkZkVGlEbndCY3NseEYwWE1FZTFn?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZWFvc0JZTGxkZmF5dGxya2w4YnlLTTdBMG9hVUdYLXdFUW9ZV0kzVDNadHZ1djg2MUNtNldFUDd2d1FYaF9GTVQzNUdrTU9OMXFTamw3ZWJzNXVYakcwazYtZFUzbVYwSmU2a3lJUlk3VUJGX1AxUHBqa1M2eW9tMWRnNXFtUQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "트럼프, 안보 현안 올려놓고 ‘청구서 외교’",
+          "title": "[사설] 리더십 손상된 한미 정상, 동맹을 실험 대상 삼으면 안 된다",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Jb1VIVWxOOUs2ei1tUXRVVjNEUnJ2UnhXSUJiNFJLSnNYbjBYTmdKQ3BLTm9VTGxwV3hSY0I0dWVGUkNEZ19LNkh2Y2NVMWhkdnpzUkZpSVB5d9IBX0FVX3lxTE1GaW1zd1NGM2ZvNExLckVfdmtvUkNRMjZhcnhoa3ZVMHNEckNuLUV5X3NudUpoa3R6R3FoeVJMMmxIMWR1WE11bjR3MkZkVGlEbndCY3NseEYwWE1FZTFn?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZWFvc0JZTGxkZmF5dGxya2w4YnlLTTdBMG9hVUdYLXdFUW9ZV0kzVDNadHZ1djg2MUNtNldFUDd2d1FYaF9GTVQzNUdrTU9OMXFTamw3ZWJzNXVYakcwazYtZFUzbVYwSmU2a3lJUlk3VUJGX1AxUHBqa1M2eW9tMWRnNXFtUQ?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "김민석, 기강 잡아보지만…",
+      "keyword": "김민석 “탄핵은 대한민국 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,16 +338,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0xZFBWaUt5OVhPTWppbVN0eXFyUlZzMEh4Sk41ZXRYcTFheUZZYjJBQ0JHZi11OEJJQjNxelZTSmNOLXBPV090eUpMZzRfZWdFYkktSWIxRjRfazlNUUdRYU5jV294VXdMWlVxZ2pRdTVxT2c0?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBheUs0N2ItTTBqaGRha05tVTh2allncWhrdktiVGlmVXlRRXhnZ21CN3hEX2RuS2h5WjZyWUhfMVo2X09ReGw3WF8tNVlrY2VQckZjQjIzbm9Yd9IBX0FVX3lxTFBLQnpOLUNzR2VNTGc2Y0IxS2phUFlfSUtpZ0ZGMzRUWDA2dWZENk90NktzYjVLN1ljZ1pscjVXaExLTXltbGk4UmdCZmh6Y0ZpYVpLMDhnNHZIN3doQTAw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "김민석, 기강 잡아보지만…당내선 “자기중심적” “여론 설득 어려워”",
+          "title": "김민석 “탄핵은 대한민국 민주주의 성장통”",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0xZFBWaUt5OVhPTWppbVN0eXFyUlZzMEh4Sk41ZXRYcTFheUZZYjJBQ0JHZi11OEJJQjNxelZTSmNOLXBPV090eUpMZzRfZWdFYkktSWIxRjRfazlNUUdRYU5jV294VXdMWlVxZ2pRdTVxT2c0?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBheUs0N2ItTTBqaGRha05tVTh2allncWhrdktiVGlmVXlRRXhnZ21CN3hEX2RuS2h5WjZyWUhfMVo2X09ReGw3WF8tNVlrY2VQckZjQjIzbm9Yd9IBX0FVX3lxTFBLQnpOLUNzR2VNTGc2Y0IxS2phUFlfSUtpZ0ZGMzRUWDA2dWZENk90NktzYjVLN1ljZ1pscjVXaExLTXltbGk4UmdCZmh6Y0ZpYVpLMDhnNHZIN3doQTAw?oc=5"
         }
       ]
     },
@@ -363,7 +363,7 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TUlpmSzhFdlpFNDM5Y05pYWprU3Y0TkJlX2tzcnlxR0VWZjBqbExVOVBZNldkM1ZDMzBMbXdRTTBURDdEdHdSTUd1MEJYM1ZsUnpKN3RCMS03U1U?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mNU5zN21ZQmRXVXpwUjFtZ2RXMU9Lc29yVFAycktraVpLYVVJWUhWYURZbXZxTFMxdl9UeFVtYl9SNkJ2bDdSOU9oMENZSk12cWhIYU1lX1BJdjFEZkJwTGozT1lRdw?oc=5"
         }
       ],
       "posts": [
@@ -372,7 +372,7 @@
           "board": "네이버·뉴스 5위",
           "title": "눈 드문 영남에 대설특보…출근길 눈길 주의",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TUlpmSzhFdlpFNDM5Y05pYWprU3Y0TkJlX2tzcnlxR0VWZjBqbExVOVBZNldkM1ZDMzBMbXdRTTBURDdEdHdSTUd1MEJYM1ZsUnpKN3RCMS03U1U?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mNU5zN21ZQmRXVXpwUjFtZ2RXMU9Lc29yVFAycktraVpLYVVJWUhWYURZbXZxTFMxdl9UeFVtYl9SNkJ2bDdSOU9oMENZSk12cWhIYU1lX1BJdjFEZkJwTGozT1lRdw?oc=5"
         }
       ]
     }
