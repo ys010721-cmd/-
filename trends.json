@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-20 06:28:51",
+  "updated_at": "2026-12-20 07:27:42",
   "trends": [
     {
       "id": 1,
-      "keyword": "파산",
+      "keyword": "포항시",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%ED%8C%8C%EC%82%B0"
+          "url": "https://www.google.com/search?q=%ED%8F%AC%ED%95%AD%EC%8B%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "파산",
+          "title": "포항시",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%ED%8C%8C%EC%82%B0"
+          "url": "https://www.google.com/search?q=%ED%8F%AC%ED%95%AD%EC%8B%9C"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "안양 정관장 대 대구 한국",
+      "keyword": "강원 fc",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%95%88%EC%96%91%20%EC%A0%95%EA%B4%80%EC%9E%A5%20%EB%8C%80%20%EB%8C%80%EA%B5%AC%20%ED%95%9C%EA%B5%AD%EA%B0%80%EC%8A%A4%EA%B3%B5%EC%82%AC"
+          "url": "https://www.google.com/search?q=%EA%B0%95%EC%9B%90%20fc"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "안양 정관장 대 대구 한국가스공사",
+          "title": "강원 fc",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%95%88%EC%96%91%20%EC%A0%95%EA%B4%80%EC%9E%A5%20%EB%8C%80%20%EB%8C%80%EA%B5%AC%20%ED%95%9C%EA%B5%AD%EA%B0%80%EC%8A%A4%EA%B3%B5%EC%82%AC"
+          "url": "https://www.google.com/search?q=%EA%B0%95%EC%9B%90%20fc"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "경기도교육감",
+      "keyword": "황우여",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EA%B2%BD%EA%B8%B0%EB%8F%84%EA%B5%90%EC%9C%A1%EA%B0%90"
+          "url": "https://www.google.com/search?q=%ED%99%A9%EC%9A%B0%EC%97%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "경기도교육감",
+          "title": "황우여",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EA%B2%BD%EA%B8%B0%EB%8F%84%EA%B5%90%EC%9C%A1%EA%B0%90"
+          "url": "https://www.google.com/search?q=%ED%99%A9%EC%9A%B0%EC%97%AC"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "nuggets vs lak",
+      "keyword": "규제 완화",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=nuggets%20vs%20lakers"
+          "url": "https://www.google.com/search?q=%EA%B7%9C%EC%A0%9C%20%EC%99%84%ED%99%94"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "nuggets vs lakers",
+          "title": "규제 완화",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=nuggets%20vs%20lakers"
+          "url": "https://www.google.com/search?q=%EA%B7%9C%EC%A0%9C%20%EC%99%84%ED%99%94"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "박정훈",
+      "keyword": "jersey vs ital",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%B0%95%EC%A0%95%ED%9B%88"
+          "url": "https://www.google.com/search?q=jersey%20vs%20italy"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "박정훈",
+          "title": "jersey vs italy",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%B0%95%EC%A0%95%ED%9B%88"
+          "url": "https://www.google.com/search?q=jersey%20vs%20italy"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "경기장",
+      "keyword": "경북매일신문",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EA%B2%BD%EA%B8%B0%EC%9E%A5"
+          "url": "https://www.google.com/search?q=%EA%B2%BD%EB%B6%81%EB%A7%A4%EC%9D%BC%EC%8B%A0%EB%AC%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "경기장",
+          "title": "경북매일신문",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EA%B2%BD%EA%B8%B0%EC%9E%A5"
+          "url": "https://www.google.com/search?q=%EA%B2%BD%EB%B6%81%EB%A7%A4%EC%9D%BC%EC%8B%A0%EB%AC%B8"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "도널드 j. 트럼프",
+      "keyword": "강주은",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%8F%84%EB%84%90%EB%93%9C%20j.%20%ED%8A%B8%EB%9F%BC%ED%94%84"
+          "url": "https://www.google.com/search?q=%EA%B0%95%EC%A3%BC%EC%9D%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "도널드 j. 트럼프",
+          "title": "강주은",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%8F%84%EB%84%90%EB%93%9C%20j.%20%ED%8A%B8%EB%9F%BC%ED%94%84"
+          "url": "https://www.google.com/search?q=%EA%B0%95%EC%A3%BC%EC%9D%80"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "북한이탈주민",
+      "keyword": "파산",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%B6%81%ED%95%9C%EC%9D%B4%ED%83%88%EC%A3%BC%EB%AF%BC"
+          "url": "https://www.google.com/search?q=%ED%8C%8C%EC%82%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "북한이탈주민",
+          "title": "파산",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%B6%81%ED%95%9C%EC%9D%B4%ED%83%88%EC%A3%BC%EB%AF%BC"
+          "url": "https://www.google.com/search?q=%ED%8C%8C%EC%82%B0"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "psg",
+      "keyword": "안양 정관장 대 대구 한국",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=psg"
+          "url": "https://www.google.com/search?q=%EC%95%88%EC%96%91%20%EC%A0%95%EA%B4%80%EC%9E%A5%20%EB%8C%80%20%EB%8C%80%EA%B5%AC%20%ED%95%9C%EA%B5%AD%EA%B0%80%EC%8A%A4%EA%B3%B5%EC%82%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "psg",
+          "title": "안양 정관장 대 대구 한국가스공사",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=psg"
+          "url": "https://www.google.com/search?q=%EC%95%88%EC%96%91%20%EC%A0%95%EA%B4%80%EC%9E%A5%20%EB%8C%80%20%EB%8C%80%EA%B5%AC%20%ED%95%9C%EA%B5%AD%EA%B0%80%EC%8A%A4%EA%B3%B5%EC%82%AC"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "주식",
+      "keyword": "이하늘",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%A3%BC%EC%8B%9D"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%ED%95%98%EB%8A%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "주식",
+          "title": "이하늘",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%A3%BC%EC%8B%9D"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%ED%95%98%EB%8A%98"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "'900억달러' 콕 집었지",
+      "keyword": "[속보] 김민석 “조희대 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4UFpqU2RQRHJmcXh6V3h1N2oybEtjQy0wOGVtZ0RHeVVJRENIRm1vZURtY2FEekNsYTFMc2tUVjZuRnB3X0dCZngxR0JsZXN5SXlidDFIX2ltQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12WVRjZEcwT202d3p3SEFGRzg1QVEyV2NuNHFTMEV4YWVZeURNUENRN2Z2R0VWYWdJZzUyRms0WHgxOVNzVENrNlc2QjN3R0pxM0VhMFJITVZ0QdIBX0FVX3lxTE5GcU1sbFZnY1dlX09BenV5cjdDV0hBZVdZSWdKVUlqR0tINEY2cnlUR0N1WkRKNE9aUkk1MU16MG1WTWh2OUo0dFBTaEFtbUhGVVVwblFxakgyQmNUTm1J?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "'900억달러' 콕 집었지만…트럼프 청구서에서 빠진 5가지",
+          "title": "[속보] 김민석 “조희대 탄핵은 대한민국 민주주의 성장통…대학생 의견 무겁게 경청”",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4UFpqU2RQRHJmcXh6V3h1N2oybEtjQy0wOGVtZ0RHeVVJRENIRm1vZURtY2FEekNsYTFMc2tUVjZuRnB3X0dCZngxR0JsZXN5SXlidDFIX2ltQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12WVRjZEcwT202d3p3SEFGRzg1QVEyV2NuNHFTMEV4YWVZeURNUENRN2Z2R0VWYWdJZzUyRms0WHgxOVNzVENrNlc2QjN3R0pxM0VhMFJITVZ0QdIBX0FVX3lxTE5GcU1sbFZnY1dlX09BenV5cjdDV0hBZVdZSWdKVUlqR0tINEY2cnlUR0N1WkRKNE9aUkk1MU16MG1WTWh2OUo0dFBTaEFtbUhGVVVwblFxakgyQmNUTm1J?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "[속보] 김민석 “조희대 ",
+      "keyword": "'900억달러' 콕 집었지",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBKWG5lNEhmeUctM2o0UlNsOW1Gb2pfUzkwamtJTmlzUzVqazc2OVhXdThCOUFFV0x1ZnpmcjFVQVUzdFJxYmZXWVBXR3hfbE05T2FxdjVDSFExUnNIR2lYQVpfVDRGc2VQaDA5cXdoYXQzX3gt?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4UFpqU2RQRHJmcXh6V3h1N2oybEtjQy0wOGVtZ0RHeVVJRENIRm1vZURtY2FEekNsYTFMc2tUVjZuRnB3X0dCZngxR0JsZXN5SXlidDFIX2ltQQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "[속보] 김민석 “조희대 탄핵은 민주주의 성장통…당 어려움 무겁게 인식”",
+          "title": "'900억달러' 콕 집었지만…트럼프 청구서에서 빠진 5가지",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBKWG5lNEhmeUctM2o0UlNsOW1Gb2pfUzkwamtJTmlzUzVqazc2OVhXdThCOUFFV0x1ZnpmcjFVQVUzdFJxYmZXWVBXR3hfbE05T2FxdjVDSFExUnNIR2lYQVpfVDRGc2VQaDA5cXdoYXQzX3gt?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4UFpqU2RQRHJmcXh6V3h1N2oybEtjQy0wOGVtZ0RHeVVJRENIRm1vZURtY2FEekNsYTFMc2tUVjZuRnB3X0dCZngxR0JsZXN5SXlidDFIX2ltQQ?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "또 ‘탄핵 반대’ 시위 나",
+      "keyword": "‘조희대 탄핵’ 국회 대리",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5MmI2ZHZ6Y2RvYXpYSElfQnNlcUJWUWlNOElNUFB6TFNmOWloSnk5WHRIaVlNdndDSWxhQkY3cXlieUI1ZHgzS2kydXZlR0k1anctTkh4Q1hZUdIBX0FVX3lxTE1td2RyQm9kTGVzTEpvUGhsbzJXYlljSU5OSEljWlV3NDRxWmkzWlVJb2drOWpzejhmd1hFYUVaYnpHOTlrc3ZqbjRuMllwM0hMM3N5QzBSam9nVURWeGdz?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB1MUg0anQ2bGh3eDZlU1hnd2Zjd2xtamZZWE13OTV2MUZmNld5MzNFSllYOUc1eG5hcUFyQUZHWnJVZDBTV1BFSkxZNU5CRGwwVW5XWlVTaTVRRWh3TE96QXd5ZXY0MXlTX2RSbUNweElwQXBa?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "또 ‘탄핵 반대’ 시위 나선 오세훈···“대통령은 ‘공소취소는 없다’ 약속하라”",
+          "title": "‘조희대 탄핵’ 국회 대리인단에 한동수·서상범·이금규 등 9명",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5MmI2ZHZ6Y2RvYXpYSElfQnNlcUJWUWlNOElNUFB6TFNmOWloSnk5WHRIaVlNdndDSWxhQkY3cXlieUI1ZHgzS2kydXZlR0k1anctTkh4Q1hZUdIBX0FVX3lxTE1td2RyQm9kTGVzTEpvUGhsbzJXYlljSU5OSEljWlV3NDRxWmkzWlVJb2drOWpzejhmd1hFYUVaYnpHOTlrc3ZqbjRuMllwM0hMM3N5QzBSam9nVURWeGdz?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB1MUg0anQ2bGh3eDZlU1hnd2Zjd2xtamZZWE13OTV2MUZmNld5MzNFSllYOUc1eG5hcUFyQUZHWnJVZDBTV1BFSkxZNU5CRGwwVW5XWlVTaTVRRWh3TE96QXd5ZXY0MXlTX2RSbUNweElwQXBa?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "국힘 전직 당대표들 \"曺 ",
+      "keyword": "또 ‘탄핵 반대’ 시위 나",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGMTdhUXA3X3Zmb3RWd1RxaWYtdjdmcUMzVmJ0ZFE3bXhZUkpkVlhaVmdwT0lPTmpDTlJYV3l4TXNxSTVrOW5WdGNJSHp0WnF1QnVKMW1YZDg3eEkzbnZNcWZsTXhzYVk?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5MmI2ZHZ6Y2RvYXpYSElfQnNlcUJWUWlNOElNUFB6TFNmOWloSnk5WHRIaVlNdndDSWxhQkY3cXlieUI1ZHgzS2kydXZlR0k1anctTkh4Q1hZUdIBX0FVX3lxTE1td2RyQm9kTGVzTEpvUGhsbzJXYlljSU5OSEljWlV3NDRxWmkzWlVJb2drOWpzejhmd1hFYUVaYnpHOTlrc3ZqbjRuMllwM0hMM3N5QzBSam9nVURWeGdz?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "국힘 전직 당대표들 \"曺 탄핵 막으려면 당내 분열 안돼\"",
+          "title": "또 ‘탄핵 반대’ 시위 나선 오세훈···“대통령은 ‘공소취소는 없다’ 약속하라”",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGMTdhUXA3X3Zmb3RWd1RxaWYtdjdmcUMzVmJ0ZFE3bXhZUkpkVlhaVmdwT0lPTmpDTlJYV3l4TXNxSTVrOW5WdGNJSHp0WnF1QnVKMW1YZDg3eEkzbnZNcWZsTXhzYVk?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5MmI2ZHZ6Y2RvYXpYSElfQnNlcUJWUWlNOElNUFB6TFNmOWloSnk5WHRIaVlNdndDSWxhQkY3cXlieUI1ZHgzS2kydXZlR0k1anctTkh4Q1hZUdIBX0FVX3lxTE1td2RyQm9kTGVzTEpvUGhsbzJXYlljSU5OSEljWlV3NDRxWmkzWlVJb2drOWpzejhmd1hFYUVaYnpHOTlrc3ZqbjRuMllwM0hMM3N5QzBSam9nVURWeGdz?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "눈 위에 또 눈…강원 산지",
+      "keyword": "국힘 전직 당대표들 \"분열",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5jTTZqMWVsNnlMOWp6ZGs0UHMwOGxGZlhuMmlHYkd0LUV2bUFNTVBJeHI4ZDdGMmJJVmthWEpTMlQxSGthSjdZWTIyU3AxRWVQMUJ1SjJPd3NvbmQ2YTBXcWVabWlNSTIwb0JpM2lyODllQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPb2ZBWU1hMmp5ZnpuYWU5ZTBuc3hfZ3d3Q1J3WGllb1BuMEdtSWRDUkU3WnJ6M3NVYmpZeUVNcTNOWnduN19CUjY1aV9GX1VoRHBjLWc3RDdzT1ZoQ3dNSlp5cEdYcVlPQ04wRlY4LTdDS0NYTHhNUDJHMkNCR2dWb0pQcjJrZw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "눈 위에 또 눈…강원 산지에 내일까지 최대 30㎝ 더",
+          "title": "국힘 전직 당대표들 \"분열로는 李정권 폭주 못막아\"...사당화 종식·대통합 강조",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5jTTZqMWVsNnlMOWp6ZGs0UHMwOGxGZlhuMmlHYkd0LUV2bUFNTVBJeHI4ZDdGMmJJVmthWEpTMlQxSGthSjdZWTIyU3AxRWVQMUJ1SjJPd3NvbmQ2YTBXcWVabWlNSTIwb0JpM2lyODllQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPb2ZBWU1hMmp5ZnpuYWU5ZTBuc3hfZ3d3Q1J3WGllb1BuMEdtSWRDUkU3WnJ6M3NVYmpZeUVNcTNOWnduN19CUjY1aV9GX1VoRHBjLWc3RDdzT1ZoQ3dNSlp5cEdYcVlPQ04wRlY4LTdDS0NYTHhNUDJHMkNCR2dWb0pQcjJrZw?oc=5"
         }
       ]
     }
