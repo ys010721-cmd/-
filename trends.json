@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-20 11:20:13",
+  "updated_at": "2026-12-20 11:51:41",
   "trends": [
     {
       "id": 1,
-      "keyword": "국민연금공단",
+      "keyword": "고윤",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EA%B5%AD%EB%AF%BC%EC%97%B0%EA%B8%88%EA%B3%B5%EB%8B%A8"
+          "url": "https://www.google.com/search?q=%EA%B3%A0%EC%9C%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "국민연금공단",
+          "title": "고윤",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EA%B5%AD%EB%AF%BC%EC%97%B0%EA%B8%88%EA%B3%B5%EB%8B%A8"
+          "url": "https://www.google.com/search?q=%EA%B3%A0%EC%9C%A4"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "조정석",
+      "keyword": "산불",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%A1%B0%EC%A0%95%EC%84%9D"
+          "url": "https://www.google.com/search?q=%EC%82%B0%EB%B6%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "조정석",
+          "title": "산불",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%A1%B0%EC%A0%95%EC%84%9D"
+          "url": "https://www.google.com/search?q=%EC%82%B0%EB%B6%88"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "치지직",
+      "keyword": "국민연금공단",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%B9%98%EC%A7%80%EC%A7%81"
+          "url": "https://www.google.com/search?q=%EA%B5%AD%EB%AF%BC%EC%97%B0%EA%B8%88%EA%B3%B5%EB%8B%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "치지직",
+          "title": "국민연금공단",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%B9%98%EC%A7%80%EC%A7%81"
+          "url": "https://www.google.com/search?q=%EA%B5%AD%EB%AF%BC%EC%97%B0%EA%B8%88%EA%B3%B5%EB%8B%A8"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "프로골퍼",
+      "keyword": "조정석",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%ED%94%84%EB%A1%9C%EA%B3%A8%ED%8D%BC"
+          "url": "https://www.google.com/search?q=%EC%A1%B0%EC%A0%95%EC%84%9D"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "프로골퍼",
+          "title": "조정석",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%ED%94%84%EB%A1%9C%EA%B3%A8%ED%8D%BC"
+          "url": "https://www.google.com/search?q=%EC%A1%B0%EC%A0%95%EC%84%9D"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "갬빗",
+      "keyword": "치지직",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B0%AC%EB%B9%97"
+          "url": "https://www.google.com/search?q=%EC%B9%98%EC%A7%80%EC%A7%81"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "갬빗",
+          "title": "치지직",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B0%AC%EB%B9%97"
+          "url": "https://www.google.com/search?q=%EC%B9%98%EC%A7%80%EC%A7%81"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "sydney sweeney",
+      "keyword": "프로골퍼",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=sydney%20sweeney"
+          "url": "https://www.google.com/search?q=%ED%94%84%EB%A1%9C%EA%B3%A8%ED%8D%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "sydney sweeney",
+          "title": "프로골퍼",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=sydney%20sweeney"
+          "url": "https://www.google.com/search?q=%ED%94%84%EB%A1%9C%EA%B3%A8%ED%8D%BC"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "대한민국 국회",
+      "keyword": "갬빗",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20%EA%B5%AD%ED%9A%8C"
+          "url": "https://www.google.com/search?q=%EA%B0%AC%EB%B9%97"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "대한민국 국회",
+          "title": "갬빗",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20%EA%B5%AD%ED%9A%8C"
+          "url": "https://www.google.com/search?q=%EA%B0%AC%EB%B9%97"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "england vs sou",
+      "keyword": "sydney sweeney",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=england%20vs%20south%20africa"
+          "url": "https://www.google.com/search?q=sydney%20sweeney"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "england vs south africa",
+          "title": "sydney sweeney",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=england%20vs%20south%20africa"
+          "url": "https://www.google.com/search?q=sydney%20sweeney"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "함서희",
+      "keyword": "대한민국 국회",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%ED%95%A8%EC%84%9C%ED%9D%AC"
+          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20%EA%B5%AD%ED%9A%8C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "함서희",
+          "title": "대한민국 국회",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%ED%95%A8%EC%84%9C%ED%9D%AC"
+          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20%EA%B5%AD%ED%9A%8C"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "arema fc vs pe",
+      "keyword": "england vs sou",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=arema%20fc%20vs%20persib%20bandung"
+          "url": "https://www.google.com/search?q=england%20vs%20south%20africa"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "arema fc vs persib bandung",
+          "title": "england vs south africa",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=arema%20fc%20vs%20persib%20bandung"
+          "url": "https://www.google.com/search?q=england%20vs%20south%20africa"
         }
       ]
     },
@@ -278,7 +278,7 @@
     },
     {
       "id": 12,
-      "keyword": "김민석 \"대법원장 탄핵은 ",
+      "keyword": "[사설]트럼프의 안보·통상",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObmVGLTlDekhPVkJmV285YzhmOTh1WFE0X0RnUk5VbDJnZHo2ckkwMUN4blk0d0ozZWhSWmdPbk5qZTVia2pvNUNBQzhJSWV6UjlCaWRuNThkOWUzTVhaanhuT1BITkZkYl9WX3N4UGFJYkRoYlI1eURHeHFCUVpDQWU5M05sQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaYVVzLUVMNTgwa2UyRkFXYkh1UDR0UUd5bW9pcktNTi10UUNNc1Vfd3pjUlV4c3BKVHB0V2ZLS21Ccl9Ub2VhRy11elF3LXNYcHN5aXhwV1ZDZ9IBX0FVX3lxTE91RExicTNzQ05NM0Vpb0k0UVMyWDQyb0JFaWRtU0RNOFFxZXhnbW5SZFk4R0VnWUFldXN4U1dsdDV1bWFSU3Y5ZVRFdlMwcXlvSV9XNTZsMldJWlNWbHZv?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "김민석 \"대법원장 탄핵은 민주주의 성장통… 해당 행위 기강 잡겠다\"",
+          "title": "[사설]트럼프의 안보·통상 압박 두드러진 한·미 정상회담",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObmVGLTlDekhPVkJmV285YzhmOTh1WFE0X0RnUk5VbDJnZHo2ckkwMUN4blk0d0ozZWhSWmdPbk5qZTVia2pvNUNBQzhJSWV6UjlCaWRuNThkOWUzTVhaanhuT1BITkZkYl9WX3N4UGFJYkRoYlI1eURHeHFCUVpDQWU5M05sQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaYVVzLUVMNTgwa2UyRkFXYkh1UDR0UUd5bW9pcktNTi10UUNNc1Vfd3pjUlV4c3BKVHB0V2ZLS21Ccl9Ub2VhRy11elF3LXNYcHN5aXhwV1ZDZ9IBX0FVX3lxTE91RExicTNzQ05NM0Vpb0k0UVMyWDQyb0JFaWRtU0RNOFFxZXhnbW5SZFk4R0VnWUFldXN4U1dsdDV1bWFSU3Y5ZVRFdlMwcXlvSV9XNTZsMldJWlNWbHZv?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "고대 학생총회가 불붙인 ‘",
+      "keyword": "한-미 정상회담 마친 이 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1LcjVGdE92N2tHZGRNcFN3SW12TFhZakJCcEVxRTU2ZzZtRUR5VlM4NFctUjNmWTcxVUMwS1RhR3Zld2RpQmxuME4yNVFNS1k5bVVyUFl3QUxaTE5rd1Z1YVk1cTZSSDJKdTJ0MG5abk1DZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ObE5DZXZhQk9tMjRULUktM01YaWItdi1SMWs1TnUzb3BnOGc0UGw4b1pDc2ctWnM4QWJPNENBcVpTOXJESGk0VW1VanZEckNkZkdYbUY1Tzh0dDYxSTRKbEdaMlAxdTN6RGNZLVRsOUFyTzVV?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "고대 학생총회가 불붙인 ‘조희대 탄핵 규탄’…전국 대학가 확산",
+          "title": "한-미 정상회담 마친 이 대통령, 플로리다 습지 공원 산책…순방 마무리",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1LcjVGdE92N2tHZGRNcFN3SW12TFhZakJCcEVxRTU2ZzZtRUR5VlM4NFctUjNmWTcxVUMwS1RhR3Zld2RpQmxuME4yNVFNS1k5bVVyUFl3QUxaTE5rd1Z1YVk1cTZSSDJKdTJ0MG5abk1DZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ObE5DZXZhQk9tMjRULUktM01YaWItdi1SMWs1TnUzb3BnOGc0UGw4b1pDc2ctWnM4QWJPNENBcVpTOXJESGk0VW1VanZEckNkZkdYbUY1Tzh0dDYxSTRKbEdaMlAxdTN6RGNZLVRsOUFyTzVV?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "이 대통령, G20·한미정",
+      "keyword": "김민석 \"대법원장 탄핵은 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBNaXQ5YkpON1RhbmJmWjFNRDVuVnQ0U1RmY0JpSDdNZy02Tm9IeTF1bUNaXzdXREJtRFI3aDJlWlI2NThJYVNvaUx4Q290WHFteVhNMk9LdF8tNWFhTjMydDdtcnd6d01LNzBvVFpJbzJzeDkzNEhvdTN30gF6QVVfeXFMTUd0WEp4SVNpMXBxeDBPTVdWX0ZsNlRkUWl2YTc3Z0c3QUMtbUs0N0tMSzF4SHcxekFld2l0Z2hLTGw0ZnpVVk1nd2J3TDRVTlFTQkMwUjUzWFVBN1A3eC1BTHF5c0xITVVSNHphQVZjRkFPS2l1OHpTUmc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObmVGLTlDekhPVkJmV285YzhmOTh1WFE0X0RnUk5VbDJnZHo2ckkwMUN4blk0d0ozZWhSWmdPbk5qZTVia2pvNUNBQzhJSWV6UjlCaWRuNThkOWUzTVhaanhuT1BITkZkYl9WX3N4UGFJYkRoYlI1eURHeHFCUVpDQWU5M05sQQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "이 대통령, G20·한미정상회담 등 미주 순방 마치고 귀국길",
+          "title": "김민석 \"대법원장 탄핵은 민주주의 성장통… 해당 행위 기강 잡겠다\"",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBNaXQ5YkpON1RhbmJmWjFNRDVuVnQ0U1RmY0JpSDdNZy02Tm9IeTF1bUNaXzdXREJtRFI3aDJlWlI2NThJYVNvaUx4Q290WHFteVhNMk9LdF8tNWFhTjMydDdtcnd6d01LNzBvVFpJbzJzeDkzNEhvdTN30gF6QVVfeXFMTUd0WEp4SVNpMXBxeDBPTVdWX0ZsNlRkUWl2YTc3Z0c3QUMtbUs0N0tMSzF4SHcxekFld2l0Z2hLTGw0ZnpVVk1nd2J3TDRVTlFTQkMwUjUzWFVBN1A3eC1BTHF5c0xITVVSNHphQVZjRkFPS2l1OHpTUmc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObmVGLTlDekhPVkJmV285YzhmOTh1WFE0X0RnUk5VbDJnZHo2ckkwMUN4blk0d0ozZWhSWmdPbk5qZTVia2pvNUNBQzhJSWV6UjlCaWRuNThkOWUzTVhaanhuT1BITkZkYl9WX3N4UGFJYkRoYlI1eURHeHFCUVpDQWU5M05sQQ?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "트럼프 ‘무역적자 청구서’",
+      "keyword": "日, '방위비 계약 총액 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1obVlaVWtmOUI4Smx0cTVUS1huM2lWZTVyZTFMbmgwZVBzTFpMZDBYR1k2QV9kOXkzRDRpYzVYSHlSYWFNaTk2dEpITUJIbFl5QTdzMVoybEZwQdIBX0FVX3lxTE5TRFRud0w1VXRZeThUUkFMb1J4SmNSSVZnbzlTMkpvY0hTSEhBUHAyMEVCeWhBblpkWXRfVTJPUm4yNmZWQWFJNUdsLWRVR3UxTGhnSDMwT0pGdkhaWUVr?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBEMjAwajRic0ozRk9FLVk1VWphZ1ZHdXdkaUc2cDZkTGt5RXdUZHJlS2pqTkFDMDIyanJzT1ZWSXFlZWRsSHZUd25LNlBLbjZIdVFVcS10SlFoWEs5VFhMX2hRWmNPR25oM2JRMXhobFplNUVCb2fSAXZBVV95cUxPeUtrUlROSDVzZXhGWnk2M3hYSUFaRHQxSGdDeUZKN1BCWFM5WENvYVZfVkNqOTZuVEVCRUdia2Z2aS1EbjQzU1dpSmRlUVdCNXNMal9xbzNBb3ZYdy1pZE1EekkzV0xvTXhtdVplQk1XZDZ2WFRn?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "트럼프 ‘무역적자 청구서’ 압박 속 핵잠 등 안보협의 진전 요구한 이 대통령…‘동상이몽’ 정상회담",
+          "title": "日, '방위비 계약 총액 70조 엔' 부각‥美 압박 의식한 듯",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1obVlaVWtmOUI4Smx0cTVUS1huM2lWZTVyZTFMbmgwZVBzTFpMZDBYR1k2QV9kOXkzRDRpYzVYSHlSYWFNaTk2dEpITUJIbFl5QTdzMVoybEZwQdIBX0FVX3lxTE5TRFRud0w1VXRZeThUUkFMb1J4SmNSSVZnbzlTMkpvY0hTSEhBUHAyMEVCeWhBblpkWXRfVTJPUm4yNmZWQWFJNUdsLWRVR3UxTGhnSDMwT0pGdkhaWUVr?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBEMjAwajRic0ozRk9FLVk1VWphZ1ZHdXdkaUc2cDZkTGt5RXdUZHJlS2pqTkFDMDIyanJzT1ZWSXFlZWRsSHZUd25LNlBLbjZIdVFVcS10SlFoWEs5VFhMX2hRWmNPR25oM2JRMXhobFplNUVCb2fSAXZBVV95cUxPeUtrUlROSDVzZXhGWnk2M3hYSUFaRHQxSGdDeUZKN1BCWFM5WENvYVZfVkNqOTZuVEVCRUdia2Z2aS1EbjQzU1dpSmRlUVdCNXNMal9xbzNBb3ZYdy1pZE1EekkzV0xvTXhtdVplQk1XZDZ2WFRn?oc=5"
         }
       ]
     }
