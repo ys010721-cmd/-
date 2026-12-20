@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 15:28:20",
+  "updated_at": "2026-12-20 16:00:49",
   "trends": [
     {
       "id": 1,
@@ -228,7 +228,7 @@
     },
     {
       "id": 10,
-      "keyword": "노팅엄 포레스트 대 에버턴",
+      "keyword": "hd현대",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%85%B8%ED%8C%85%EC%97%84%20%ED%8F%AC%EB%A0%88%EC%8A%A4%ED%8A%B8%20%EB%8C%80%20%EC%97%90%EB%B2%84%ED%84%B4"
+          "url": "https://www.google.com/search?q=hd%ED%98%84%EB%8C%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "노팅엄 포레스트 대 에버턴",
+          "title": "hd현대",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%85%B8%ED%8C%85%EC%97%84%20%ED%8F%AC%EB%A0%88%EC%8A%A4%ED%8A%B8%20%EB%8C%80%20%EC%97%90%EB%B2%84%ED%84%B4"
+          "url": "https://www.google.com/search?q=hd%ED%98%84%EB%8C%80"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "뭉치는 대학들 ‘탄핵 규탄",
+      "keyword": "고대 학생총회가 불붙인 ‘",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE45V0ZMS1FJcnB0MlQ2bHFuQzloYTVPSUM1M3VYWVI4ckJxTE9jbHNleXJXRi1UNGdaUzlGM3VwaHhFWEkyTm9lTXVxSERUMndGX0xNZ0tjX19QZ9IBX0FVX3lxTFBHQXBRZ2hCbzlKMEhnc3VDamFPb1RMRjVvelR1NVNVS3NEc1g4SVN6ek50UGsxeEdWVTUxTzJXQUs2SDBBUUtKdk41R3pLNmxOX1RJMW9FMlAxSVBvVDlz?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1LcjVGdE92N2tHZGRNcFN3SW12TFhZakJCcEVxRTU2ZzZtRUR5VlM4NFctUjNmWTcxVUMwS1RhR3Zld2RpQmxuME4yNVFNS1k5bVVyUFl3QUxaTE5rd1Z1YVk1cTZSSDJKdTJ0MG5abk1DZw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "뭉치는 대학들 ‘탄핵 규탄 총회’ 잇단 소집",
+          "title": "고대 학생총회가 불붙인 ‘조희대 탄핵 규탄’…전국 대학가 확산",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE45V0ZMS1FJcnB0MlQ2bHFuQzloYTVPSUM1M3VYWVI4ckJxTE9jbHNleXJXRi1UNGdaUzlGM3VwaHhFWEkyTm9lTXVxSERUMndGX0xNZ0tjX19QZ9IBX0FVX3lxTFBHQXBRZ2hCbzlKMEhnc3VDamFPb1RMRjVvelR1NVNVS3NEc1g4SVN6ek50UGsxeEdWVTUxTzJXQUs2SDBBUUtKdk41R3pLNmxOX1RJMW9FMlAxSVBvVDlz?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1LcjVGdE92N2tHZGRNcFN3SW12TFhZakJCcEVxRTU2ZzZtRUR5VlM4NFctUjNmWTcxVUMwS1RhR3Zld2RpQmxuME4yNVFNS1k5bVVyUFl3QUxaTE5rd1Z1YVk1cTZSSDJKdTJ0MG5abk1DZw?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "현직 때 “행정·사법부 견",
+      "keyword": "“명백 증거로 탄핵” 국회",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,16 +288,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5SX0x1ZFM5YXRyT0IyX3pEaTM3NHVKcVg5MmR3MEFoaGhhVG50dTFSMXlJZUc0YzY4VEd4TFBrY0FPWkJVeG0yM0lTdHFnS2xVa1VYVDVZVEtGUdIBX0FVX3lxTFA4WDBwX3FSTDl1dEtmQlY3dG9CbmpCdDhBbzVDYlp4ZkFKRTF2b1NkZmhmbVhBSnZ3ZEsxY0l6U0kyV2t4YkJTMlFKalZtT1I5X2piSzd3WEM4ZENkQ1dr?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLQnpSRFlUZ25Jb00wUVJuanl6ZEpReE8tcUpRclRVUU83WHNnNzNSMVVYLVFVRlgxdDJqazk5b0w5RDdOdVpfS3NleVNUcVF1RkVhZkJiMTFpbVk?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "현직 때 “행정·사법부 견제 수단” 탄핵소추권 인정한 조희대 대리인, 어떤 논리 펼까···21일 답변서 제출",
+          "title": "“명백 증거로 탄핵” 국회 대리인단 발표…“사회 피멍” 조희대, 각하에 사활",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5SX0x1ZFM5YXRyT0IyX3pEaTM3NHVKcVg5MmR3MEFoaGhhVG50dTFSMXlJZUc0YzY4VEd4TFBrY0FPWkJVeG0yM0lTdHFnS2xVa1VYVDVZVEtGUdIBX0FVX3lxTFA4WDBwX3FSTDl1dEtmQlY3dG9CbmpCdDhBbzVDYlp4ZkFKRTF2b1NkZmhmbVhBSnZ3ZEsxY0l6U0kyV2t4YkJTMlFKalZtT1I5X2piSzd3WEM4ZENkQ1dr?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBLQnpSRFlUZ25Jb00wUVJuanl6ZEpReE8tcUpRclRVUU83WHNnNzNSMVVYLVFVRlgxdDJqazk5b0w5RDdOdVpfS3NleVNUcVF1RkVhZkJiMTFpbVk?oc=5"
         }
       ]
     },
@@ -353,7 +353,7 @@
     },
     {
       "id": 15,
-      "keyword": "이 대통령, G20·한미정",
+      "keyword": "[Q&A] 비만치료제·항우",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBNaXQ5YkpON1RhbmJmWjFNRDVuVnQ0U1RmY0JpSDdNZy02Tm9IeTF1bUNaXzdXREJtRFI3aDJlWlI2NThJYVNvaUx4Q290WHFteVhNMk9LdF8tNWFhTjMydDdtcnd6d01LNzBvVFpJbzJzeDkzNEhvdTN30gF6QVVfeXFMTUd0WEp4SVNpMXBxeDBPTVdWX0ZsNlRkUWl2YTc3Z0c3QUMtbUs0N0tMSzF4SHcxekFld2l0Z2hLTGw0ZnpVVk1nd2J3TDRVTlFTQkMwUjUzWFVBN1A3eC1BTHF5c0xITVVSNHphQVZjRkFPS2l1OHpTUmc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBxVlRLXzVySDV2RVh0VngxZ3kxSldOZTc0TXRIWHIxQXdCVzNNcTRRNHVtSjZsdWtNQ2lkUFFMa0U0NnBlNVI1YmVsVzEzakxwNklmNkVlaFB2aVduRTFMa3dSd1JZQQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "이 대통령, G20·한미정상회담 등 미주 순방 마치고 귀국길",
+          "title": "[Q&A] 비만치료제·항우울제도 비대면 처방 되나요?",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBNaXQ5YkpON1RhbmJmWjFNRDVuVnQ0U1RmY0JpSDdNZy02Tm9IeTF1bUNaXzdXREJtRFI3aDJlWlI2NThJYVNvaUx4Q290WHFteVhNMk9LdF8tNWFhTjMydDdtcnd6d01LNzBvVFpJbzJzeDkzNEhvdTN30gF6QVVfeXFMTUd0WEp4SVNpMXBxeDBPTVdWX0ZsNlRkUWl2YTc3Z0c3QUMtbUs0N0tMSzF4SHcxekFld2l0Z2hLTGw0ZnpVVk1nd2J3TDRVTlFTQkMwUjUzWFVBN1A3eC1BTHF5c0xITVVSNHphQVZjRkFPS2l1OHpTUmc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBxVlRLXzVySDV2RVh0VngxZ3kxSldOZTc0TXRIWHIxQXdCVzNNcTRRNHVtSjZsdWtNQ2lkUFFMa0U0NnBlNVI1YmVsVzEzakxwNklmNkVlaFB2aVduRTFMa3dSd1JZQQ?oc=5"
         }
       ]
     }
