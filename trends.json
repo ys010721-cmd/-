@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-20 00:54:24",
+  "updated_at": "2026-12-20 01:37:43",
   "trends": [
     {
       "id": 1,
-      "keyword": "키움 히어로즈",
+      "keyword": "김예건",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%ED%82%A4%EC%9B%80%20%ED%9E%88%EC%96%B4%EB%A1%9C%EC%A6%88"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%98%88%EA%B1%B4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "키움 히어로즈",
+          "title": "김예건",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%ED%82%A4%EC%9B%80%20%ED%9E%88%EC%96%B4%EB%A1%9C%EC%A6%88"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%98%88%EA%B1%B4"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "경마",
+      "keyword": "윤석화",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EA%B2%BD%EB%A7%88"
+          "url": "https://www.google.com/search?q=%EC%9C%A4%EC%84%9D%ED%99%94"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "경마",
+          "title": "윤석화",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EA%B2%BD%EB%A7%88"
+          "url": "https://www.google.com/search?q=%EC%9C%A4%EC%84%9D%ED%99%94"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "도경완",
+      "keyword": "아틀레티코 마드리드",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%8F%84%EA%B2%BD%EC%99%84"
+          "url": "https://www.google.com/search?q=%EC%95%84%ED%8B%80%EB%A0%88%ED%8B%B0%EC%BD%94%20%EB%A7%88%EB%93%9C%EB%A6%AC%EB%93%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "도경완",
+          "title": "아틀레티코 마드리드",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%8F%84%EA%B2%BD%EC%99%84"
+          "url": "https://www.google.com/search?q=%EC%95%84%ED%8B%80%EB%A0%88%ED%8B%B0%EC%BD%94%20%EB%A7%88%EB%93%9C%EB%A6%AC%EB%93%9C"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "편의점",
+      "keyword": "키움 히어로즈",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%ED%8E%B8%EC%9D%98%EC%A0%90"
+          "url": "https://www.google.com/search?q=%ED%82%A4%EC%9B%80%20%ED%9E%88%EC%96%B4%EB%A1%9C%EC%A6%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "편의점",
+          "title": "키움 히어로즈",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%ED%8E%B8%EC%9D%98%EC%A0%90"
+          "url": "https://www.google.com/search?q=%ED%82%A4%EC%9B%80%20%ED%9E%88%EC%96%B4%EB%A1%9C%EC%A6%88"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "nfl",
+      "keyword": "lg에너지솔루션",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=nfl"
+          "url": "https://www.google.com/search?q=lg%EC%97%90%EB%84%88%EC%A7%80%EC%86%94%EB%A3%A8%EC%85%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "nfl",
+          "title": "lg에너지솔루션",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=nfl"
+          "url": "https://www.google.com/search?q=lg%EC%97%90%EB%84%88%EC%A7%80%EC%86%94%EB%A3%A8%EC%85%98"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "수도권 광역급행철도",
+      "keyword": "김길리",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%88%98%EB%8F%84%EA%B6%8C%20%EA%B4%91%EC%97%AD%EA%B8%89%ED%96%89%EC%B2%A0%EB%8F%84"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EA%B8%B8%EB%A6%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "수도권 광역급행철도",
+          "title": "김길리",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%88%98%EB%8F%84%EA%B6%8C%20%EA%B4%91%EC%97%AD%EA%B8%89%ED%96%89%EC%B2%A0%EB%8F%84"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EA%B8%B8%EB%A6%AC"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "대구신문",
+      "keyword": "경마",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B5%AC%EC%8B%A0%EB%AC%B8"
+          "url": "https://www.google.com/search?q=%EA%B2%BD%EB%A7%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "대구신문",
+          "title": "경마",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B5%AC%EC%8B%A0%EB%AC%B8"
+          "url": "https://www.google.com/search?q=%EA%B2%BD%EB%A7%88"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "숙박",
+      "keyword": "도경완",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%88%99%EB%B0%95"
+          "url": "https://www.google.com/search?q=%EB%8F%84%EA%B2%BD%EC%99%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "숙박",
+          "title": "도경완",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%88%99%EB%B0%95"
+          "url": "https://www.google.com/search?q=%EB%8F%84%EA%B2%BD%EC%99%84"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "조선민주주의인민공화국",
+      "keyword": "편의점",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%A1%B0%EC%84%A0%EB%AF%BC%EC%A3%BC%EC%A3%BC%EC%9D%98%EC%9D%B8%EB%AF%BC%EA%B3%B5%ED%99%94%EA%B5%AD"
+          "url": "https://www.google.com/search?q=%ED%8E%B8%EC%9D%98%EC%A0%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "조선민주주의인민공화국",
+          "title": "편의점",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%A1%B0%EC%84%A0%EB%AF%BC%EC%A3%BC%EC%A3%BC%EC%9D%98%EC%9D%B8%EB%AF%BC%EA%B3%B5%ED%99%94%EA%B5%AD"
+          "url": "https://www.google.com/search?q=%ED%8E%B8%EC%9D%98%EC%A0%90"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "fc barcelona v",
+      "keyword": "nfl",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=fc%20barcelona%20vs%20real%20sociedad%20standings"
+          "url": "https://www.google.com/search?q=nfl"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "fc barcelona vs real sociedad standings",
+          "title": "nfl",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=fc%20barcelona%20vs%20real%20sociedad%20standings"
+          "url": "https://www.google.com/search?q=nfl"
         }
       ]
     },
@@ -278,7 +278,7 @@
     },
     {
       "id": 12,
-      "keyword": "[일요진단 라이브] 대법원",
+      "keyword": "서울대도 22일 전체 학생",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBybDRISm5EMUxDT1M4cnNGemZneHN4YXdJUXFpbldjZ3ZlTUwtWjM0ck5lUnE3YUl4eGx3VnRGMGk3bjdmYzVyT2p4SUVmZm4zUkcwYzRRS2R2Ym8?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4yUUM0TnF3SENmYnBpWU1hR2ZWcUpVTU4yRzg3MXRPeThaM2JQbHdWUUdRc0FpN0tzbVpNWElzU291TlhEekREMFA0WFZKcVpmMGo4REVnVGQydDAyRnFwbFlxWWpFcXZUcWVmZ214RGhmTlJVWWFfSNIBeEFVX3lxTE80RDZrTzBGZVY5cWRFc3pjSElqZ1BRLWFqWnAzSkRtNFRKa0lUZFFhUmM0aXlYOFowOG1aYUJVVHdzb1BHNGUyY3c1dTR0RTJBS242SHRiRWNGVUV5UjhXb0FhZDZFemllLVlYc1lWekVYODYzSjIzOQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "[일요진단 라이브] 대법원장 탄핵…헌법학자 판단은?",
+          "title": "서울대도 22일 전체 학생 총회‥\"대법원장 탄핵 규탄 논의\"",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBybDRISm5EMUxDT1M4cnNGemZneHN4YXdJUXFpbldjZ3ZlTUwtWjM0ck5lUnE3YUl4eGx3VnRGMGk3bjdmYzVyT2p4SUVmZm4zUkcwYzRRS2R2Ym8?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4yUUM0TnF3SENmYnBpWU1hR2ZWcUpVTU4yRzg3MXRPeThaM2JQbHdWUUdRc0FpN0tzbVpNWElzU291TlhEekREMFA0WFZKcVpmMGo4REVnVGQydDAyRnFwbFlxWWpFcXZUcWVmZ214RGhmTlJVWWFfSNIBeEFVX3lxTE80RDZrTzBGZVY5cWRFc3pjSElqZ1BRLWFqWnAzSkRtNFRKa0lUZFFhUmM0aXlYOFowOG1aYUJVVHdzb1BHNGUyY3c1dTR0RTJBS242SHRiRWNGVUV5UjhXb0FhZDZFemllLVlYc1lWekVYODYzSjIzOQ?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "최재형 전 감사원장 \"與,",
+      "keyword": "[일요진단 라이브] 대법원",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5LTXAxb0kxc3hqd3BFSURfb0dmY3pVODhuVjF6OWpxdGwzczhFTV9iSThGMnYyeDg3eGJDMFRldjlIUElWbl9aeWU2RlpPc055UjhxTC1wSmlOYjV4WWs1TXhWMEFPNlVlbTE3b0VYaXJ4Ul90enktQUN3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBybDRISm5EMUxDT1M4cnNGemZneHN4YXdJUXFpbldjZ3ZlTUwtWjM0ck5lUnE3YUl4eGx3VnRGMGk3bjdmYzVyT2p4SUVmZm4zUkcwYzRRS2R2Ym8?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "최재형 전 감사원장 \"與, 조희대 파면 생각 안 해… 2월 대법관 인사 의식한 것\"",
+          "title": "[일요진단 라이브] 대법원장 탄핵…헌법학자 판단은?",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5LTXAxb0kxc3hqd3BFSURfb0dmY3pVODhuVjF6OWpxdGwzczhFTV9iSThGMnYyeDg3eGJDMFRldjlIUElWbl9aeWU2RlpPc055UjhxTC1wSmlOYjV4WWs1TXhWMEFPNlVlbTE3b0VYaXJ4Ul90enktQUN3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBybDRISm5EMUxDT1M4cnNGemZneHN4YXdJUXFpbldjZ3ZlTUwtWjM0ck5lUnE3YUl4eGx3VnRGMGk3bjdmYzVyT2p4SUVmZm4zUkcwYzRRS2R2Ym8?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "[속보]대전 숙박업소 화재",
+      "keyword": "[속보] 서울 광진문화예술",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZbzhpUkpXbW5FaFBBOHJRYlNuM2ZBRkFHenJDTWRWak9aNHJQZHZvNENZREx1QVFjdmcxSExMekJqaldUa3Nyd1RQT29xZjlycUVwcnBCRDVBQdIBX0FVX3lxTE1SQXBhbTFic0pQYnEzN3hRRlIyNnotMG5zbVpSWjFUZVhkZzJSbzMyYzJybW5ISVFXaXZJcnZOOTZBNnBYLTBCQ05pbUF1eVZZY01TbDFzYS1WU1kxczRv?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UaWNFNGo0Y3h2VmVRNm11Njc5Qmowbl8teHRtWW9DNEc0dTZtQ1JydmhfN1RwU3ZYak5kSkpOZnE1bTVQVDc0ZmpYYWR6VFJ3VktOUDR5WXAtX3YxNVRBMTVyc2QxbG8?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "[속보]대전 숙박업소 화재로 32명 부상···30대 여성 의식불명",
+          "title": "[속보] 서울 광진문화예술회관에서 불…2명 병원 이송",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZbzhpUkpXbW5FaFBBOHJRYlNuM2ZBRkFHenJDTWRWak9aNHJQZHZvNENZREx1QVFjdmcxSExMekJqaldUa3Nyd1RQT29xZjlycUVwcnBCRDVBQdIBX0FVX3lxTE1SQXBhbTFic0pQYnEzN3hRRlIyNnotMG5zbVpSWjFUZVhkZzJSbzMyYzJybW5ISVFXaXZJcnZOOTZBNnBYLTBCQ05pbUF1eVZZY01TbDFzYS1WU1kxczRv?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UaWNFNGo0Y3h2VmVRNm11Njc5Qmowbl8teHRtWW9DNEc0dTZtQ1JydmhfN1RwU3ZYak5kSkpOZnE1bTVQVDc0ZmpYYWR6VFJ3VktOUDR5WXAtX3YxNVRBMTVyc2QxbG8?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "美 \"日 안보문서 개정은 ",
+      "keyword": "트럼프 행정부, 핵잠 검토",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FOG5lYlI2THpYT25yeERZZ1RwandzTTc3U3A4UUZiLTNvYkJ5MG5ZZEFzUVYzdmtkTVdVMFM0V3RNRktKUEl0eEt2dXFVMTVDYTdoY1dHWVhjRXR1ZGNnRUVuV2FaTXNIcG9rRHJuQVUycTJuT3fSAXZBVV95cUxPY1VVNEtGWm4xa2lhSU9PTFdxM0p0UGRJRVliNm5xMHBYcjY4MG43WTNQR1BncXUtN3FVQlZVRkpUZkNZMlhwNFF1dEdGUGo1a0ljY253WTVwaGhacXc4LVBHaGZ3X1F6SXlFT0ppYWhfUF91SEd3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrZ09mNVo2Xy15SHhTZmFod1ZxQWFldDNWb1BBNGhDOFlZa3dtTTh0TU1oY3NINUZZeXB5cjZSSXNPM2RpMjluUmNrQ19ZLXpfT0h2YmJhN3hTdk9uRlE?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "美 \"日 안보문서 개정은 미일 동맹 강화에 긍정적 진전\"",
+          "title": "트럼프 행정부, 핵잠 검토 포함한 일본 안보 문서 개정에 환영",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FOG5lYlI2THpYT25yeERZZ1RwandzTTc3U3A4UUZiLTNvYkJ5MG5ZZEFzUVYzdmtkTVdVMFM0V3RNRktKUEl0eEt2dXFVMTVDYTdoY1dHWVhjRXR1ZGNnRUVuV2FaTXNIcG9rRHJuQVUycTJuT3fSAXZBVV95cUxPY1VVNEtGWm4xa2lhSU9PTFdxM0p0UGRJRVliNm5xMHBYcjY4MG43WTNQR1BncXUtN3FVQlZVRkpUZkNZMlhwNFF1dEdGUGo1a0ljY253WTVwaGhacXc4LVBHaGZ3X1F6SXlFT0ppYWhfUF91SEd3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrZ09mNVo2Xy15SHhTZmFod1ZxQWFldDNWb1BBNGhDOFlZa3dtTTh0TU1oY3NINUZZeXB5cjZSSXNPM2RpMjluUmNrQ19ZLXpfT0h2YmJhN3hTdk9uRlE?oc=5"
         }
       ]
     }
