@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-20 05:18:23",
+  "updated_at": "2026-12-20 05:52:29",
   "trends": [
     {
       "id": 1,
-      "keyword": "북한이탈주민",
+      "keyword": "nuggets vs lak",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%B6%81%ED%95%9C%EC%9D%B4%ED%83%88%EC%A3%BC%EB%AF%BC"
+          "url": "https://www.google.com/search?q=nuggets%20vs%20lakers"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "북한이탈주민",
+          "title": "nuggets vs lakers",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%B6%81%ED%95%9C%EC%9D%B4%ED%83%88%EC%A3%BC%EB%AF%BC"
+          "url": "https://www.google.com/search?q=nuggets%20vs%20lakers"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "psg",
+      "keyword": "심은경",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=psg"
+          "url": "https://www.google.com/search?q=%EC%8B%AC%EC%9D%80%EA%B2%BD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "psg",
+          "title": "심은경",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=psg"
+          "url": "https://www.google.com/search?q=%EC%8B%AC%EC%9D%80%EA%B2%BD"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "주식",
+      "keyword": "박정훈",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%A3%BC%EC%8B%9D"
+          "url": "https://www.google.com/search?q=%EB%B0%95%EC%A0%95%ED%9B%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "주식",
+          "title": "박정훈",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%A3%BC%EC%8B%9D"
+          "url": "https://www.google.com/search?q=%EB%B0%95%EC%A0%95%ED%9B%88"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "대게",
+      "keyword": "경기장",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B2%8C"
+          "url": "https://www.google.com/search?q=%EA%B2%BD%EA%B8%B0%EC%9E%A5"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "대게",
+          "title": "경기장",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B2%8C"
+          "url": "https://www.google.com/search?q=%EA%B2%BD%EA%B8%B0%EC%9E%A5"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "제주특별자치도교육청",
+      "keyword": "도널드 j. 트럼프",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%EA%B5%90%EC%9C%A1%EC%B2%AD"
+          "url": "https://www.google.com/search?q=%EB%8F%84%EB%84%90%EB%93%9C%20j.%20%ED%8A%B8%EB%9F%BC%ED%94%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "제주특별자치도교육청",
+          "title": "도널드 j. 트럼프",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%EA%B5%90%EC%9C%A1%EC%B2%AD"
+          "url": "https://www.google.com/search?q=%EB%8F%84%EB%84%90%EB%93%9C%20j.%20%ED%8A%B8%EB%9F%BC%ED%94%84"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "송혜교",
+      "keyword": "북한이탈주민",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%86%A1%ED%98%9C%EA%B5%90"
+          "url": "https://www.google.com/search?q=%EB%B6%81%ED%95%9C%EC%9D%B4%ED%83%88%EC%A3%BC%EB%AF%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "송혜교",
+          "title": "북한이탈주민",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%86%A1%ED%98%9C%EA%B5%90"
+          "url": "https://www.google.com/search?q=%EB%B6%81%ED%95%9C%EC%9D%B4%ED%83%88%EC%A3%BC%EB%AF%BC"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "주진우",
+      "keyword": "psg",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%A3%BC%EC%A7%84%EC%9A%B0"
+          "url": "https://www.google.com/search?q=psg"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "주진우",
+          "title": "psg",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%A3%BC%EC%A7%84%EC%9A%B0"
+          "url": "https://www.google.com/search?q=psg"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "탄핵",
+      "keyword": "주식",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%ED%83%84%ED%95%B5"
+          "url": "https://www.google.com/search?q=%EC%A3%BC%EC%8B%9D"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "탄핵",
+          "title": "주식",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%ED%83%84%ED%95%B5"
+          "url": "https://www.google.com/search?q=%EC%A3%BC%EC%8B%9D"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "버츄얼 유 튜버",
+      "keyword": "대게",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%B2%84%EC%B8%84%EC%96%BC%20%EC%9C%A0%20%ED%8A%9C%EB%B2%84"
+          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B2%8C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "버츄얼 유 튜버",
+          "title": "대게",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%B2%84%EC%B8%84%EC%96%BC%20%EC%9C%A0%20%ED%8A%9C%EB%B2%84"
+          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B2%8C"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "부산 눈",
+      "keyword": "제주특별자치도교육청",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%B6%80%EC%82%B0%20%EB%88%88"
+          "url": "https://www.google.com/search?q=%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%EA%B5%90%EC%9C%A1%EC%B2%AD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "부산 눈",
+          "title": "제주특별자치도교육청",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%B6%80%EC%82%B0%20%EB%88%88"
+          "url": "https://www.google.com/search?q=%EC%A0%9C%EC%A3%BC%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%EA%B5%90%EC%9C%A1%EC%B2%AD"
         }
       ]
     },
@@ -328,7 +328,7 @@
     },
     {
       "id": 14,
-      "keyword": "눈 위에 또 눈…강원 산지",
+      "keyword": "이 대통령, G20·한미정",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5jTTZqMWVsNnlMOWp6ZGs0UHMwOGxGZlhuMmlHYkd0LUV2bUFNTVBJeHI4ZDdGMmJJVmthWEpTMlQxSGthSjdZWTIyU3AxRWVQMUJ1SjJPd3NvbmQ2YTBXcWVabWlNSTIwb0JpM2lyODllQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBNaXQ5YkpON1RhbmJmWjFNRDVuVnQ0U1RmY0JpSDdNZy02Tm9IeTF1bUNaXzdXREJtRFI3aDJlWlI2NThJYVNvaUx4Q290WHFteVhNMk9LdF8tNWFhTjMydDdtcnd6d01LNzBvVFpJbzJzeDkzNEhvdTN30gF6QVVfeXFMTUd0WEp4SVNpMXBxeDBPTVdWX0ZsNlRkUWl2YTc3Z0c3QUMtbUs0N0tMSzF4SHcxekFld2l0Z2hLTGw0ZnpVVk1nd2J3TDRVTlFTQkMwUjUzWFVBN1A3eC1BTHF5c0xITVVSNHphQVZjRkFPS2l1OHpTUmc?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "눈 위에 또 눈…강원 산지에 내일까지 최대 30㎝ 더",
+          "title": "이 대통령, G20·한미정상회담 등 미주 순방 마치고 귀국길",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5jTTZqMWVsNnlMOWp6ZGs0UHMwOGxGZlhuMmlHYkd0LUV2bUFNTVBJeHI4ZDdGMmJJVmthWEpTMlQxSGthSjdZWTIyU3AxRWVQMUJ1SjJPd3NvbmQ2YTBXcWVabWlNSTIwb0JpM2lyODllQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBNaXQ5YkpON1RhbmJmWjFNRDVuVnQ0U1RmY0JpSDdNZy02Tm9IeTF1bUNaXzdXREJtRFI3aDJlWlI2NThJYVNvaUx4Q290WHFteVhNMk9LdF8tNWFhTjMydDdtcnd6d01LNzBvVFpJbzJzeDkzNEhvdTN30gF6QVVfeXFMTUd0WEp4SVNpMXBxeDBPTVdWX0ZsNlRkUWl2YTc3Z0c3QUMtbUs0N0tMSzF4SHcxekFld2l0Z2hLTGw0ZnpVVk1nd2J3TDRVTlFTQkMwUjUzWFVBN1A3eC1BTHF5c0xITVVSNHphQVZjRkFPS2l1OHpTUmc?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "정점식, 전직 당대표들과 ",
+      "keyword": "눈 위에 또 눈…강원 산지",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ldEtWYWhGQnhiMEpJa05lVzJVRWZRQUkxS20wbGsyRGoxQWlObTNMZWZDNFNqdjhmWnJYTktzWVFGVHhsNGhTdFp6TDRUa1Nqa1hVLUJ4TERjTVE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5jTTZqMWVsNnlMOWp6ZGs0UHMwOGxGZlhuMmlHYkd0LUV2bUFNTVBJeHI4ZDdGMmJJVmthWEpTMlQxSGthSjdZWTIyU3AxRWVQMUJ1SjJPd3NvbmQ2YTBXcWVabWlNSTIwb0JpM2lyODllQQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "정점식, 전직 당대표들과 비상 간담회…원로들 “대통합·사당화 종식” 주문",
+          "title": "눈 위에 또 눈…강원 산지에 내일까지 최대 30㎝ 더",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ldEtWYWhGQnhiMEpJa05lVzJVRWZRQUkxS20wbGsyRGoxQWlObTNMZWZDNFNqdjhmWnJYTktzWVFGVHhsNGhTdFp6TDRUa1Nqa1hVLUJ4TERjTVE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5jTTZqMWVsNnlMOWp6ZGs0UHMwOGxGZlhuMmlHYkd0LUV2bUFNTVBJeHI4ZDdGMmJJVmthWEpTMlQxSGthSjdZWTIyU3AxRWVQMUJ1SjJPd3NvbmQ2YTBXcWVabWlNSTIwb0JpM2lyODllQQ?oc=5"
         }
       ]
     }
