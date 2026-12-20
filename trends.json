@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-20 09:52:15",
+  "updated_at": "2026-12-20 10:21:12",
   "trends": [
     {
       "id": 1,
-      "keyword": "함서희",
+      "keyword": "갬빗",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%ED%95%A8%EC%84%9C%ED%9D%AC"
+          "url": "https://www.google.com/search?q=%EA%B0%AC%EB%B9%97"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "함서희",
+          "title": "갬빗",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%ED%95%A8%EC%84%9C%ED%9D%AC"
+          "url": "https://www.google.com/search?q=%EA%B0%AC%EB%B9%97"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "arema fc vs pe",
+      "keyword": "sydney sweeney",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=arema%20fc%20vs%20persib%20bandung"
+          "url": "https://www.google.com/search?q=sydney%20sweeney"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "arema fc vs persib bandung",
+          "title": "sydney sweeney",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=arema%20fc%20vs%20persib%20bandung"
+          "url": "https://www.google.com/search?q=sydney%20sweeney"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "배두나",
+      "keyword": "대한민국 국회",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%B0%B0%EB%91%90%EB%82%98"
+          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20%EA%B5%AD%ED%9A%8C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "배두나",
+          "title": "대한민국 국회",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%B0%B0%EB%91%90%EB%82%98"
+          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20%EA%B5%AD%ED%9A%8C"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "공공기관",
+      "keyword": "england vs sou",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80"
+          "url": "https://www.google.com/search?q=england%20vs%20south%20africa"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "공공기관",
+          "title": "england vs south africa",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80"
+          "url": "https://www.google.com/search?q=england%20vs%20south%20africa"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "고양 소노 대 서울 sk",
+      "keyword": "함서희",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B3%A0%EC%96%91%20%EC%86%8C%EB%85%B8%20%EB%8C%80%20%EC%84%9C%EC%9A%B8%20sk"
+          "url": "https://www.google.com/search?q=%ED%95%A8%EC%84%9C%ED%9D%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "고양 소노 대 서울 sk",
+          "title": "함서희",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B3%A0%EC%96%91%20%EC%86%8C%EB%85%B8%20%EB%8C%80%20%EC%84%9C%EC%9A%B8%20sk"
+          "url": "https://www.google.com/search?q=%ED%95%A8%EC%84%9C%ED%9D%AC"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "비트코인",
+      "keyword": "arema fc vs pe",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%B9%84%ED%8A%B8%EC%BD%94%EC%9D%B8"
+          "url": "https://www.google.com/search?q=arema%20fc%20vs%20persib%20bandung"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "비트코인",
+          "title": "arema fc vs persib bandung",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%B9%84%ED%8A%B8%EC%BD%94%EC%9D%B8"
+          "url": "https://www.google.com/search?q=arema%20fc%20vs%20persib%20bandung"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "추방",
+      "keyword": "pga 투어",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%B6%94%EB%B0%A9"
+          "url": "https://www.google.com/search?q=pga%20%ED%88%AC%EC%96%B4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "추방",
+          "title": "pga 투어",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%B6%94%EB%B0%A9"
+          "url": "https://www.google.com/search?q=pga%20%ED%88%AC%EC%96%B4"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "kbo 리그",
+      "keyword": "배두나",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=kbo%20%EB%A6%AC%EA%B7%B8"
+          "url": "https://www.google.com/search?q=%EB%B0%B0%EB%91%90%EB%82%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "kbo 리그",
+          "title": "배두나",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=kbo%20%EB%A6%AC%EA%B7%B8"
+          "url": "https://www.google.com/search?q=%EB%B0%B0%EB%91%90%EB%82%98"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "실업",
+      "keyword": "공공기관",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%8B%A4%EC%97%85"
+          "url": "https://www.google.com/search?q=%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "실업",
+          "title": "공공기관",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%8B%A4%EC%97%85"
+          "url": "https://www.google.com/search?q=%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "포항시",
+      "keyword": "고양 소노 대 서울 sk",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%ED%8F%AC%ED%95%AD%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EA%B3%A0%EC%96%91%20%EC%86%8C%EB%85%B8%20%EB%8C%80%20%EC%84%9C%EC%9A%B8%20sk"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "포항시",
+          "title": "고양 소노 대 서울 sk",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%ED%8F%AC%ED%95%AD%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EA%B3%A0%EC%96%91%20%EC%86%8C%EB%85%B8%20%EB%8C%80%20%EC%84%9C%EC%9A%B8%20sk"
         }
       ]
     },
@@ -303,7 +303,7 @@
     },
     {
       "id": 13,
-      "keyword": "고려대 이어 줄줄이 광장으",
+      "keyword": "고대 학생총회가 불붙인 ‘",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uc1JIcTYyelAwTWpEUHJ0Y1M5Z2dhQUVSZjFxU0ZJWXRQRlo1aWNMNE5TRk1IZC0tYWVJZmRpSG5YV3BFWXNHNGlrOHJKM2dGYktrWlUwUHVzQdIBX0FVX3lxTE9HMS1uNmFOQ2JBa0c5a3F4V1lybXV6UUdDTXBNQjR1cEdBZ0VtUVFpTnVHNm1SQzRjMFhvdFpSS1V3V2pMLWVUd1BEVkZVQjc0Nm5XNHJUQ29oTFJXUmpn?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1LcjVGdE92N2tHZGRNcFN3SW12TFhZakJCcEVxRTU2ZzZtRUR5VlM4NFctUjNmWTcxVUMwS1RhR3Zld2RpQmxuME4yNVFNS1k5bVVyUFl3QUxaTE5rd1Z1YVk1cTZSSDJKdTJ0MG5abk1DZw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "고려대 이어 줄줄이 광장으로…‘탄핵 규탄’ 학생총회 번지는 대학가",
+          "title": "고대 학생총회가 불붙인 ‘조희대 탄핵 규탄’…전국 대학가 확산",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uc1JIcTYyelAwTWpEUHJ0Y1M5Z2dhQUVSZjFxU0ZJWXRQRlo1aWNMNE5TRk1IZC0tYWVJZmRpSG5YV3BFWXNHNGlrOHJKM2dGYktrWlUwUHVzQdIBX0FVX3lxTE9HMS1uNmFOQ2JBa0c5a3F4V1lybXV6UUdDTXBNQjR1cEdBZ0VtUVFpTnVHNm1SQzRjMFhvdFpSS1V3V2pMLWVUd1BEVkZVQjc0Nm5XNHJUQ29oTFJXUmpn?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1LcjVGdE92N2tHZGRNcFN3SW12TFhZakJCcEVxRTU2ZzZtRUR5VlM4NFctUjNmWTcxVUMwS1RhR3Zld2RpQmxuME4yNVFNS1k5bVVyUFl3QUxaTE5rd1Z1YVk1cTZSSDJKdTJ0MG5abk1DZw?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "한-미 정상회담 마친 이 ",
+      "keyword": "이 대통령, G20·한미정",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ObE5DZXZhQk9tMjRULUktM01YaWItdi1SMWs1TnUzb3BnOGc0UGw4b1pDc2ctWnM4QWJPNENBcVpTOXJESGk0VW1VanZEckNkZkdYbUY1Tzh0dDYxSTRKbEdaMlAxdTN6RGNZLVRsOUFyTzVV?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBNaXQ5YkpON1RhbmJmWjFNRDVuVnQ0U1RmY0JpSDdNZy02Tm9IeTF1bUNaXzdXREJtRFI3aDJlWlI2NThJYVNvaUx4Q290WHFteVhNMk9LdF8tNWFhTjMydDdtcnd6d01LNzBvVFpJbzJzeDkzNEhvdTN30gF6QVVfeXFMTUd0WEp4SVNpMXBxeDBPTVdWX0ZsNlRkUWl2YTc3Z0c3QUMtbUs0N0tMSzF4SHcxekFld2l0Z2hLTGw0ZnpVVk1nd2J3TDRVTlFTQkMwUjUzWFVBN1A3eC1BTHF5c0xITVVSNHphQVZjRkFPS2l1OHpTUmc?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "한-미 정상회담 마친 이 대통령, 플로리다 습지 공원 산책…순방 마무리",
+          "title": "이 대통령, G20·한미정상회담 등 미주 순방 마치고 귀국길",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ObE5DZXZhQk9tMjRULUktM01YaWItdi1SMWs1TnUzb3BnOGc0UGw4b1pDc2ctWnM4QWJPNENBcVpTOXJESGk0VW1VanZEckNkZkdYbUY1Tzh0dDYxSTRKbEdaMlAxdTN6RGNZLVRsOUFyTzVV?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBNaXQ5YkpON1RhbmJmWjFNRDVuVnQ0U1RmY0JpSDdNZy02Tm9IeTF1bUNaXzdXREJtRFI3aDJlWlI2NThJYVNvaUx4Q290WHFteVhNMk9LdF8tNWFhTjMydDdtcnd6d01LNzBvVFpJbzJzeDkzNEhvdTN30gF6QVVfeXFMTUd0WEp4SVNpMXBxeDBPTVdWX0ZsNlRkUWl2YTc3Z0c3QUMtbUs0N0tMSzF4SHcxekFld2l0Z2hLTGw0ZnpVVk1nd2J3TDRVTlFTQkMwUjUzWFVBN1A3eC1BTHF5c0xITVVSNHphQVZjRkFPS2l1OHpTUmc?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "트럼프 ‘무역적자 청구서’",
+      "keyword": "황금빛 환대 뒤 날아든 청",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1obVlaVWtmOUI4Smx0cTVUS1huM2lWZTVyZTFMbmgwZVBzTFpMZDBYR1k2QV9kOXkzRDRpYzVYSHlSYWFNaTk2dEpITUJIbFl5QTdzMVoybEZwQdIBX0FVX3lxTE5TRFRud0w1VXRZeThUUkFMb1J4SmNSSVZnbzlTMkpvY0hTSEhBUHAyMEVCeWhBblpkWXRfVTJPUm4yNmZWQWFJNUdsLWRVR3UxTGhnSDMwT0pGdkhaWUVr?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBDTTE4SVN6R3dSdWFCSE9CcWxNZDhrNl9uUUtwQ2UtVEptTzBNRWtjamNIRzM2aDVNZkxUYTVaSDlaNERGR0RiNVZ0QmFVTlphdjNvbHhsWGdxLXhWWUtPY21xU2ljZi1CMldoRmRR0gFzQVVfeXFMT0luZGJjcXJ3LVhoQ01BZW9nZzYyTkttTTNTQlFpWVk5dmxfWXZLSUc2S0tWS1B1cG5iZjNldGMyejVRaTAzUlNGNDZTMmtsZUJSMGtVTm1FLVZiTzJtcjdsZDMza2M3NnMyZWEtcGN2LXNVQQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "트럼프 ‘무역적자 청구서’ 압박 속 핵잠 등 안보협의 진전 요구한 이 대통령…‘동상이몽’ 정상회담",
+          "title": "황금빛 환대 뒤 날아든 청구서… 무역적자·방위비 이중 압박한 트럼프",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1obVlaVWtmOUI4Smx0cTVUS1huM2lWZTVyZTFMbmgwZVBzTFpMZDBYR1k2QV9kOXkzRDRpYzVYSHlSYWFNaTk2dEpITUJIbFl5QTdzMVoybEZwQdIBX0FVX3lxTE5TRFRud0w1VXRZeThUUkFMb1J4SmNSSVZnbzlTMkpvY0hTSEhBUHAyMEVCeWhBblpkWXRfVTJPUm4yNmZWQWFJNUdsLWRVR3UxTGhnSDMwT0pGdkhaWUVr?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBDTTE4SVN6R3dSdWFCSE9CcWxNZDhrNl9uUUtwQ2UtVEptTzBNRWtjamNIRzM2aDVNZkxUYTVaSDlaNERGR0RiNVZ0QmFVTlphdjNvbHhsWGdxLXhWWUtPY21xU2ljZi1CMldoRmRR0gFzQVVfeXFMT0luZGJjcXJ3LVhoQ01BZW9nZzYyTkttTTNTQlFpWVk5dmxfWXZLSUc2S0tWS1B1cG5iZjNldGMyejVRaTAzUlNGNDZTMmtsZUJSMGtVTm1FLVZiTzJtcjdsZDMza2M3NnMyZWEtcGN2LXNVQQ?oc=5"
         }
       ]
     }
