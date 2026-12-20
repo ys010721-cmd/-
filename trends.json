@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 18:28:43",
+  "updated_at": "2026-12-20 19:15:09",
   "trends": [
     {
       "id": 1,
@@ -28,7 +28,7 @@
     },
     {
       "id": 2,
-      "keyword": "맨유",
+      "keyword": "숲",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%A7%A8%EC%9C%A0"
+          "url": "https://www.google.com/search?q=%EC%88%B2"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "맨유",
+          "title": "숲",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%A7%A8%EC%9C%A0"
+          "url": "https://www.google.com/search?q=%EC%88%B2"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "숲",
+      "keyword": "อาร์เซนอล พบ แ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%88%B2"
+          "url": "https://www.google.com/search?q=%E0%B8%AD%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B9%80%E0%B8%8B%E0%B8%99%E0%B8%AD%E0%B8%A5%20%E0%B8%9E%E0%B8%9A%20%E0%B9%81%E0%B8%A1%E0%B8%99%E0%B8%A2%E0%B8%B9"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "숲",
+          "title": "อาร์เซนอล พบ แมนยู",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%88%B2"
+          "url": "https://www.google.com/search?q=%E0%B8%AD%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B9%80%E0%B8%8B%E0%B8%99%E0%B8%AD%E0%B8%A5%20%E0%B8%9E%E0%B8%9A%20%E0%B9%81%E0%B8%A1%E0%B8%99%E0%B8%A2%E0%B8%B9"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "อาร์เซนอล พบ แ",
+      "keyword": "arsenal đấu vớ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%E0%B8%AD%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B9%80%E0%B8%8B%E0%B8%99%E0%B8%AD%E0%B8%A5%20%E0%B8%9E%E0%B8%9A%20%E0%B9%81%E0%B8%A1%E0%B8%99%E0%B8%A2%E0%B8%B9"
+          "url": "https://www.google.com/search?q=arsenal%20%C4%91%E1%BA%A5u%20v%E1%BB%9Bi%20man%20utd"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "อาร์เซนอล พบ แมนยู",
+          "title": "arsenal đấu với man utd",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%E0%B8%AD%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B9%80%E0%B8%8B%E0%B8%99%E0%B8%AD%E0%B8%A5%20%E0%B8%9E%E0%B8%9A%20%E0%B9%81%E0%B8%A1%E0%B8%99%E0%B8%A2%E0%B8%B9"
+          "url": "https://www.google.com/search?q=arsenal%20%C4%91%E1%BA%A5u%20v%E1%BB%9Bi%20man%20utd"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "arsenal đấu vớ",
+      "keyword": "al-nassr vs al",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,16 +113,16 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=arsenal%20%C4%91%E1%BA%A5u%20v%E1%BB%9Bi%20man%20utd"
+          "url": "https://www.google.com/search?q=al-nassr%20vs%20al%20kholood"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "arsenal đấu với man utd",
+          "title": "al-nassr vs al kholood",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=arsenal%20%C4%91%E1%BA%A5u%20v%E1%BB%9Bi%20man%20utd"
+          "url": "https://www.google.com/search?q=al-nassr%20vs%20al%20kholood"
         }
       ]
     },
@@ -328,7 +328,7 @@
     },
     {
       "id": 14,
-      "keyword": "눈 드문 영남에 대설특보…",
+      "keyword": "김민석, 기강 잡아보지만…",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TUlpmSzhFdlpFNDM5Y05pYWprU3Y0TkJlX2tzcnlxR0VWZjBqbExVOVBZNldkM1ZDMzBMbXdRTTBURDdEdHdSTUd1MEJYM1ZsUnpKN3RCMS03U1U?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0xZFBWaUt5OVhPTWppbVN0eXFyUlZzMEh4Sk41ZXRYcTFheUZZYjJBQ0JHZi11OEJJQjNxelZTSmNOLXBPV090eUpMZzRfZWdFYkktSWIxRjRfazlNUUdRYU5jV294VXdMWlVxZ2pRdTVxT2c0?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "눈 드문 영남에 대설특보…출근길 눈길 주의",
+          "title": "김민석, 기강 잡아보지만…당내선 “자기중심적” “여론 설득 어려워”",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TUlpmSzhFdlpFNDM5Y05pYWprU3Y0TkJlX2tzcnlxR0VWZjBqbExVOVBZNldkM1ZDMzBMbXdRTTBURDdEdHdSTUd1MEJYM1ZsUnpKN3RCMS03U1U?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0xZFBWaUt5OVhPTWppbVN0eXFyUlZzMEh4Sk41ZXRYcTFheUZZYjJBQ0JHZi11OEJJQjNxelZTSmNOLXBPV090eUpMZzRfZWdFYkktSWIxRjRfazlNUUdRYU5jV294VXdMWlVxZ2pRdTVxT2c0?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "김민석, 기강 잡아보지만…",
+      "keyword": "눈 드문 영남에 대설특보…",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0xZFBWaUt5OVhPTWppbVN0eXFyUlZzMEh4Sk41ZXRYcTFheUZZYjJBQ0JHZi11OEJJQjNxelZTSmNOLXBPV090eUpMZzRfZWdFYkktSWIxRjRfazlNUUdRYU5jV294VXdMWlVxZ2pRdTVxT2c0?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TUlpmSzhFdlpFNDM5Y05pYWprU3Y0TkJlX2tzcnlxR0VWZjBqbExVOVBZNldkM1ZDMzBMbXdRTTBURDdEdHdSTUd1MEJYM1ZsUnpKN3RCMS03U1U?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "김민석, 기강 잡아보지만…당내선 “자기중심적” “여론 설득 어려워”",
+          "title": "눈 드문 영남에 대설특보…출근길 눈길 주의",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0xZFBWaUt5OVhPTWppbVN0eXFyUlZzMEh4Sk41ZXRYcTFheUZZYjJBQ0JHZi11OEJJQjNxelZTSmNOLXBPV090eUpMZzRfZWdFYkktSWIxRjRfazlNUUdRYU5jV294VXdMWlVxZ2pRdTVxT2c0?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TUlpmSzhFdlpFNDM5Y05pYWprU3Y0TkJlX2tzcnlxR0VWZjBqbExVOVBZNldkM1ZDMzBMbXdRTTBURDdEdHdSTUd1MEJYM1ZsUnpKN3RCMS03U1U?oc=5"
         }
       ]
     }
