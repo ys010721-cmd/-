@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-20 08:08:33",
+  "updated_at": "2026-12-20 08:47:06",
   "trends": [
     {
       "id": 1,
-      "keyword": "추방",
+      "keyword": "고양 소노 대 서울 sk",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%B6%94%EB%B0%A9"
+          "url": "https://www.google.com/search?q=%EA%B3%A0%EC%96%91%20%EC%86%8C%EB%85%B8%20%EB%8C%80%20%EC%84%9C%EC%9A%B8%20sk"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "추방",
+          "title": "고양 소노 대 서울 sk",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%B6%94%EB%B0%A9"
+          "url": "https://www.google.com/search?q=%EA%B3%A0%EC%96%91%20%EC%86%8C%EB%85%B8%20%EB%8C%80%20%EC%84%9C%EC%9A%B8%20sk"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "kbo 리그",
+      "keyword": "비트코인",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=kbo%20%EB%A6%AC%EA%B7%B8"
+          "url": "https://www.google.com/search?q=%EB%B9%84%ED%8A%B8%EC%BD%94%EC%9D%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "kbo 리그",
+          "title": "비트코인",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=kbo%20%EB%A6%AC%EA%B7%B8"
+          "url": "https://www.google.com/search?q=%EB%B9%84%ED%8A%B8%EC%BD%94%EC%9D%B8"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "실업",
+      "keyword": "추방",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%8B%A4%EC%97%85"
+          "url": "https://www.google.com/search?q=%EC%B6%94%EB%B0%A9"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "실업",
+          "title": "추방",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%8B%A4%EC%97%85"
+          "url": "https://www.google.com/search?q=%EC%B6%94%EB%B0%A9"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "포항시",
+      "keyword": "kbo 리그",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%ED%8F%AC%ED%95%AD%EC%8B%9C"
+          "url": "https://www.google.com/search?q=kbo%20%EB%A6%AC%EA%B7%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "포항시",
+          "title": "kbo 리그",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%ED%8F%AC%ED%95%AD%EC%8B%9C"
+          "url": "https://www.google.com/search?q=kbo%20%EB%A6%AC%EA%B7%B8"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "강원 fc",
+      "keyword": "실업",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B0%95%EC%9B%90%20fc"
+          "url": "https://www.google.com/search?q=%EC%8B%A4%EC%97%85"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "강원 fc",
+          "title": "실업",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B0%95%EC%9B%90%20fc"
+          "url": "https://www.google.com/search?q=%EC%8B%A4%EC%97%85"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "황우여",
+      "keyword": "포항시",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%ED%99%A9%EC%9A%B0%EC%97%AC"
+          "url": "https://www.google.com/search?q=%ED%8F%AC%ED%95%AD%EC%8B%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "황우여",
+          "title": "포항시",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%ED%99%A9%EC%9A%B0%EC%97%AC"
+          "url": "https://www.google.com/search?q=%ED%8F%AC%ED%95%AD%EC%8B%9C"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "규제 완화",
+      "keyword": "강원 fc",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B7%9C%EC%A0%9C%20%EC%99%84%ED%99%94"
+          "url": "https://www.google.com/search?q=%EA%B0%95%EC%9B%90%20fc"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "규제 완화",
+          "title": "강원 fc",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B7%9C%EC%A0%9C%20%EC%99%84%ED%99%94"
+          "url": "https://www.google.com/search?q=%EA%B0%95%EC%9B%90%20fc"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "jersey vs ital",
+      "keyword": "황우여",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=jersey%20vs%20italy"
+          "url": "https://www.google.com/search?q=%ED%99%A9%EC%9A%B0%EC%97%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "jersey vs italy",
+          "title": "황우여",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=jersey%20vs%20italy"
+          "url": "https://www.google.com/search?q=%ED%99%A9%EC%9A%B0%EC%97%AC"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "경북매일신문",
+      "keyword": "규제 완화",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EA%B2%BD%EB%B6%81%EB%A7%A4%EC%9D%BC%EC%8B%A0%EB%AC%B8"
+          "url": "https://www.google.com/search?q=%EA%B7%9C%EC%A0%9C%20%EC%99%84%ED%99%94"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "경북매일신문",
+          "title": "규제 완화",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EA%B2%BD%EB%B6%81%EB%A7%A4%EC%9D%BC%EC%8B%A0%EB%AC%B8"
+          "url": "https://www.google.com/search?q=%EA%B7%9C%EC%A0%9C%20%EC%99%84%ED%99%94"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "정호연",
+      "keyword": "jersey vs ital",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%A0%95%ED%98%B8%EC%97%B0"
+          "url": "https://www.google.com/search?q=jersey%20vs%20italy"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "정호연",
+          "title": "jersey vs italy",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%A0%95%ED%98%B8%EC%97%B0"
+          "url": "https://www.google.com/search?q=jersey%20vs%20italy"
         }
       ]
     },
@@ -278,7 +278,7 @@
     },
     {
       "id": 12,
-      "keyword": "트럼프 사교공간 ‘라이브러",
+      "keyword": "조희대 측 21일 탄핵심판",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fYm84N0pGSmxXYV9aN0dKV1ZPWmlpQUtNRzh0Uk5uWmpvWlM5R2tJZ2pWcXJTN0Nrdm56NDhsaFowUnI3bFhTYWVDOTNCLUZTcFBNdW11S210Z9IBX0FVX3lxTFBNZ04yQ25xNHd0Y2tfYUpzeFRmYzFNbG5TWkJza1drV3V1WUNMS1poLThfX2ZobVNJdC0xbHZ1bHpVaUR3U3ZlYXpYMVpvQnZPN1YyZjVxcF92UzlaM0k0?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5SX0x1ZFM5YXRyT0IyX3pEaTM3NHVKcVg5MmR3MEFoaGhhVG50dTFSMXlJZUc0YzY4VEd4TFBrY0FPWkJVeG0yM0lTdHFnS2xVa1VYVDVZVEtGUdIBX0FVX3lxTFA4WDBwX3FSTDl1dEtmQlY3dG9CbmpCdDhBbzVDYlp4ZkFKRTF2b1NkZmhmbVhBSnZ3ZEsxY0l6U0kyV2t4YkJTMlFKalZtT1I5X2piSzd3WEM4ZENkQ1dr?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "트럼프 사교공간 ‘라이브러리 바’ 함께 앉은 한·미 정상…한국 기자 질문에 “아주 인상적”",
+          "title": "조희대 측 21일 탄핵심판 답변서 제출…헌재가 인정한 적 없는 ‘탄핵소추권 남용’ 최대 쟁점 되나",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fYm84N0pGSmxXYV9aN0dKV1ZPWmlpQUtNRzh0Uk5uWmpvWlM5R2tJZ2pWcXJTN0Nrdm56NDhsaFowUnI3bFhTYWVDOTNCLUZTcFBNdW11S210Z9IBX0FVX3lxTFBNZ04yQ25xNHd0Y2tfYUpzeFRmYzFNbG5TWkJza1drV3V1WUNMS1poLThfX2ZobVNJdC0xbHZ1bHpVaUR3U3ZlYXpYMVpvQnZPN1YyZjVxcF92UzlaM0k0?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5SX0x1ZFM5YXRyT0IyX3pEaTM3NHVKcVg5MmR3MEFoaGhhVG50dTFSMXlJZUc0YzY4VEd4TFBrY0FPWkJVeG0yM0lTdHFnS2xVa1VYVDVZVEtGUdIBX0FVX3lxTFA4WDBwX3FSTDl1dEtmQlY3dG9CbmpCdDhBbzVDYlp4ZkFKRTF2b1NkZmhmbVhBSnZ3ZEsxY0l6U0kyV2t4YkJTMlFKalZtT1I5X2piSzd3WEM4ZENkQ1dr?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "김상욱 “고대 후배들 자랑",
+      "keyword": "국힘 \"한미 정상회담, 안",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBmMzM1c29nYzFRZHJDbWlXV0JtaE9ueHZ4cWczbkgyM1FaQUxra3BpeWVSSWhhR0ZvbGlfVi1FcVZKSElVbWsxWEhiNEVQc2hpWVdmYVEwNEJCSkg2Y3FlWFNzM2FXTndaRXl0cWswZk4wTVZJ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBuS0VNTXdicVkxb01EYlY3bG9MN1FYWXVBYk9yRjJIald5ZnE1Wndqckx2YmRaWHRDV0Zla1RWZFU3cGtNcW9RMlNTcjMzd3Q4RFR6N2MyN3ZObXZaY1NuNFNaS1ZuVjJIc2NZRTlKZGFUN0NWMW1VTzNR0gF6QVVfeXFMTnR1SlI1eWdSTll6d1lUWFhGLWduUDlrQ1NDaXM3Y2NZcEs5ay1wV0g4VVVLWTB4RHhlNjVhZTFuTUVqQ3haX2l0eVNTVEZuUjlUajdZTW50ODBITG9xSDk5cU1mT1hBT1ZHR0l6RUI2ckpPM0EtMUwtRlE?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "김상욱 “고대 후배들 자랑스럽다…대법원장 탄핵 신중했어야”",
+          "title": "국힘 \"한미 정상회담, 안보 불안만 남아‥마러라고 참사\"",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBmMzM1c29nYzFRZHJDbWlXV0JtaE9ueHZ4cWczbkgyM1FaQUxra3BpeWVSSWhhR0ZvbGlfVi1FcVZKSElVbWsxWEhiNEVQc2hpWVdmYVEwNEJCSkg2Y3FlWFNzM2FXTndaRXl0cWswZk4wTVZJ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBuS0VNTXdicVkxb01EYlY3bG9MN1FYWXVBYk9yRjJIald5ZnE1Wndqckx2YmRaWHRDV0Zla1RWZFU3cGtNcW9RMlNTcjMzd3Q4RFR6N2MyN3ZObXZaY1NuNFNaS1ZuVjJIc2NZRTlKZGFUN0NWMW1VTzNR0gF6QVVfeXFMTnR1SlI1eWdSTll6d1lUWFhGLWduUDlrQ1NDaXM3Y2NZcEs5ay1wV0g4VVVLWTB4RHhlNjVhZTFuTUVqQ3haX2l0eVNTVEZuUjlUajdZTW50ODBITG9xSDk5cU1mT1hBT1ZHR0l6RUI2ckpPM0EtMUwtRlE?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "또 ‘탄핵 반대’ 시위 나",
+      "keyword": "고려대 이어 줄줄이 광장으",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,16 +338,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5MmI2ZHZ6Y2RvYXpYSElfQnNlcUJWUWlNOElNUFB6TFNmOWloSnk5WHRIaVlNdndDSWxhQkY3cXlieUI1ZHgzS2kydXZlR0k1anctTkh4Q1hZUdIBX0FVX3lxTE1td2RyQm9kTGVzTEpvUGhsbzJXYlljSU5OSEljWlV3NDRxWmkzWlVJb2drOWpzejhmd1hFYUVaYnpHOTlrc3ZqbjRuMllwM0hMM3N5QzBSam9nVURWeGdz?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uc1JIcTYyelAwTWpEUHJ0Y1M5Z2dhQUVSZjFxU0ZJWXRQRlo1aWNMNE5TRk1IZC0tYWVJZmRpSG5YV3BFWXNHNGlrOHJKM2dGYktrWlUwUHVzQdIBX0FVX3lxTE9HMS1uNmFOQ2JBa0c5a3F4V1lybXV6UUdDTXBNQjR1cEdBZ0VtUVFpTnVHNm1SQzRjMFhvdFpSS1V3V2pMLWVUd1BEVkZVQjc0Nm5XNHJUQ29oTFJXUmpn?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "또 ‘탄핵 반대’ 시위 나선 오세훈···“대통령은 ‘공소취소는 없다’ 약속하라”",
+          "title": "고려대 이어 줄줄이 광장으로…‘탄핵 규탄’ 학생총회 번지는 대학가",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB5MmI2ZHZ6Y2RvYXpYSElfQnNlcUJWUWlNOElNUFB6TFNmOWloSnk5WHRIaVlNdndDSWxhQkY3cXlieUI1ZHgzS2kydXZlR0k1anctTkh4Q1hZUdIBX0FVX3lxTE1td2RyQm9kTGVzTEpvUGhsbzJXYlljSU5OSEljWlV3NDRxWmkzWlVJb2drOWpzejhmd1hFYUVaYnpHOTlrc3ZqbjRuMllwM0hMM3N5QzBSam9nVURWeGdz?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uc1JIcTYyelAwTWpEUHJ0Y1M5Z2dhQUVSZjFxU0ZJWXRQRlo1aWNMNE5TRk1IZC0tYWVJZmRpSG5YV3BFWXNHNGlrOHJKM2dGYktrWlUwUHVzQdIBX0FVX3lxTE9HMS1uNmFOQ2JBa0c5a3F4V1lybXV6UUdDTXBNQjR1cEdBZ0VtUVFpTnVHNm1SQzRjMFhvdFpSS1V3V2pMLWVUd1BEVkZVQjc0Nm5XNHJUQ29oTFJXUmpn?oc=5"
         }
       ]
     },
