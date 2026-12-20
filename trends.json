@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-20 12:24:48",
+  "updated_at": "2026-12-20 13:19:42",
   "trends": [
     {
       "id": 1,
-      "keyword": "hd현대중공업",
+      "keyword": "상자",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=hd%ED%98%84%EB%8C%80%EC%A4%91%EA%B3%B5%EC%97%85"
+          "url": "https://www.google.com/search?q=%EC%83%81%EC%9E%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "hd현대중공업",
+          "title": "상자",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=hd%ED%98%84%EB%8C%80%EC%A4%91%EA%B3%B5%EC%97%85"
+          "url": "https://www.google.com/search?q=%EC%83%81%EC%9E%90"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "프로 골퍼",
+      "keyword": "금정산",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%ED%94%84%EB%A1%9C%20%EA%B3%A8%ED%8D%BC"
+          "url": "https://www.google.com/search?q=%EA%B8%88%EC%A0%95%EC%82%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "프로 골퍼",
+          "title": "금정산",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%ED%94%84%EB%A1%9C%20%EA%B3%A8%ED%8D%BC"
+          "url": "https://www.google.com/search?q=%EA%B8%88%EC%A0%95%EC%82%B0"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "나이키",
+      "keyword": "박보검",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%82%98%EC%9D%B4%ED%82%A4"
+          "url": "https://www.google.com/search?q=%EB%B0%95%EB%B3%B4%EA%B2%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "나이키",
+          "title": "박보검",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%82%98%EC%9D%B4%ED%82%A4"
+          "url": "https://www.google.com/search?q=%EB%B0%95%EB%B3%B4%EA%B2%80"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "트레킹",
+      "keyword": "딸기시루",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%ED%8A%B8%EB%A0%88%ED%82%B9"
+          "url": "https://www.google.com/search?q=%EB%94%B8%EA%B8%B0%EC%8B%9C%EB%A3%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "트레킹",
+          "title": "딸기시루",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%ED%8A%B8%EB%A0%88%ED%82%B9"
+          "url": "https://www.google.com/search?q=%EB%94%B8%EA%B8%B0%EC%8B%9C%EB%A3%A8"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "고윤",
+      "keyword": "국적",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B3%A0%EC%9C%A4"
+          "url": "https://www.google.com/search?q=%EA%B5%AD%EC%A0%81"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "고윤",
+          "title": "국적",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B3%A0%EC%9C%A4"
+          "url": "https://www.google.com/search?q=%EA%B5%AD%EC%A0%81"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "산불",
+      "keyword": "hd현대중공업",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%82%B0%EB%B6%88"
+          "url": "https://www.google.com/search?q=hd%ED%98%84%EB%8C%80%EC%A4%91%EA%B3%B5%EC%97%85"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "산불",
+          "title": "hd현대중공업",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%82%B0%EB%B6%88"
+          "url": "https://www.google.com/search?q=hd%ED%98%84%EB%8C%80%EC%A4%91%EA%B3%B5%EC%97%85"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "국민연금공단",
+      "keyword": "프로 골퍼",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B5%AD%EB%AF%BC%EC%97%B0%EA%B8%88%EA%B3%B5%EB%8B%A8"
+          "url": "https://www.google.com/search?q=%ED%94%84%EB%A1%9C%20%EA%B3%A8%ED%8D%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "국민연금공단",
+          "title": "프로 골퍼",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B5%AD%EB%AF%BC%EC%97%B0%EA%B8%88%EA%B3%B5%EB%8B%A8"
+          "url": "https://www.google.com/search?q=%ED%94%84%EB%A1%9C%20%EA%B3%A8%ED%8D%BC"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "조정석",
+      "keyword": "나이키",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%A1%B0%EC%A0%95%EC%84%9D"
+          "url": "https://www.google.com/search?q=%EB%82%98%EC%9D%B4%ED%82%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "조정석",
+          "title": "나이키",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%A1%B0%EC%A0%95%EC%84%9D"
+          "url": "https://www.google.com/search?q=%EB%82%98%EC%9D%B4%ED%82%A4"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "치지직",
+      "keyword": "트레킹",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%B9%98%EC%A7%80%EC%A7%81"
+          "url": "https://www.google.com/search?q=%ED%8A%B8%EB%A0%88%ED%82%B9"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "치지직",
+          "title": "트레킹",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%B9%98%EC%A7%80%EC%A7%81"
+          "url": "https://www.google.com/search?q=%ED%8A%B8%EB%A0%88%ED%82%B9"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "갬빗",
+      "keyword": "고윤",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EA%B0%AC%EB%B9%97"
+          "url": "https://www.google.com/search?q=%EA%B3%A0%EC%9C%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "갬빗",
+          "title": "고윤",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EA%B0%AC%EB%B9%97"
+          "url": "https://www.google.com/search?q=%EA%B3%A0%EC%9C%A4"
         }
       ]
     },
@@ -278,7 +278,7 @@
     },
     {
       "id": 12,
-      "keyword": "김민석 \"대법원장 탄핵은 ",
+      "keyword": "[Q&A] 비만치료제·항우",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObmVGLTlDekhPVkJmV285YzhmOTh1WFE0X0RnUk5VbDJnZHo2ckkwMUN4blk0d0ozZWhSWmdPbk5qZTVia2pvNUNBQzhJSWV6UjlCaWRuNThkOWUzTVhaanhuT1BITkZkYl9WX3N4UGFJYkRoYlI1eURHeHFCUVpDQWU5M05sQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBxVlRLXzVySDV2RVh0VngxZ3kxSldOZTc0TXRIWHIxQXdCVzNNcTRRNHVtSjZsdWtNQ2lkUFFMa0U0NnBlNVI1YmVsVzEzakxwNklmNkVlaFB2aVduRTFMa3dSd1JZQQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "김민석 \"대법원장 탄핵은 민주주의 성장통… 해당 행위 기강 잡겠다\"",
+          "title": "[Q&A] 비만치료제·항우울제도 비대면 처방 되나요?",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObmVGLTlDekhPVkJmV285YzhmOTh1WFE0X0RnUk5VbDJnZHo2ckkwMUN4blk0d0ozZWhSWmdPbk5qZTVia2pvNUNBQzhJSWV6UjlCaWRuNThkOWUzTVhaanhuT1BITkZkYl9WX3N4UGFJYkRoYlI1eURHeHFCUVpDQWU5M05sQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBxVlRLXzVySDV2RVh0VngxZ3kxSldOZTc0TXRIWHIxQXdCVzNNcTRRNHVtSjZsdWtNQ2lkUFFMa0U0NnBlNVI1YmVsVzEzakxwNklmNkVlaFB2aVduRTFMa3dSd1JZQQ?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "한-미 정상회담 마친 이 ",
+      "keyword": "핵잠·원자력 논의 동력 살",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ObE5DZXZhQk9tMjRULUktM01YaWItdi1SMWs1TnUzb3BnOGc0UGw4b1pDc2ctWnM4QWJPNENBcVpTOXJESGk0VW1VanZEckNkZkdYbUY1Tzh0dDYxSTRKbEdaMlAxdTN6RGNZLVRsOUFyTzVV?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5JcnFYb0lkc2xUSE5NR3NvRE1aWnNRdXpJTURlSGlIa0FYMms1emJ0QmNmaHh2NUUtWU9GS1pzc1FtRk1DOFl6OXR4cnNYN3M0T29RcGEzX2N3bWFZZTk0cHlhNng1UGdaQ2IxdUxyWEJibHdL?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "한-미 정상회담 마친 이 대통령, 플로리다 습지 공원 산책…순방 마무리",
+          "title": "핵잠·원자력 논의 동력 살렸지만…‘안보 청구서’ 불어날 우려",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ObE5DZXZhQk9tMjRULUktM01YaWItdi1SMWs1TnUzb3BnOGc0UGw4b1pDc2ctWnM4QWJPNENBcVpTOXJESGk0VW1VanZEckNkZkdYbUY1Tzh0dDYxSTRKbEdaMlAxdTN6RGNZLVRsOUFyTzVV?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5JcnFYb0lkc2xUSE5NR3NvRE1aWnNRdXpJTURlSGlIa0FYMms1emJ0QmNmaHh2NUUtWU9GS1pzc1FtRk1DOFl6OXR4cnNYN3M0T29RcGEzX2N3bWFZZTk0cHlhNng1UGdaQ2IxdUxyWEJibHdL?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "핵잠·원자력 논의 동력 살",
+      "keyword": "이 대통령, G20·한미정",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5JcnFYb0lkc2xUSE5NR3NvRE1aWnNRdXpJTURlSGlIa0FYMms1emJ0QmNmaHh2NUUtWU9GS1pzc1FtRk1DOFl6OXR4cnNYN3M0T29RcGEzX2N3bWFZZTk0cHlhNng1UGdaQ2IxdUxyWEJibHdL?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBNaXQ5YkpON1RhbmJmWjFNRDVuVnQ0U1RmY0JpSDdNZy02Tm9IeTF1bUNaXzdXREJtRFI3aDJlWlI2NThJYVNvaUx4Q290WHFteVhNMk9LdF8tNWFhTjMydDdtcnd6d01LNzBvVFpJbzJzeDkzNEhvdTN30gF6QVVfeXFMTUd0WEp4SVNpMXBxeDBPTVdWX0ZsNlRkUWl2YTc3Z0c3QUMtbUs0N0tMSzF4SHcxekFld2l0Z2hLTGw0ZnpVVk1nd2J3TDRVTlFTQkMwUjUzWFVBN1A3eC1BTHF5c0xITVVSNHphQVZjRkFPS2l1OHpTUmc?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "핵잠·원자력 논의 동력 살렸지만, ‘안보 청구서’ 불어날 우려",
+          "title": "이 대통령, G20·한미정상회담 등 미주 순방 마치고 귀국길",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5JcnFYb0lkc2xUSE5NR3NvRE1aWnNRdXpJTURlSGlIa0FYMms1emJ0QmNmaHh2NUUtWU9GS1pzc1FtRk1DOFl6OXR4cnNYN3M0T29RcGEzX2N3bWFZZTk0cHlhNng1UGdaQ2IxdUxyWEJibHdL?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBNaXQ5YkpON1RhbmJmWjFNRDVuVnQ0U1RmY0JpSDdNZy02Tm9IeTF1bUNaXzdXREJtRFI3aDJlWlI2NThJYVNvaUx4Q290WHFteVhNMk9LdF8tNWFhTjMydDdtcnd6d01LNzBvVFpJbzJzeDkzNEhvdTN30gF6QVVfeXFMTUd0WEp4SVNpMXBxeDBPTVdWX0ZsNlRkUWl2YTc3Z0c3QUMtbUs0N0tMSzF4SHcxekFld2l0Z2hLTGw0ZnpVVk1nd2J3TDRVTlFTQkMwUjUzWFVBN1A3eC1BTHF5c0xITVVSNHphQVZjRkFPS2l1OHpTUmc?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "고대 학생총회가 불붙인 ‘",
+      "keyword": "장동혁, 김민석 ‘성장통’",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1LcjVGdE92N2tHZGRNcFN3SW12TFhZakJCcEVxRTU2ZzZtRUR5VlM4NFctUjNmWTcxVUMwS1RhR3Zld2RpQmxuME4yNVFNS1k5bVVyUFl3QUxaTE5rd1Z1YVk1cTZSSDJKdTJ0MG5abk1DZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qWk9EMDhMTHNHb3RxRDdoZE1pcWdmOElCQzh6NzcyVzlVQWY1NGVTd0FLYVRLeGItaW5kbnNWMmZUVGZOTUZFRG4yUVA2Qi05dlVYTmJpWXFOcmV5SGhrejlPc0d5UQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "고대 학생총회가 불붙인 ‘조희대 탄핵 규탄’…전국 대학가 확산",
+          "title": "장동혁, 김민석 ‘성장통’ 발언에 “민주주의 사망케 해놓고 먹통 입증”",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1LcjVGdE92N2tHZGRNcFN3SW12TFhZakJCcEVxRTU2ZzZtRUR5VlM4NFctUjNmWTcxVUMwS1RhR3Zld2RpQmxuME4yNVFNS1k5bVVyUFl3QUxaTE5rd1Z1YVk1cTZSSDJKdTJ0MG5abk1DZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1qWk9EMDhMTHNHb3RxRDdoZE1pcWdmOElCQzh6NzcyVzlVQWY1NGVTd0FLYVRLeGItaW5kbnNWMmZUVGZOTUZFRG4yUVA2Qi05dlVYTmJpWXFOcmV5SGhrejlPc0d5UQ?oc=5"
         }
       ]
     }
