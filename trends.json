@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-21 22:59:39",
+  "updated_at": "2026-12-21 23:29:16",
   "trends": [
     {
       "id": 1,
-      "keyword": "오현규",
+      "keyword": "자산",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%98%A4%ED%98%84%EA%B7%9C"
+          "url": "https://www.google.com/search?q=%EC%9E%90%EC%82%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "오현규",
+          "title": "자산",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%98%A4%ED%98%84%EA%B7%9C"
+          "url": "https://www.google.com/search?q=%EC%9E%90%EC%82%B0"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "중견수",
+      "keyword": "투수",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%A4%91%EA%B2%AC%EC%88%98"
+          "url": "https://www.google.com/search?q=%ED%88%AC%EC%88%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "중견수",
+          "title": "투수",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%A4%91%EA%B2%AC%EC%88%98"
+          "url": "https://www.google.com/search?q=%ED%88%AC%EC%88%98"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "대한민국 국회 법제사법위원",
+      "keyword": "s&p 500",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20%EA%B5%AD%ED%9A%8C%20%EB%B2%95%EC%A0%9C%EC%82%AC%EB%B2%95%EC%9C%84%EC%9B%90%ED%9A%8C"
+          "url": "https://www.google.com/search?q=s%26p%20500"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "대한민국 국회 법제사법위원회",
+          "title": "s&p 500",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20%EA%B5%AD%ED%9A%8C%20%EB%B2%95%EC%A0%9C%EC%82%AC%EB%B2%95%EC%9C%84%EC%9B%90%ED%9A%8C"
+          "url": "https://www.google.com/search?q=s%26p%20500"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "로보택시",
+      "keyword": "오현규",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%A1%9C%EB%B3%B4%ED%83%9D%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EC%98%A4%ED%98%84%EA%B7%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "로보택시",
+          "title": "오현규",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%A1%9C%EB%B3%B4%ED%83%9D%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EC%98%A4%ED%98%84%EA%B7%9C"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "chelsea đấu vớ",
+      "keyword": "중견수",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=chelsea%20%C4%91%E1%BA%A5u%20v%E1%BB%9Bi%20aston%20villa"
+          "url": "https://www.google.com/search?q=%EC%A4%91%EA%B2%AC%EC%88%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "chelsea đấu với aston villa",
+          "title": "중견수",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=chelsea%20%C4%91%E1%BA%A5u%20v%E1%BB%9Bi%20aston%20villa"
+          "url": "https://www.google.com/search?q=%EC%A4%91%EA%B2%AC%EC%88%98"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "พยากรณ์อากาศ",
+      "keyword": "대한민국 국회 법제사법위원",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%E0%B8%9E%E0%B8%A2%E0%B8%B2%E0%B8%81%E0%B8%A3%E0%B8%93%E0%B9%8C%E0%B8%AD%E0%B8%B2%E0%B8%81%E0%B8%B2%E0%B8%A8"
+          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20%EA%B5%AD%ED%9A%8C%20%EB%B2%95%EC%A0%9C%EC%82%AC%EB%B2%95%EC%9C%84%EC%9B%90%ED%9A%8C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "พยากรณ์อากาศ",
+          "title": "대한민국 국회 법제사법위원회",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%E0%B8%9E%E0%B8%A2%E0%B8%B2%E0%B8%81%E0%B8%A3%E0%B8%93%E0%B9%8C%E0%B8%AD%E0%B8%B2%E0%B8%81%E0%B8%B2%E0%B8%A8"
+          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20%EA%B5%AD%ED%9A%8C%20%EB%B2%95%EC%A0%9C%EC%82%AC%EB%B2%95%EC%9C%84%EC%9B%90%ED%9A%8C"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "엔비디아 주가",
+      "keyword": "로보택시",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%97%94%EB%B9%84%EB%94%94%EC%95%84%20%EC%A3%BC%EA%B0%80"
+          "url": "https://www.google.com/search?q=%EB%A1%9C%EB%B3%B4%ED%83%9D%EC%8B%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "엔비디아 주가",
+          "title": "로보택시",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%97%94%EB%B9%84%EB%94%94%EC%95%84%20%EC%A3%BC%EA%B0%80"
+          "url": "https://www.google.com/search?q=%EB%A1%9C%EB%B3%B4%ED%83%9D%EC%8B%9C"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "sk하이닉스",
+      "keyword": "chelsea đấu vớ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=sk%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4"
+          "url": "https://www.google.com/search?q=chelsea%20%C4%91%E1%BA%A5u%20v%E1%BB%9Bi%20aston%20villa"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "sk하이닉스",
+          "title": "chelsea đấu với aston villa",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=sk%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4"
+          "url": "https://www.google.com/search?q=chelsea%20%C4%91%E1%BA%A5u%20v%E1%BB%9Bi%20aston%20villa"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "전청조",
+      "keyword": "พยากรณ์อากาศ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%A0%84%EC%B2%AD%EC%A1%B0"
+          "url": "https://www.google.com/search?q=%E0%B8%9E%E0%B8%A2%E0%B8%B2%E0%B8%81%E0%B8%A3%E0%B8%93%E0%B9%8C%E0%B8%AD%E0%B8%B2%E0%B8%81%E0%B8%B2%E0%B8%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "전청조",
+          "title": "พยากรณ์อากาศ",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%A0%84%EC%B2%AD%EC%A1%B0"
+          "url": "https://www.google.com/search?q=%E0%B8%9E%E0%B8%A2%E0%B8%B2%E0%B8%81%E0%B8%A3%E0%B8%93%E0%B9%8C%E0%B8%AD%E0%B8%B2%E0%B8%81%E0%B8%B2%E0%B8%A8"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "울산 웨일즈",
+      "keyword": "엔비디아 주가",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%9A%B8%EC%82%B0%20%EC%9B%A8%EC%9D%BC%EC%A6%88"
+          "url": "https://www.google.com/search?q=%EC%97%94%EB%B9%84%EB%94%94%EC%95%84%20%EC%A3%BC%EA%B0%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "울산 웨일즈",
+          "title": "엔비디아 주가",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%9A%B8%EC%82%B0%20%EC%9B%A8%EC%9D%BC%EC%A6%88"
+          "url": "https://www.google.com/search?q=%EC%97%94%EB%B9%84%EB%94%94%EC%95%84%20%EC%A3%BC%EA%B0%80"
         }
       ]
     },
@@ -278,7 +278,7 @@
     },
     {
       "id": 12,
-      "keyword": "[속보] 김정은 \"새 부대",
+      "keyword": "[속보] 김정은 \"핵무력 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -295,7 +295,7 @@
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "[속보] 김정은 \"새 부대 신형무기체계 장비‥최신 위협에 준비태세\"",
+          "title": "[속보] 김정은 \"핵무력 강화노선 견지‥일방적 현상변경시도 용납 안해\"",
           "meta": "네이버·뉴스 2위",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE40ZnB5Q05kV0dxcnd2LXlvaUVfTEZLdmJtdUZ1WWlzbXN1b2RIcHBUQWdBdkZ4Z0JiQ3M2cktOTXJDZkZHR3c3dmxVZmF0M0Q3a3pURXI3UFJ4Tno2STNNRVJMaDhXalNIMThXOXVFdERQdkNYSXNoLUVR0gF6QVVfeXFMUDd6MmRQV2RiTDNhVmVPRkJiNlF0OUJzSjgxUkdTZXZydkFNSmIxdEl0MTdQU3pSUVptWk1udGhSWWRXTEVKbDZkNnhfZV9YY2JSS0Q4Vi00MWNZeHg3Y3hVaXRtWHhVQm1SVGp6WWRvSHBGR1l1QVVYZnc?oc=5"
         }
@@ -353,7 +353,7 @@
     },
     {
       "id": 15,
-      "keyword": "울먹인 정청래 “최민희가 ",
+      "keyword": "“트럼프 ‘주한미군 철수’",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE40ck9NbW02WjdqdXpNMVhQN0pzZ1RMQVZPRDFSb2RCMmFUdk5taWRXelpIRXl3QWIzaXlsQTNrQ2U1cHZaVmlhV012eFplM2Q0U0FrMGI2Wjl2cjh6aGE3YkF5VTBlU21Sd1FUd3ZHVUhkTGhw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5waXZLS2lPV2J5YXhFV3k5UjZiSUYxU2NuTzU0N1FvWnEtU3hIdHE0Y29sTjhXZFF1U2VQbkpNTVpsc2txMXZtZ0F4T1NoUFpVUXNXVzk3VEM3Q2hjbWlvRkNxVkwwRE1EcGk5Y3paYXdXdjUt?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "울먹인 정청래 “최민희가 2년이면, 김민석은 20년 중징계 대상”",
+          "title": "“트럼프 ‘주한미군 철수’ 카드, 대중 견제 전략과 모순”",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE40ck9NbW02WjdqdXpNMVhQN0pzZ1RMQVZPRDFSb2RCMmFUdk5taWRXelpIRXl3QWIzaXlsQTNrQ2U1cHZaVmlhV012eFplM2Q0U0FrMGI2Wjl2cjh6aGE3YkF5VTBlU21Sd1FUd3ZHVUhkTGhw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5waXZLS2lPV2J5YXhFV3k5UjZiSUYxU2NuTzU0N1FvWnEtU3hIdHE0Y29sTjhXZFF1U2VQbkpNTVpsc2txMXZtZ0F4T1NoUFpVUXNXVzk3VEM3Q2hjbWlvRkNxVkwwRE1EcGk5Y3paYXdXdjUt?oc=5"
         }
       ]
     }
