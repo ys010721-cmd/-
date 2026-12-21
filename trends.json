@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-21 13:46:47",
+  "updated_at": "2026-12-21 14:33:18",
   "trends": [
     {
       "id": 1,
-      "keyword": "술",
+      "keyword": "말자쇼",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%88%A0"
+          "url": "https://www.google.com/search?q=%EB%A7%90%EC%9E%90%EC%87%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "술",
+          "title": "말자쇼",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%88%A0"
+          "url": "https://www.google.com/search?q=%EB%A7%90%EC%9E%90%EC%87%BC"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "셀트리온",
+      "keyword": "술",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%85%80%ED%8A%B8%EB%A6%AC%EC%98%A8"
+          "url": "https://www.google.com/search?q=%EC%88%A0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "셀트리온",
+          "title": "술",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%85%80%ED%8A%B8%EB%A6%AC%EC%98%A8"
+          "url": "https://www.google.com/search?q=%EC%88%A0"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "대한민국 과학기술정보통신부",
+      "keyword": "셀트리온",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20%EA%B3%BC%ED%95%99%EA%B8%B0%EC%88%A0%EC%A0%95%EB%B3%B4%ED%86%B5%EC%8B%A0%EB%B6%80"
+          "url": "https://www.google.com/search?q=%EC%85%80%ED%8A%B8%EB%A6%AC%EC%98%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "대한민국 과학기술정보통신부",
+          "title": "셀트리온",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20%EA%B3%BC%ED%95%99%EA%B8%B0%EC%88%A0%EC%A0%95%EB%B3%B4%ED%86%B5%EC%8B%A0%EB%B6%80"
+          "url": "https://www.google.com/search?q=%EC%85%80%ED%8A%B8%EB%A6%AC%EC%98%A8"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "전지",
+      "keyword": "대한민국 과학기술정보통신부",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%A0%84%EC%A7%80"
+          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20%EA%B3%BC%ED%95%99%EA%B8%B0%EC%88%A0%EC%A0%95%EB%B3%B4%ED%86%B5%EC%8B%A0%EB%B6%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "전지",
+          "title": "대한민국 과학기술정보통신부",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%A0%84%EC%A7%80"
+          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20%EA%B3%BC%ED%95%99%EA%B8%B0%EC%88%A0%EC%A0%95%EB%B3%B4%ED%86%B5%EC%8B%A0%EB%B6%80"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "병사",
+      "keyword": "전지",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%B3%91%EC%82%AC"
+          "url": "https://www.google.com/search?q=%EC%A0%84%EC%A7%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "병사",
+          "title": "전지",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%B3%91%EC%82%AC"
+          "url": "https://www.google.com/search?q=%EC%A0%84%EC%A7%80"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "의정부",
+      "keyword": "농구",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%9D%98%EC%A0%95%EB%B6%80"
+          "url": "https://www.google.com/search?q=%EB%86%8D%EA%B5%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "의정부",
+          "title": "농구",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%9D%98%EC%A0%95%EB%B6%80"
+          "url": "https://www.google.com/search?q=%EB%86%8D%EA%B5%AC"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "선택적 모병제",
+      "keyword": "병사",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%84%A0%ED%83%9D%EC%A0%81%20%EB%AA%A8%EB%B3%91%EC%A0%9C"
+          "url": "https://www.google.com/search?q=%EB%B3%91%EC%82%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "선택적 모병제",
+          "title": "병사",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%84%A0%ED%83%9D%EC%A0%81%20%EB%AA%A8%EB%B3%91%EC%A0%9C"
+          "url": "https://www.google.com/search?q=%EB%B3%91%EC%82%AC"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "학생총회",
+      "keyword": "의정부",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%ED%95%99%EC%83%9D%EC%B4%9D%ED%9A%8C"
+          "url": "https://www.google.com/search?q=%EC%9D%98%EC%A0%95%EB%B6%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "학생총회",
+          "title": "의정부",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%ED%95%99%EC%83%9D%EC%B4%9D%ED%9A%8C"
+          "url": "https://www.google.com/search?q=%EC%9D%98%EC%A0%95%EB%B6%80"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "삼성역",
+      "keyword": "선택적 모병제",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1%EC%97%AD"
+          "url": "https://www.google.com/search?q=%EC%84%A0%ED%83%9D%EC%A0%81%20%EB%AA%A8%EB%B3%91%EC%A0%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "삼성역",
+          "title": "선택적 모병제",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1%EC%97%AD"
+          "url": "https://www.google.com/search?q=%EC%84%A0%ED%83%9D%EC%A0%81%20%EB%AA%A8%EB%B3%91%EC%A0%9C"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "대구 도시철도 1호선",
+      "keyword": "노희경",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B5%AC%20%EB%8F%84%EC%8B%9C%EC%B2%A0%EB%8F%84%201%ED%98%B8%EC%84%A0"
+          "url": "https://www.google.com/search?q=%EB%85%B8%ED%9D%AC%EA%B2%BD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "대구 도시철도 1호선",
+          "title": "노희경",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B5%AC%20%EB%8F%84%EC%8B%9C%EC%B2%A0%EB%8F%84%201%ED%98%B8%EC%84%A0"
+          "url": "https://www.google.com/search?q=%EB%85%B8%ED%9D%AC%EA%B2%BD"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "은박 담요 덮고 기말 과제",
+      "keyword": "[속보] ‘이 대통령 모교",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9WV292V0hITXlmdUMxYTdPWnY0U1NGdjdtWV9pZG5uMS1FZk91SDJzV1NxNnh0d1Z4bzhFSjVVSVNGVnd2VS00S0c1WXpUckZoQUpvVkpMX29uZm15LTg1MlZUeUtHdS1hNGdVYXZ1aFNNZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hZFBCYWZSb3RCZ1VJZG9ncEg3Z0U3YU5CMGt3WnNPYkFEMUNGdEFFYkFmcF9GREFlZlRIY2dsYUFaOU43SERxQ1Z3Y000QWx6TjJkeGFMMnNYVUk5Njg1bHFlVTExT0hvSXR6UzNiTVZHdw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "은박 담요 덮고 기말 과제하며…중앙대 학생총회 1500명 넘겨",
+          "title": "[속보] ‘이 대통령 모교’ 중앙대 학생총회 개의…조희대 탄핵 논의",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9WV292V0hITXlmdUMxYTdPWnY0U1NGdjdtWV9pZG5uMS1FZk91SDJzV1NxNnh0d1Z4bzhFSjVVSVNGVnd2VS00S0c1WXpUckZoQUpvVkpMX29uZm15LTg1MlZUeUtHdS1hNGdVYXZ1aFNNZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hZFBCYWZSb3RCZ1VJZG9ncEg3Z0U3YU5CMGt3WnNPYkFEMUNGdEFFYkFmcF9GREFlZlRIY2dsYUFaOU43SERxQ1Z3Y000QWx6TjJkeGFMMnNYVUk5Njg1bHFlVTExT0hvSXR6UzNiTVZHdw?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "서울행정법원 “재판 이유로",
+      "keyword": "‘조희대 132쪽 답변서’",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,16 +288,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0ydmt4ZHBWUW5WVG15a1lMa3pDNnlKRjluZmZHa0JjbjA1QzRsQzZMd011N0s0NXQ2YlVIRGJHWTg3czJTenNDUy12elp1OURKRFd4M0FtYVVxdHc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DcFJYd256NTZfcVVkbkJDMVJWR1ptRnVoZmhoRklTZTd2VmdoSmFJT1RZOTdHeHVycXVFU0x4VWN2LWwyNk5pWjdiUlpPWDEzSXNQR1h6eWpjUdIBX0FVX3lxTE5pSWhWUV9SUG9KMHptZnpmdHZNZldFQUtxcC01RUN6OC1zRmFjbC1tWXRPU29YZ1dJRmcxSlkyVkptU2FGRnZrdGJFd3I0a05rQ0dEM1lhSmZJdm1KQmNN?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "서울행정법원 “재판 이유로 한 대법원장 탄핵소추에 반대”",
+          "title": "‘조희대 132쪽 답변서’ 받은 헌재, 탄핵심판 본격 돌입",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0ydmt4ZHBWUW5WVG15a1lMa3pDNnlKRjluZmZHa0JjbjA1QzRsQzZMd011N0s0NXQ2YlVIRGJHWTg3czJTenNDUy12elp1OURKRFd4M0FtYVVxdHc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DcFJYd256NTZfcVVkbkJDMVJWR1ptRnVoZmhoRklTZTd2VmdoSmFJT1RZOTdHeHVycXVFU0x4VWN2LWwyNk5pWjdiUlpPWDEzSXNQR1h6eWpjUdIBX0FVX3lxTE5pSWhWUV9SUG9KMHptZnpmdHZNZldFQUtxcC01RUN6OC1zRmFjbC1tWXRPU29YZ1dJRmcxSlkyVkptU2FGRnZrdGJFd3I0a05rQ0dEM1lhSmZJdm1KQmNN?oc=5"
         }
       ]
     },
@@ -328,7 +328,7 @@
     },
     {
       "id": 14,
-      "keyword": "‘조희대 132쪽 답변서’",
+      "keyword": "‘검은 넥타이’ 법관 대표",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,16 +338,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DcFJYd256NTZfcVVkbkJDMVJWR1ptRnVoZmhoRklTZTd2VmdoSmFJT1RZOTdHeHVycXVFU0x4VWN2LWwyNk5pWjdiUlpPWDEzSXNQR1h6eWpjUdIBX0FVX3lxTE5pSWhWUV9SUG9KMHptZnpmdHZNZldFQUtxcC01RUN6OC1zRmFjbC1tWXRPU29YZ1dJRmcxSlkyVkptU2FGRnZrdGJFd3I0a05rQ0dEM1lhSmZJdm1KQmNN?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Ec3ZTMmFJd3JBcVl6aTRWZzBTQ3AybzF5RE0ydDhoLTA1dWVtb3djYWZVdVcxZmZkUWRDLXdoMUFkaUxoZDlwX2ZRM0FUVnhaRVJwUXJ1UjctbUk?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "‘조희대 132쪽 답변서’ 받은 헌재, 탄핵심판 본격 돌입",
+          "title": "‘검은 넥타이’ 법관 대표들…“대법원장 탄핵 깊은 유감”",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DcFJYd256NTZfcVVkbkJDMVJWR1ptRnVoZmhoRklTZTd2VmdoSmFJT1RZOTdHeHVycXVFU0x4VWN2LWwyNk5pWjdiUlpPWDEzSXNQR1h6eWpjUdIBX0FVX3lxTE5pSWhWUV9SUG9KMHptZnpmdHZNZldFQUtxcC01RUN6OC1zRmFjbC1tWXRPU29YZ1dJRmcxSlkyVkptU2FGRnZrdGJFd3I0a05rQ0dEM1lhSmZJdm1KQmNN?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Ec3ZTMmFJd3JBcVl6aTRWZzBTQ3AybzF5RE0ydDhoLTA1dWVtb3djYWZVdVcxZmZkUWRDLXdoMUFkaUxoZDlwX2ZRM0FUVnhaRVJwUXJ1UjctbUk?oc=5"
         }
       ]
     },
