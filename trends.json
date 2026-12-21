@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-21 11:59:04",
+  "updated_at": "2026-12-21 12:48:21",
   "trends": [
     {
       "id": 1,
-      "keyword": "삼성역",
+      "keyword": "선택적 모병제",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1%EC%97%AD"
+          "url": "https://www.google.com/search?q=%EC%84%A0%ED%83%9D%EC%A0%81%20%EB%AA%A8%EB%B3%91%EC%A0%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "삼성역",
+          "title": "선택적 모병제",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1%EC%97%AD"
+          "url": "https://www.google.com/search?q=%EC%84%A0%ED%83%9D%EC%A0%81%20%EB%AA%A8%EB%B3%91%EC%A0%9C"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "대구 도시철도 1호선",
+      "keyword": "학생총회",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B5%AC%20%EB%8F%84%EC%8B%9C%EC%B2%A0%EB%8F%84%201%ED%98%B8%EC%84%A0"
+          "url": "https://www.google.com/search?q=%ED%95%99%EC%83%9D%EC%B4%9D%ED%9A%8C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "대구 도시철도 1호선",
+          "title": "학생총회",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B5%AC%20%EB%8F%84%EC%8B%9C%EC%B2%A0%EB%8F%84%201%ED%98%B8%EC%84%A0"
+          "url": "https://www.google.com/search?q=%ED%95%99%EC%83%9D%EC%B4%9D%ED%9A%8C"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "한국",
+      "keyword": "삼성역",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD"
+          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1%EC%97%AD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "한국",
+          "title": "삼성역",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD"
+          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1%EC%97%AD"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "부산 kcc 대 창원 lg",
+      "keyword": "대구 도시철도 1호선",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%B6%80%EC%82%B0%20kcc%20%EB%8C%80%20%EC%B0%BD%EC%9B%90%20lg"
+          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B5%AC%20%EB%8F%84%EC%8B%9C%EC%B2%A0%EB%8F%84%201%ED%98%B8%EC%84%A0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "부산 kcc 대 창원 lg",
+          "title": "대구 도시철도 1호선",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%B6%80%EC%82%B0%20kcc%20%EB%8C%80%20%EC%B0%BD%EC%9B%90%20lg"
+          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B5%AC%20%EB%8F%84%EC%8B%9C%EC%B2%A0%EB%8F%84%201%ED%98%B8%EC%84%A0"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "사형수",
+      "keyword": "한국",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%82%AC%ED%98%95%EC%88%98"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "사형수",
+          "title": "한국",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%82%AC%ED%98%95%EC%88%98"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "앤트로픽",
+      "keyword": "부산 kcc 대 창원 lg",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD"
+          "url": "https://www.google.com/search?q=%EB%B6%80%EC%82%B0%20kcc%20%EB%8C%80%20%EC%B0%BD%EC%9B%90%20lg"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "앤트로픽",
+          "title": "부산 kcc 대 창원 lg",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD"
+          "url": "https://www.google.com/search?q=%EB%B6%80%EC%82%B0%20kcc%20%EB%8C%80%20%EC%B0%BD%EC%9B%90%20lg"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "천대엽",
+      "keyword": "사형수",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%B2%9C%EB%8C%80%EC%97%BD"
+          "url": "https://www.google.com/search?q=%EC%82%AC%ED%98%95%EC%88%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "천대엽",
+          "title": "사형수",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%B2%9C%EB%8C%80%EC%97%BD"
+          "url": "https://www.google.com/search?q=%EC%82%AC%ED%98%95%EC%88%98"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "진중권",
+      "keyword": "앤트로픽",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%A7%84%EC%A4%91%EA%B6%8C"
+          "url": "https://www.google.com/search?q=%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "진중권",
+          "title": "앤트로픽",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%A7%84%EC%A4%91%EA%B6%8C"
+          "url": "https://www.google.com/search?q=%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "염경엽",
+      "keyword": "천대엽",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%97%BC%EA%B2%BD%EC%97%BD"
+          "url": "https://www.google.com/search?q=%EC%B2%9C%EB%8C%80%EC%97%BD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "염경엽",
+          "title": "천대엽",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%97%BC%EA%B2%BD%EC%97%BD"
+          "url": "https://www.google.com/search?q=%EC%B2%9C%EB%8C%80%EC%97%BD"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "이종섭",
+      "keyword": "진중권",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%A2%85%EC%84%AD"
+          "url": "https://www.google.com/search?q=%EC%A7%84%EC%A4%91%EA%B6%8C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "이종섭",
+          "title": "진중권",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%A2%85%EC%84%AD"
+          "url": "https://www.google.com/search?q=%EC%A7%84%EC%A4%91%EA%B6%8C"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "KAIST·GIST·UNI",
+      "keyword": "은박 담요 덮고 기말 과제",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBhNV8xUzdWVnhMYmRURjEzNy1hNDBYOHFlSmd2WFpwTzVOMmJybWcyamZxV3c4U25aOGh0RlhFN3BySE1wRUkzTjk0bndxdmR0YXl0S3BWWGlEUzFpa2lVdDFqZ1BURFNxTXc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9WV292V0hITXlmdUMxYTdPWnY0U1NGdjdtWV9pZG5uMS1FZk91SDJzV1NxNnh0d1Z4bzhFSjVVSVNGVnd2VS00S0c1WXpUckZoQUpvVkpMX29uZm15LTg1MlZUeUtHdS1hNGdVYXZ1aFNNZw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "KAIST·GIST·UNIST 시국선언··· 科技 인재들 \"민주주의 원칙 지켜야\"",
+          "title": "은박 담요 덮고 기말 과제하며…중앙대 학생총회 1500명 넘겨",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBhNV8xUzdWVnhMYmRURjEzNy1hNDBYOHFlSmd2WFpwTzVOMmJybWcyamZxV3c4U25aOGh0RlhFN3BySE1wRUkzTjk0bndxdmR0YXl0S3BWWGlEUzFpa2lVdDFqZ1BURFNxTXc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9WV292V0hITXlmdUMxYTdPWnY0U1NGdjdtWV9pZG5uMS1FZk91SDJzV1NxNnh0d1Z4bzhFSjVVSVNGVnd2VS00S0c1WXpUckZoQUpvVkpMX29uZm15LTg1MlZUeUtHdS1hNGdVYXZ1aFNNZw?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "최민희 ‘당원권 2년 정지",
+      "keyword": "[속보] 당원권 정지 2년",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,16 +288,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9mRW02SkhWV1RIUFFDTXpJVkloR0Nld2pDcFdsbmtXSG1lMzl4OTNEODdOOThhMER1NmgxbjJvU0VFR1RzLWhjNEVVZmhhV3pqbWNzN244dGtxUm1LZkpJbGdNRmZDNThwNWctbWpoTW4xbEli?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZmkyNkFKQUtsSmhVdTlWSFNRX2RPSjdmdVNod2xUdUUxOEhsaUFZR2ZoQWF0T2I1RkJDRWJkMmR2anhqVXEwYjZSTmp3NUJCQWNrd0dhZHVta3F0SEQxSWhqanliR01yWEE3RUI0YWxYM2N3VmQyT09nUjhmbmNSaUF0VUpIRjNPRU1neEFoTEQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "최민희 ‘당원권 2년 정지’ 확정…민주당 계파 갈등 격화할 듯",
+          "title": "[속보] 당원권 정지 2년 최민희 재심 기각... 與후보로 총선 출마 불가",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9mRW02SkhWV1RIUFFDTXpJVkloR0Nld2pDcFdsbmtXSG1lMzl4OTNEODdOOThhMER1NmgxbjJvU0VFR1RzLWhjNEVVZmhhV3pqbWNzN244dGtxUm1LZkpJbGdNRmZDNThwNWctbWpoTW4xbEli?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZmkyNkFKQUtsSmhVdTlWSFNRX2RPSjdmdVNod2xUdUUxOEhsaUFZR2ZoQWF0T2I1RkJDRWJkMmR2anhqVXEwYjZSTmp3NUJCQWNrd0dhZHVta3F0SEQxSWhqanliR01yWEE3RUI0YWxYM2N3VmQyT09nUjhmbmNSaUF0VUpIRjNPRU1neEFoTEQ?oc=5"
         }
       ]
     },
@@ -353,7 +353,7 @@
     },
     {
       "id": 15,
-      "keyword": "대학생들, 23일 신촌서 ",
+      "keyword": "한·미 정상회담 - 사진 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE41UWlpbmdqMm9id245NzhUSXg4NkZZZ3dJSVRCSExWR1AyTWxmTUV6bTJqa0U2NkxsTHY4TWVPdXNuYjJuSEJpT05zanZDVW4tRVNBb3ZNTW9PVnlUV0E?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBRQ2liMUxEUk5JYnF0Rmd1UnR4bWhUSlZDRTc5ZUYxeU9wYVpRYUw2aUZpT0RDOFo5N0w0WDl4cjZENHFxNGRhU0FhcDFrNzlPUWpNT3djUjFrdS0zbXlVV1RnZy1PdjVC?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "대학생들, 23일 신촌서 국회로 거리행진...김민석 \"민주주의 성장통\" [시사정각]",
+          "title": "한·미 정상회담 - 사진 | 멀티미디어",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE41UWlpbmdqMm9id245NzhUSXg4NkZZZ3dJSVRCSExWR1AyTWxmTUV6bTJqa0U2NkxsTHY4TWVPdXNuYjJuSEJpT05zanZDVW4tRVNBb3ZNTW9PVnlUV0E?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBRQ2liMUxEUk5JYnF0Rmd1UnR4bWhUSlZDRTc5ZUYxeU9wYVpRYUw2aUZpT0RDOFo5N0w0WDl4cjZENHFxNGRhU0FhcDFrNzlPUWpNT3djUjFrdS0zbXlVV1RnZy1PdjVC?oc=5"
         }
       ]
     }
