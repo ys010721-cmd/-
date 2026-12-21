@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-21 07:39:28",
+  "updated_at": "2026-12-21 08:42:36",
   "trends": [
     {
       "id": 1,
-      "keyword": "이더 리움",
+      "keyword": "장동주",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EB%8D%94%20%EB%A6%AC%EC%9B%80"
+          "url": "https://www.google.com/search?q=%EC%9E%A5%EB%8F%99%EC%A3%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "이더 리움",
+          "title": "장동주",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EB%8D%94%20%EB%A6%AC%EC%9B%80"
+          "url": "https://www.google.com/search?q=%EC%9E%A5%EB%8F%99%EC%A3%BC"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "퇴직금",
+      "keyword": "수사",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%ED%87%B4%EC%A7%81%EA%B8%88"
+          "url": "https://www.google.com/search?q=%EC%88%98%EC%82%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "퇴직금",
+          "title": "수사",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%ED%87%B4%EC%A7%81%EA%B8%88"
+          "url": "https://www.google.com/search?q=%EC%88%98%EC%82%AC"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "태양광 발전",
+      "keyword": "권력 남용",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%ED%83%9C%EC%96%91%EA%B4%91%20%EB%B0%9C%EC%A0%84"
+          "url": "https://www.google.com/search?q=%EA%B6%8C%EB%A0%A5%20%EB%82%A8%EC%9A%A9"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "태양광 발전",
+          "title": "권력 남용",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%ED%83%9C%EC%96%91%EA%B4%91%20%EB%B0%9C%EC%A0%84"
+          "url": "https://www.google.com/search?q=%EA%B6%8C%EB%A0%A5%20%EB%82%A8%EC%9A%A9"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "일론 머스크",
+      "keyword": "이더 리움",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%9D%BC%EB%A1%A0%20%EB%A8%B8%EC%8A%A4%ED%81%AC"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EB%8D%94%20%EB%A6%AC%EC%9B%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "일론 머스크",
+          "title": "이더 리움",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%9D%BC%EB%A1%A0%20%EB%A8%B8%EC%8A%A4%ED%81%AC"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EB%8D%94%20%EB%A6%AC%EC%9B%80"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "핵연료",
+      "keyword": "퇴직금",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%ED%95%B5%EC%97%B0%EB%A3%8C"
+          "url": "https://www.google.com/search?q=%ED%87%B4%EC%A7%81%EA%B8%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "핵연료",
+          "title": "퇴직금",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%ED%95%B5%EC%97%B0%EB%A3%8C"
+          "url": "https://www.google.com/search?q=%ED%87%B4%EC%A7%81%EA%B8%88"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "도미닉 솔란케",
+      "keyword": "일론 머스크",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%8F%84%EB%AF%B8%EB%8B%89%20%EC%86%94%EB%9E%80%EC%BC%80"
+          "url": "https://www.google.com/search?q=%EC%9D%BC%EB%A1%A0%20%EB%A8%B8%EC%8A%A4%ED%81%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "도미닉 솔란케",
+          "title": "일론 머스크",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%8F%84%EB%AF%B8%EB%8B%89%20%EC%86%94%EB%9E%80%EC%BC%80"
+          "url": "https://www.google.com/search?q=%EC%9D%BC%EB%A1%A0%20%EB%A8%B8%EC%8A%A4%ED%81%AC"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "스토킹",
+      "keyword": "태양광 발전",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%8A%A4%ED%86%A0%ED%82%B9"
+          "url": "https://www.google.com/search?q=%ED%83%9C%EC%96%91%EA%B4%91%20%EB%B0%9C%EC%A0%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "스토킹",
+          "title": "태양광 발전",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%8A%A4%ED%86%A0%ED%82%B9"
+          "url": "https://www.google.com/search?q=%ED%83%9C%EC%96%91%EA%B4%91%20%EB%B0%9C%EC%A0%84"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "lck 어워드",
+      "keyword": "트레이드",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=lck%20%EC%96%B4%EC%9B%8C%EB%93%9C"
+          "url": "https://www.google.com/search?q=%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%93%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "lck 어워드",
+          "title": "트레이드",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=lck%20%EC%96%B4%EC%9B%8C%EB%93%9C"
+          "url": "https://www.google.com/search?q=%ED%8A%B8%EB%A0%88%EC%9D%B4%EB%93%9C"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "연금",
+      "keyword": "핵연료",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%97%B0%EA%B8%88"
+          "url": "https://www.google.com/search?q=%ED%95%B5%EC%97%B0%EB%A3%8C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "연금",
+          "title": "핵연료",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%97%B0%EA%B8%88"
+          "url": "https://www.google.com/search?q=%ED%95%B5%EC%97%B0%EB%A3%8C"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "냉장고를 부탁해",
+      "keyword": "도미닉 솔란케",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%83%89%EC%9E%A5%EA%B3%A0%EB%A5%BC%20%EB%B6%80%ED%83%81%ED%95%B4"
+          "url": "https://www.google.com/search?q=%EB%8F%84%EB%AF%B8%EB%8B%89%20%EC%86%94%EB%9E%80%EC%BC%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "냉장고를 부탁해",
+          "title": "도미닉 솔란케",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%83%89%EC%9E%A5%EA%B3%A0%EB%A5%BC%20%EB%B6%80%ED%83%81%ED%95%B4"
+          "url": "https://www.google.com/search?q=%EB%8F%84%EB%AF%B8%EB%8B%89%20%EC%86%94%EB%9E%80%EC%BC%80"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "전국법관대표회의 임시회의 ",
+      "keyword": "경기 지역 대학들도 ‘조희",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5GSl9VcHpBZTgwRlJQRlFXVW4yb05kdGVuRXZ0NzQtVWhkbzBUSFFTNjA2dUFlQWFyUTdVZnltNDFfQ25OQW5CLU1pb2lJcm9QU3JyZ19hX2hkbjBiTDI0eTBDeWxQRktZS0ZjZTBBNWljRW53U1QyTdIBeEFVX3lxTFBFSXpQS2JPSXo2T1pualVhWVplUlpndG5PWXBTVUdzeVdHU29nZE9UWlRkN3k3S1dEX29ySl92VnZfaUtiSmJRb0xmRXZ0a1dXbmNMUUh2ZEF3N2V2a041d1pHUEFzUXBjSTB1QWF0M0t3c2k0a3ViaA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9DSHIyU2ZoZ09uUzRyekhKY1VuaEo3ZjhqS0xBUDNXTjY0bDBvQXdUNFpLX2xXVEtia3FVYXlfcXQtamY2a0R1X01oLTI4Q0xjZm1DYWNkVDYzQnlFSE1RdU5Sdw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "전국법관대표회의 임시회의 열려‥구성원 130명 중 90명 참석",
+          "title": "경기 지역 대학들도 ‘조희대 탄핵 규탄’ 학생총회 움직임",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5GSl9VcHpBZTgwRlJQRlFXVW4yb05kdGVuRXZ0NzQtVWhkbzBUSFFTNjA2dUFlQWFyUTdVZnltNDFfQ25OQW5CLU1pb2lJcm9QU3JyZ19hX2hkbjBiTDI0eTBDeWxQRktZS0ZjZTBBNWljRW53U1QyTdIBeEFVX3lxTFBFSXpQS2JPSXo2T1pualVhWVplUlpndG5PWXBTVUdzeVdHU29nZE9UWlRkN3k3S1dEX29ySl92VnZfaUtiSmJRb0xmRXZ0a1dXbmNMUUh2ZEF3N2V2a041d1pHUEFzUXBjSTB1QWF0M0t3c2k0a3ViaA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9DSHIyU2ZoZ09uUzRyekhKY1VuaEo3ZjhqS0xBUDNXTjY0bDBvQXdUNFpLX2xXVEtia3FVYXlfcXQtamY2a0R1X01oLTI4Q0xjZm1DYWNkVDYzQnlFSE1RdU5Sdw?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "‘첫 20%대’ 이 대통령",
+      "keyword": "‘검은 넥타이’ 맨 판사들",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9KalRITEFzLWpZdmhzZHlQdFZxZ2tNMzhJbkZvbDUtZ2lBTy0ycWxSUmtkRGFOR2cxUkZ6QmVCdVdzYTdmbDdDdEhLZktzaGpLMk9ERmdvQzl4eGR4cE1haEdkLXd1a0c1b28tU0tIZXZadFcy?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKeHQ4OTRlN2tXR1QzS1JzMU8xbk5ORUQtdjY3YnotcW8wTWY3Qk1MNVhQamtGa3B4bjVaSTdtZkhrRm9XOElwQ3RTY0NIcWczQ0pjT3kyR19xRzBjUDdwdzFHM1g4MnM0ZVlvdUNkYWRyQjJvcGc?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "‘첫 20%대’ 이 대통령 지지율 반토막…40대·중도·사무직 돌아섰다 [정치BAR]",
+          "title": "‘검은 넥타이’ 맨 판사들 “대법원장 탄핵소추·직무정지 깊은 유감”",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9KalRITEFzLWpZdmhzZHlQdFZxZ2tNMzhJbkZvbDUtZ2lBTy0ycWxSUmtkRGFOR2cxUkZ6QmVCdVdzYTdmbDdDdEhLZktzaGpLMk9ERmdvQzl4eGR4cE1haEdkLXd1a0c1b28tU0tIZXZadFcy?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKeHQ4OTRlN2tXR1QzS1JzMU8xbk5ORUQtdjY3YnotcW8wTWY3Qk1MNVhQamtGa3B4bjVaSTdtZkhrRm9XOElwQ3RTY0NIcWczQ0pjT3kyR19xRzBjUDdwdzFHM1g4MnM0ZVlvdUNkYWRyQjJvcGc?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "“민주화 쟁취한 여권이 깬",
+      "keyword": "[속보] 대법원 “대법원장",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,16 +313,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5BLTZuV3lXTEFZN1NFaE56TXVDeHhTVTlGMzRZYWJLNGtLaW1lTEpxU2dfbDhGaDM1VTZLcnEtNEVwc1JRaTVUUzdwbXJZUkhWZDRXckhFcm1DS2tORXBJR3hwTlRVWDhPaTdGRWpxU2hxQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE84b1d1SmF3Q3NRVGNvbU5DNnJyZHYyMUZ6WWFTSkpWLWg4Z3NOZm1WUDd3eU1RY1hDa1ktWGVCLTdHWG81ejlZdmdBSFM0TER1aGJlSVZWT1VPWk0?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "“민주화 쟁취한 여권이 깬 민주적 절차”…대학 총궐기가 던진 3가지 질문",
+          "title": "[속보] 대법원 “대법원장 권한대행, 재판·인사 일부 수행…선고는 시급성 따라 판단”",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5BLTZuV3lXTEFZN1NFaE56TXVDeHhTVTlGMzRZYWJLNGtLaW1lTEpxU2dfbDhGaDM1VTZLcnEtNEVwc1JRaTVUUzdwbXJZUkhWZDRXckhFcm1DS2tORXBJR3hwTlRVWDhPaTdGRWpxU2hxQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE84b1d1SmF3Q3NRVGNvbU5DNnJyZHYyMUZ6WWFTSkpWLWg4Z3NOZm1WUDd3eU1RY1hDa1ktWGVCLTdHWG81ejlZdmdBSFM0TER1aGJlSVZWT1VPWk0?oc=5"
         }
       ]
     },
@@ -353,7 +353,7 @@
     },
     {
       "id": 15,
-      "keyword": "조희대 측 “직무정지 위한",
+      "keyword": "[속보]조희대 측 “재판 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Kd3BzZG82QldGVVNIQTN1dU5IQ0FSRzF0SlRZbWlHck1BaFIzQWswa3pKME9OdjA1LVdqYVFCYTQ5aEdnYWFGd2p5UFY4QnZ0bmdBR1BrUl9XUmZNbDMtR0syX0xVTmdqOVNreFVQUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2VGRXaHZacDRkWDZSdGVULURTQW1RdzFTajZvRWRVMm9pLUtUdEFfbC1zVGNsZlp1SmFhNUIxWktMMi1uc19aUzVnSEZTTGFIWnNDTTBmd2tSZ9IBX0FVX3lxTE00d0pyMHVwSmYtcThMN3lmZlk2QzdJT2xyNzE0TXNHdnYyU293UGpZcEdFVGtXa2tmVHNTQnV0YzQzeTBEVEhzYW9Bb29BRUZXLWxNUTdFNmhUeDgtRmc4?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "조희대 측 “직무정지 위한 정치적 목적의 탄핵소추…효력정지 필요”",
+          "title": "[속보]조희대 측 “재판 대상으로 한 위헌적 탄핵소추…직무정지 효력도 정지해야”",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Kd3BzZG82QldGVVNIQTN1dU5IQ0FSRzF0SlRZbWlHck1BaFIzQWswa3pKME9OdjA1LVdqYVFCYTQ5aEdnYWFGd2p5UFY4QnZ0bmdBR1BrUl9XUmZNbDMtR0syX0xVTmdqOVNreFVQUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2VGRXaHZacDRkWDZSdGVULURTQW1RdzFTajZvRWRVMm9pLUtUdEFfbC1zVGNsZlp1SmFhNUIxWktMMi1uc19aUzVnSEZTTGFIWnNDTTBmd2tSZ9IBX0FVX3lxTE00d0pyMHVwSmYtcThMN3lmZlk2QzdJT2xyNzE0TXNHdnYyU293UGpZcEdFVGtXa2tmVHNTQnV0YzQzeTBEVEhzYW9Bb29BRUZXLWxNUTdFNmhUeDgtRmc4?oc=5"
         }
       ]
     }
