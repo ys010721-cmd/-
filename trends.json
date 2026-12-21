@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-21 11:17:20",
+  "updated_at": "2026-12-21 11:59:04",
   "trends": [
     {
       "id": 1,
-      "keyword": "한국",
+      "keyword": "삼성역",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD"
+          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1%EC%97%AD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "한국",
+          "title": "삼성역",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD"
+          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1%EC%97%AD"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "부산 kcc 대 창원 lg",
+      "keyword": "대구 도시철도 1호선",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%B6%80%EC%82%B0%20kcc%20%EB%8C%80%20%EC%B0%BD%EC%9B%90%20lg"
+          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B5%AC%20%EB%8F%84%EC%8B%9C%EC%B2%A0%EB%8F%84%201%ED%98%B8%EC%84%A0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "부산 kcc 대 창원 lg",
+          "title": "대구 도시철도 1호선",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%B6%80%EC%82%B0%20kcc%20%EB%8C%80%20%EC%B0%BD%EC%9B%90%20lg"
+          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B5%AC%20%EB%8F%84%EC%8B%9C%EC%B2%A0%EB%8F%84%201%ED%98%B8%EC%84%A0"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "사형수",
+      "keyword": "한국",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%82%AC%ED%98%95%EC%88%98"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "사형수",
+          "title": "한국",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%82%AC%ED%98%95%EC%88%98"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "국가장학금",
+      "keyword": "부산 kcc 대 창원 lg",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EA%B5%AD%EA%B0%80%EC%9E%A5%ED%95%99%EA%B8%88"
+          "url": "https://www.google.com/search?q=%EB%B6%80%EC%82%B0%20kcc%20%EB%8C%80%20%EC%B0%BD%EC%9B%90%20lg"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "국가장학금",
+          "title": "부산 kcc 대 창원 lg",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EA%B5%AD%EA%B0%80%EC%9E%A5%ED%95%99%EA%B8%88"
+          "url": "https://www.google.com/search?q=%EB%B6%80%EC%82%B0%20kcc%20%EB%8C%80%20%EC%B0%BD%EC%9B%90%20lg"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "앤트로픽",
+      "keyword": "사형수",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD"
+          "url": "https://www.google.com/search?q=%EC%82%AC%ED%98%95%EC%88%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "앤트로픽",
+          "title": "사형수",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD"
+          "url": "https://www.google.com/search?q=%EC%82%AC%ED%98%95%EC%88%98"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "천대엽",
+      "keyword": "앤트로픽",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%B2%9C%EB%8C%80%EC%97%BD"
+          "url": "https://www.google.com/search?q=%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "천대엽",
+          "title": "앤트로픽",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%B2%9C%EB%8C%80%EC%97%BD"
+          "url": "https://www.google.com/search?q=%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "진중권",
+      "keyword": "천대엽",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%A7%84%EC%A4%91%EA%B6%8C"
+          "url": "https://www.google.com/search?q=%EC%B2%9C%EB%8C%80%EC%97%BD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "진중권",
+          "title": "천대엽",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%A7%84%EC%A4%91%EA%B6%8C"
+          "url": "https://www.google.com/search?q=%EC%B2%9C%EB%8C%80%EC%97%BD"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "염경엽",
+      "keyword": "진중권",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%97%BC%EA%B2%BD%EC%97%BD"
+          "url": "https://www.google.com/search?q=%EC%A7%84%EC%A4%91%EA%B6%8C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "염경엽",
+          "title": "진중권",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%97%BC%EA%B2%BD%EC%97%BD"
+          "url": "https://www.google.com/search?q=%EC%A7%84%EC%A4%91%EA%B6%8C"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "이종섭",
+      "keyword": "염경엽",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%A2%85%EC%84%AD"
+          "url": "https://www.google.com/search?q=%EC%97%BC%EA%B2%BD%EC%97%BD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "이종섭",
+          "title": "염경엽",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%A2%85%EC%84%AD"
+          "url": "https://www.google.com/search?q=%EC%97%BC%EA%B2%BD%EC%97%BD"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "최민희",
+      "keyword": "이종섭",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%B5%9C%EB%AF%BC%ED%9D%AC"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%A2%85%EC%84%AD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "최민희",
+          "title": "이종섭",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%B5%9C%EB%AF%BC%ED%9D%AC"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%A2%85%EC%84%AD"
         }
       ]
     },
@@ -278,7 +278,7 @@
     },
     {
       "id": 12,
-      "keyword": "조희대 측, 헌재 답변서 ",
+      "keyword": "최민희 ‘당원권 2년 정지",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5meFdNTGR6ZDRZdjdXSU5rNzhGV09tSUx0VG1lOGNQSURIZWFCSm5UVVI1OVFVNXZuNWprOURpdGdDLWtXaV80QjZJdzAtV1JFeDRwU1R3OUNkWl9CbzEwOFdtYUJna1Fvd202TU14UDk4WGlfQ0lYYdIBeEFVX3lxTFBaeTRWM0FtOFdTQncxeGluSFp4U0ZZRldhR2YySDVPcENEMmEwRlVObm42aVFIdENDRGlHdVhqRTNRZGstb244R29jZHNnc2RFQW5oZWU0TGpXUmFOT0txZzhud1hmN3ZMUXFHOUxwZXZfVTNHQk1vSA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9mRW02SkhWV1RIUFFDTXpJVkloR0Nld2pDcFdsbmtXSG1lMzl4OTNEODdOOThhMER1NmgxbjJvU0VFR1RzLWhjNEVVZmhhV3pqbWNzN244dGtxUm1LZkpJbGdNRmZDNThwNWctbWpoTW4xbEli?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "조희대 측, 헌재 답변서 제출‥\"탄핵 소추는 위헌적, 각하해야\"",
+          "title": "최민희 ‘당원권 2년 정지’ 확정…민주당 계파 갈등 격화할 듯",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5meFdNTGR6ZDRZdjdXSU5rNzhGV09tSUx0VG1lOGNQSURIZWFCSm5UVVI1OVFVNXZuNWprOURpdGdDLWtXaV80QjZJdzAtV1JFeDRwU1R3OUNkWl9CbzEwOFdtYUJna1Fvd202TU14UDk4WGlfQ0lYYdIBeEFVX3lxTFBaeTRWM0FtOFdTQncxeGluSFp4U0ZZRldhR2YySDVPcENEMmEwRlVObm42aVFIdENDRGlHdVhqRTNRZGstb244R29jZHNnc2RFQW5oZWU0TGpXUmFOT0txZzhud1hmN3ZMUXFHOUxwZXZfVTNHQk1vSA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9mRW02SkhWV1RIUFFDTXpJVkloR0Nld2pDcFdsbmtXSG1lMzl4OTNEODdOOThhMER1NmgxbjJvU0VFR1RzLWhjNEVVZmhhV3pqbWNzN244dGtxUm1LZkpJbGdNRmZDNThwNWctbWpoTW4xbEli?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "최민희의 역습 “김민석·송",
+      "keyword": "‘근조’ 뜻하는 검은 넥타",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1WZXpZX1dvNUNzY0pvMTM4VWxlaENiWUtVQ09HNTJ1RTV6ajdVVXhiWkJ4eWhVb0MtdDNBM0p1dEFPcmFtWnBfSERveGZueE16eVhNYnhfT2oyVWpqU1ZoT0dCYUlJaXJXTnlZc0wyM2FfQlhN?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Nd3B4NmFPZUhSM0lWYTVaSWhXcW1xOUw3eFdhcmNoNF9wWnU1aE92M1VHTDRCb0oxcmVwSTh4V09oNFk2UW5vVlVoaENRUUV4SVU5SElNMmk1Z9IBX0FVX3lxTFBtYlh6U0JLanVUdm0tZXp6ang1S2hGTkM3N1l4S0FyeDZFbkM1UG1jeG81OXNLb1RlcWlEbGxURnZlNUVWUjFwNHpTUW9uODBNY0NEWGd5VDRsYkFZWko0?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "최민희의 역습 “김민석·송영길 징계 청원”…민주 내부 갈등 격화",
+          "title": "‘근조’ 뜻하는 검은 넥타이 맨 법관대표들 “대법원장 탄핵소추 깊은 유감”…각급 법원 판사회의도 잇따라",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1WZXpZX1dvNUNzY0pvMTM4VWxlaENiWUtVQ09HNTJ1RTV6ajdVVXhiWkJ4eWhVb0MtdDNBM0p1dEFPcmFtWnBfSERveGZueE16eVhNYnhfT2oyVWpqU1ZoT0dCYUlJaXJXTnlZc0wyM2FfQlhN?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Nd3B4NmFPZUhSM0lWYTVaSWhXcW1xOUw3eFdhcmNoNF9wWnU1aE92M1VHTDRCb0oxcmVwSTh4V09oNFk2UW5vVlVoaENRUUV4SVU5SElNMmk1Z9IBX0FVX3lxTFBtYlh6U0JLanVUdm0tZXp6ang1S2hGTkM3N1l4S0FyeDZFbkM1UG1jeG81OXNLb1RlcWlEbGxURnZlNUVWUjFwNHpTUW9uODBNY0NEWGd5VDRsYkFZWko0?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "‘근조’ 뜻하는 검은 넥타",
+      "keyword": "조희대 측, 헌재 답변서 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Nd3B4NmFPZUhSM0lWYTVaSWhXcW1xOUw3eFdhcmNoNF9wWnU1aE92M1VHTDRCb0oxcmVwSTh4V09oNFk2UW5vVlVoaENRUUV4SVU5SElNMmk1Z9IBX0FVX3lxTFBtYlh6U0JLanVUdm0tZXp6ang1S2hGTkM3N1l4S0FyeDZFbkM1UG1jeG81OXNLb1RlcWlEbGxURnZlNUVWUjFwNHpTUW9uODBNY0NEWGd5VDRsYkFZWko0?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5meFdNTGR6ZDRZdjdXSU5rNzhGV09tSUx0VG1lOGNQSURIZWFCSm5UVVI1OVFVNXZuNWprOURpdGdDLWtXaV80QjZJdzAtV1JFeDRwU1R3OUNkWl9CbzEwOFdtYUJna1Fvd202TU14UDk4WGlfQ0lYYdIBeEFVX3lxTFBaeTRWM0FtOFdTQncxeGluSFp4U0ZZRldhR2YySDVPcENEMmEwRlVObm42aVFIdENDRGlHdVhqRTNRZGstb244R29jZHNnc2RFQW5oZWU0TGpXUmFOT0txZzhud1hmN3ZMUXFHOUxwZXZfVTNHQk1vSA?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "‘근조’ 뜻하는 검은 넥타이 맨 법관대표들 “대법원장 탄핵소추 깊은 유감”…각급 법원 판사회의도 잇따라",
+          "title": "조희대 측, 헌재 답변서 제출‥\"탄핵 소추는 위헌적, 각하해야\"",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Nd3B4NmFPZUhSM0lWYTVaSWhXcW1xOUw3eFdhcmNoNF9wWnU1aE92M1VHTDRCb0oxcmVwSTh4V09oNFk2UW5vVlVoaENRUUV4SVU5SElNMmk1Z9IBX0FVX3lxTFBtYlh6U0JLanVUdm0tZXp6ang1S2hGTkM3N1l4S0FyeDZFbkM1UG1jeG81OXNLb1RlcWlEbGxURnZlNUVWUjFwNHpTUW9uODBNY0NEWGd5VDRsYkFZWko0?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5meFdNTGR6ZDRZdjdXSU5rNzhGV09tSUx0VG1lOGNQSURIZWFCSm5UVVI1OVFVNXZuNWprOURpdGdDLWtXaV80QjZJdzAtV1JFeDRwU1R3OUNkWl9CbzEwOFdtYUJna1Fvd202TU14UDk4WGlfQ0lYYdIBeEFVX3lxTFBaeTRWM0FtOFdTQncxeGluSFp4U0ZZRldhR2YySDVPcENEMmEwRlVObm42aVFIdENDRGlHdVhqRTNRZGstb244R29jZHNnc2RFQW5oZWU0TGpXUmFOT0txZzhud1hmN3ZMUXFHOUxwZXZfVTNHQk1vSA?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "‘첫 20%대’ 이 대통령",
+      "keyword": "대학생들, 23일 신촌서 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9KalRITEFzLWpZdmhzZHlQdFZxZ2tNMzhJbkZvbDUtZ2lBTy0ycWxSUmtkRGFOR2cxUkZ6QmVCdVdzYTdmbDdDdEhLZktzaGpLMk9ERmdvQzl4eGR4cE1haEdkLXd1a0c1b28tU0tIZXZadFcy?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE41UWlpbmdqMm9id245NzhUSXg4NkZZZ3dJSVRCSExWR1AyTWxmTUV6bTJqa0U2NkxsTHY4TWVPdXNuYjJuSEJpT05zanZDVW4tRVNBb3ZNTW9PVnlUV0E?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "‘첫 20%대’ 이 대통령 지지율 반토막…40대·중도·사무직 돌아섰다 [정치BAR]",
+          "title": "대학생들, 23일 신촌서 국회로 거리행진...김민석 \"민주주의 성장통\" [시사정각]",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9KalRITEFzLWpZdmhzZHlQdFZxZ2tNMzhJbkZvbDUtZ2lBTy0ycWxSUmtkRGFOR2cxUkZ6QmVCdVdzYTdmbDdDdEhLZktzaGpLMk9ERmdvQzl4eGR4cE1haEdkLXd1a0c1b28tU0tIZXZadFcy?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE41UWlpbmdqMm9id245NzhUSXg4NkZZZ3dJSVRCSExWR1AyTWxmTUV6bTJqa0U2NkxsTHY4TWVPdXNuYjJuSEJpT05zanZDVW4tRVNBb3ZNTW9PVnlUV0E?oc=5"
         }
       ]
     }
