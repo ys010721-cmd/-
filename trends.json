@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-21 00:01:12",
+  "updated_at": "2026-12-21 01:27:41",
   "trends": [
     {
       "id": 1,
-      "keyword": "적금",
+      "keyword": "총학생회",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%A0%81%EA%B8%88"
+          "url": "https://www.google.com/search?q=%EC%B4%9D%ED%95%99%EC%83%9D%ED%9A%8C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "적금",
+          "title": "총학생회",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%A0%81%EA%B8%88"
+          "url": "https://www.google.com/search?q=%EC%B4%9D%ED%95%99%EC%83%9D%ED%9A%8C"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "리트냥이",
+      "keyword": "한국산업인력공단",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%A6%AC%ED%8A%B8%EB%83%A5%EC%9D%B4"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EC%82%B0%EC%97%85%EC%9D%B8%EB%A0%A5%EA%B3%B5%EB%8B%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "리트냥이",
+          "title": "한국산업인력공단",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%A6%AC%ED%8A%B8%EB%83%A5%EC%9D%B4"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EC%82%B0%EC%97%85%EC%9D%B8%EB%A0%A5%EA%B3%B5%EB%8B%A8"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "한국마사회",
+      "keyword": "인벤",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EB%A7%88%EC%82%AC%ED%9A%8C"
+          "url": "https://www.google.com/search?q=%EC%9D%B8%EB%B2%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "한국마사회",
+          "title": "인벤",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EB%A7%88%EC%82%AC%ED%9A%8C"
+          "url": "https://www.google.com/search?q=%EC%9D%B8%EB%B2%A4"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "김혜성",
+      "keyword": "인터엑스",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%ED%98%9C%EC%84%B1"
+          "url": "https://www.google.com/search?q=%EC%9D%B8%ED%84%B0%EC%97%91%EC%8A%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "김혜성",
+          "title": "인터엑스",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%ED%98%9C%EC%84%B1"
+          "url": "https://www.google.com/search?q=%EC%9D%B8%ED%84%B0%EC%97%91%EC%8A%A4"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "deportivo de l",
+      "keyword": "안랩",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=deportivo%20de%20la%20coruna%20vs%20real%20madrid%20standings"
+          "url": "https://www.google.com/search?q=%EC%95%88%EB%9E%A9"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "deportivo de la coruna vs real madrid standings",
+          "title": "안랩",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=deportivo%20de%20la%20coruna%20vs%20real%20madrid%20standings"
+          "url": "https://www.google.com/search?q=%EC%95%88%EB%9E%A9"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "자영업",
+      "keyword": "민생지원금",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%9E%90%EC%98%81%EC%97%85"
+          "url": "https://www.google.com/search?q=%EB%AF%BC%EC%83%9D%EC%A7%80%EC%9B%90%EA%B8%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "자영업",
+          "title": "민생지원금",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%9E%90%EC%98%81%EC%97%85"
+          "url": "https://www.google.com/search?q=%EB%AF%BC%EC%83%9D%EC%A7%80%EC%9B%90%EA%B8%88"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "뉴스",
+      "keyword": "중국",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%89%B4%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EC%A4%91%EA%B5%AD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "뉴스",
+          "title": "중국",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%89%B4%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EC%A4%91%EA%B5%AD"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "권소현",
+      "keyword": "저축",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EA%B6%8C%EC%86%8C%ED%98%84"
+          "url": "https://www.google.com/search?q=%EC%A0%80%EC%B6%95"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "권소현",
+          "title": "저축",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EA%B6%8C%EC%86%8C%ED%98%84"
+          "url": "https://www.google.com/search?q=%EC%A0%80%EC%B6%95"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "박지성",
+      "keyword": "우회전",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%B0%95%EC%A7%80%EC%84%B1"
+          "url": "https://www.google.com/search?q=%EC%9A%B0%ED%9A%8C%EC%A0%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "박지성",
+          "title": "우회전",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%B0%95%EC%A7%80%EC%84%B1"
+          "url": "https://www.google.com/search?q=%EC%9A%B0%ED%9A%8C%EC%A0%84"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "아시아나항공",
+      "keyword": "광주시",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%95%84%EC%8B%9C%EC%95%84%EB%82%98%ED%95%AD%EA%B3%B5"
+          "url": "https://www.google.com/search?q=%EA%B4%91%EC%A3%BC%EC%8B%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "아시아나항공",
+          "title": "광주시",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%95%84%EC%8B%9C%EC%95%84%EB%82%98%ED%95%AD%EA%B3%B5"
+          "url": "https://www.google.com/search?q=%EA%B4%91%EC%A3%BC%EC%8B%9C"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "전국대학 총학 “23일 총",
+      "keyword": "조희대 측 “탄핵심판 변론",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBkVVlKX0JPcFZtMGJzbFlVOWROanFjWk0xQlVvUlVqZXlZd0lJYklhOTBhU29kcWFZRVV0c2V1Y1BpbmJqU1JkalJWSEtuVWEta1duSFU3SjNJOUJPU29EQXJCVU1lRVFheW5sM2l0M3c3dw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PSzNZbnU1ZWR1bjFTNnlsQy0tYmY1d2l5SWtaZGtncXpSNkYtS3pSTThXaUtTSGVsQldxTVVLQm12MDRVenpCbTRzMU5fX1g0TlQyRXJLb1hnZUU?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "전국대학 총학 “23일 총궐기 집회…신촌서 국회로 행진”",
+          "title": "조희대 측 “탄핵심판 변론 여는 것 자체가 사법부 독립 해쳐”",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBkVVlKX0JPcFZtMGJzbFlVOWROanFjWk0xQlVvUlVqZXlZd0lJYklhOTBhU29kcWFZRVV0c2V1Y1BpbmJqU1JkalJWSEtuVWEta1duSFU3SjNJOUJPU29EQXJCVU1lRVFheW5sM2l0M3c3dw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PSzNZbnU1ZWR1bjFTNnlsQy0tYmY1d2l5SWtaZGtncXpSNkYtS3pSTThXaUtTSGVsQldxTVVLQm12MDRVenpCbTRzMU5fX1g0TlQyRXJLb1hnZUU?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "오늘 답변서 내는 조희대 ",
+      "keyword": "한·미 정상회담 - 사진 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9palc0NGhsVUVYalZMQ3RseVRKRFp4c2J3S3F5RlFBaEZieE9WY3dfQXhMUGZyQS1EcUI1c3lScUo5MUlUaUVRZlJIZzdacS02NWNkMm1zVmdmdlk?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOb3FjS2N4c0FmWlpPNm13LVVSWExYSENxUzctQTU3bWpxLXJmS3MxY3hBb05lZlhXLURMUWg0MkNwZGVtZXlicVNLUHV3X0hGcWE0aVZYMmxRWEZGR2t0VEFUalVtS3JUOEV0QWFaLXBXaWhKZ2JUQ3hfY0VrUURHZjdBdjlJd2c?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "오늘 답변서 내는 조희대 측 “사회 피멍들 것”…헌재 재판관회의",
+          "title": "한·미 정상회담 - 사진 | 멀티미디어",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9palc0NGhsVUVYalZMQ3RseVRKRFp4c2J3S3F5RlFBaEZieE9WY3dfQXhMUGZyQS1EcUI1c3lScUo5MUlUaUVRZlJIZzdacS02NWNkMm1zVmdmdlk?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOb3FjS2N4c0FmWlpPNm13LVVSWExYSENxUzctQTU3bWpxLXJmS3MxY3hBb05lZlhXLURMUWg0MkNwZGVtZXlicVNLUHV3X0hGcWE0aVZYMmxRWEZGR2t0VEFUalVtS3JUOEV0QWFaLXBXaWhKZ2JUQ3hfY0VrUURHZjdBdjlJd2c?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "‘황금 골프채’ 선물했지만",
+      "keyword": "전국대학 총학 “23일 총",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcGUwTWhvS1Q0QTB1WHJHS3BGV0FWU1B2QUNkQVo3d1JoR0IySlBSQXJ2cER0OTA2M194Sm9hNFdZM0ZnVWFmTzJnb0JLOF9lcC1ZZWN6UGUtNndBa1Z0WWJoMkxWQ0FfVmYwLVVUN2RpcjJaanYyOHVzTzNZbGl3SGtERmVrZm9KWUpOQXY5NA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBkVVlKX0JPcFZtMGJzbFlVOWROanFjWk0xQlVvUlVqZXlZd0lJYklhOTBhU29kcWFZRVV0c2V1Y1BpbmJqU1JkalJWSEtuVWEta1duSFU3SjNJOUJPU29EQXJCVU1lRVFheW5sM2l0M3c3dw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "‘황금 골프채’ 선물했지만 골프 회동은 무산",
+          "title": "전국대학 총학 “23일 총궐기 집회…신촌서 국회로 행진”",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcGUwTWhvS1Q0QTB1WHJHS3BGV0FWU1B2QUNkQVo3d1JoR0IySlBSQXJ2cER0OTA2M194Sm9hNFdZM0ZnVWFmTzJnb0JLOF9lcC1ZZWN6UGUtNndBa1Z0WWJoMkxWQ0FfVmYwLVVUN2RpcjJaanYyOHVzTzNZbGl3SGtERmVrZm9KWUpOQXY5NA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBkVVlKX0JPcFZtMGJzbFlVOWROanFjWk0xQlVvUlVqZXlZd0lJYklhOTBhU29kcWFZRVV0c2V1Y1BpbmJqU1JkalJWSEtuVWEta1duSFU3SjNJOUJPU29EQXJCVU1lRVFheW5sM2l0M3c3dw?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "이 대통령 지지율 29.3",
+      "keyword": "李대통령 지지율 29.3%",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93dnFYQU5GYTVTclJSQ1JScDRLb215dTE0MkdnZkU3VzkyTWx5OFd6cWV3cTRMVTF5T2dEYkZlTnFMR1dLMTVwMktnSDhGTlFQcFFIajRGR0Ntd9IBX0FVX3lxTE5jMlNEQmowaW1KaGUydlBOTmlKcVlXTTJwbThkQ2wzWjNLS2VPSDBFZ2FfVU9sSVlUaUpDWF9SeTd2TF9uMHpJNk12Znd4MVVCa2lyNEwwSjdvOVpHOWNV?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNV291WGNHNldSdlBSWnpSZTVkMlRTQUNtVVpXTjVTQlRGNDI0Xy1PS2lVZWtYVFZ3VHlvRUo0RnlON1c5aG1WUjYyRFNWbkh5RkQxdWpxZkJ1NkVXUzdfSjBad1VXRm81dEFfTVktazZxMFIwODJaYUFCUjh6dUJZYlU5SUYzMk9KWXNn?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "이 대통령 지지율 29.3% ‘취임 후 최저치’···호남서 14%P 급락[리얼미터]",
+          "title": "李대통령 지지율 29.3%... 주간조사서 첫 20%대로 하락",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93dnFYQU5GYTVTclJSQ1JScDRLb215dTE0MkdnZkU3VzkyTWx5OFd6cWV3cTRMVTF5T2dEYkZlTnFMR1dLMTVwMktnSDhGTlFQcFFIajRGR0Ntd9IBX0FVX3lxTE5jMlNEQmowaW1KaGUydlBOTmlKcVlXTTJwbThkQ2wzWjNLS2VPSDBFZ2FfVU9sSVlUaUpDWF9SeTd2TF9uMHpJNk12Znd4MVVCa2lyNEwwSjdvOVpHOWNV?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNV291WGNHNldSdlBSWnpSZTVkMlRTQUNtVVpXTjVTQlRGNDI0Xy1PS2lVZWtYVFZ3VHlvRUo0RnlON1c5aG1WUjYyRFNWbkh5RkQxdWpxZkJ1NkVXUzdfSjBad1VXRm81dEFfTVktazZxMFIwODJaYUFCUjh6dUJZYlU5SUYzMk9KWXNn?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "이 대통령, 5박9일 미국",
+      "keyword": "서강대교 도로 표지판 위 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAxX21NRk9hdDZwelI4UHBWRldudVRJRmlsOU9Ud2p1eFZDVjV4X0dNMVo2ZXg1YXh0ZWRMWUpIUGliblJkSnBVUmhGWEpvNGduVXE4ZklSaUphelByd1FuQzZ2VThfVERnUi00?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1bzdZZkRKUF9XUUU0ZkFiamQ1VktiX0FOVS1RSjd6ZVI3M05VTm5QTm9wdERuV1U2VUZkbS1UWmtadERLQmk2VXRLSTlCNmZhT1BHNHJ1UnB6b1hiM0c3MUdDT1VBS1U?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "이 대통령, 5박9일 미국·페루 순방 마치고 귀국… 한준호 불참",
+          "title": "서강대교 도로 표지판 위 고공시위…교통 혼잡",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAxX21NRk9hdDZwelI4UHBWRldudVRJRmlsOU9Ud2p1eFZDVjV4X0dNMVo2ZXg1YXh0ZWRMWUpIUGliblJkSnBVUmhGWEpvNGduVXE4ZklSaUphelByd1FuQzZ2VThfVERnUi00?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1bzdZZkRKUF9XUUU0ZkFiamQ1VktiX0FOVS1RSjd6ZVI3M05VTm5QTm9wdERuV1U2VUZkbS1UWmtadERLQmk2VXRLSTlCNmZhT1BHNHJ1UnB6b1hiM0c3MUdDT1VBS1U?oc=5"
         }
       ]
     }
