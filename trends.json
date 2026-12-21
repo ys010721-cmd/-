@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-20 23:21:12",
+  "updated_at": "2026-12-21 00:01:12",
   "trends": [
     {
       "id": 1,
-      "keyword": "골프",
+      "keyword": "적금",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EA%B3%A8%ED%94%84"
+          "url": "https://www.google.com/search?q=%EC%A0%81%EA%B8%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "골프",
+          "title": "적금",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EA%B3%A8%ED%94%84"
+          "url": "https://www.google.com/search?q=%EC%A0%81%EA%B8%88"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "뇌물",
+      "keyword": "리트냥이",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%87%8C%EB%AC%BC"
+          "url": "https://www.google.com/search?q=%EB%A6%AC%ED%8A%B8%EB%83%A5%EC%9D%B4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "뇌물",
+          "title": "리트냥이",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%87%8C%EB%AC%BC"
+          "url": "https://www.google.com/search?q=%EB%A6%AC%ED%8A%B8%EB%83%A5%EC%9D%B4"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "테니스",
+      "keyword": "한국마사회",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%ED%85%8C%EB%8B%88%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EB%A7%88%EC%82%AC%ED%9A%8C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "테니스",
+          "title": "한국마사회",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%ED%85%8C%EB%8B%88%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EB%A7%88%EC%82%AC%ED%9A%8C"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "치어리더",
+      "keyword": "김혜성",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%B9%98%EC%96%B4%EB%A6%AC%EB%8D%94"
+          "url": "https://www.google.com/search?q=%EA%B9%80%ED%98%9C%EC%84%B1"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "치어리더",
+          "title": "김혜성",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%B9%98%EC%96%B4%EB%A6%AC%EB%8D%94"
+          "url": "https://www.google.com/search?q=%EA%B9%80%ED%98%9C%EC%84%B1"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "유튜버",
+      "keyword": "deportivo de l",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%9C%A0%ED%8A%9C%EB%B2%84"
+          "url": "https://www.google.com/search?q=deportivo%20de%20la%20coruna%20vs%20real%20madrid%20standings"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "유튜버",
+          "title": "deportivo de la coruna vs real madrid standings",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%9C%A0%ED%8A%9C%EB%B2%84"
+          "url": "https://www.google.com/search?q=deportivo%20de%20la%20coruna%20vs%20real%20madrid%20standings"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "이자",
+      "keyword": "자영업",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%9E%90"
+          "url": "https://www.google.com/search?q=%EC%9E%90%EC%98%81%EC%97%85"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "이자",
+          "title": "자영업",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%9E%90"
+          "url": "https://www.google.com/search?q=%EC%9E%90%EC%98%81%EC%97%85"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "deportivo đấu ",
+      "keyword": "뉴스",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=deportivo%20%C4%91%E1%BA%A5u%20v%E1%BB%9Bi%20real%20madrid"
+          "url": "https://www.google.com/search?q=%EB%89%B4%EC%8A%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "deportivo đấu với real madrid",
+          "title": "뉴스",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=deportivo%20%C4%91%E1%BA%A5u%20v%E1%BB%9Bi%20real%20madrid"
+          "url": "https://www.google.com/search?q=%EB%89%B4%EC%8A%A4"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "депортиво – ре",
+      "keyword": "권소현",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%D0%B4%D0%B5%D0%BF%D0%BE%D1%80%D1%82%D0%B8%D0%B2%D0%BE%20%E2%80%93%20%D1%80%D0%B5%D0%B0%D0%BB%20%D0%BC%D0%B0%D0%B4%D1%80%D0%B8%D0%B4"
+          "url": "https://www.google.com/search?q=%EA%B6%8C%EC%86%8C%ED%98%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "депортиво – реал мадрид",
+          "title": "권소현",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%D0%B4%D0%B5%D0%BF%D0%BE%D1%80%D1%82%D0%B8%D0%B2%D0%BE%20%E2%80%93%20%D1%80%D0%B5%D0%B0%D0%BB%20%D0%BC%D0%B0%D0%B4%D1%80%D0%B8%D0%B4"
+          "url": "https://www.google.com/search?q=%EA%B6%8C%EC%86%8C%ED%98%84"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "유해란",
+      "keyword": "박지성",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%9C%A0%ED%95%B4%EB%9E%80"
+          "url": "https://www.google.com/search?q=%EB%B0%95%EC%A7%80%EC%84%B1"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "유해란",
+          "title": "박지성",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%9C%A0%ED%95%B4%EB%9E%80"
+          "url": "https://www.google.com/search?q=%EB%B0%95%EC%A7%80%EC%84%B1"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "삼성e&a",
+      "keyword": "아시아나항공",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1e%26a"
+          "url": "https://www.google.com/search?q=%EC%95%84%EC%8B%9C%EC%95%84%EB%82%98%ED%95%AD%EA%B3%B5"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "삼성e&a",
+          "title": "아시아나항공",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1e%26a"
+          "url": "https://www.google.com/search?q=%EC%95%84%EC%8B%9C%EC%95%84%EB%82%98%ED%95%AD%EA%B3%B5"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "대미투자 ‘선물보따리’에도",
+      "keyword": "전국대학 총학 “23일 총",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5iSjloWHVrNGFJRFc3Rm5JSE5xTTcxYjFtUkJqQnQweTFoOVNockg0NzY4VHNrMzBKbzhfS21QSzFrMTFtUzdMNnhGZUZITno3cUNtalVJdXgtQ0tITWRtN3VPNmlYR0c3NWxBMnRKQndUZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBkVVlKX0JPcFZtMGJzbFlVOWROanFjWk0xQlVvUlVqZXlZd0lJYklhOTBhU29kcWFZRVV0c2V1Y1BpbmJqU1JkalJWSEtuVWEta1duSFU3SjNJOUJPU29EQXJCVU1lRVFheW5sM2l0M3c3dw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "대미투자 ‘선물보따리’에도…트럼프 “무역적자” 6차례나 언급",
+          "title": "전국대학 총학 “23일 총궐기 집회…신촌서 국회로 행진”",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5iSjloWHVrNGFJRFc3Rm5JSE5xTTcxYjFtUkJqQnQweTFoOVNockg0NzY4VHNrMzBKbzhfS21QSzFrMTFtUzdMNnhGZUZITno3cUNtalVJdXgtQ0tITWRtN3VPNmlYR0c3NWxBMnRKQndUZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBkVVlKX0JPcFZtMGJzbFlVOWROanFjWk0xQlVvUlVqZXlZd0lJYklhOTBhU29kcWFZRVV0c2V1Y1BpbmJqU1JkalJWSEtuVWEta1duSFU3SjNJOUJPU29EQXJCVU1lRVFheW5sM2l0M3c3dw?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "曺 탄핵심판 사건 헌재, ",
+      "keyword": "오늘 답변서 내는 조희대 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOEw3RTFGNE55ZGJtZzJCcU1QTjZFdFNKVVNyWmNCeUxMMVBpeno2NGRWNDlBX2NnNUJCTjcyMEFOUXk3dXVpVTI5Q3RKR2lzdjNvWnludEw0WHJSbXFINHNDS0N5ckI0WnluWDZIQS1nSFVOcWp0Mmk1UEdGNmxQTUdOc3V6ek0?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9palc0NGhsVUVYalZMQ3RseVRKRFp4c2J3S3F5RlFBaEZieE9WY3dfQXhMUGZyQS1EcUI1c3lScUo5MUlUaUVRZlJIZzdacS02NWNkMm1zVmdmdlk?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "曺 탄핵심판 사건 헌재, 오늘 집중 논의… 전국법관회의도 열려",
+          "title": "오늘 답변서 내는 조희대 측 “사회 피멍들 것”…헌재 재판관회의",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOEw3RTFGNE55ZGJtZzJCcU1QTjZFdFNKVVNyWmNCeUxMMVBpeno2NGRWNDlBX2NnNUJCTjcyMEFOUXk3dXVpVTI5Q3RKR2lzdjNvWnludEw0WHJSbXFINHNDS0N5ckI0WnluWDZIQS1nSFVOcWp0Mmk1UEdGNmxQTUdOc3V6ek0?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9palc0NGhsVUVYalZMQ3RseVRKRFp4c2J3S3F5RlFBaEZieE9WY3dfQXhMUGZyQS1EcUI1c3lScUo5MUlUaUVRZlJIZzdacS02NWNkMm1zVmdmdlk?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "\"독재 맞선 당신들, 그때",
+      "keyword": "‘황금 골프채’ 선물했지만",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4tZXVaamN3UnBtT2h1M2U1SDJTeFpqT0h0QTZuNmdCN3Z5WW04QzJ0SGVTS0UyS3JyV3hqQk1LVXNDZGxtTUk1d1oyUGtXSkF1c25iaWhFNVRRUGFZWE1lZjJoV2g0T19wOTYtRXFB0gFzQVVfeXFMUEFxOV9OZHdqM0RtcTh1TnV5NFRSbmh1Z0Q2NnBlOHI5OEJjWTlvblNtODlhNU8wTTVBZDByUkZJbjFDa0xHbmZpb2hLbEQzS05nMWpBQS1HdXoyVTlWOUtSbWRDUkpDb21QMWFMY3l4VFhGMA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcGUwTWhvS1Q0QTB1WHJHS3BGV0FWU1B2QUNkQVo3d1JoR0IySlBSQXJ2cER0OTA2M194Sm9hNFdZM0ZnVWFmTzJnb0JLOF9lcC1ZZWN6UGUtNndBa1Z0WWJoMkxWQ0FfVmYwLVVUN2RpcjJaanYyOHVzTzNZbGl3SGtERmVrZm9KWUpOQXY5NA?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "\"독재 맞선 당신들, 그때 그 꼰대는 되지 말라\"…대학생들 탄핵 앞 '정치의 기본' 묻다",
+          "title": "‘황금 골프채’ 선물했지만 골프 회동은 무산",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4tZXVaamN3UnBtT2h1M2U1SDJTeFpqT0h0QTZuNmdCN3Z5WW04QzJ0SGVTS0UyS3JyV3hqQk1LVXNDZGxtTUk1d1oyUGtXSkF1c25iaWhFNVRRUGFZWE1lZjJoV2g0T19wOTYtRXFB0gFzQVVfeXFMUEFxOV9OZHdqM0RtcTh1TnV5NFRSbmh1Z0Q2NnBlOHI5OEJjWTlvblNtODlhNU8wTTVBZDByUkZJbjFDa0xHbmZpb2hLbEQzS05nMWpBQS1HdXoyVTlWOUtSbWRDUkpDb21QMWFMY3l4VFhGMA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcGUwTWhvS1Q0QTB1WHJHS3BGV0FWU1B2QUNkQVo3d1JoR0IySlBSQXJ2cER0OTA2M194Sm9hNFdZM0ZnVWFmTzJnb0JLOF9lcC1ZZWN6UGUtNndBa1Z0WWJoMkxWQ0FfVmYwLVVUN2RpcjJaanYyOHVzTzNZbGl3SGtERmVrZm9KWUpOQXY5NA?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "민주당 ‘선탄핵 후설득’ ",
+      "keyword": "이 대통령 지지율 29.3",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kRHBtY18wdmpNT2wtaWtjQTRMaTBhcmRJY0J5ODY4NllhR2NGblhfZEZWbnhaWmZ3cDJWQUxBdmt3S1hrLVZWS012Wk04dkxFLXBZUldiY0J3UdIBX0FVX3lxTFAyZmVaZUFESnF3anNIUlpBWlRybi1XOV9pZkVOQWJWcXVURHFXZmtHaEg0UXRzU0FWcW5TMzdZYU53aXJQWFpOVnp1SFgtRG5HU2dhbFFUcjk2OWVsb2Mw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93dnFYQU5GYTVTclJSQ1JScDRLb215dTE0MkdnZkU3VzkyTWx5OFd6cWV3cTRMVTF5T2dEYkZlTnFMR1dLMTVwMktnSDhGTlFQcFFIajRGR0Ntd9IBX0FVX3lxTE5jMlNEQmowaW1KaGUydlBOTmlKcVlXTTJwbThkQ2wzWjNLS2VPSDBFZ2FfVU9sSVlUaUpDWF9SeTd2TF9uMHpJNk12Znd4MVVCa2lyNEwwSjdvOVpHOWNV?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "민주당 ‘선탄핵 후설득’ 후폭풍에 “숙의 부족” 자성론도…강경파는 ‘2차 사법개혁’ 압박",
+          "title": "이 대통령 지지율 29.3% ‘취임 후 최저치’···호남서 14%P 급락[리얼미터]",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kRHBtY18wdmpNT2wtaWtjQTRMaTBhcmRJY0J5ODY4NllhR2NGblhfZEZWbnhaWmZ3cDJWQUxBdmt3S1hrLVZWS012Wk04dkxFLXBZUldiY0J3UdIBX0FVX3lxTFAyZmVaZUFESnF3anNIUlpBWlRybi1XOV9pZkVOQWJWcXVURHFXZmtHaEg0UXRzU0FWcW5TMzdZYU53aXJQWFpOVnp1SFgtRG5HU2dhbFFUcjk2OWVsb2Mw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93dnFYQU5GYTVTclJSQ1JScDRLb215dTE0MkdnZkU3VzkyTWx5OFd6cWV3cTRMVTF5T2dEYkZlTnFMR1dLMTVwMktnSDhGTlFQcFFIajRGR0Ntd9IBX0FVX3lxTE5jMlNEQmowaW1KaGUydlBOTmlKcVlXTTJwbThkQ2wzWjNLS2VPSDBFZ2FfVU9sSVlUaUpDWF9SeTd2TF9uMHpJNk12Znd4MVVCa2lyNEwwSjdvOVpHOWNV?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "김민석, 기강 잡아보지만…",
+      "keyword": "이 대통령, 5박9일 미국",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0xZFBWaUt5OVhPTWppbVN0eXFyUlZzMEh4Sk41ZXRYcTFheUZZYjJBQ0JHZi11OEJJQjNxelZTSmNOLXBPV090eUpMZzRfZWdFYkktSWIxRjRfazlNUUdRYU5jV294VXdMWlVxZ2pRdTVxT2c0?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAxX21NRk9hdDZwelI4UHBWRldudVRJRmlsOU9Ud2p1eFZDVjV4X0dNMVo2ZXg1YXh0ZWRMWUpIUGliblJkSnBVUmhGWEpvNGduVXE4ZklSaUphelByd1FuQzZ2VThfVERnUi00?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "김민석, 기강 잡아보지만…당내선 “자기중심적” “여론 설득 어려워”",
+          "title": "이 대통령, 5박9일 미국·페루 순방 마치고 귀국… 한준호 불참",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0xZFBWaUt5OVhPTWppbVN0eXFyUlZzMEh4Sk41ZXRYcTFheUZZYjJBQ0JHZi11OEJJQjNxelZTSmNOLXBPV090eUpMZzRfZWdFYkktSWIxRjRfazlNUUdRYU5jV294VXdMWlVxZ2pRdTVxT2c0?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAxX21NRk9hdDZwelI4UHBWRldudVRJRmlsOU9Ud2p1eFZDVjV4X0dNMVo2ZXg1YXh0ZWRMWUpIUGliblJkSnBVUmhGWEpvNGduVXE4ZklSaUphelByd1FuQzZ2VThfVERnUi00?oc=5"
         }
       ]
     }
