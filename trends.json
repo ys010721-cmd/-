@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-21 19:46:26",
+  "updated_at": "2026-12-21 20:21:59",
   "trends": [
     {
       "id": 1,
-      "keyword": "대진연",
+      "keyword": "첼시 대 애스턴 빌라",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%EC%A7%84%EC%97%B0"
+          "url": "https://www.google.com/search?q=%EC%B2%BC%EC%8B%9C%20%EB%8C%80%20%EC%95%A0%EC%8A%A4%ED%84%B4%20%EB%B9%8C%EB%9D%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "대진연",
+          "title": "첼시 대 애스턴 빌라",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%EC%A7%84%EC%97%B0"
+          "url": "https://www.google.com/search?q=%EC%B2%BC%EC%8B%9C%20%EB%8C%80%20%EC%95%A0%EC%8A%A4%ED%84%B4%20%EB%B9%8C%EB%9D%BC"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "시장",
+      "keyword": "대진연",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%8B%9C%EC%9E%A5"
+          "url": "https://www.google.com/search?q=%EB%8C%80%EC%A7%84%EC%97%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "시장",
+          "title": "대진연",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%8B%9C%EC%9E%A5"
+          "url": "https://www.google.com/search?q=%EB%8C%80%EC%A7%84%EC%97%B0"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "대한민국",
+      "keyword": "시장",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD"
+          "url": "https://www.google.com/search?q=%EC%8B%9C%EC%9E%A5"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "대한민국",
+          "title": "시장",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD"
+          "url": "https://www.google.com/search?q=%EC%8B%9C%EC%9E%A5"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "버거킹",
+      "keyword": "대한민국",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%B2%84%EA%B1%B0%ED%82%B9"
+          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "버거킹",
+          "title": "대한민국",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%B2%84%EA%B1%B0%ED%82%B9"
+          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "엘리자베스 올슨",
+      "keyword": "버거킹",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%97%98%EB%A6%AC%EC%9E%90%EB%B2%A0%EC%8A%A4%20%EC%98%AC%EC%8A%A8"
+          "url": "https://www.google.com/search?q=%EB%B2%84%EA%B1%B0%ED%82%B9"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "엘리자베스 올슨",
+          "title": "버거킹",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%97%98%EB%A6%AC%EC%9E%90%EB%B2%A0%EC%8A%A4%20%EC%98%AC%EC%8A%A8"
+          "url": "https://www.google.com/search?q=%EB%B2%84%EA%B1%B0%ED%82%B9"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "해커",
+      "keyword": "엘리자베스 올슨",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%ED%95%B4%EC%BB%A4"
+          "url": "https://www.google.com/search?q=%EC%97%98%EB%A6%AC%EC%9E%90%EB%B2%A0%EC%8A%A4%20%EC%98%AC%EC%8A%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "해커",
+          "title": "엘리자베스 올슨",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%ED%95%B4%EC%BB%A4"
+          "url": "https://www.google.com/search?q=%EC%97%98%EB%A6%AC%EC%9E%90%EB%B2%A0%EC%8A%A4%20%EC%98%AC%EC%8A%A8"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "골드만삭스",
+      "keyword": "해커",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B3%A8%EB%93%9C%EB%A7%8C%EC%82%AD%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%ED%95%B4%EC%BB%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "골드만삭스",
+          "title": "해커",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B3%A8%EB%93%9C%EB%A7%8C%EC%82%AD%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%ED%95%B4%EC%BB%A4"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "김연아",
+      "keyword": "골드만삭스",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%97%B0%EC%95%84"
+          "url": "https://www.google.com/search?q=%EA%B3%A8%EB%93%9C%EB%A7%8C%EC%82%AD%EC%8A%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "김연아",
+          "title": "골드만삭스",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%97%B0%EC%95%84"
+          "url": "https://www.google.com/search?q=%EA%B3%A8%EB%93%9C%EB%A7%8C%EC%82%AD%EC%8A%A4"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "이시아",
+      "keyword": "김연아",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%8B%9C%EC%95%84"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%97%B0%EC%95%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "이시아",
+          "title": "김연아",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%8B%9C%EC%95%84"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%97%B0%EC%95%84"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "오영준",
+      "keyword": "이시아",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%98%A4%EC%98%81%EC%A4%80"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%8B%9C%EC%95%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "오영준",
+          "title": "이시아",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%98%A4%EC%98%81%EC%A4%80"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%8B%9C%EC%95%84"
         }
       ]
     },
@@ -278,7 +278,7 @@
     },
     {
       "id": 12,
-      "keyword": "최민희 ‘당원권 정지 2년",
+      "keyword": "‘조희대 132쪽 답변서’",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBelVvZ1BVbjJFSWVTc294QUw3bUc0S1ZjckFQYjBYMmlBVDhXOG9GUUE4YXhtMDlNdmVDYmFKXzFPVDJ6ZnZJVXJVRnhCdDBrenJBQkVzSTdRQdIBX0FVX3lxTE56alpYSDlzYzRiaEFzNExfWTE3Ni1CVEFMdGF4TWFJUUZBa2J6WDVLRUpObVZOcVRxd1phS19vWXgxWkh2Q3RhYnNYY0NTaWxwNWNoUWhZaDFJR3FjdEJ3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DcFJYd256NTZfcVVkbkJDMVJWR1ptRnVoZmhoRklTZTd2VmdoSmFJT1RZOTdHeHVycXVFU0x4VWN2LWwyNk5pWjdiUlpPWDEzSXNQR1h6eWpjUdIBX0FVX3lxTE5pSWhWUV9SUG9KMHptZnpmdHZNZldFQUtxcC01RUN6OC1zRmFjbC1tWXRPU29YZ1dJRmcxSlkyVkptU2FGRnZrdGJFd3I0a05rQ0dEM1lhSmZJdm1KQmNN?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "최민희 ‘당원권 정지 2년’ 확정···정청래 “나도 표적, 대비하고 있다”",
+          "title": "‘조희대 132쪽 답변서’ 받은 헌재, 탄핵심판 본격 돌입",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBelVvZ1BVbjJFSWVTc294QUw3bUc0S1ZjckFQYjBYMmlBVDhXOG9GUUE4YXhtMDlNdmVDYmFKXzFPVDJ6ZnZJVXJVRnhCdDBrenJBQkVzSTdRQdIBX0FVX3lxTE56alpYSDlzYzRiaEFzNExfWTE3Ni1CVEFMdGF4TWFJUUZBa2J6WDVLRUpObVZOcVRxd1phS19vWXgxWkh2Q3RhYnNYY0NTaWxwNWNoUWhZaDFJR3FjdEJ3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DcFJYd256NTZfcVVkbkJDMVJWR1ptRnVoZmhoRklTZTd2VmdoSmFJT1RZOTdHeHVycXVFU0x4VWN2LWwyNk5pWjdiUlpPWDEzSXNQR1h6eWpjUdIBX0FVX3lxTE5pSWhWUV9SUG9KMHptZnpmdHZNZldFQUtxcC01RUN6OC1zRmFjbC1tWXRPU29YZ1dJRmcxSlkyVkptU2FGRnZrdGJFd3I0a05rQ0dEM1lhSmZJdm1KQmNN?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "조희대 측, 김상환 헌재소",
+      "keyword": "“트럼프 ‘주한미군 철수’",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTWpiVFJhci1tbmdVLWZGRDRFMmM2Unc2TkJUS0lKSmgyOFIzeW5ZeFE2RFg1UlJ5c3Y1Z1E1NjluMnNKX2xjMUJNandELVMtWDlPanM3NWZlTmRTZ3JpME9JVjd4RWM5d2JNQUp3ajJhLWpxQmxLZ3J6TWx3VzN5LUZCQy1SZ0E?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5waXZLS2lPV2J5YXhFV3k5UjZiSUYxU2NuTzU0N1FvWnEtU3hIdHE0Y29sTjhXZFF1U2VQbkpNTVpsc2txMXZtZ0F4T1NoUFpVUXNXVzk3VEM3Q2hjbWlvRkNxVkwwRE1EcGk5Y3paYXdXdjUt?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "조희대 측, 김상환 헌재소장·오영준 재판관 기피 논의",
+          "title": "“트럼프 ‘주한미군 철수’ 카드, 대중 견제 전략과 모순”",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTWpiVFJhci1tbmdVLWZGRDRFMmM2Unc2TkJUS0lKSmgyOFIzeW5ZeFE2RFg1UlJ5c3Y1Z1E1NjluMnNKX2xjMUJNandELVMtWDlPanM3NWZlTmRTZ3JpME9JVjd4RWM5d2JNQUp3ajJhLWpxQmxLZ3J6TWx3VzN5LUZCQy1SZ0E?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5waXZLS2lPV2J5YXhFV3k5UjZiSUYxU2NuTzU0N1FvWnEtU3hIdHE0Y29sTjhXZFF1U2VQbkpNTVpsc2txMXZtZ0F4T1NoUFpVUXNXVzk3VEM3Q2hjbWlvRkNxVkwwRE1EcGk5Y3paYXdXdjUt?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "“트럼프 ‘주한미군 철수’",
+      "keyword": "온탕·냉탕 오가는 날씨..",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5waXZLS2lPV2J5YXhFV3k5UjZiSUYxU2NuTzU0N1FvWnEtU3hIdHE0Y29sTjhXZFF1U2VQbkpNTVpsc2txMXZtZ0F4T1NoUFpVUXNXVzk3VEM3Q2hjbWlvRkNxVkwwRE1EcGk5Y3paYXdXdjUt?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmd0gxTU9ubW9lS0Iyd0RLQWRzZzA5eTk0bGhGQjNWMmllSlVNcjh6dUxVSEwtSkNEemlILXVHSGF5bHdicVl2ZGdkcUhHZXYyR3pZbHFtaWhzN3ZnVUE?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "“트럼프 ‘주한미군 철수’ 카드, 대중 견제 전략과 모순”",
+          "title": "온탕·냉탕 오가는 날씨...성탄절 밤부터 강력 한파·서해안 눈",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5waXZLS2lPV2J5YXhFV3k5UjZiSUYxU2NuTzU0N1FvWnEtU3hIdHE0Y29sTjhXZFF1U2VQbkpNTVpsc2txMXZtZ0F4T1NoUFpVUXNXVzk3VEM3Q2hjbWlvRkNxVkwwRE1EcGk5Y3paYXdXdjUt?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmd0gxTU9ubW9lS0Iyd0RLQWRzZzA5eTk0bGhGQjNWMmllSlVNcjh6dUxVSEwtSkNEemlILXVHSGF5bHdicVl2ZGdkcUhHZXYyR3pZbHFtaWhzN3ZnVUE?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "민주당-대법원 충돌…“조희",
+      "keyword": "울먹인 정청래 “최민희가 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wbmswNXdGb19POHZVaXFwcXpjU3VvTHp6MGRwYWw5OTNpbzRZRHVRallBekF1XzEtcXpRd3FBR3otb3FMcWc0dHJyNGI1aURZMWY4bVR1VzM0VjA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE40ck9NbW02WjdqdXpNMVhQN0pzZ1RMQVZPRDFSb2RCMmFUdk5taWRXelpIRXl3QWIzaXlsQTNrQ2U1cHZaVmlhV012eFplM2Q0U0FrMGI2Wjl2cjh6aGE3YkF5VTBlU21Sd1FUd3ZHVUhkTGhw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "민주당-대법원 충돌…“조희대는 범죄자”·“직권 남용”",
+          "title": "울먹인 정청래 “최민희가 2년이면, 김민석은 20년 중징계 대상”",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wbmswNXdGb19POHZVaXFwcXpjU3VvTHp6MGRwYWw5OTNpbzRZRHVRallBekF1XzEtcXpRd3FBR3otb3FMcWc0dHJyNGI1aURZMWY4bVR1VzM0VjA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE40ck9NbW02WjdqdXpNMVhQN0pzZ1RMQVZPRDFSb2RCMmFUdk5taWRXelpIRXl3QWIzaXlsQTNrQ2U1cHZaVmlhV012eFplM2Q0U0FrMGI2Wjl2cjh6aGE3YkF5VTBlU21Sd1FUd3ZHVUhkTGhw?oc=5"
         }
       ]
     }
