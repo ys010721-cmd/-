@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-22 01:50:06",
+  "updated_at": "2026-12-22 02:35:12",
   "trends": [
     {
       "id": 1,
-      "keyword": "가디 아이젠코트",
+      "keyword": "로렌젠",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EA%B0%80%EB%94%94%20%EC%95%84%EC%9D%B4%EC%A0%A0%EC%BD%94%ED%8A%B8"
+          "url": "https://www.google.com/search?q=%EB%A1%9C%EB%A0%8C%EC%A0%A0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "가디 아이젠코트",
+          "title": "로렌젠",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EA%B0%80%EB%94%94%20%EC%95%84%EC%9D%B4%EC%A0%A0%EC%BD%94%ED%8A%B8"
+          "url": "https://www.google.com/search?q=%EB%A1%9C%EB%A0%8C%EC%A0%A0"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "접종",
+      "keyword": "대상포진백신",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%A0%91%EC%A2%85"
+          "url": "https://www.google.com/search?q=%EB%8C%80%EC%83%81%ED%8F%AC%EC%A7%84%EB%B0%B1%EC%8B%A0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "접종",
+          "title": "대상포진백신",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%A0%91%EC%A2%85"
+          "url": "https://www.google.com/search?q=%EB%8C%80%EC%83%81%ED%8F%AC%EC%A7%84%EB%B0%B1%EC%8B%A0"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "의원님이 보우하사",
+      "keyword": "스페이스x",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%9D%98%EC%9B%90%EB%8B%98%EC%9D%B4%20%EB%B3%B4%EC%9A%B0%ED%95%98%EC%82%AC"
+          "url": "https://www.google.com/search?q=%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4x"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "의원님이 보우하사",
+          "title": "스페이스x",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%9D%98%EC%9B%90%EB%8B%98%EC%9D%B4%20%EB%B3%B4%EC%9A%B0%ED%95%98%EC%82%AC"
+          "url": "https://www.google.com/search?q=%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4x"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "동지팥죽",
+      "keyword": "주한 미군",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%8F%99%EC%A7%80%ED%8C%A5%EC%A3%BD"
+          "url": "https://www.google.com/search?q=%EC%A3%BC%ED%95%9C%20%EB%AF%B8%EA%B5%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "동지팥죽",
+          "title": "주한 미군",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%8F%99%EC%A7%80%ED%8C%A5%EC%A3%BD"
+          "url": "https://www.google.com/search?q=%EC%A3%BC%ED%95%9C%20%EB%AF%B8%EA%B5%B0"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "서경석",
+      "keyword": "청주시",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%84%9C%EA%B2%BD%EC%84%9D"
+          "url": "https://www.google.com/search?q=%EC%B2%AD%EC%A3%BC%EC%8B%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "서경석",
+          "title": "청주시",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%84%9C%EA%B2%BD%EC%84%9D"
+          "url": "https://www.google.com/search?q=%EC%B2%AD%EC%A3%BC%EC%8B%9C"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "삼성중공업",
+      "keyword": "새벽배송",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85"
+          "url": "https://www.google.com/search?q=%EC%83%88%EB%B2%BD%EB%B0%B0%EC%86%A1"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "삼성중공업",
+          "title": "새벽배송",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85"
+          "url": "https://www.google.com/search?q=%EC%83%88%EB%B2%BD%EB%B0%B0%EC%86%A1"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "데스틴파워",
+      "keyword": "gpt-ada",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%8D%B0%EC%8A%A4%ED%8B%B4%ED%8C%8C%EC%9B%8C"
+          "url": "https://www.google.com/search?q=gpt-ada"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "데스틴파워",
+          "title": "gpt-ada",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%8D%B0%EC%8A%A4%ED%8B%B4%ED%8C%8C%EC%9B%8C"
+          "url": "https://www.google.com/search?q=gpt-ada"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "샬럿 대 필라데피아",
+      "keyword": "가디 아이젠코트",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%83%AC%EB%9F%BF%20%EB%8C%80%20%ED%95%84%EB%9D%BC%EB%8D%B0%ED%94%BC%EC%95%84"
+          "url": "https://www.google.com/search?q=%EA%B0%80%EB%94%94%20%EC%95%84%EC%9D%B4%EC%A0%A0%EC%BD%94%ED%8A%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "샬럿 대 필라데피아",
+          "title": "가디 아이젠코트",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%83%AC%EB%9F%BF%20%EB%8C%80%20%ED%95%84%EB%9D%BC%EB%8D%B0%ED%94%BC%EC%95%84"
+          "url": "https://www.google.com/search?q=%EA%B0%80%EB%94%94%20%EC%95%84%EC%9D%B4%EC%A0%A0%EC%BD%94%ED%8A%B8"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "fc 파말리카오 대 fc ",
+      "keyword": "접종",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=fc%20%ED%8C%8C%EB%A7%90%EB%A6%AC%EC%B9%B4%EC%98%A4%20%EB%8C%80%20fc%20%ED%8F%AC%EB%A5%B4%ED%88%AC"
+          "url": "https://www.google.com/search?q=%EC%A0%91%EC%A2%85"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "fc 파말리카오 대 fc 포르투",
+          "title": "접종",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=fc%20%ED%8C%8C%EB%A7%90%EB%A6%AC%EC%B9%B4%EC%98%A4%20%EB%8C%80%20fc%20%ED%8F%AC%EB%A5%B4%ED%88%AC"
+          "url": "https://www.google.com/search?q=%EC%A0%91%EC%A2%85"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "애덤 백",
+      "keyword": "배우",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%95%A0%EB%8D%A4%20%EB%B0%B1"
+          "url": "https://www.google.com/search?q=%EB%B0%B0%EC%9A%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "애덤 백",
+          "title": "배우",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%95%A0%EB%8D%A4%20%EB%B0%B1"
+          "url": "https://www.google.com/search?q=%EB%B0%B0%EC%9A%B0"
         }
       ]
     },
@@ -278,7 +278,7 @@
     },
     {
       "id": 12,
-      "keyword": "김민석 ‘성장통’ 발언 해",
+      "keyword": "[속보]李 국무회의서 ‘대",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5XaWc2V0VxYzB4M2pLWXBnSnlqMUZMQ21uLUhtZDNvRHJ0MFFiVnRxeWdzaGxIMzNwR01aX0pkRTNvbVppUHVqSnhXRnhiT09yYWV5dERSWmRGdi1lZFM2VEtHem5MY180Sml1azgzTjF0NFpR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5zWUx5dm9sZzJwZzhraGJrQi11X0dOVnNtMllKMXpzRWY4RUdPbHNTOXViMnJja2UyMzlWeEMwZ1RKX0RUZ0RYRkF3MVpkZDgta2dnS2RjNmh4NkJtZ1BWMmpKNmVHTXdTeXBZV3hRbWtfN2lmSW9v0gFmQVVfeXFMTmMzWEoyanBIblZibW1KRVNXODZaYk1TRlZlOFRGbWVNOWhTdmxUMVJOUHBmdjd0Ynh4U2UydG5TODRURWZZSzduZTBXV1E1TUtvM282RnVCcjJvbzFUQUdQbXdvUzl3?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "김민석 ‘성장통’ 발언 해명 “우리가 새로 경험하는 문제라는 의미”",
+          "title": "[속보]李 국무회의서 ‘대학가 탄핵 규탄’ 언급 안 해…“모두의 AI, 안보자산”",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5XaWc2V0VxYzB4M2pLWXBnSnlqMUZMQ21uLUhtZDNvRHJ0MFFiVnRxeWdzaGxIMzNwR01aX0pkRTNvbVppUHVqSnhXRnhiT09yYWV5dERSWmRGdi1lZFM2VEtHem5MY180Sml1azgzTjF0NFpR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5zWUx5dm9sZzJwZzhraGJrQi11X0dOVnNtMllKMXpzRWY4RUdPbHNTOXViMnJja2UyMzlWeEMwZ1RKX0RUZ0RYRkF3MVpkZDgta2dnS2RjNmh4NkJtZ1BWMmpKNmVHTXdTeXBZV3hRbWtfN2lmSW9v0gFmQVVfeXFMTmMzWEoyanBIblZibW1KRVNXODZaYk1TRlZlOFRGbWVNOWhTdmxUMVJOUHBmdjd0Ynh4U2UydG5TODRURWZZSzduZTBXV1E1TUtvM282RnVCcjJvbzFUQUdQbXdvUzl3?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "울먹인 정청래 “최민희가 ",
+      "keyword": "김민석, 대학 총회에 \"무",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE40ck9NbW02WjdqdXpNMVhQN0pzZ1RMQVZPRDFSb2RCMmFUdk5taWRXelpIRXl3QWIzaXlsQTNrQ2U1cHZaVmlhV012eFplM2Q0U0FrMGI2Wjl2cjh6aGE3YkF5VTBlU21Sd1FUd3ZHVUhkTGhw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1LVXRjOF9zY214aFBVNkxwaU9NOERZVjNBUjJzb3BFMV9jWEVPNDV6Q3JiWjB2THg3UVBEQ21xWWlzM2RMaExDb3VkN1BwdjVxVnBLY09mUmF6WmFQT0xCSzYzUVh1OHFFOG1oZ2hKNHpLQmtyZDJmUFFn0gF6QVVfeXFMTmNBdGxZOHBxbmRFU05Qc25KcC1wa0l2X3FEbnJkSjFpMkdvQTJaWGpDMWs0c3RBN3hYSXQ4Q3Z6UTE4cFB2T0duNG5rNGl1dWNQYUFvTXFkM09ZaUZiZ3VQeHpZQTRGS2xOczU2YVUyV2xZWDdVeW5IUUE?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "울먹인 정청래 “최민희가 2년이면, 김민석은 20년 중징계 대상”",
+          "title": "김민석, 대학 총회에 \"무겁게 보고 있어‥행진 대학생에게 듣겠다\"",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE40ck9NbW02WjdqdXpNMVhQN0pzZ1RMQVZPRDFSb2RCMmFUdk5taWRXelpIRXl3QWIzaXlsQTNrQ2U1cHZaVmlhV012eFplM2Q0U0FrMGI2Wjl2cjh6aGE3YkF5VTBlU21Sd1FUd3ZHVUhkTGhw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1LVXRjOF9zY214aFBVNkxwaU9NOERZVjNBUjJzb3BFMV9jWEVPNDV6Q3JiWjB2THg3UVBEQ21xWWlzM2RMaExDb3VkN1BwdjVxVnBLY09mUmF6WmFQT0xCSzYzUVh1OHFFOG1oZ2hKNHpLQmtyZDJmUFFn0gF6QVVfeXFMTmNBdGxZOHBxbmRFU05Qc25KcC1wa0l2X3FEbnJkSjFpMkdvQTJaWGpDMWs0c3RBN3hYSXQ4Q3Z6UTE4cFB2T0duNG5rNGl1dWNQYUFvTXFkM09ZaUZiZ3VQeHpZQTRGS2xOczU2YVUyV2xZWDdVeW5IUUE?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "[속보] 이 대통령 “어떤",
+      "keyword": "울먹인 정청래 “최민희가 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vQTdDd000ZzB6R2l1X3hrcUxReU56cW1ZdW82WjVncWwwYjNYRWpDQ0VHUmxxYWs4cDFKNzc2UWhzTktoSm01cnludkZNMnZ0ZWRBMWVHb3BMQdIBX0FVX3lxTE5QQVFnQ0ZIYUwxajkzSnFJclRUZkFGTTdXelF2WUZuOHVSRDQwbHgtSmExek10cFYtQWdpSEhsNWZLNVRadEU4QlNaMnAyelpTejM1Q2pzUmU5Wk1BclFR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE40ck9NbW02WjdqdXpNMVhQN0pzZ1RMQVZPRDFSb2RCMmFUdk5taWRXelpIRXl3QWIzaXlsQTNrQ2U1cHZaVmlhV012eFplM2Q0U0FrMGI2Wjl2cjh6aGE3YkF5VTBlU21Sd1FUd3ZHVUhkTGhw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "[속보] 이 대통령 “어떤 가시밭길도 피하지 않고…공직자 총력 기울여야”",
+          "title": "울먹인 정청래 “최민희가 2년이면, 김민석은 20년 중징계 대상”",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vQTdDd000ZzB6R2l1X3hrcUxReU56cW1ZdW82WjVncWwwYjNYRWpDQ0VHUmxxYWs4cDFKNzc2UWhzTktoSm01cnludkZNMnZ0ZWRBMWVHb3BMQdIBX0FVX3lxTE5QQVFnQ0ZIYUwxajkzSnFJclRUZkFGTTdXelF2WUZuOHVSRDQwbHgtSmExek10cFYtQWdpSEhsNWZLNVRadEU4QlNaMnAyelpTejM1Q2pzUmU5Wk1BclFR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE40ck9NbW02WjdqdXpNMVhQN0pzZ1RMQVZPRDFSb2RCMmFUdk5taWRXelpIRXl3QWIzaXlsQTNrQ2U1cHZaVmlhV012eFplM2Q0U0FrMGI2Wjl2cjh6aGE3YkF5VTBlU21Sd1FUd3ZHVUhkTGhw?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "\"우리도 거리로\" \"진영 ",
+      "keyword": "고려대 기말고사 ’함정 문",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSDZwT2VFeEZ4SW05X05IY096LTNUQmZnNmpQQWxrTUF1OGxlUkh6czlXOF90WEcxNUlDM21HeVJoV2ZOMVYtbkNGR1FMcms5NExJODlwY05kNEZpV2ozNVdzYXF6Mmc4b3ZOOFVlNENWQWRKNFEwdGhwVktub19JWXNCcERxVUp5UTJDZXhVdTY?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE96YmZIa3dGM2pBSzdRN08xVkIwTkl2Wm9tb0QxNlZhNzd0WTBZQmQwUncteW5JMDNTc3pzYW1QLTM0OTkxN1BMZ2d5SkxxMHVVQjVtWE1rT1BUZ2JIVElwQXo4dTdrek0?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "\"우리도 거리로\" \"진영 대결 땐 해볼만\"… 탄핵 반전 노리는 여권",
+          "title": "고려대 기말고사 ’함정 문항’에 딱 걸렸다…AI 부정행위 120명 발각",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSDZwT2VFeEZ4SW05X05IY096LTNUQmZnNmpQQWxrTUF1OGxlUkh6czlXOF90WEcxNUlDM21HeVJoV2ZOMVYtbkNGR1FMcms5NExJODlwY05kNEZpV2ozNVdzYXF6Mmc4b3ZOOFVlNENWQWRKNFEwdGhwVktub19JWXNCcERxVUp5UTJDZXhVdTY?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE96YmZIa3dGM2pBSzdRN08xVkIwTkl2Wm9tb0QxNlZhNzd0WTBZQmQwUncteW5JMDNTc3pzYW1QLTM0OTkxN1BMZ2d5SkxxMHVVQjVtWE1rT1BUZ2JIVElwQXo4dTdrek0?oc=5"
         }
       ]
     }
