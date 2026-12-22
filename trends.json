@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 17:28:24",
+  "updated_at": "2026-12-22 18:07:38",
   "trends": [
     {
       "id": 1,
@@ -103,7 +103,7 @@
     },
     {
       "id": 5,
-      "keyword": "돌싱앤모솔2",
+      "keyword": "재난문자",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%8F%8C%EC%8B%B1%EC%95%A4%EB%AA%A8%EC%86%942"
+          "url": "https://www.google.com/search?q=%EC%9E%AC%EB%82%9C%EB%AC%B8%EC%9E%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "돌싱앤모솔2",
+          "title": "재난문자",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%8F%8C%EC%8B%B1%EC%95%A4%EB%AA%A8%EC%86%942"
+          "url": "https://www.google.com/search?q=%EC%9E%AC%EB%82%9C%EB%AC%B8%EC%9E%90"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "재난문자",
+      "keyword": "돌싱앤모솔2",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,16 +138,16 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%9E%AC%EB%82%9C%EB%AC%B8%EC%9E%90"
+          "url": "https://www.google.com/search?q=%EB%8F%8C%EC%8B%B1%EC%95%A4%EB%AA%A8%EC%86%942"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "재난문자",
+          "title": "돌싱앤모솔2",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%9E%AC%EB%82%9C%EB%AC%B8%EC%9E%90"
+          "url": "https://www.google.com/search?q=%EB%8F%8C%EC%8B%B1%EC%95%A4%EB%AA%A8%EC%86%942"
         }
       ]
     },
@@ -253,7 +253,7 @@
     },
     {
       "id": 11,
-      "keyword": "[속보] 300분을 기다린",
+      "keyword": "“대학 담장 너머 거리로”",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9PZXh6REtLOVJQOWpoNTRadmhfdVZ0LXIwd3p3WXRBc3pmT3pSTDdFOFZDNWtXbUJjTlp3eG04MGZaRXhpMXNpUlA3VWdORzBoLUdGXw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5pZFlDU2oxUUdpZDVuc0U1Y3BZSUZjTlRPaEpaWXNvNVAwS0ZQNlRjTlk1U3djZTUyOHBlbkFmNXBRUzBxQzVleEtIRGhtNXJvUHIwQU4tUjlxaFpTV01OMDZNa2RIcUxFMHZTbW9FUlJNUQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "[속보] 300분을 기다린 끝에 터진 환호…서강대도 10년 만에 학생총회 성사",
+          "title": "“대학 담장 너머 거리로”…서울대·서강대 등 총궐기 앞 총회 잇달아 개의",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9PZXh6REtLOVJQOWpoNTRadmhfdVZ0LXIwd3p3WXRBc3pmT3pSTDdFOFZDNWtXbUJjTlp3eG04MGZaRXhpMXNpUlA3VWdORzBoLUdGXw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5pZFlDU2oxUUdpZDVuc0U1Y3BZSUZjTlRPaEpaWXNvNVAwS0ZQNlRjTlk1U3djZTUyOHBlbkFmNXBRUzBxQzVleEtIRGhtNXJvUHIwQU4tUjlxaFpTV01OMDZNa2RIcUxFMHZTbW9FUlJNUQ?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "“탄핵 철회” 말 나오자 ",
+      "keyword": "이언주, 의총서 “탄핵 철",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,16 +288,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBBcmQzRXIxSW9kVlF3enNOazFlSWI2VjdUZkdPN1BUVjV1SkxnLW1qRDR6d1pLT1UzcVprdzVDdkRNTkEwMmFBNHVoOG04ZXl1ZWJsbXdpd19UVENBcXFSelIyMmlsNEtGOG5IS09UdzQyYjZK?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE55dGs1YjdPUXM2NVJjbmFIUWd3Z09JYTFFSjZvTV92cUJTMXo0ZGtYSUVOay1tQnhoMXItU25RMHEzd1BhR3JXOXUyMFFETkVPUW5Mc1U1MjZiQmxqc2MxX3F2UEJjWGtkZDhlZWVtS1VvWnMtSmg00gFmQVVfeXFMUHU3dnpOamxkbGhqazNsWWFSNVpxR2o0ZU5CelF2QTBHS1hXeW50cUVWTTRDWTBta2tXTXppS0pZaVNJUDhjUnBoUm9GNk5CanpIQVh2em5EbXlaYWs1OEM5YmtiZ2hB?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "“탄핵 철회” 말 나오자 “그만하라” 제지…‘중구난방’ 민주당",
+          "title": "이언주, 의총서 “탄핵 철회해야”…與 강경파 “당론은 혼연일체”",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBBcmQzRXIxSW9kVlF3enNOazFlSWI2VjdUZkdPN1BUVjV1SkxnLW1qRDR6d1pLT1UzcVprdzVDdkRNTkEwMmFBNHVoOG04ZXl1ZWJsbXdpd19UVENBcXFSelIyMmlsNEtGOG5IS09UdzQyYjZK?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE55dGs1YjdPUXM2NVJjbmFIUWd3Z09JYTFFSjZvTV92cUJTMXo0ZGtYSUVOay1tQnhoMXItU25RMHEzd1BhR3JXOXUyMFFETkVPUW5Mc1U1MjZiQmxqc2MxX3F2UEJjWGtkZDhlZWVtS1VvWnMtSmg00gFmQVVfeXFMUHU3dnpOamxkbGhqazNsWWFSNVpxR2o0ZU5CelF2QTBHS1hXeW50cUVWTTRDWTBta2tXTXppS0pZaVNJUDhjUnBoUm9GNk5CanpIQVh2em5EbXlaYWs1OEM5YmtiZ2hB?oc=5"
         }
       ]
     },
@@ -353,7 +353,7 @@
     },
     {
       "id": 15,
-      "keyword": "조희대 측 “국회 논리대로",
+      "keyword": "‘전례 드문’ 효력정지 가",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10RHZRb3drNjUxdE91OXRMRDB3TGtTY05hS2NXSWNuTDJZQUI0dlN6RzVIUWc4QW9GdzRLdTdfZlVXUWFYWDgyWnQxdE1JaWxwRzZlaHhpR0RJQdIBX0FVX3lxTE5OdVktQkxRQzBQM3Rhcmd4Vmx0Mk8xQ1Nkc1VZLUgwWmRlTVQ4SDg0VlZ4SFRkb2xINUpjeUNQRUVYTmZfYU8zdi1wLU45WGk5RzNvTnNmeTFKVTRURHBz?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBieDNDOGptc2VzSEpLUzJyTFcyaWNLVGxTdXRyaU1tZnJwaWN5cUYxMkJ5ckVwVHRBVVpvMElPWU5ZN0t2Sm41OXo2WFBUNWUyWHFnd25MdTJGUdIBX0FVX3lxTE1NRkZnT3FHRmR0Qk5Weld0cUhiRjNtQW1jQTNxVVFjQXFtdDg2Vy1zeWp0ZmtLdTZwTEtCUHBhNzdFWXJIcHY4QlZoc2dUNm45NVdGMV9ZcTUyMXlyU3NN?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "조희대 측 “국회 논리대로면 재판관 3명 탄핵해 헌재 기능 멈출 수도”",
+          "title": "‘전례 드문’ 효력정지 가처분·재판관 기피…헌재 선택은",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10RHZRb3drNjUxdE91OXRMRDB3TGtTY05hS2NXSWNuTDJZQUI0dlN6RzVIUWc4QW9GdzRLdTdfZlVXUWFYWDgyWnQxdE1JaWxwRzZlaHhpR0RJQdIBX0FVX3lxTE5OdVktQkxRQzBQM3Rhcmd4Vmx0Mk8xQ1Nkc1VZLUgwWmRlTVQ4SDg0VlZ4SFRkb2xINUpjeUNQRUVYTmZfYU8zdi1wLU45WGk5RzNvTnNmeTFKVTRURHBz?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBieDNDOGptc2VzSEpLUzJyTFcyaWNLVGxTdXRyaU1tZnJwaWN5cUYxMkJ5ckVwVHRBVVpvMElPWU5ZN0t2Sm41OXo2WFBUNWUyWHFnd25MdTJGUdIBX0FVX3lxTE1NRkZnT3FHRmR0Qk5Weld0cUhiRjNtQW1jQTNxVVFjQXFtdDg2Vy1zeWp0ZmtLdTZwTEtCUHBhNzdFWXJIcHY4QlZoc2dUNm45NVdGMV9ZcTUyMXlyU3NN?oc=5"
         }
       ]
     }
