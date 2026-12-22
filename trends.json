@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-22 04:15:45",
+  "updated_at": "2026-12-22 05:03:52",
   "trends": [
     {
       "id": 1,
-      "keyword": "수출규제",
+      "keyword": "존리",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%88%98%EC%B6%9C%EA%B7%9C%EC%A0%9C"
+          "url": "https://www.google.com/search?q=%EC%A1%B4%EB%A6%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "수출규제",
+          "title": "존리",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%88%98%EC%B6%9C%EA%B7%9C%EC%A0%9C"
+          "url": "https://www.google.com/search?q=%EC%A1%B4%EB%A6%AC"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "조희대",
+      "keyword": "현행범",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%A1%B0%ED%9D%AC%EB%8C%80"
+          "url": "https://www.google.com/search?q=%ED%98%84%ED%96%89%EB%B2%94"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "조희대",
+          "title": "현행범",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%A1%B0%ED%9D%AC%EB%8C%80"
+          "url": "https://www.google.com/search?q=%ED%98%84%ED%96%89%EB%B2%94"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "신용회복위원회",
+      "keyword": "인공지능",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%8B%A0%EC%9A%A9%ED%9A%8C%EB%B3%B5%EC%9C%84%EC%9B%90%ED%9A%8C"
+          "url": "https://www.google.com/search?q=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "신용회복위원회",
+          "title": "인공지능",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%8B%A0%EC%9A%A9%ED%9A%8C%EB%B3%B5%EC%9C%84%EC%9B%90%ED%9A%8C"
+          "url": "https://www.google.com/search?q=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "유품 정리",
+      "keyword": "동부건설",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%9C%A0%ED%92%88%20%EC%A0%95%EB%A6%AC"
+          "url": "https://www.google.com/search?q=%EB%8F%99%EB%B6%80%EA%B1%B4%EC%84%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "유품 정리",
+          "title": "동부건설",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%9C%A0%ED%92%88%20%EC%A0%95%EB%A6%AC"
+          "url": "https://www.google.com/search?q=%EB%8F%99%EB%B6%80%EA%B1%B4%EC%84%A4"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "국무회의",
+      "keyword": "개인정보",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B5%AD%EB%AC%B4%ED%9A%8C%EC%9D%98"
+          "url": "https://www.google.com/search?q=%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "국무회의",
+          "title": "개인정보",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B5%AD%EB%AC%B4%ED%9A%8C%EC%9D%98"
+          "url": "https://www.google.com/search?q=%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "축구 감독",
+      "keyword": "쿠웨이트",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%B6%95%EA%B5%AC%20%EA%B0%90%EB%8F%85"
+          "url": "https://www.google.com/search?q=%EC%BF%A0%EC%9B%A8%EC%9D%B4%ED%8A%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "축구 감독",
+          "title": "쿠웨이트",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%B6%95%EA%B5%AC%20%EA%B0%90%EB%8F%85"
+          "url": "https://www.google.com/search?q=%EC%BF%A0%EC%9B%A8%EC%9D%B4%ED%8A%B8"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "경기도",
+      "keyword": "권한쟁의심판",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B2%BD%EA%B8%B0%EB%8F%84"
+          "url": "https://www.google.com/search?q=%EA%B6%8C%ED%95%9C%EC%9F%81%EC%9D%98%EC%8B%AC%ED%8C%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "경기도",
+          "title": "권한쟁의심판",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B2%BD%EA%B8%B0%EB%8F%84"
+          "url": "https://www.google.com/search?q=%EA%B6%8C%ED%95%9C%EC%9F%81%EC%9D%98%EC%8B%AC%ED%8C%90"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "강원 fc",
+      "keyword": "전투기",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EA%B0%95%EC%9B%90%20fc"
+          "url": "https://www.google.com/search?q=%EC%A0%84%ED%88%AC%EA%B8%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "강원 fc",
+          "title": "전투기",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EA%B0%95%EC%9B%90%20fc"
+          "url": "https://www.google.com/search?q=%EC%A0%84%ED%88%AC%EA%B8%B0"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "대구신문",
+      "keyword": "수출규제",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B5%AC%EC%8B%A0%EB%AC%B8"
+          "url": "https://www.google.com/search?q=%EC%88%98%EC%B6%9C%EA%B7%9C%EC%A0%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "대구신문",
+          "title": "수출규제",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B5%AC%EC%8B%A0%EB%AC%B8"
+          "url": "https://www.google.com/search?q=%EC%88%98%EC%B6%9C%EA%B7%9C%EC%A0%9C"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "박군",
+      "keyword": "조희대",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%B0%95%EA%B5%B0"
+          "url": "https://www.google.com/search?q=%EC%A1%B0%ED%9D%AC%EB%8C%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "박군",
+          "title": "조희대",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%B0%95%EA%B5%B0"
+          "url": "https://www.google.com/search?q=%EC%A1%B0%ED%9D%AC%EB%8C%80"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "‘이 대통령 모교’ 중앙대",
+      "keyword": "이 대통령, 국힘 겨냥 “",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hZFBCYWZSb3RCZ1VJZG9ncEg3Z0U3YU5CMGt3WnNPYkFEMUNGdEFFYkFmcF9GREFlZlRIY2dsYUFaOU43SERxQ1Z3Y000QWx6TjJkeGFMMnNYVUk5Njg1bHFlVTExT0hvSXR6UzNiTVZHdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPUFMxVTUxWVFtT1M1MlkySmpneENXblhWeDV2dVhsbU5udV9Lclp4aVNDb2ItdFg5VlpObkRnaVRhVXJSZHItZDZWdElQaGt5TU8zMmR4YnI4TTBKOWZPajViYzkwWEdqWGUw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "‘이 대통령 모교’ 중앙대 학생총회 개의…조희대 탄핵 논의",
+          "title": "이 대통령, 국힘 겨냥 “‘부당한 요구 왜 당했나’ 공격, 국익 부합 못 해”",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hZFBCYWZSb3RCZ1VJZG9ncEg3Z0U3YU5CMGt3WnNPYkFEMUNGdEFFYkFmcF9GREFlZlRIY2dsYUFaOU43SERxQ1Z3Y000QWx6TjJkeGFMMnNYVUk5Njg1bHFlVTExT0hvSXR6UzNiTVZHdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPUFMxVTUxWVFtT1M1MlkySmpneENXblhWeDV2dVhsbU5udV9Lclp4aVNDb2ItdFg5VlpObkRnaVRhVXJSZHItZDZWdElQaGt5TU8zMmR4YnI4TTBKOWZPajViYzkwWEdqWGUw?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "李 “외교엔 갈등 있기 마",
+      "keyword": "김민석 \"대학생 언제 어디",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRVZvNnVlbWxpT1pCckowa3J2eG4zOXJzb1FpNU0zQkRwOHUzYXRXYmZGWHp4b0ZKQ0JTZ3JpQnhhOTl4bUtGYXVyYzdxTUpzaXJRcEtMWmpocmxIb2sySUlobER5R21DckVkSHJrQlAyc0lISnVCNUZKQjlHMEJORGVUZzRqT2UyQWxMeVlXWlI?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Vc25Ia0hMV0NibC1ON25jeUZDOFNrRW50bHgtSVNORkg3cjVxVEgtYXphWlBrU3pQZERKX3lIUzU4cHRrQnhaUmxZeDNJYUdGX2JXZ21ubFVxSWxlYnc?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "李 “외교엔 갈등 있기 마련...‘왜 부당 요구 당했나’ 공격은 국익부합 안해”",
+          "title": "김민석 \"대학생 언제 어디서든 만난다\"...국힘 \"국민을 설득·계도 대상 취급\"",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRVZvNnVlbWxpT1pCckowa3J2eG4zOXJzb1FpNU0zQkRwOHUzYXRXYmZGWHp4b0ZKQ0JTZ3JpQnhhOTl4bUtGYXVyYzdxTUpzaXJRcEtMWmpocmxIb2sySUlobER5R21DckVkSHJrQlAyc0lISnVCNUZKQjlHMEJORGVUZzRqT2UyQWxMeVlXWlI?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Vc25Ia0hMV0NibC1ON25jeUZDOFNrRW50bHgtSVNORkg3cjVxVEgtYXphWlBrU3pQZERKX3lIUzU4cHRrQnhaUmxZeDNJYUdGX2JXZ21ubFVxSWxlYnc?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "김민석, 대학생 행진 앞두",
+      "keyword": "한준호 지역구 몰려간 국힘",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,16 +313,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBsejdqdmVNZS1nTUY5czVmbG4xSUF2LXRpS29IX1RtRFdtak1ReWlPSUJVNGxHMUNkNmxFQjM5LXdqWGNMS2lWcnhSc2o1WlN2WGRPcDBXX0ctNk9rSnNVOE1EaU0zVWV0WTREZkhFTHpDNTRKdm9GRFpn0gF6QVVfeXFMTVZkMzBNRXFPS2U3bFhKbEZlYnI5bE5ZNDZTZ2I3MHFzdXdNTkpzdmpZZ2pRVWJNdENuejdOMU42bVBXREcxdUdUandSX1Q3Rk5vamVQZmFkeVloLWhfakthQmxiTThENWlyRUFMeWVkWWxWZ0t5eVlrd3c?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9rNURONmE0MmQ1VS1yN2xBdjh5Z0JZVWFZdHdvRmFSV3NtaFpLdkFOMUp3STdheGVwR29peU5pN05DeWYybjBtZHF0SkVvUTNWUUtodzZHQ01oZkFGeGFXQ3E0TXVWSEEta2lXWUhTamR2djl3bmxoNFR30gF6QVVfeXFMTlNkMUxDQ0FOTm9BcGhXa2FfZWw3X3VzcWVlaXVSd0cybFBVUkJzbjFZVTFtdDJFYTZESHo0WlR0NXdKM2ZmdGtSMGhFRkYyTnhSUnp1Qk1jd0xHV3RJbFQ0WGM3T3dQcXRaRDRjZWhOQ3RnWld3bF9XSEE?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "김민석, 대학생 행진 앞두고 긴급회견‥\"주제·방식 상관없이 대화\"",
+          "title": "한준호 지역구 몰려간 국힘 \"거짓말로 국민 속이는 한준호 정권\"",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBsejdqdmVNZS1nTUY5czVmbG4xSUF2LXRpS29IX1RtRFdtak1ReWlPSUJVNGxHMUNkNmxFQjM5LXdqWGNMS2lWcnhSc2o1WlN2WGRPcDBXX0ctNk9rSnNVOE1EaU0zVWV0WTREZkhFTHpDNTRKdm9GRFpn0gF6QVVfeXFMTVZkMzBNRXFPS2U3bFhKbEZlYnI5bE5ZNDZTZ2I3MHFzdXdNTkpzdmpZZ2pRVWJNdENuejdOMU42bVBXREcxdUdUandSX1Q3Rk5vamVQZmFkeVloLWhfakthQmxiTThENWlyRUFMeWVkWWxWZ0t5eVlrd3c?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9rNURONmE0MmQ1VS1yN2xBdjh5Z0JZVWFZdHdvRmFSV3NtaFpLdkFOMUp3STdheGVwR29peU5pN05DeWYybjBtZHF0SkVvUTNWUUtodzZHQ01oZkFGeGFXQ3E0TXVWSEEta2lXWUhTamR2djl3bmxoNFR30gF6QVVfeXFMTlNkMUxDQ0FOTm9BcGhXa2FfZWw3X3VzcWVlaXVSd0cybFBVUkJzbjFZVTFtdDJFYTZESHo0WlR0NXdKM2ZmdGtSMGhFRkYyTnhSUnp1Qk1jd0xHV3RJbFQ0WGM3T3dQcXRaRDRjZWhOQ3RnWld3bF9XSEE?oc=5"
         }
       ]
     },
@@ -353,7 +353,7 @@
     },
     {
       "id": 15,
-      "keyword": "한준호 지역구 몰려간 국힘",
+      "keyword": "울먹인 정청래 “최민희가 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9rNURONmE0MmQ1VS1yN2xBdjh5Z0JZVWFZdHdvRmFSV3NtaFpLdkFOMUp3STdheGVwR29peU5pN05DeWYybjBtZHF0SkVvUTNWUUtodzZHQ01oZkFGeGFXQ3E0TXVWSEEta2lXWUhTamR2djl3bmxoNFR30gF6QVVfeXFMTlNkMUxDQ0FOTm9BcGhXa2FfZWw3X3VzcWVlaXVSd0cybFBVUkJzbjFZVTFtdDJFYTZESHo0WlR0NXdKM2ZmdGtSMGhFRkYyTnhSUnp1Qk1jd0xHV3RJbFQ0WGM3T3dQcXRaRDRjZWhOQ3RnWld3bF9XSEE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE40ck9NbW02WjdqdXpNMVhQN0pzZ1RMQVZPRDFSb2RCMmFUdk5taWRXelpIRXl3QWIzaXlsQTNrQ2U1cHZaVmlhV012eFplM2Q0U0FrMGI2Wjl2cjh6aGE3YkF5VTBlU21Sd1FUd3ZHVUhkTGhw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "한준호 지역구 몰려간 국힘 \"거짓말로 국민 속이는 한준호 정권\"",
+          "title": "울먹인 정청래 “최민희가 2년이면, 김민석은 20년 중징계 대상”",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9rNURONmE0MmQ1VS1yN2xBdjh5Z0JZVWFZdHdvRmFSV3NtaFpLdkFOMUp3STdheGVwR29peU5pN05DeWYybjBtZHF0SkVvUTNWUUtodzZHQ01oZkFGeGFXQ3E0TXVWSEEta2lXWUhTamR2djl3bmxoNFR30gF6QVVfeXFMTlNkMUxDQ0FOTm9BcGhXa2FfZWw3X3VzcWVlaXVSd0cybFBVUkJzbjFZVTFtdDJFYTZESHo0WlR0NXdKM2ZmdGtSMGhFRkYyTnhSUnp1Qk1jd0xHV3RJbFQ0WGM3T3dQcXRaRDRjZWhOQ3RnWld3bF9XSEE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE40ck9NbW02WjdqdXpNMVhQN0pzZ1RMQVZPRDFSb2RCMmFUdk5taWRXelpIRXl3QWIzaXlsQTNrQ2U1cHZaVmlhV012eFplM2Q0U0FrMGI2Wjl2cjh6aGE3YkF5VTBlU21Sd1FUd3ZHVUhkTGhw?oc=5"
         }
       ]
     }
