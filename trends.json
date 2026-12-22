@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-22 05:03:52",
+  "updated_at": "2026-12-22 05:50:51",
   "trends": [
     {
       "id": 1,
-      "keyword": "존리",
+      "keyword": "국무회 의",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%A1%B4%EB%A6%AC"
+          "url": "https://www.google.com/search?q=%EA%B5%AD%EB%AC%B4%ED%9A%8C%20%EC%9D%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "존리",
+          "title": "국무회 의",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%A1%B4%EB%A6%AC"
+          "url": "https://www.google.com/search?q=%EA%B5%AD%EB%AC%B4%ED%9A%8C%20%EC%9D%98"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "현행범",
+      "keyword": "전기 요금",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%ED%98%84%ED%96%89%EB%B2%94"
+          "url": "https://www.google.com/search?q=%EC%A0%84%EA%B8%B0%20%EC%9A%94%EA%B8%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "현행범",
+          "title": "전기 요금",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%ED%98%84%ED%96%89%EB%B2%94"
+          "url": "https://www.google.com/search?q=%EC%A0%84%EA%B8%B0%20%EC%9A%94%EA%B8%88"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "인공지능",
+      "keyword": "스마트폰",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5"
+          "url": "https://www.google.com/search?q=%EC%8A%A4%EB%A7%88%ED%8A%B8%ED%8F%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "인공지능",
+          "title": "스마트폰",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5"
+          "url": "https://www.google.com/search?q=%EC%8A%A4%EB%A7%88%ED%8A%B8%ED%8F%B0"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "동부건설",
+      "keyword": "제니",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%8F%99%EB%B6%80%EA%B1%B4%EC%84%A4"
+          "url": "https://www.google.com/search?q=%EC%A0%9C%EB%8B%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "동부건설",
+          "title": "제니",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%8F%99%EB%B6%80%EA%B1%B4%EC%84%A4"
+          "url": "https://www.google.com/search?q=%EC%A0%9C%EB%8B%88"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "개인정보",
+      "keyword": "존리",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4"
+          "url": "https://www.google.com/search?q=%EC%A1%B4%EB%A6%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "개인정보",
+          "title": "존리",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4"
+          "url": "https://www.google.com/search?q=%EC%A1%B4%EB%A6%AC"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "쿠웨이트",
+      "keyword": "현행범",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%BF%A0%EC%9B%A8%EC%9D%B4%ED%8A%B8"
+          "url": "https://www.google.com/search?q=%ED%98%84%ED%96%89%EB%B2%94"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "쿠웨이트",
+          "title": "현행범",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%BF%A0%EC%9B%A8%EC%9D%B4%ED%8A%B8"
+          "url": "https://www.google.com/search?q=%ED%98%84%ED%96%89%EB%B2%94"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "권한쟁의심판",
+      "keyword": "카를로스 알카라스",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B6%8C%ED%95%9C%EC%9F%81%EC%9D%98%EC%8B%AC%ED%8C%90"
+          "url": "https://www.google.com/search?q=%EC%B9%B4%EB%A5%BC%EB%A1%9C%EC%8A%A4%20%EC%95%8C%EC%B9%B4%EB%9D%BC%EC%8A%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "권한쟁의심판",
+          "title": "카를로스 알카라스",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B6%8C%ED%95%9C%EC%9F%81%EC%9D%98%EC%8B%AC%ED%8C%90"
+          "url": "https://www.google.com/search?q=%EC%B9%B4%EB%A5%BC%EB%A1%9C%EC%8A%A4%20%EC%95%8C%EC%B9%B4%EB%9D%BC%EC%8A%A4"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "전투기",
+      "keyword": "인공지능",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%A0%84%ED%88%AC%EA%B8%B0"
+          "url": "https://www.google.com/search?q=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "전투기",
+          "title": "인공지능",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%A0%84%ED%88%AC%EA%B8%B0"
+          "url": "https://www.google.com/search?q=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "수출규제",
+      "keyword": "동부건설",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%88%98%EC%B6%9C%EA%B7%9C%EC%A0%9C"
+          "url": "https://www.google.com/search?q=%EB%8F%99%EB%B6%80%EA%B1%B4%EC%84%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "수출규제",
+          "title": "동부건설",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%88%98%EC%B6%9C%EA%B7%9C%EC%A0%9C"
+          "url": "https://www.google.com/search?q=%EB%8F%99%EB%B6%80%EA%B1%B4%EC%84%A4"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "조희대",
+      "keyword": "개인정보",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%A1%B0%ED%9D%AC%EB%8C%80"
+          "url": "https://www.google.com/search?q=%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "조희대",
+          "title": "개인정보",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%A1%B0%ED%9D%AC%EB%8C%80"
+          "url": "https://www.google.com/search?q=%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4"
         }
       ]
     },
@@ -278,7 +278,7 @@
     },
     {
       "id": 12,
-      "keyword": "김민석 \"대학생 언제 어디",
+      "keyword": "학생총회에 여당 내 의견 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Vc25Ia0hMV0NibC1ON25jeUZDOFNrRW50bHgtSVNORkg3cjVxVEgtYXphWlBrU3pQZERKX3lIUzU4cHRrQnhaUmxZeDNJYUdGX2JXZ21ubFVxSWxlYnc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE80bnl5bDgwVVRxa3NHYWxFS1UxV2pRY1ZWOFRCTDY4SFdJYmlETWxKb0hqZDdHQV8zcG9oQzFtRWF6RW9PeUdpSk5ZQlJqZy04MWJmUkFxc3drU1pnN1lkRHl0YTI1dkhnVG5fWGdudExLMk5TUFJvNDhR0gF6QVVfeXFMUGprSHR6cmFGck8wampmRUstWHFSVXNSeENkT2FhWExabFdsMGFibjdfRnZYSjRBZ2lnSE02bUdNM2E4Y1dZdUZXd09GQ2lONjMwejlvSHZEaGgzT2hOMlJIcVlaa0hiMVV6RVprV2dMZnlpVlRfemZCYUE?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "김민석 \"대학생 언제 어디서든 만난다\"...국힘 \"국민을 설득·계도 대상 취급\"",
+          "title": "학생총회에 여당 내 의견 분분‥\"조희대 비판 없어\"·\"정치개혁 필요\"",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9Vc25Ia0hMV0NibC1ON25jeUZDOFNrRW50bHgtSVNORkg3cjVxVEgtYXphWlBrU3pQZERKX3lIUzU4cHRrQnhaUmxZeDNJYUdGX2JXZ21ubFVxSWxlYnc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE80bnl5bDgwVVRxa3NHYWxFS1UxV2pRY1ZWOFRCTDY4SFdJYmlETWxKb0hqZDdHQV8zcG9oQzFtRWF6RW9PeUdpSk5ZQlJqZy04MWJmUkFxc3drU1pnN1lkRHl0YTI1dkhnVG5fWGdudExLMk5TUFJvNDhR0gF6QVVfeXFMUGprSHR6cmFGck8wampmRUstWHFSVXNSeENkT2FhWExabFdsMGFibjdfRnZYSjRBZ2lnSE02bUdNM2E4Y1dZdUZXd09GQ2lONjMwejlvSHZEaGgzT2hOMlJIcVlaa0hiMVV6RVprV2dMZnlpVlRfemZCYUE?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "한준호 지역구 몰려간 국힘",
+      "keyword": "주간 국정 지지율 첫 20",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9rNURONmE0MmQ1VS1yN2xBdjh5Z0JZVWFZdHdvRmFSV3NtaFpLdkFOMUp3STdheGVwR29peU5pN05DeWYybjBtZHF0SkVvUTNWUUtodzZHQ01oZkFGeGFXQ3E0TXVWSEEta2lXWUhTamR2djl3bmxoNFR30gF6QVVfeXFMTlNkMUxDQ0FOTm9BcGhXa2FfZWw3X3VzcWVlaXVSd0cybFBVUkJzbjFZVTFtdDJFYTZESHo0WlR0NXdKM2ZmdGtSMGhFRkYyTnhSUnp1Qk1jd0xHV3RJbFQ0WGM3T3dQcXRaRDRjZWhOQ3RnWld3bF9XSEE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5T2FqOEV3RUViNUc2Rl9BQjBYUHpDdVV4NWR1ZHFKOUVTdUdFZ1lVYkJnRmdWVkFGRnJqMDkyY3NNTGpXMmFPT0lPeGpHdXRsTTI1NmtWM2dnZ9IBX0FVX3lxTFBHb0ZZVExtNm5pc21aUU9OQllOS2ZGZzl2ZmUwNTB0S1YxNlFMRTZSY1FUZmVlUy0yOW5RVFlCTndTakpLU2F2c0ZEc3VjdnBfRllkaXhtbVJ0dzVQQWhv?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "한준호 지역구 몰려간 국힘 \"거짓말로 국민 속이는 한준호 정권\"",
+          "title": "주간 국정 지지율 첫 20%대···여 원로들 “한준호 정리 필요, 오기로 가면 안돼”",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9rNURONmE0MmQ1VS1yN2xBdjh5Z0JZVWFZdHdvRmFSV3NtaFpLdkFOMUp3STdheGVwR29peU5pN05DeWYybjBtZHF0SkVvUTNWUUtodzZHQ01oZkFGeGFXQ3E0TXVWSEEta2lXWUhTamR2djl3bmxoNFR30gF6QVVfeXFMTlNkMUxDQ0FOTm9BcGhXa2FfZWw3X3VzcWVlaXVSd0cybFBVUkJzbjFZVTFtdDJFYTZESHo0WlR0NXdKM2ZmdGtSMGhFRkYyTnhSUnp1Qk1jd0xHV3RJbFQ0WGM3T3dQcXRaRDRjZWhOQ3RnWld3bF9XSEE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5T2FqOEV3RUViNUc2Rl9BQjBYUHpDdVV4NWR1ZHFKOUVTdUdFZ1lVYkJnRmdWVkFGRnJqMDkyY3NNTGpXMmFPT0lPeGpHdXRsTTI1NmtWM2dnZ9IBX0FVX3lxTFBHb0ZZVExtNm5pc21aUU9OQllOS2ZGZzl2ZmUwNTB0S1YxNlFMRTZSY1FUZmVlUy0yOW5RVFlCTndTakpLU2F2c0ZEc3VjdnBfRllkaXhtbVJ0dzVQQWhv?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "주간 국정 지지율 첫 20",
+      "keyword": "\"핵보유 인정부터\"...김",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,16 +338,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5T2FqOEV3RUViNUc2Rl9BQjBYUHpDdVV4NWR1ZHFKOUVTdUdFZ1lVYkJnRmdWVkFGRnJqMDkyY3NNTGpXMmFPT0lPeGpHdXRsTTI1NmtWM2dnZ9IBX0FVX3lxTFBHb0ZZVExtNm5pc21aUU9OQllOS2ZGZzl2ZmUwNTB0S1YxNlFMRTZSY1FUZmVlUy0yOW5RVFlCTndTakpLU2F2c0ZEc3VjdnBfRllkaXhtbVJ0dzVQQWhv?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8yM3RycFZ6M0FBZTFFTnNyalEwb3lRNXFhd3pEWUk3el9kQXZDRXJrQnhCV09DMFoyNUJxcFZqVkNtOFhhMUJiTUlCNnZGSU9Ld0NFSFZqaU5uUy15d1E?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "주간 국정 지지율 첫 20%대···여 원로들 “한준호 정리 필요, 오기로 가면 안돼”",
+          "title": "\"핵보유 인정부터\"...김정은, 트럼프 향해 던진 메시지 [이슈톺]",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5T2FqOEV3RUViNUc2Rl9BQjBYUHpDdVV4NWR1ZHFKOUVTdUdFZ1lVYkJnRmdWVkFGRnJqMDkyY3NNTGpXMmFPT0lPeGpHdXRsTTI1NmtWM2dnZ9IBX0FVX3lxTFBHb0ZZVExtNm5pc21aUU9OQllOS2ZGZzl2ZmUwNTB0S1YxNlFMRTZSY1FUZmVlUy0yOW5RVFlCTndTakpLU2F2c0ZEc3VjdnBfRllkaXhtbVJ0dzVQQWhv?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8yM3RycFZ6M0FBZTFFTnNyalEwb3lRNXFhd3pEWUk3el9kQXZDRXJrQnhCV09DMFoyNUJxcFZqVkNtOFhhMUJiTUlCNnZGSU9Ld0NFSFZqaU5uUy15d1E?oc=5"
         }
       ]
     },
