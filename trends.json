@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-22 20:22:16",
+  "updated_at": "2026-12-22 21:07:23",
   "trends": [
     {
       "id": 1,
-      "keyword": "서영교",
+      "keyword": "인테르 대 라치오",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%84%9C%EC%98%81%EA%B5%90"
+          "url": "https://www.google.com/search?q=%EC%9D%B8%ED%85%8C%EB%A5%B4%20%EB%8C%80%20%EB%9D%BC%EC%B9%98%EC%98%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "서영교",
+          "title": "인테르 대 라치오",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%84%9C%EC%98%81%EA%B5%90"
+          "url": "https://www.google.com/search?q=%EC%9D%B8%ED%85%8C%EB%A5%B4%20%EB%8C%80%20%EB%9D%BC%EC%B9%98%EC%98%A4"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "푸바오",
+      "keyword": "황성빈",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%ED%91%B8%EB%B0%94%EC%98%A4"
+          "url": "https://www.google.com/search?q=%ED%99%A9%EC%84%B1%EB%B9%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "푸바오",
+          "title": "황성빈",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%ED%91%B8%EB%B0%94%EC%98%A4"
+          "url": "https://www.google.com/search?q=%ED%99%A9%EC%84%B1%EB%B9%88"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "국내총생산",
+      "keyword": "x",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EA%B5%AD%EB%82%B4%EC%B4%9D%EC%83%9D%EC%82%B0"
+          "url": "https://www.google.com/search?q=x"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "국내총생산",
+          "title": "x",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EA%B5%AD%EB%82%B4%EC%B4%9D%EC%83%9D%EC%82%B0"
+          "url": "https://www.google.com/search?q=x"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "일본 지진",
+      "keyword": "정청래",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%9D%BC%EB%B3%B8%20%EC%A7%80%EC%A7%84"
+          "url": "https://www.google.com/search?q=%EC%A0%95%EC%B2%AD%EB%9E%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "일본 지진",
+          "title": "정청래",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%9D%BC%EB%B3%B8%20%EC%A7%80%EC%A7%84"
+          "url": "https://www.google.com/search?q=%EC%A0%95%EC%B2%AD%EB%9E%98"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "청주",
+      "keyword": "서영교",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%B2%AD%EC%A3%BC"
+          "url": "https://www.google.com/search?q=%EC%84%9C%EC%98%81%EA%B5%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "청주",
+          "title": "서영교",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%B2%AD%EC%A3%BC"
+          "url": "https://www.google.com/search?q=%EC%84%9C%EC%98%81%EA%B5%90"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "서천 지진",
+      "keyword": "푸바오",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%84%9C%EC%B2%9C%20%EC%A7%80%EC%A7%84"
+          "url": "https://www.google.com/search?q=%ED%91%B8%EB%B0%94%EC%98%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "서천 지진",
+          "title": "푸바오",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%84%9C%EC%B2%9C%20%EC%A7%80%EC%A7%84"
+          "url": "https://www.google.com/search?q=%ED%91%B8%EB%B0%94%EC%98%A4"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "한국 지진",
+      "keyword": "국내총생산",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%20%EC%A7%80%EC%A7%84"
+          "url": "https://www.google.com/search?q=%EA%B5%AD%EB%82%B4%EC%B4%9D%EC%83%9D%EC%82%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "한국 지진",
+          "title": "국내총생산",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%20%EC%A7%80%EC%A7%84"
+          "url": "https://www.google.com/search?q=%EA%B5%AD%EB%82%B4%EC%B4%9D%EC%83%9D%EC%82%B0"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "재난문자",
+      "keyword": "일본 지진",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%9E%AC%EB%82%9C%EB%AC%B8%EC%9E%90"
+          "url": "https://www.google.com/search?q=%EC%9D%BC%EB%B3%B8%20%EC%A7%80%EC%A7%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "재난문자",
+          "title": "일본 지진",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%9E%AC%EB%82%9C%EB%AC%B8%EC%9E%90"
+          "url": "https://www.google.com/search?q=%EC%9D%BC%EB%B3%B8%20%EC%A7%80%EC%A7%84"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "돌싱앤모솔2",
+      "keyword": "청주",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%8F%8C%EC%8B%B1%EC%95%A4%EB%AA%A8%EC%86%942"
+          "url": "https://www.google.com/search?q=%EC%B2%AD%EC%A3%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "돌싱앤모솔2",
+          "title": "청주",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%8F%8C%EC%8B%B1%EC%95%A4%EB%AA%A8%EC%86%942"
+          "url": "https://www.google.com/search?q=%EC%B2%AD%EC%A3%BC"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "두번째 시그널",
+      "keyword": "서천 지진",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%91%90%EB%B2%88%EC%A7%B8%20%EC%8B%9C%EA%B7%B8%EB%84%90"
+          "url": "https://www.google.com/search?q=%EC%84%9C%EC%B2%9C%20%EC%A7%80%EC%A7%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "두번째 시그널",
+          "title": "서천 지진",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%91%90%EB%B2%88%EC%A7%B8%20%EC%8B%9C%EA%B7%B8%EB%84%90"
+          "url": "https://www.google.com/search?q=%EC%84%9C%EC%B2%9C%20%EC%A7%80%EC%A7%84"
         }
       ]
     },
