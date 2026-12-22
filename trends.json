@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-22 10:23:09",
+  "updated_at": "2026-12-22 11:08:11",
   "trends": [
     {
       "id": 1,
-      "keyword": "실종자",
+      "keyword": "썬더스 대 울산 현대모비스",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%8B%A4%EC%A2%85%EC%9E%90"
+          "url": "https://www.google.com/search?q=%EC%8D%AC%EB%8D%94%EC%8A%A4%20%EB%8C%80%20%EC%9A%B8%EC%82%B0%20%ED%98%84%EB%8C%80%EB%AA%A8%EB%B9%84%EC%8A%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "실종자",
+          "title": "썬더스 대 울산 현대모비스",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%8B%A4%EC%A2%85%EC%9E%90"
+          "url": "https://www.google.com/search?q=%EC%8D%AC%EB%8D%94%EC%8A%A4%20%EB%8C%80%20%EC%9A%B8%EC%82%B0%20%ED%98%84%EB%8C%80%EB%AA%A8%EB%B9%84%EC%8A%A4"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "국민은행",
+      "keyword": "배임죄",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EA%B5%AD%EB%AF%BC%EC%9D%80%ED%96%89"
+          "url": "https://www.google.com/search?q=%EB%B0%B0%EC%9E%84%EC%A3%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "국민은행",
+          "title": "배임죄",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EA%B5%AD%EB%AF%BC%EC%9D%80%ED%96%89"
+          "url": "https://www.google.com/search?q=%EB%B0%B0%EC%9E%84%EC%A3%84"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "lig 디펜스 & 에어로 ",
+      "keyword": "디플러스 기아",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=lig%20%EB%94%94%ED%8E%9C%EC%8A%A4%20%26%20%EC%97%90%EC%96%B4%EB%A1%9C%20%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EB%94%94%ED%94%8C%EB%9F%AC%EC%8A%A4%20%EA%B8%B0%EC%95%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "lig 디펜스 & 에어로 스페이스",
+          "title": "디플러스 기아",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=lig%20%EB%94%94%ED%8E%9C%EC%8A%A4%20%26%20%EC%97%90%EC%96%B4%EB%A1%9C%20%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EB%94%94%ED%94%8C%EB%9F%AC%EC%8A%A4%20%EA%B8%B0%EC%95%84"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "브라질",
+      "keyword": "이화 여대 학생 총회",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%B8%8C%EB%9D%BC%EC%A7%88"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%ED%99%94%20%EC%97%AC%EB%8C%80%20%ED%95%99%EC%83%9D%20%EC%B4%9D%ED%9A%8C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "브라질",
+          "title": "이화 여대 학생 총회",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%B8%8C%EB%9D%BC%EC%A7%88"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%ED%99%94%20%EC%97%AC%EB%8C%80%20%ED%95%99%EC%83%9D%20%EC%B4%9D%ED%9A%8C"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "가짜ai",
+      "keyword": "에이블뉴스",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B0%80%EC%A7%9Cai"
+          "url": "https://www.google.com/search?q=%EC%97%90%EC%9D%B4%EB%B8%94%EB%89%B4%EC%8A%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "가짜ai",
+          "title": "에이블뉴스",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B0%80%EC%A7%9Cai"
+          "url": "https://www.google.com/search?q=%EC%97%90%EC%9D%B4%EB%B8%94%EB%89%B4%EC%8A%A4"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "조정식",
+      "keyword": "실종자",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%A1%B0%EC%A0%95%EC%8B%9D"
+          "url": "https://www.google.com/search?q=%EC%8B%A4%EC%A2%85%EC%9E%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "조정식",
+          "title": "실종자",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%A1%B0%EC%A0%95%EC%8B%9D"
+          "url": "https://www.google.com/search?q=%EC%8B%A4%EC%A2%85%EC%9E%90"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "수익",
+      "keyword": "국민은행",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%88%98%EC%9D%B5"
+          "url": "https://www.google.com/search?q=%EA%B5%AD%EB%AF%BC%EC%9D%80%ED%96%89"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "수익",
+          "title": "국민은행",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%88%98%EC%9D%B5"
+          "url": "https://www.google.com/search?q=%EA%B5%AD%EB%AF%BC%EC%9D%80%ED%96%89"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "005930",
+      "keyword": "lig 디펜스 & 에어로 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=005930"
+          "url": "https://www.google.com/search?q=lig%20%EB%94%94%ED%8E%9C%EC%8A%A4%20%26%20%EC%97%90%EC%96%B4%EB%A1%9C%20%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "005930",
+          "title": "lig 디펜스 & 에어로 스페이스",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=005930"
+          "url": "https://www.google.com/search?q=lig%20%EB%94%94%ED%8E%9C%EC%8A%A4%20%26%20%EC%97%90%EC%96%B4%EB%A1%9C%20%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "크릭앤리버엔터테인먼트",
+      "keyword": "다산 정약용함",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%ED%81%AC%EB%A6%AD%EC%95%A4%EB%A6%AC%EB%B2%84%EC%97%94%ED%84%B0%ED%85%8C%EC%9D%B8%EB%A8%BC%ED%8A%B8"
+          "url": "https://www.google.com/search?q=%EB%8B%A4%EC%82%B0%20%EC%A0%95%EC%95%BD%EC%9A%A9%ED%95%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "크릭앤리버엔터테인먼트",
+          "title": "다산 정약용함",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%ED%81%AC%EB%A6%AD%EC%95%A4%EB%A6%AC%EB%B2%84%EC%97%94%ED%84%B0%ED%85%8C%EC%9D%B8%EB%A8%BC%ED%8A%B8"
+          "url": "https://www.google.com/search?q=%EB%8B%A4%EC%82%B0%20%EC%A0%95%EC%95%BD%EC%9A%A9%ED%95%A8"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "빗썸",
+      "keyword": "브라질",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%B9%97%EC%8D%B8"
+          "url": "https://www.google.com/search?q=%EB%B8%8C%EB%9D%BC%EC%A7%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "빗썸",
+          "title": "브라질",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%B9%97%EC%8D%B8"
+          "url": "https://www.google.com/search?q=%EB%B8%8C%EB%9D%BC%EC%A7%88"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "야 “역사의 죄인들” 여 ",
+      "keyword": "조희대 측, 답변서에 尹 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9heVYyaU01V2VKd2JnT1lCSjB4WWhoM1RkUHVqZXVTZXE4YldYVHkteHo0d3hLcjVUWTB4MFRLRFAzanV6SHJLckM0ZkVpWVp6T2tqMkVLT2luX0Zaci1iLW1Yb1ZSR292QlZ6X0liS1Q5XzVV?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RZG9hRXkwU1dsV1lKd0o1VjhiZnk2NFNiX0c1RTNSQklUalpKQTdCYTJDRUhUTjliWTlsTmVmMUpleFY4WkQ3TUxLMi1VX25PYTNsVzJ4b00xdTM4TENFb1VnU21ObWM?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "야 “역사의 죄인들” 여 “내란당 조용히”",
+          "title": "조희대 측, 답변서에 尹 탄핵 결정문 인용…’사법 독립’ 강조",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9heVYyaU01V2VKd2JnT1lCSjB4WWhoM1RkUHVqZXVTZXE4YldYVHkteHo0d3hLcjVUWTB4MFRLRFAzanV6SHJLckM0ZkVpWVp6T2tqMkVLT2luX0Zaci1iLW1Yb1ZSR292QlZ6X0liS1Q5XzVV?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RZG9hRXkwU1dsV1lKd0o1VjhiZnk2NFNiX0c1RTNSQklUalpKQTdCYTJDRUhUTjliWTlsTmVmMUpleFY4WkQ3TUxLMi1VX25PYTNsVzJ4b00xdTM4TENFb1VnU21ObWM?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "‘이 대통령 모교’ 중앙대",
+      "keyword": "김민석, 대학 총궐기 전날",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,16 +288,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hZFBCYWZSb3RCZ1VJZG9ncEg3Z0U3YU5CMGt3WnNPYkFEMUNGdEFFYkFmcF9GREFlZlRIY2dsYUFaOU43SERxQ1Z3Y000QWx6TjJkeGFMMnNYVUk5Njg1bHFlVTExT0hvSXR6UzNiTVZHdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBJU0FXOU1EaVVRSXFSWDd6UE1VUU5LdGJFekJCUGxqSHJJTF93M005Q0FQdXdWdkFXUlM2QkQ2WXNxSlFsWGQyekJZbzdlY1p5aVdPc2xzMDUyX0dhVDFFZVhiUUVzSzdPeXc?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "‘이 대통령 모교’ 중앙대 학생총회 개의…조희대 탄핵 논의",
+          "title": "김민석, 대학 총궐기 전날 “학생들과 소통 희망”",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hZFBCYWZSb3RCZ1VJZG9ncEg3Z0U3YU5CMGt3WnNPYkFEMUNGdEFFYkFmcF9GREFlZlRIY2dsYUFaOU43SERxQ1Z3Y000QWx6TjJkeGFMMnNYVUk5Njg1bHFlVTExT0hvSXR6UzNiTVZHdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBJU0FXOU1EaVVRSXFSWDd6UE1VUU5LdGJFekJCUGxqSHJJTF93M005Q0FQdXdWdkFXUlM2QkQ2WXNxSlFsWGQyekJZbzdlY1p5aVdPc2xzMDUyX0dhVDFFZVhiUUVzSzdPeXc?oc=5"
         }
       ]
     },
@@ -328,7 +328,7 @@
     },
     {
       "id": 14,
-      "keyword": "김무성·이재오 ‘대통합’ ",
+      "keyword": "국민의힘 원로들 “뭉치고 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSnlZU3BjMjVsc2FUWW1aclhhVnY2Nlc3VEtzVGtQdVdINjZEczY1ZXdpMEJhT0FEYi1CaVNJNTh0VnJsSUprenhPaDlpRk40WVJoQXBERUxXaHJaaG8wTnQzRmYwQXdSb29oU1NQbFFpUG5FbXk5NDcwY0JydFVHYUdDcTZCUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBiQ0YxZ3YyeGNYeEZwcEVtdVJCTXJ5bGp2eWJYWDhmejlxWDhPeEZDRjdVd3AwQTVBYlhMdWk5WXZHRTh4RkZkM2NNZWdTSUtaQzllOTBXSHJWd9IBX0FVX3lxTE1fY3VBXzBlRFVVcWwwakpFcU53R2dpUjlSUjRkcnhidGpkS05oZXMyaW5IWDI5ZVFyYkN2RFFVNkxpUkVqbllhRm8xd0I3dzU0RUE3SkxzM3RnbHRSYXUw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "김무성·이재오 ‘대통합’ 촉구…장동혁 “싸움 동력 떨어뜨려” 신경전",
+          "title": "국민의힘 원로들 “뭉치고 살면 흩어지면 죽는다”…장동혁 “당내 문제가 대여 투쟁 뉴스 위는 안돼”",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSnlZU3BjMjVsc2FUWW1aclhhVnY2Nlc3VEtzVGtQdVdINjZEczY1ZXdpMEJhT0FEYi1CaVNJNTh0VnJsSUprenhPaDlpRk40WVJoQXBERUxXaHJaaG8wTnQzRmYwQXdSb29oU1NQbFFpUG5FbXk5NDcwY0JydFVHYUdDcTZCUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBiQ0YxZ3YyeGNYeEZwcEVtdVJCTXJ5bGp2eWJYWDhmejlxWDhPeEZDRjdVd3AwQTVBYlhMdWk5WXZHRTh4RkZkM2NNZWdTSUtaQzllOTBXSHJWd9IBX0FVX3lxTE1fY3VBXzBlRFVVcWwwakpFcU53R2dpUjlSUjRkcnhidGpkS05oZXMyaW5IWDI5ZVFyYkN2RFFVNkxpUkVqbllhRm8xd0I3dzU0RUE3SkxzM3RnbHRSYXUw?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "지지율 하락세에도 이 대통",
+      "keyword": "야 “역사의 죄인들” 여 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xVnpjOUJYNDh3c215Ui1GX2RpbnlhQ0QyZ0l3VEViU1RCeU5pSWFTd250a2otZm85RU9WcVpVTmtocEx4Q0RLSW03anhKbnVPVUtQU2JKMTdZZ9IBX0FVX3lxTFA3Z2tGVHNGNDR2T3gweUVhVHNTRGVTQ0NDcG5PS3h0LW15MThVVS1HWmNuc0tMNTZkZTlBaldpZDlFZEt0RnJGMFZoeWNoS1FyeFZmNmotbmNVaXFlXzZ3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9heVYyaU01V2VKd2JnT1lCSjB4WWhoM1RkUHVqZXVTZXE4YldYVHkteHo0d3hLcjVUWTB4MFRLRFAzanV6SHJLckM0ZkVpWVp6T2tqMkVLT2luX0Zaci1iLW1Yb1ZSR292QlZ6X0liS1Q5XzVV?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "지지율 하락세에도 이 대통령 ‘마이웨이 선언’ “어떤 가시밭길도 피하지 않겠다”",
+          "title": "야 “역사의 죄인들” 여 “내란당 조용히”",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xVnpjOUJYNDh3c215Ui1GX2RpbnlhQ0QyZ0l3VEViU1RCeU5pSWFTd250a2otZm85RU9WcVpVTmtocEx4Q0RLSW03anhKbnVPVUtQU2JKMTdZZ9IBX0FVX3lxTFA3Z2tGVHNGNDR2T3gweUVhVHNTRGVTQ0NDcG5PS3h0LW15MThVVS1HWmNuc0tMNTZkZTlBaldpZDlFZEt0RnJGMFZoeWNoS1FyeFZmNmotbmNVaXFlXzZ3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9heVYyaU01V2VKd2JnT1lCSjB4WWhoM1RkUHVqZXVTZXE4YldYVHkteHo0d3hLcjVUWTB4MFRLRFAzanV6SHJLckM0ZkVpWVp6T2tqMkVLT2luX0Zaci1iLW1Yb1ZSR292QlZ6X0liS1Q5XzVV?oc=5"
         }
       ]
     }
