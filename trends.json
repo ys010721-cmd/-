@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-22 22:57:05",
+  "updated_at": "2026-12-22 23:26:10",
   "trends": [
     {
       "id": 1,
-      "keyword": "추미애",
+      "keyword": "nvda",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%B6%94%EB%AF%B8%EC%95%A0"
+          "url": "https://www.google.com/search?q=nvda"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "추미애",
+          "title": "nvda",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%B6%94%EB%AF%B8%EC%95%A0"
+          "url": "https://www.google.com/search?q=nvda"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "디지털타임스",
+      "keyword": "오픈ai",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%94%94%EC%A7%80%ED%84%B8%ED%83%80%EC%9E%84%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EC%98%A4%ED%94%88ai"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "디지털타임스",
+          "title": "오픈ai",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%94%94%EC%A7%80%ED%84%B8%ED%83%80%EC%9E%84%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EC%98%A4%ED%94%88ai"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "대구광역시",
+      "keyword": "환태평양 조산대",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%ED%99%98%ED%83%9C%ED%8F%89%EC%96%91%20%EC%A1%B0%EC%82%B0%EB%8C%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "대구광역시",
+          "title": "환태평양 조산대",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%ED%99%98%ED%83%9C%ED%8F%89%EC%96%91%20%EC%A1%B0%EC%82%B0%EB%8C%80"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "inter vs lazio",
+      "keyword": "나스닥 100",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=inter%20vs%20lazio"
+          "url": "https://www.google.com/search?q=%EB%82%98%EC%8A%A4%EB%8B%A5%20100"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "inter vs lazio",
+          "title": "나스닥 100",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=inter%20vs%20lazio"
+          "url": "https://www.google.com/search?q=%EB%82%98%EC%8A%A4%EB%8B%A5%20100"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "연금",
+      "keyword": "한국은행",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%97%B0%EA%B8%88"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "연금",
+          "title": "한국은행",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%97%B0%EA%B8%88"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "돼지",
+      "keyword": "필라델피아 반도체 지수",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%8F%BC%EC%A7%80"
+          "url": "https://www.google.com/search?q=%ED%95%84%EB%9D%BC%EB%8D%B8%ED%94%BC%EC%95%84%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%A7%80%EC%88%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "돼지",
+          "title": "필라델피아 반도체 지수",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%8F%BC%EC%A7%80"
+          "url": "https://www.google.com/search?q=%ED%95%84%EB%9D%BC%EB%8D%B8%ED%94%BC%EC%95%84%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%A7%80%EC%88%98"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "스페이스x 주가",
+      "keyword": "농협",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4x%20%EC%A3%BC%EA%B0%80"
+          "url": "https://www.google.com/search?q=%EB%86%8D%ED%98%91"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "스페이스x 주가",
+          "title": "농협",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4x%20%EC%A3%BC%EA%B0%80"
+          "url": "https://www.google.com/search?q=%EB%86%8D%ED%98%91"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "중앙일보",
+      "keyword": "디지털타임스",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%A4%91%EC%95%99%EC%9D%BC%EB%B3%B4"
+          "url": "https://www.google.com/search?q=%EB%94%94%EC%A7%80%ED%84%B8%ED%83%80%EC%9E%84%EC%8A%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "중앙일보",
+          "title": "디지털타임스",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%A4%91%EC%95%99%EC%9D%BC%EB%B3%B4"
+          "url": "https://www.google.com/search?q=%EB%94%94%EC%A7%80%ED%84%B8%ED%83%80%EC%9E%84%EC%8A%A4"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "인테르 대 라치오",
+      "keyword": "추미애",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%9D%B8%ED%85%8C%EB%A5%B4%20%EB%8C%80%20%EB%9D%BC%EC%B9%98%EC%98%A4"
+          "url": "https://www.google.com/search?q=%EC%B6%94%EB%AF%B8%EC%95%A0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "인테르 대 라치오",
+          "title": "추미애",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%9D%B8%ED%85%8C%EB%A5%B4%20%EB%8C%80%20%EB%9D%BC%EC%B9%98%EC%98%A4"
+          "url": "https://www.google.com/search?q=%EC%B6%94%EB%AF%B8%EC%95%A0"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "황성빈",
+      "keyword": "대구광역시",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%ED%99%A9%EC%84%B1%EB%B9%88"
+          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "황성빈",
+          "title": "대구광역시",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%ED%99%A9%EC%84%B1%EB%B9%88"
+          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "서울대도 曺 탄핵규탄…대학",
+      "keyword": "“탄핵 철회” 말 나오자 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BMUVhTzRKbjNFMEdaV3FpTVFZQXNQWkRFOGdPVFM3YTlHS1o3V2xsUmlfTTdqSFgzeXRMQkhtd2loNjkxLS0xRzJiWmh5UzIyVnhDc2k4a0pYUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBBcmQzRXIxSW9kVlF3enNOazFlSWI2VjdUZkdPN1BUVjV1SkxnLW1qRDR6d1pLT1UzcVprdzVDdkRNTkEwMmFBNHVoOG04ZXl1ZWJsbXdpd19UVENBcXFSelIyMmlsNEtGOG5IS09UdzQyYjZK?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "서울대도 曺 탄핵규탄…대학가 1.5만명 동참",
+          "title": "“탄핵 철회” 말 나오자 “그만하라” 제지…‘중구난방’ 민주당",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BMUVhTzRKbjNFMEdaV3FpTVFZQXNQWkRFOGdPVFM3YTlHS1o3V2xsUmlfTTdqSFgzeXRMQkhtd2loNjkxLS0xRzJiWmh5UzIyVnhDc2k4a0pYUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBBcmQzRXIxSW9kVlF3enNOazFlSWI2VjdUZkdPN1BUVjV1SkxnLW1qRDR6d1pLT1UzcVprdzVDdkRNTkEwMmFBNHVoOG04ZXl1ZWJsbXdpd19UVENBcXFSelIyMmlsNEtGOG5IS09UdzQyYjZK?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "“탄핵 철회” 말 나오자 ",
+      "keyword": "단국대·이화여대도 학생총회",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBBcmQzRXIxSW9kVlF3enNOazFlSWI2VjdUZkdPN1BUVjV1SkxnLW1qRDR6d1pLT1UzcVprdzVDdkRNTkEwMmFBNHVoOG04ZXl1ZWJsbXdpd19UVENBcXFSelIyMmlsNEtGOG5IS09UdzQyYjZK?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOUVVcEd2QUlnZjNTQk1RYXhyTk8xX2JUenRWSHRhZnR6VlppZ3l2cFFieDVlUWdjNnQ3WHNDY2ROMktHdWZFRlBYYkk1MmM4ZlBZdWtTbDhEYWZQMmxwYUNVbUc3VFhRQ0NfVHk0ZW9KUTdBTC1HZzlDOGIwcTRjOXZOUVB0cWtDOE55MmVnLWI?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "“탄핵 철회” 말 나오자 “그만하라” 제지…‘중구난방’ 민주당",
+          "title": "단국대·이화여대도 학생총회 개회... 대법원장 탄핵 규탄 논의",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBBcmQzRXIxSW9kVlF3enNOazFlSWI2VjdUZkdPN1BUVjV1SkxnLW1qRDR6d1pLT1UzcVprdzVDdkRNTkEwMmFBNHVoOG04ZXl1ZWJsbXdpd19UVENBcXFSelIyMmlsNEtGOG5IS09UdzQyYjZK?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOUVVcEd2QUlnZjNTQk1RYXhyTk8xX2JUenRWSHRhZnR6VlppZ3l2cFFieDVlUWdjNnQ3WHNDY2ROMktHdWZFRlBYYkk1MmM4ZlBZdWtTbDhEYWZQMmxwYUNVbUc3VFhRQ0NfVHk0ZW9KUTdBTC1HZzlDOGIwcTRjOXZOUVB0cWtDOE55MmVnLWI?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "충남 서천서 규모 3.6 ",
+      "keyword": "\"미한, 전작권 전환 목표",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1rVmpoczd0emtPNUFzVFpzLVo1dDdVVTN3UnJEeVJDQXpGSXk0N09JSHFpdnNGcW9pMXk5YzdXOXpZRDA0eV9MUHNLenRjbUtfT0FFTV9SbXdhdk40UDVOdXdZWXJOU3ctd0Y2WTdjQnpyZUtySkp6RNIBeEFVX3lxTE5adHZub01ZbW0zN3dEamxyQU12UGF2Mkt1RlJrWUpxZXhrWF9sRjNQUDVEX1JpczlfUGtXbmdXZkVyMHlEb2lyNVgybzU2TWRhYVdMM0I5Tl9OMkxJYkFmNkx2SUhTcnNtemtiX3Mxa3l5U3plM1dpTQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9UNGo1dlIwUURFRUFLS2lWcHE2dVA1TVNqN0VveWFDalVUQmJJYUFQR29uWGo2eVZoaVhTQXp1QkFEQTZJcHlLQl9TWU9UWDFr0gFTQVVfeXFMTXVRTzN6cjZBY3RKeXRzV1lQVnhZLUE4MVhRMHN1VnNQLWdYaS03b3d4RjR4eUwtWVBLR20td0JYVHplczA2bFVfRG0xUXZhckZlU0U?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "충남 서천서 규모 3.6 지진‥중대본 '비상 1단계' 발령",
+          "title": "\"미한, 전작권 전환 목표연도 공감대…내년 초 SCM서 공식 발표\"",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1rVmpoczd0emtPNUFzVFpzLVo1dDdVVTN3UnJEeVJDQXpGSXk0N09JSHFpdnNGcW9pMXk5YzdXOXpZRDA0eV9MUHNLenRjbUtfT0FFTV9SbXdhdk40UDVOdXdZWXJOU3ctd0Y2WTdjQnpyZUtySkp6RNIBeEFVX3lxTE5adHZub01ZbW0zN3dEamxyQU12UGF2Mkt1RlJrWUpxZXhrWF9sRjNQUDVEX1JpczlfUGtXbmdXZkVyMHlEb2lyNVgybzU2TWRhYVdMM0I5Tl9OMkxJYkFmNkx2SUhTcnNtemtiX3Mxa3l5U3plM1dpTQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9UNGo1dlIwUURFRUFLS2lWcHE2dVA1TVNqN0VveWFDalVUQmJJYUFQR29uWGo2eVZoaVhTQXp1QkFEQTZJcHlLQl9TWU9UWDFr0gFTQVVfeXFMTXVRTzN6cjZBY3RKeXRzV1lQVnhZLUE4MVhRMHN1VnNQLWdYaS03b3d4RjR4eUwtWVBLR20td0JYVHplczA2bFVfRG0xUXZhckZlU0U?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "\"미한, 전작권 전환 목표",
+      "keyword": "손 꼭 맞잡은 트럼프와 이",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,16 +338,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9UNGo1dlIwUURFRUFLS2lWcHE2dVA1TVNqN0VveWFDalVUQmJJYUFQR29uWGo2eVZoaVhTQXp1QkFEQTZJcHlLQl9TWU9UWDFr0gFTQVVfeXFMTXVRTzN6cjZBY3RKeXRzV1lQVnhZLUE4MVhRMHN1VnNQLWdYaS03b3d4RjR4eUwtWVBLR20td0JYVHplczA2bFVfRG0xUXZhckZlU0U?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZEJiZUxTVU0tSXhIMlZ1VmtCbVVFTTFkMHJFSlViQTZFYWNBc1E0NjRnNU5oNUpFRTg1NzVXcEdrbDVCVS03MFhaelBhOFhfRXVNNHFwMTZWNXQxV2lobW5jMVAxRnRQdGh1dGhsNTBZRUVKYWpVQXRkbkNQNGM3TUpn?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "\"미한, 전작권 전환 목표연도 공감대…내년 초 SCM서 공식 발표\"",
+          "title": "손 꼭 맞잡은 트럼프와 이스라엘 새 총리…트럼프 “그는 좋은 사람, 굉장히 강인한 인물”",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9UNGo1dlIwUURFRUFLS2lWcHE2dVA1TVNqN0VveWFDalVUQmJJYUFQR29uWGo2eVZoaVhTQXp1QkFEQTZJcHlLQl9TWU9UWDFr0gFTQVVfeXFMTXVRTzN6cjZBY3RKeXRzV1lQVnhZLUE4MVhRMHN1VnNQLWdYaS03b3d4RjR4eUwtWVBLR20td0JYVHplczA2bFVfRG0xUXZhckZlU0U?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZEJiZUxTVU0tSXhIMlZ1VmtCbVVFTTFkMHJFSlViQTZFYWNBc1E0NjRnNU5oNUpFRTg1NzVXcEdrbDVCVS03MFhaelBhOFhfRXVNNHFwMTZWNXQxV2lobW5jMVAxRnRQdGh1dGhsNTBZRUVKYWpVQXRkbkNQNGM3TUpn?oc=5"
         }
       ]
     },
