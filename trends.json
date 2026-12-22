@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-22 00:48:11",
+  "updated_at": "2026-12-22 01:50:06",
   "trends": [
     {
       "id": 1,
-      "keyword": "아리엘 후라도",
+      "keyword": "가디 아이젠코트",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%95%84%EB%A6%AC%EC%97%98%20%ED%9B%84%EB%9D%BC%EB%8F%84"
+          "url": "https://www.google.com/search?q=%EA%B0%80%EB%94%94%20%EC%95%84%EC%9D%B4%EC%A0%A0%EC%BD%94%ED%8A%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "아리엘 후라도",
+          "title": "가디 아이젠코트",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%95%84%EB%A6%AC%EC%97%98%20%ED%9B%84%EB%9D%BC%EB%8F%84"
+          "url": "https://www.google.com/search?q=%EA%B0%80%EB%94%94%20%EC%95%84%EC%9D%B4%EC%A0%A0%EC%BD%94%ED%8A%B8"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "에일리",
+      "keyword": "접종",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%97%90%EC%9D%BC%EB%A6%AC"
+          "url": "https://www.google.com/search?q=%EC%A0%91%EC%A2%85"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "에일리",
+          "title": "접종",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%97%90%EC%9D%BC%EB%A6%AC"
+          "url": "https://www.google.com/search?q=%EC%A0%91%EC%A2%85"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "군산시",
+      "keyword": "의원님이 보우하사",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EA%B5%B0%EC%82%B0%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EC%9D%98%EC%9B%90%EB%8B%98%EC%9D%B4%20%EB%B3%B4%EC%9A%B0%ED%95%98%EC%82%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "군산시",
+          "title": "의원님이 보우하사",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EA%B5%B0%EC%82%B0%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EC%9D%98%EC%9B%90%EB%8B%98%EC%9D%B4%20%EB%B3%B4%EC%9A%B0%ED%95%98%EC%82%AC"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "수도권 광역급행철도",
+      "keyword": "동지팥죽",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%88%98%EB%8F%84%EA%B6%8C%20%EA%B4%91%EC%97%AD%EA%B8%89%ED%96%89%EC%B2%A0%EB%8F%84"
+          "url": "https://www.google.com/search?q=%EB%8F%99%EC%A7%80%ED%8C%A5%EC%A3%BD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "수도권 광역급행철도",
+          "title": "동지팥죽",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%88%98%EB%8F%84%EA%B6%8C%20%EA%B4%91%EC%97%AD%EA%B8%89%ED%96%89%EC%B2%A0%EB%8F%84"
+          "url": "https://www.google.com/search?q=%EB%8F%99%EC%A7%80%ED%8C%A5%EC%A3%BD"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "랜스 헨릭슨",
+      "keyword": "서경석",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%9E%9C%EC%8A%A4%20%ED%97%A8%EB%A6%AD%EC%8A%A8"
+          "url": "https://www.google.com/search?q=%EC%84%9C%EA%B2%BD%EC%84%9D"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "랜스 헨릭슨",
+          "title": "서경석",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%9E%9C%EC%8A%A4%20%ED%97%A8%EB%A6%AD%EC%8A%A8"
+          "url": "https://www.google.com/search?q=%EC%84%9C%EA%B2%BD%EC%84%9D"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "에코프로",
+      "keyword": "삼성중공업",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%97%90%EC%BD%94%ED%94%84%EB%A1%9C"
+          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "에코프로",
+          "title": "삼성중공업",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%97%90%EC%BD%94%ED%94%84%EB%A1%9C"
+          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "국가유공자",
+      "keyword": "데스틴파워",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B5%AD%EA%B0%80%EC%9C%A0%EA%B3%B5%EC%9E%90"
+          "url": "https://www.google.com/search?q=%EB%8D%B0%EC%8A%A4%ED%8B%B4%ED%8C%8C%EC%9B%8C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "국가유공자",
+          "title": "데스틴파워",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B5%AD%EA%B0%80%EC%9C%A0%EA%B3%B5%EC%9E%90"
+          "url": "https://www.google.com/search?q=%EB%8D%B0%EC%8A%A4%ED%8B%B4%ED%8C%8C%EC%9B%8C"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "백정현",
+      "keyword": "샬럿 대 필라데피아",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%B0%B1%EC%A0%95%ED%98%84"
+          "url": "https://www.google.com/search?q=%EC%83%AC%EB%9F%BF%20%EB%8C%80%20%ED%95%84%EB%9D%BC%EB%8D%B0%ED%94%BC%EC%95%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "백정현",
+          "title": "샬럿 대 필라데피아",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%B0%B1%EC%A0%95%ED%98%84"
+          "url": "https://www.google.com/search?q=%EC%83%AC%EB%9F%BF%20%EB%8C%80%20%ED%95%84%EB%9D%BC%EB%8D%B0%ED%94%BC%EC%95%84"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "제주항공",
+      "keyword": "fc 파말리카오 대 fc ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%A0%9C%EC%A3%BC%ED%95%AD%EA%B3%B5"
+          "url": "https://www.google.com/search?q=fc%20%ED%8C%8C%EB%A7%90%EB%A6%AC%EC%B9%B4%EC%98%A4%20%EB%8C%80%20fc%20%ED%8F%AC%EB%A5%B4%ED%88%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "제주항공",
+          "title": "fc 파말리카오 대 fc 포르투",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%A0%9C%EC%A3%BC%ED%95%AD%EA%B3%B5"
+          "url": "https://www.google.com/search?q=fc%20%ED%8C%8C%EB%A7%90%EB%A6%AC%EC%B9%B4%EC%98%A4%20%EB%8C%80%20fc%20%ED%8F%AC%EB%A5%B4%ED%88%AC"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "김민재",
+      "keyword": "애덤 백",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EB%AF%BC%EC%9E%AC"
+          "url": "https://www.google.com/search?q=%EC%95%A0%EB%8D%A4%20%EB%B0%B1"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "김민재",
+          "title": "애덤 백",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EB%AF%BC%EC%9E%AC"
+          "url": "https://www.google.com/search?q=%EC%95%A0%EB%8D%A4%20%EB%B0%B1"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "‘이 대통령 모교’ 중앙대",
+      "keyword": "연세대 학생총회도 ‘조희대",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hZFBCYWZSb3RCZ1VJZG9ncEg3Z0U3YU5CMGt3WnNPYkFEMUNGdEFFYkFmcF9GREFlZlRIY2dsYUFaOU43SERxQ1Z3Y000QWx6TjJkeGFMMnNYVUk5Njg1bHFlVTExT0hvSXR6UzNiTVZHdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBncS1MMGFWbkYzM2dmM1RrSHNYQWx1b3QyM3MwNDdJYU5obW5hb0NQZmxQWDBVbnBqMFdmclJmczg2MEVkeFY2MTFCY2lTbWc2S18xSzhsZXhJczdydnZKTUlIaDIwVEZ3QXM4U0FCNFl2UQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "‘이 대통령 모교’ 중앙대 학생총회 개의…조희대 탄핵 논의",
+          "title": "연세대 학생총회도 ‘조희대 탄핵 규탄’ 결의…밤샘 끝 가결",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hZFBCYWZSb3RCZ1VJZG9ncEg3Z0U3YU5CMGt3WnNPYkFEMUNGdEFFYkFmcF9GREFlZlRIY2dsYUFaOU43SERxQ1Z3Y000QWx6TjJkeGFMMnNYVUk5Njg1bHFlVTExT0hvSXR6UzNiTVZHdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBncS1MMGFWbkYzM2dmM1RrSHNYQWx1b3QyM3MwNDdJYU5obW5hb0NQZmxQWDBVbnBqMFdmclJmczg2MEVkeFY2MTFCY2lTbWc2S18xSzhsZXhJczdydnZKTUlIaDIwVEZ3QXM4U0FCNFl2UQ?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "울먹인 정청래 “최민희가 ",
+      "keyword": "김민석 ‘성장통’ 발언 해",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE40ck9NbW02WjdqdXpNMVhQN0pzZ1RMQVZPRDFSb2RCMmFUdk5taWRXelpIRXl3QWIzaXlsQTNrQ2U1cHZaVmlhV012eFplM2Q0U0FrMGI2Wjl2cjh6aGE3YkF5VTBlU21Sd1FUd3ZHVUhkTGhw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5XaWc2V0VxYzB4M2pLWXBnSnlqMUZMQ21uLUhtZDNvRHJ0MFFiVnRxeWdzaGxIMzNwR01aX0pkRTNvbVppUHVqSnhXRnhiT09yYWV5dERSWmRGdi1lZFM2VEtHem5MY180Sml1azgzTjF0NFpR?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "울먹인 정청래 “최민희가 2년이면, 김민석은 20년 중징계 대상”",
+          "title": "김민석 ‘성장통’ 발언 해명 “우리가 새로 경험하는 문제라는 의미”",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE40ck9NbW02WjdqdXpNMVhQN0pzZ1RMQVZPRDFSb2RCMmFUdk5taWRXelpIRXl3QWIzaXlsQTNrQ2U1cHZaVmlhV012eFplM2Q0U0FrMGI2Wjl2cjh6aGE3YkF5VTBlU21Sd1FUd3ZHVUhkTGhw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5XaWc2V0VxYzB4M2pLWXBnSnlqMUZMQ21uLUhtZDNvRHJ0MFFiVnRxeWdzaGxIMzNwR01aX0pkRTNvbVppUHVqSnhXRnhiT09yYWV5dERSWmRGdi1lZFM2VEtHem5MY180Sml1azgzTjF0NFpR?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "‘첫 20%대’ 이 대통령",
+      "keyword": "울먹인 정청래 “최민희가 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9KalRITEFzLWpZdmhzZHlQdFZxZ2tNMzhJbkZvbDUtZ2lBTy0ycWxSUmtkRGFOR2cxUkZ6QmVCdVdzYTdmbDdDdEhLZktzaGpLMk9ERmdvQzl4eGR4cE1haEdkLXd1a0c1b28tU0tIZXZadFcy?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE40ck9NbW02WjdqdXpNMVhQN0pzZ1RMQVZPRDFSb2RCMmFUdk5taWRXelpIRXl3QWIzaXlsQTNrQ2U1cHZaVmlhV012eFplM2Q0U0FrMGI2Wjl2cjh6aGE3YkF5VTBlU21Sd1FUd3ZHVUhkTGhw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "‘첫 20%대’ 이 대통령 지지율 반토막…40대·중도·사무직 돌아섰다 [정치BAR]",
+          "title": "울먹인 정청래 “최민희가 2년이면, 김민석은 20년 중징계 대상”",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9KalRITEFzLWpZdmhzZHlQdFZxZ2tNMzhJbkZvbDUtZ2lBTy0ycWxSUmtkRGFOR2cxUkZ6QmVCdVdzYTdmbDdDdEhLZktzaGpLMk9ERmdvQzl4eGR4cE1haEdkLXd1a0c1b28tU0tIZXZadFcy?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE40ck9NbW02WjdqdXpNMVhQN0pzZ1RMQVZPRDFSb2RCMmFUdk5taWRXelpIRXl3QWIzaXlsQTNrQ2U1cHZaVmlhV012eFplM2Q0U0FrMGI2Wjl2cjh6aGE3YkF5VTBlU21Sd1FUd3ZHVUhkTGhw?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "한국 대미 외교 어디로…‘",
+      "keyword": "[속보] 이 대통령 “어떤",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,16 +338,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ELUdKUDZRQ2hfZ1N0Mkg3WVRwOS1Jd0lSY3ZsSXlHOXV2VHBUY1NPNVhDY3BEQWpBWVlEXzlYdmpkbTlDaGZFYkVKUURJQmg3NTlzSEtMMWFTd9IBX0FVX3lxTE1wN0RmVWl4ZFBGNE5vcGtBV2ROZ1dXNVdLaU12YnJLVGFDQzJHbXdjYThlVzRrQS1zMlVINWJfMnhjY29PSnZFNE16bmNCM2xPU2tSRUR0eFhIWDdYWm44?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vQTdDd000ZzB6R2l1X3hrcUxReU56cW1ZdW82WjVncWwwYjNYRWpDQ0VHUmxxYWs4cDFKNzc2UWhzTktoSm01cnludkZNMnZ0ZWRBMWVHb3BMQdIBX0FVX3lxTE5QQVFnQ0ZIYUwxajkzSnFJclRUZkFGTTdXelF2WUZuOHVSRDQwbHgtSmExek10cFYtQWdpSEhsNWZLNVRadEU4QlNaMnAyelpTejM1Q2pzUmU5Wk1BclFR?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "한국 대미 외교 어디로…‘청구서 외교’ 조급함 내려놓고 ‘트럼프 너머’ 봐야",
+          "title": "[속보] 이 대통령 “어떤 가시밭길도 피하지 않고…공직자 총력 기울여야”",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ELUdKUDZRQ2hfZ1N0Mkg3WVRwOS1Jd0lSY3ZsSXlHOXV2VHBUY1NPNVhDY3BEQWpBWVlEXzlYdmpkbTlDaGZFYkVKUURJQmg3NTlzSEtMMWFTd9IBX0FVX3lxTE1wN0RmVWl4ZFBGNE5vcGtBV2ROZ1dXNVdLaU12YnJLVGFDQzJHbXdjYThlVzRrQS1zMlVINWJfMnhjY29PSnZFNE16bmNCM2xPU2tSRUR0eFhIWDdYWm44?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5vQTdDd000ZzB6R2l1X3hrcUxReU56cW1ZdW82WjVncWwwYjNYRWpDQ0VHUmxxYWs4cDFKNzc2UWhzTktoSm01cnludkZNMnZ0ZWRBMWVHb3BMQdIBX0FVX3lxTE5QQVFnQ0ZIYUwxajkzSnFJclRUZkFGTTdXelF2WUZuOHVSRDQwbHgtSmExek10cFYtQWdpSEhsNWZLNVRadEU4QlNaMnAyelpTejM1Q2pzUmU5Wk1BclFR?oc=5"
         }
       ]
     },
