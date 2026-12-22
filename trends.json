@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-22 21:07:23",
+  "updated_at": "2026-12-22 21:41:10",
   "trends": [
     {
       "id": 1,
-      "keyword": "인테르 대 라치오",
+      "keyword": "스페이스x 주가",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%9D%B8%ED%85%8C%EB%A5%B4%20%EB%8C%80%20%EB%9D%BC%EC%B9%98%EC%98%A4"
+          "url": "https://www.google.com/search?q=%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4x%20%EC%A3%BC%EA%B0%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "인테르 대 라치오",
+          "title": "스페이스x 주가",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%9D%B8%ED%85%8C%EB%A5%B4%20%EB%8C%80%20%EB%9D%BC%EC%B9%98%EC%98%A4"
+          "url": "https://www.google.com/search?q=%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4x%20%EC%A3%BC%EA%B0%80"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "황성빈",
+      "keyword": "중앙일보",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%ED%99%A9%EC%84%B1%EB%B9%88"
+          "url": "https://www.google.com/search?q=%EC%A4%91%EC%95%99%EC%9D%BC%EB%B3%B4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "황성빈",
+          "title": "중앙일보",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%ED%99%A9%EC%84%B1%EB%B9%88"
+          "url": "https://www.google.com/search?q=%EC%A4%91%EC%95%99%EC%9D%BC%EB%B3%B4"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "x",
+      "keyword": "인테르 대 라치오",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=x"
+          "url": "https://www.google.com/search?q=%EC%9D%B8%ED%85%8C%EB%A5%B4%20%EB%8C%80%20%EB%9D%BC%EC%B9%98%EC%98%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "x",
+          "title": "인테르 대 라치오",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=x"
+          "url": "https://www.google.com/search?q=%EC%9D%B8%ED%85%8C%EB%A5%B4%20%EB%8C%80%20%EB%9D%BC%EC%B9%98%EC%98%A4"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "정청래",
+      "keyword": "황성빈",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%A0%95%EC%B2%AD%EB%9E%98"
+          "url": "https://www.google.com/search?q=%ED%99%A9%EC%84%B1%EB%B9%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "정청래",
+          "title": "황성빈",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%A0%95%EC%B2%AD%EB%9E%98"
+          "url": "https://www.google.com/search?q=%ED%99%A9%EC%84%B1%EB%B9%88"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "서영교",
+      "keyword": "x",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%84%9C%EC%98%81%EA%B5%90"
+          "url": "https://www.google.com/search?q=x"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "서영교",
+          "title": "x",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%84%9C%EC%98%81%EA%B5%90"
+          "url": "https://www.google.com/search?q=x"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "푸바오",
+      "keyword": "정청래",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%ED%91%B8%EB%B0%94%EC%98%A4"
+          "url": "https://www.google.com/search?q=%EC%A0%95%EC%B2%AD%EB%9E%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "푸바오",
+          "title": "정청래",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%ED%91%B8%EB%B0%94%EC%98%A4"
+          "url": "https://www.google.com/search?q=%EC%A0%95%EC%B2%AD%EB%9E%98"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "국내총생산",
+      "keyword": "서영교",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B5%AD%EB%82%B4%EC%B4%9D%EC%83%9D%EC%82%B0"
+          "url": "https://www.google.com/search?q=%EC%84%9C%EC%98%81%EA%B5%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "국내총생산",
+          "title": "서영교",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B5%AD%EB%82%B4%EC%B4%9D%EC%83%9D%EC%82%B0"
+          "url": "https://www.google.com/search?q=%EC%84%9C%EC%98%81%EA%B5%90"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "일본 지진",
+      "keyword": "푸바오",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%9D%BC%EB%B3%B8%20%EC%A7%80%EC%A7%84"
+          "url": "https://www.google.com/search?q=%ED%91%B8%EB%B0%94%EC%98%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "일본 지진",
+          "title": "푸바오",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%9D%BC%EB%B3%B8%20%EC%A7%80%EC%A7%84"
+          "url": "https://www.google.com/search?q=%ED%91%B8%EB%B0%94%EC%98%A4"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "청주",
+      "keyword": "국내총생산",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%B2%AD%EC%A3%BC"
+          "url": "https://www.google.com/search?q=%EA%B5%AD%EB%82%B4%EC%B4%9D%EC%83%9D%EC%82%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "청주",
+          "title": "국내총생산",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%B2%AD%EC%A3%BC"
+          "url": "https://www.google.com/search?q=%EA%B5%AD%EB%82%B4%EC%B4%9D%EC%83%9D%EC%82%B0"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "서천 지진",
+      "keyword": "일본 지진",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%84%9C%EC%B2%9C%20%EC%A7%80%EC%A7%84"
+          "url": "https://www.google.com/search?q=%EC%9D%BC%EB%B3%B8%20%EC%A7%80%EC%A7%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "서천 지진",
+          "title": "일본 지진",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%84%9C%EC%B2%9C%20%EC%A7%80%EC%A7%84"
+          "url": "https://www.google.com/search?q=%EC%9D%BC%EB%B3%B8%20%EC%A7%80%EC%A7%84"
         }
       ]
     },
@@ -303,7 +303,7 @@
     },
     {
       "id": 13,
-      "keyword": "[속보]‘투표록 조작’ 선",
+      "keyword": "충남 서천서 규모 3.6 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90RVhEaW5SVmk1SVhXMktUNE5jQ09MTy04RzdzVmR0V2ZjVzd0bnFoeUFzVVRMSEo4X05MUjU1ZUNheGsxeDVZUEY2UmNOaTEzQkxQTjZTYnVpZ9IBX0FVX3lxTE1NVTRrdS1vTGlSV1gtd2toZ3A5Sy1YYXpEOXZSYnhBYmgtTHAwSTlMQVVpT08xYmg5bGRHQ1RQcVNoZUVYZ1BHd3NJWnVMQV92aWd0WWZESjE0Wkc5MTQw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1rVmpoczd0emtPNUFzVFpzLVo1dDdVVTN3UnJEeVJDQXpGSXk0N09JSHFpdnNGcW9pMXk5YzdXOXpZRDA0eV9MUHNLenRjbUtfT0FFTV9SbXdhdk40UDVOdXdZWXJOU3ctd0Y2WTdjQnpyZUtySkp6RNIBeEFVX3lxTE5adHZub01ZbW0zN3dEamxyQU12UGF2Mkt1RlJrWUpxZXhrWF9sRjNQUDVEX1JpczlfUGtXbmdXZkVyMHlEb2lyNVgybzU2TWRhYVdMM0I5Tl9OMkxJYkFmNkx2SUhTcnNtemtiX3Mxa3l5U3plM1dpTQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "[속보]‘투표록 조작’ 선관위 직원 1명 구속…이번에도 2명은 기각",
+          "title": "충남 서천서 규모 3.6 지진‥중대본 '비상 1단계' 발령",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90RVhEaW5SVmk1SVhXMktUNE5jQ09MTy04RzdzVmR0V2ZjVzd0bnFoeUFzVVRMSEo4X05MUjU1ZUNheGsxeDVZUEY2UmNOaTEzQkxQTjZTYnVpZ9IBX0FVX3lxTE1NVTRrdS1vTGlSV1gtd2toZ3A5Sy1YYXpEOXZSYnhBYmgtTHAwSTlMQVVpT08xYmg5bGRHQ1RQcVNoZUVYZ1BHd3NJWnVMQV92aWd0WWZESjE0Wkc5MTQw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1rVmpoczd0emtPNUFzVFpzLVo1dDdVVTN3UnJEeVJDQXpGSXk0N09JSHFpdnNGcW9pMXk5YzdXOXpZRDA0eV9MUHNLenRjbUtfT0FFTV9SbXdhdk40UDVOdXdZWXJOU3ctd0Y2WTdjQnpyZUtySkp6RNIBeEFVX3lxTE5adHZub01ZbW0zN3dEamxyQU12UGF2Mkt1RlJrWUpxZXhrWF9sRjNQUDVEX1JpczlfUGtXbmdXZkVyMHlEb2lyNVgybzU2TWRhYVdMM0I5Tl9OMkxJYkFmNkx2SUhTcnNtemtiX3Mxa3l5U3plM1dpTQ?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "사찰 함께 찾은 정청래·최",
+      "keyword": "[속보]‘투표록 조작’ 선",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9LMVZWWXZvUXdWangySEhhYmFjcnNlQmJ5U1hwRTlHZWVPcHBGdFQ4RTA0WXlKb0VUVFlaUnVqSENTZlpMNnJrSW93bG1Qd2libndHNTJwLW5NOTFHb0xDakxyRG9Ia2k1aXpLRmppZW1DQkFp?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90RVhEaW5SVmk1SVhXMktUNE5jQ09MTy04RzdzVmR0V2ZjVzd0bnFoeUFzVVRMSEo4X05MUjU1ZUNheGsxeDVZUEY2UmNOaTEzQkxQTjZTYnVpZ9IBX0FVX3lxTE1NVTRrdS1vTGlSV1gtd2toZ3A5Sy1YYXpEOXZSYnhBYmgtTHAwSTlMQVVpT08xYmg5bGRHQ1RQcVNoZUVYZ1BHd3NJWnVMQV92aWd0WWZESjE0Wkc5MTQw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "사찰 함께 찾은 정청래·최민희 “마음을 다잡고 왔다”",
+          "title": "[속보]‘투표록 조작’ 선관위 직원 1명 구속…이번에도 2명은 기각",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9LMVZWWXZvUXdWangySEhhYmFjcnNlQmJ5U1hwRTlHZWVPcHBGdFQ4RTA0WXlKb0VUVFlaUnVqSENTZlpMNnJrSW93bG1Qd2libndHNTJwLW5NOTFHb0xDakxyRG9Ia2k1aXpLRmppZW1DQkFp?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90RVhEaW5SVmk1SVhXMktUNE5jQ09MTy04RzdzVmR0V2ZjVzd0bnFoeUFzVVRMSEo4X05MUjU1ZUNheGsxeDVZUEY2UmNOaTEzQkxQTjZTYnVpZ9IBX0FVX3lxTE1NVTRrdS1vTGlSV1gtd2toZ3A5Sy1YYXpEOXZSYnhBYmgtTHAwSTlMQVVpT08xYmg5bGRHQ1RQcVNoZUVYZ1BHd3NJWnVMQV92aWd0WWZESjE0Wkc5MTQw?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "충남 서천서 규모 3.6 ",
+      "keyword": "‘전례 드문’ 효력정지 가",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1rVmpoczd0emtPNUFzVFpzLVo1dDdVVTN3UnJEeVJDQXpGSXk0N09JSHFpdnNGcW9pMXk5YzdXOXpZRDA0eV9MUHNLenRjbUtfT0FFTV9SbXdhdk40UDVOdXdZWXJOU3ctd0Y2WTdjQnpyZUtySkp6RNIBeEFVX3lxTE5adHZub01ZbW0zN3dEamxyQU12UGF2Mkt1RlJrWUpxZXhrWF9sRjNQUDVEX1JpczlfUGtXbmdXZkVyMHlEb2lyNVgybzU2TWRhYVdMM0I5Tl9OMkxJYkFmNkx2SUhTcnNtemtiX3Mxa3l5U3plM1dpTQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBieDNDOGptc2VzSEpLUzJyTFcyaWNLVGxTdXRyaU1tZnJwaWN5cUYxMkJ5ckVwVHRBVVpvMElPWU5ZN0t2Sm41OXo2WFBUNWUyWHFnd25MdTJGUdIBX0FVX3lxTE1NRkZnT3FHRmR0Qk5Weld0cUhiRjNtQW1jQTNxVVFjQXFtdDg2Vy1zeWp0ZmtLdTZwTEtCUHBhNzdFWXJIcHY4QlZoc2dUNm45NVdGMV9ZcTUyMXlyU3NN?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "충남 서천서 규모 3.6 지진‥중대본 '비상 1단계' 발령",
+          "title": "‘전례 드문’ 효력정지 가처분·재판관 기피…헌재 선택은",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1rVmpoczd0emtPNUFzVFpzLVo1dDdVVTN3UnJEeVJDQXpGSXk0N09JSHFpdnNGcW9pMXk5YzdXOXpZRDA0eV9MUHNLenRjbUtfT0FFTV9SbXdhdk40UDVOdXdZWXJOU3ctd0Y2WTdjQnpyZUtySkp6RNIBeEFVX3lxTE5adHZub01ZbW0zN3dEamxyQU12UGF2Mkt1RlJrWUpxZXhrWF9sRjNQUDVEX1JpczlfUGtXbmdXZkVyMHlEb2lyNVgybzU2TWRhYVdMM0I5Tl9OMkxJYkFmNkx2SUhTcnNtemtiX3Mxa3l5U3plM1dpTQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBieDNDOGptc2VzSEpLUzJyTFcyaWNLVGxTdXRyaU1tZnJwaWN5cUYxMkJ5ckVwVHRBVVpvMElPWU5ZN0t2Sm41OXo2WFBUNWUyWHFnd25MdTJGUdIBX0FVX3lxTE1NRkZnT3FHRmR0Qk5Weld0cUhiRjNtQW1jQTNxVVFjQXFtdDg2Vy1zeWp0ZmtLdTZwTEtCUHBhNzdFWXJIcHY4QlZoc2dUNm45NVdGMV9ZcTUyMXlyU3NN?oc=5"
         }
       ]
     }
