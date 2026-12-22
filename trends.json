@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-22 15:14:50",
+  "updated_at": "2026-12-22 15:59:20",
   "trends": [
     {
       "id": 1,
-      "keyword": "자동차",
+      "keyword": "서천 지진",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%9E%90%EB%8F%99%EC%B0%A8"
+          "url": "https://www.google.com/search?q=%EC%84%9C%EC%B2%9C%20%EC%A7%80%EC%A7%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "자동차",
+          "title": "서천 지진",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%9E%90%EB%8F%99%EC%B0%A8"
+          "url": "https://www.google.com/search?q=%EC%84%9C%EC%B2%9C%20%EC%A7%80%EC%A7%84"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "지휘관",
+      "keyword": "재난문자",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%A7%80%ED%9C%98%EA%B4%80"
+          "url": "https://www.google.com/search?q=%EC%9E%AC%EB%82%9C%EB%AC%B8%EC%9E%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "지휘관",
+          "title": "재난문자",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%A7%80%ED%9C%98%EA%B4%80"
+          "url": "https://www.google.com/search?q=%EC%9E%AC%EB%82%9C%EB%AC%B8%EC%9E%90"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "hlb이노베이션",
+      "keyword": "두번째 시그널",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=hlb%EC%9D%B4%EB%85%B8%EB%B2%A0%EC%9D%B4%EC%85%98"
+          "url": "https://www.google.com/search?q=%EB%91%90%EB%B2%88%EC%A7%B8%20%EC%8B%9C%EA%B7%B8%EB%84%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "hlb이노베이션",
+          "title": "두번째 시그널",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=hlb%EC%9D%B4%EB%85%B8%EB%B2%A0%EC%9D%B4%EC%85%98"
+          "url": "https://www.google.com/search?q=%EB%91%90%EB%B2%88%EC%A7%B8%20%EC%8B%9C%EA%B7%B8%EB%84%90"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "sri lanka vs i",
+      "keyword": "이차 전지",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=sri%20lanka%20vs%20india"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%B0%A8%20%EC%A0%84%EC%A7%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "sri lanka vs india",
+          "title": "이차 전지",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=sri%20lanka%20vs%20india"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%B0%A8%20%EC%A0%84%EC%A7%80"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "송지효",
+      "keyword": "강원랜드",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%86%A1%EC%A7%80%ED%9A%A8"
+          "url": "https://www.google.com/search?q=%EA%B0%95%EC%9B%90%EB%9E%9C%EB%93%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "송지효",
+          "title": "강원랜드",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%86%A1%EC%A7%80%ED%9A%A8"
+          "url": "https://www.google.com/search?q=%EA%B0%95%EC%9B%90%EB%9E%9C%EB%93%9C"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "정유미",
+      "keyword": "자동차",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%A0%95%EC%9C%A0%EB%AF%B8"
+          "url": "https://www.google.com/search?q=%EC%9E%90%EB%8F%99%EC%B0%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "정유미",
+          "title": "자동차",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%A0%95%EC%9C%A0%EB%AF%B8"
+          "url": "https://www.google.com/search?q=%EC%9E%90%EB%8F%99%EC%B0%A8"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "부천 하나은행",
+      "keyword": "지휘관",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%B6%80%EC%B2%9C%20%ED%95%98%EB%82%98%EC%9D%80%ED%96%89"
+          "url": "https://www.google.com/search?q=%EC%A7%80%ED%9C%98%EA%B4%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "부천 하나은행",
+          "title": "지휘관",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%B6%80%EC%B2%9C%20%ED%95%98%EB%82%98%EC%9D%80%ED%96%89"
+          "url": "https://www.google.com/search?q=%EC%A7%80%ED%9C%98%EA%B4%80"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "한기호",
+      "keyword": "hlb이노베이션",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B8%B0%ED%98%B8"
+          "url": "https://www.google.com/search?q=hlb%EC%9D%B4%EB%85%B8%EB%B2%A0%EC%9D%B4%EC%85%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "한기호",
+          "title": "hlb이노베이션",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B8%B0%ED%98%B8"
+          "url": "https://www.google.com/search?q=hlb%EC%9D%B4%EB%85%B8%EB%B2%A0%EC%9D%B4%EC%85%98"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "민지",
+      "keyword": "sri lanka vs i",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%AF%BC%EC%A7%80"
+          "url": "https://www.google.com/search?q=sri%20lanka%20vs%20india"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "민지",
+          "title": "sri lanka vs india",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%AF%BC%EC%A7%80"
+          "url": "https://www.google.com/search?q=sri%20lanka%20vs%20india"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "복지",
+      "keyword": "송지효",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%B3%B5%EC%A7%80"
+          "url": "https://www.google.com/search?q=%EC%86%A1%EC%A7%80%ED%9A%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "복지",
+          "title": "송지효",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%B3%B5%EC%A7%80"
+          "url": "https://www.google.com/search?q=%EC%86%A1%EC%A7%80%ED%9A%A8"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "[속보] 서울대, ‘조희대",
+      "keyword": "“대학 담장 너머 거리로”",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,16 +263,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ZaVdOdVVDSTZOR3h4aWo0Wjdpd1Bpa255dUZPUTJFa0tfcmw3WGtZT1ZPd1ZRX0RSZ0t5OWRjcUpjdFZFbmdsQW50LWlsSmVDSXE1aGRMR3IzVExEbnNiaWM4bjZWZTFzUnhvUlZxLUs3UQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5pZFlDU2oxUUdpZDVuc0U1Y3BZSUZjTlRPaEpaWXNvNVAwS0ZQNlRjTlk1U3djZTUyOHBlbkFmNXBRUzBxQzVleEtIRGhtNXJvUHIwQU4tUjlxaFpTV01OMDZNa2RIcUxFMHZTbW9FUlJNUQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "[속보] 서울대, ‘조희대 탄핵 논의’ 학생총회 개의",
+          "title": "“대학 담장 너머 거리로”…서울대·서강대 등 총궐기 앞 총회 잇달아 개의",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ZaVdOdVVDSTZOR3h4aWo0Wjdpd1Bpa255dUZPUTJFa0tfcmw3WGtZT1ZPd1ZRX0RSZ0t5OWRjcUpjdFZFbmdsQW50LWlsSmVDSXE1aGRMR3IzVExEbnNiaWM4bjZWZTFzUnhvUlZxLUs3UQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5pZFlDU2oxUUdpZDVuc0U1Y3BZSUZjTlRPaEpaWXNvNVAwS0ZQNlRjTlk1U3djZTUyOHBlbkFmNXBRUzBxQzVleEtIRGhtNXJvUHIwQU4tUjlxaFpTV01OMDZNa2RIcUxFMHZTbW9FUlJNUQ?oc=5"
         }
       ]
     },
@@ -288,7 +288,7 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE55dGs1YjdPUXM2NVJjbmFIUWd3Z09JYTFFSjZvTV92cUJTMXo0ZGtYSUVOay1tQnhoMXItU25RMHEzd1BhR3JXOXUyMFFETkVPUW5Mc1U1MjZiQmxqc2MxX3F2UEJjWGtkZDhlZWVtS1VvWnMtSmg0?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE55dGs1YjdPUXM2NVJjbmFIUWd3Z09JYTFFSjZvTV92cUJTMXo0ZGtYSUVOay1tQnhoMXItU25RMHEzd1BhR3JXOXUyMFFETkVPUW5Mc1U1MjZiQmxqc2MxX3F2UEJjWGtkZDhlZWVtS1VvWnMtSmg00gFmQVVfeXFMUHU3dnpOamxkbGhqazNsWWFSNVpxR2o0ZU5CelF2QTBHS1hXeW50cUVWTTRDWTBta2tXTXppS0pZaVNJUDhjUnBoUm9GNk5CanpIQVh2em5EbXlaYWs1OEM5YmtiZ2hB?oc=5"
         }
       ],
       "posts": [
@@ -297,7 +297,7 @@
           "board": "네이버·뉴스 2위",
           "title": "이언주, 의총서 “탄핵 철회해야”…與 강경파 “당론은 혼연일체”",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE55dGs1YjdPUXM2NVJjbmFIUWd3Z09JYTFFSjZvTV92cUJTMXo0ZGtYSUVOay1tQnhoMXItU25RMHEzd1BhR3JXOXUyMFFETkVPUW5Mc1U1MjZiQmxqc2MxX3F2UEJjWGtkZDhlZWVtS1VvWnMtSmg0?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE55dGs1YjdPUXM2NVJjbmFIUWd3Z09JYTFFSjZvTV92cUJTMXo0ZGtYSUVOay1tQnhoMXItU25RMHEzd1BhR3JXOXUyMFFETkVPUW5Mc1U1MjZiQmxqc2MxX3F2UEJjWGtkZDhlZWVtS1VvWnMtSmg00gFmQVVfeXFMUHU3dnpOamxkbGhqazNsWWFSNVpxR2o0ZU5CelF2QTBHS1hXeW50cUVWTTRDWTBta2tXTXppS0pZaVNJUDhjUnBoUm9GNk5CanpIQVh2em5EbXlaYWs1OEM5YmtiZ2hB?oc=5"
         }
       ]
     },
@@ -353,7 +353,7 @@
     },
     {
       "id": 15,
-      "keyword": "박지원 \"대통령 너무 앞서",
+      "keyword": "조희대 측 “국회 논리대로",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBMMEhxeTUzRG5TUkVoaFNVMHExR1FRR2lSdHVPOFB4Z0tTN2U4QlNlTnlqOTE1TnFObTBqLWRCVl9HN1d0Nk9HTU9ySV9wVU9pYk5uYmJUZGFMRHFKUFdqelpYNzZ6WjlyM29CTS1XTUV4TlFWYTg3LW5R0gF6QVVfeXFMUEE2NW1wcnUyMnVhMnlHN2lqQUNKS0M3T2VBTWpXVDcyajlxcTRpemRrekZNYjBObGRsbTRVMFlBSTE4VDFEVEkwUjNUelQxUkh4cGw1TG9VS3NNc1luQ3JLTFpnNHRodjk3RnBJUmJhcUtKd01PYTFPUkE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10RHZRb3drNjUxdE91OXRMRDB3TGtTY05hS2NXSWNuTDJZQUI0dlN6RzVIUWc4QW9GdzRLdTdfZlVXUWFYWDgyWnQxdE1JaWxwRzZlaHhpR0RJQdIBX0FVX3lxTE5OdVktQkxRQzBQM3Rhcmd4Vmx0Mk8xQ1Nkc1VZLUgwWmRlTVQ4SDg0VlZ4SFRkb2xINUpjeUNQRUVYTmZfYU8zdi1wLU45WGk5RzNvTnNmeTFKVTRURHBz?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "박지원 \"대통령 너무 앞서가‥DJ, 국민 '반보 앞' 말해\"",
+          "title": "조희대 측 “국회 논리대로면 재판관 3명 탄핵해 헌재 기능 멈출 수도”",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBMMEhxeTUzRG5TUkVoaFNVMHExR1FRR2lSdHVPOFB4Z0tTN2U4QlNlTnlqOTE1TnFObTBqLWRCVl9HN1d0Nk9HTU9ySV9wVU9pYk5uYmJUZGFMRHFKUFdqelpYNzZ6WjlyM29CTS1XTUV4TlFWYTg3LW5R0gF6QVVfeXFMUEE2NW1wcnUyMnVhMnlHN2lqQUNKS0M3T2VBTWpXVDcyajlxcTRpemRrekZNYjBObGRsbTRVMFlBSTE4VDFEVEkwUjNUelQxUkh4cGw1TG9VS3NNc1luQ3JLTFpnNHRodjk3RnBJUmJhcUtKd01PYTFPUkE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10RHZRb3drNjUxdE91OXRMRDB3TGtTY05hS2NXSWNuTDJZQUI0dlN6RzVIUWc4QW9GdzRLdTdfZlVXUWFYWDgyWnQxdE1JaWxwRzZlaHhpR0RJQdIBX0FVX3lxTE5OdVktQkxRQzBQM3Rhcmd4Vmx0Mk8xQ1Nkc1VZLUgwWmRlTVQ4SDg0VlZ4SFRkb2xINUpjeUNQRUVYTmZfYU8zdi1wLU45WGk5RzNvTnNmeTFKVTRURHBz?oc=5"
         }
       ]
     }
