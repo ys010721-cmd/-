@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-23 18:55:14",
+  "updated_at": "2026-12-23 19:37:34",
   "trends": [
     {
       "id": 1,
-      "keyword": "국가보안법 폐지",
+      "keyword": "호날두",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EA%B5%AD%EA%B0%80%EB%B3%B4%EC%95%88%EB%B2%95%20%ED%8F%90%EC%A7%80"
+          "url": "https://www.google.com/search?q=%ED%98%B8%EB%82%A0%EB%91%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "국가보안법 폐지",
+          "title": "호날두",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EA%B5%AD%EA%B0%80%EB%B3%B4%EC%95%88%EB%B2%95%20%ED%8F%90%EC%A7%80"
+          "url": "https://www.google.com/search?q=%ED%98%B8%EB%82%A0%EB%91%90"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "알아흘리 사우디 대 알나스",
+      "keyword": "al nassr",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%95%8C%EC%95%84%ED%9D%98%EB%A6%AC%20%EC%82%AC%EC%9A%B0%EB%94%94%20%EB%8C%80%20%EC%95%8C%EB%82%98%EC%8A%A4%EB%A5%B4"
+          "url": "https://www.google.com/search?q=al%20nassr"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "알아흘리 사우디 대 알나스르",
+          "title": "al nassr",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%95%8C%EC%95%84%ED%9D%98%EB%A6%AC%20%EC%82%AC%EC%9A%B0%EB%94%94%20%EB%8C%80%20%EC%95%8C%EB%82%98%EC%8A%A4%EB%A5%B4"
+          "url": "https://www.google.com/search?q=al%20nassr"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "이언주",
+      "keyword": "국가보안법 폐지",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%96%B8%EC%A3%BC"
+          "url": "https://www.google.com/search?q=%EA%B5%AD%EA%B0%80%EB%B3%B4%EC%95%88%EB%B2%95%20%ED%8F%90%EC%A7%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "이언주",
+          "title": "국가보안법 폐지",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%96%B8%EC%A3%BC"
+          "url": "https://www.google.com/search?q=%EA%B5%AD%EA%B0%80%EB%B3%B4%EC%95%88%EB%B2%95%20%ED%8F%90%EC%A7%80"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "연세대",
+      "keyword": "알아흘리 사우디 대 알나스",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%97%B0%EC%84%B8%EB%8C%80"
+          "url": "https://www.google.com/search?q=%EC%95%8C%EC%95%84%ED%9D%98%EB%A6%AC%20%EC%82%AC%EC%9A%B0%EB%94%94%20%EB%8C%80%20%EC%95%8C%EB%82%98%EC%8A%A4%EB%A5%B4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "연세대",
+          "title": "알아흘리 사우디 대 알나스르",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%97%B0%EC%84%B8%EB%8C%80"
+          "url": "https://www.google.com/search?q=%EC%95%8C%EC%95%84%ED%9D%98%EB%A6%AC%20%EC%82%AC%EC%9A%B0%EB%94%94%20%EB%8C%80%20%EC%95%8C%EB%82%98%EC%8A%A4%EB%A5%B4"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "심형탁",
+      "keyword": "이언주",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%8B%AC%ED%98%95%ED%83%81"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%96%B8%EC%A3%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "심형탁",
+          "title": "이언주",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%8B%AC%ED%98%95%ED%83%81"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%96%B8%EC%A3%BC"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "김희애",
+      "keyword": "연세대",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%ED%9D%AC%EC%95%A0"
+          "url": "https://www.google.com/search?q=%EC%97%B0%EC%84%B8%EB%8C%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "김희애",
+          "title": "연세대",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%ED%9D%AC%EC%95%A0"
+          "url": "https://www.google.com/search?q=%EC%97%B0%EC%84%B8%EB%8C%80"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "제주대 학생회장",
+      "keyword": "심형탁",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%A0%9C%EC%A3%BC%EB%8C%80%20%ED%95%99%EC%83%9D%ED%9A%8C%EC%9E%A5"
+          "url": "https://www.google.com/search?q=%EC%8B%AC%ED%98%95%ED%83%81"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "제주대 학생회장",
+          "title": "심형탁",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%A0%9C%EC%A3%BC%EB%8C%80%20%ED%95%99%EC%83%9D%ED%9A%8C%EC%9E%A5"
+          "url": "https://www.google.com/search?q=%EC%8B%AC%ED%98%95%ED%83%81"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "항공 승무원",
+      "keyword": "김희애",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%ED%95%AD%EA%B3%B5%20%EC%8A%B9%EB%AC%B4%EC%9B%90"
+          "url": "https://www.google.com/search?q=%EA%B9%80%ED%9D%AC%EC%95%A0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "항공 승무원",
+          "title": "김희애",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%ED%95%AD%EA%B3%B5%20%EC%8A%B9%EB%AC%B4%EC%9B%90"
+          "url": "https://www.google.com/search?q=%EA%B9%80%ED%9D%AC%EC%95%A0"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "허경영",
+      "keyword": "제주대 학생회장",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%ED%97%88%EA%B2%BD%EC%98%81"
+          "url": "https://www.google.com/search?q=%EC%A0%9C%EC%A3%BC%EB%8C%80%20%ED%95%99%EC%83%9D%ED%9A%8C%EC%9E%A5"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "허경영",
+          "title": "제주대 학생회장",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%ED%97%88%EA%B2%BD%EC%98%81"
+          "url": "https://www.google.com/search?q=%EC%A0%9C%EC%A3%BC%EB%8C%80%20%ED%95%99%EC%83%9D%ED%9A%8C%EC%9E%A5"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "보육",
+      "keyword": "항공 승무원",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%B3%B4%EC%9C%A1"
+          "url": "https://www.google.com/search?q=%ED%95%AD%EA%B3%B5%20%EC%8A%B9%EB%AC%B4%EC%9B%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "보육",
+          "title": "항공 승무원",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%B3%B4%EC%9C%A1"
+          "url": "https://www.google.com/search?q=%ED%95%AD%EA%B3%B5%20%EC%8A%B9%EB%AC%B4%EC%9B%90"
         }
       ]
     },
@@ -328,7 +328,7 @@
     },
     {
       "id": 14,
-      "keyword": "한준호 임명 후폭풍 10일",
+      "keyword": "‘대단한 사람들’의 정권에",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,16 +338,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1yak9sRzI3ZFlEenpnMHdYTG9yV3BXWkRBcEVfR1o1elBYeERXUHp2b2d4a0hVajYyeUI4dC1kNFBtTG9rTUhrRzAyWUdXbEJNRmFjWlRpYVBEd9IBX0FVX3lxTE1kdTU5cEQ3b1BScHV4Snd1NDc2a3Q5RXRqOUQzV0lfMEpxUTN2dU1BUktYN3hubkxqR3BIWUdrZ1UxZGFLQXdEcFloV0dMMV8xaFBPdlp4T2lReFJiVXZz?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE52MU40QTVRSjRBYVlDZU0yVUJVZHpIOUxqeUNrZEJZZ2tCMkRiWXZlSE5tb1NpWG1Oa2xCUlVGMzB2dnRlNXpLblJQUFFqNk13NEZzZ3dUZTZFa1hQSm9nNDNTMVliZw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "한준호 임명 후폭풍 10일째 지속···여당 내서도 “이렇게 클 줄 몰랐다” “당원 자존심 건드렸다”",
+          "title": "‘대단한 사람들’의 정권에 민심이 떠난다 [조형근의 낮은 목소리]",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1yak9sRzI3ZFlEenpnMHdYTG9yV3BXWkRBcEVfR1o1elBYeERXUHp2b2d4a0hVajYyeUI4dC1kNFBtTG9rTUhrRzAyWUdXbEJNRmFjWlRpYVBEd9IBX0FVX3lxTE1kdTU5cEQ3b1BScHV4Snd1NDc2a3Q5RXRqOUQzV0lfMEpxUTN2dU1BUktYN3hubkxqR3BIWUdrZ1UxZGFLQXdEcFloV0dMMV8xaFBPdlp4T2lReFJiVXZz?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE52MU40QTVRSjRBYVlDZU0yVUJVZHpIOUxqeUNrZEJZZ2tCMkRiWXZlSE5tb1NpWG1Oa2xCUlVGMzB2dnRlNXpLblJQUFFqNk13NEZzZ3dUZTZFa1hQSm9nNDNTMVliZw?oc=5"
         }
       ]
     },
