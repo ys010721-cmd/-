@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-23 22:43:02",
+  "updated_at": "2026-12-23 23:22:06",
   "trends": [
     {
       "id": 1,
-      "keyword": "전기 자동차",
+      "keyword": "나스닥 100",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%A0%84%EA%B8%B0%20%EC%9E%90%EB%8F%99%EC%B0%A8"
+          "url": "https://www.google.com/search?q=%EB%82%98%EC%8A%A4%EB%8B%A5%20100"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "전기 자동차",
+          "title": "나스닥 100",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%A0%84%EA%B8%B0%20%EC%9E%90%EB%8F%99%EC%B0%A8"
+          "url": "https://www.google.com/search?q=%EB%82%98%EC%8A%A4%EB%8B%A5%20100"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "택시",
+      "keyword": "vix",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%ED%83%9D%EC%8B%9C"
+          "url": "https://www.google.com/search?q=vix"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "택시",
+          "title": "vix",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%ED%83%9D%EC%8B%9C"
+          "url": "https://www.google.com/search?q=vix"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "인천광역시",
+      "keyword": "nvda",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%9D%B8%EC%B2%9C%EA%B4%91%EC%97%AD%EC%8B%9C"
+          "url": "https://www.google.com/search?q=nvda"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "인천광역시",
+          "title": "nvda",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%9D%B8%EC%B2%9C%EA%B4%91%EC%97%AD%EC%8B%9C"
+          "url": "https://www.google.com/search?q=nvda"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "al-ahli saudi ",
+      "keyword": "전환사채",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=al-ahli%20saudi%20%C4%91%E1%BA%A5u%20v%E1%BB%9Bi%20al-nassr"
+          "url": "https://www.google.com/search?q=%EC%A0%84%ED%99%98%EC%82%AC%EC%B1%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "al-ahli saudi đấu với al-nassr",
+          "title": "전환사채",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=al-ahli%20saudi%20%C4%91%E1%BA%A5u%20v%E1%BB%9Bi%20al-nassr"
+          "url": "https://www.google.com/search?q=%EC%A0%84%ED%99%98%EC%82%AC%EC%B1%84"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "목적 기반 모빌리티",
+      "keyword": "신인감독 김연경 2",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%AA%A9%EC%A0%81%20%EA%B8%B0%EB%B0%98%20%EB%AA%A8%EB%B9%8C%EB%A6%AC%ED%8B%B0"
+          "url": "https://www.google.com/search?q=%EC%8B%A0%EC%9D%B8%EA%B0%90%EB%8F%85%20%EA%B9%80%EC%97%B0%EA%B2%BD%202"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "목적 기반 모빌리티",
+          "title": "신인감독 김연경 2",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%AA%A9%EC%A0%81%20%EA%B8%B0%EB%B0%98%20%EB%AA%A8%EB%B9%8C%EB%A6%AC%ED%8B%B0"
+          "url": "https://www.google.com/search?q=%EC%8B%A0%EC%9D%B8%EA%B0%90%EB%8F%85%20%EA%B9%80%EC%97%B0%EA%B2%BD%202"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "현금",
+      "keyword": "현대카드",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%ED%98%84%EA%B8%88"
+          "url": "https://www.google.com/search?q=%ED%98%84%EB%8C%80%EC%B9%B4%EB%93%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "현금",
+          "title": "현대카드",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%ED%98%84%EA%B8%88"
+          "url": "https://www.google.com/search?q=%ED%98%84%EB%8C%80%EC%B9%B4%EB%93%9C"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "복권",
+      "keyword": "청년",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%B3%B5%EA%B6%8C"
+          "url": "https://www.google.com/search?q=%EC%B2%AD%EB%85%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "복권",
+          "title": "청년",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%B3%B5%EA%B6%8C"
+          "url": "https://www.google.com/search?q=%EC%B2%AD%EB%85%84"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "보험",
+      "keyword": "전기 자동차",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%B3%B4%ED%97%98"
+          "url": "https://www.google.com/search?q=%EC%A0%84%EA%B8%B0%20%EC%9E%90%EB%8F%99%EC%B0%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "보험",
+          "title": "전기 자동차",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%B3%B4%ED%97%98"
+          "url": "https://www.google.com/search?q=%EC%A0%84%EA%B8%B0%20%EC%9E%90%EB%8F%99%EC%B0%A8"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "대구광역시",
+      "keyword": "수익률",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EC%88%98%EC%9D%B5%EB%A5%A0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "대구광역시",
+          "title": "수익률",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EC%88%98%EC%9D%B5%EB%A5%A0"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "압구정동",
+      "keyword": "택시",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%95%95%EA%B5%AC%EC%A0%95%EB%8F%99"
+          "url": "https://www.google.com/search?q=%ED%83%9D%EC%8B%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "압구정동",
+          "title": "택시",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%95%95%EA%B5%AC%EC%A0%95%EB%8F%99"
+          "url": "https://www.google.com/search?q=%ED%83%9D%EC%8B%9C"
         }
       ]
     },
@@ -278,7 +278,7 @@
     },
     {
       "id": 12,
-      "keyword": "최측근 재판엔 \"해괴한 결",
+      "keyword": "대학 넘어 광장으로...'",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BNmtUbi0ya0s4UnRpRTVvTm01OER1ZV91YWs1cDNnaTJaSEFnd05seTlLdUFrcVBVUU5QN1hIaFBkdDRpRkstSFNVYTBSbXMtVy1CUW5hdUhIdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RQ2ZsWGRvZUk4eFlaSGJ3cEZoc3pYQTR1eXREd05jUDdsaUVGZ09qdmNUSEk5MWVjSmtWNHhvRmVtbTM5djB2ZWRYY21jOFh6QnpqOXYtQlB1YUlzdVE?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "최측근 재판엔 \"해괴한 결론\"이라더니…李, 조희대 탄핵엔 침묵",
+          "title": "대학 넘어 광장으로...'과잠' 입고 한강다리 건너 국회 앞 집결한 8천 500명 [뉴스타트]",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BNmtUbi0ya0s4UnRpRTVvTm01OER1ZV91YWs1cDNnaTJaSEFnd05seTlLdUFrcVBVUU5QN1hIaFBkdDRpRkstSFNVYTBSbXMtVy1CUW5hdUhIdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RQ2ZsWGRvZUk4eFlaSGJ3cEZoc3pYQTR1eXREd05jUDdsaUVGZ09qdmNUSEk5MWVjSmtWNHhvRmVtbTM5djB2ZWRYY21jOFh6QnpqOXYtQlB1YUlzdVE?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "기본권 침해 따진 헌재…‘",
+      "keyword": "與지도부 “탄핵 재론 여지",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,16 +313,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkWUZpREkwN2VjeFhGenBNZUt5eEZsY0lvZUpPbkJrUjM1NFNDM2hBMHg3Um83ekVaanRGZmlVcndQcEJlT3R3UWkxMTJRZFBodzh1ZDYtOHJFUdIBX0FVX3lxTE9GWjVpRFlubWM5dEhPS3NpSlRHd3NPNTIwWU9hQmpkNEJlazl6NjhsRko0b0xJOVFDZWNvNU96cmd0aFJRUWg2T3Q3dE1JMHpCSjlxS09aMTlfc3VxaUY4?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1abW9hamR6X01LSWQzU0VZcmhHUThRQUhxX25abk5QMVNzUzhSeEpVUWVfczVaQUZVQnJjOG0wSUh5ZjB3MlNGcWlQdHdua0ZMOHp4VXFMNVdkcVZ3SGlDS0phMnFObW1uZTdfS185OUxxcFVmVFRv0gFmQVVfeXFMUHlTaURyc3psbzRpQmI0SG94LTVJZVBXNkl1YkV3ZE9acERCMmlKLTllZVBOQVVPRjZ2TXFxaWF0UUVuUGMtQmdtLUpKUmJndXhVdmNqc1JISlUzWlFkYkRlR0hmNi1B?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "기본권 침해 따진 헌재…‘위헌’ 법률 전제로 한 재판도 “취소”",
+          "title": "與지도부 “탄핵 재론 여지없다”… 진보 정치권서도 “철회” 첫 요구",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkWUZpREkwN2VjeFhGenBNZUt5eEZsY0lvZUpPbkJrUjM1NFNDM2hBMHg3Um83ekVaanRGZmlVcndQcEJlT3R3UWkxMTJRZFBodzh1ZDYtOHJFUdIBX0FVX3lxTE9GWjVpRFlubWM5dEhPS3NpSlRHd3NPNTIwWU9hQmpkNEJlazl6NjhsRko0b0xJOVFDZWNvNU96cmd0aFJRUWg2T3Q3dE1JMHpCSjlxS09aMTlfc3VxaUY4?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1abW9hamR6X01LSWQzU0VZcmhHUThRQUhxX25abk5QMVNzUzhSeEpVUWVfczVaQUZVQnJjOG0wSUh5ZjB3MlNGcWlQdHdua0ZMOHp4VXFMNVdkcVZ3SGlDS0phMnFObW1uZTdfS185OUxxcFVmVFRv0gFmQVVfeXFMUHlTaURyc3psbzRpQmI0SG94LTVJZVBXNkl1YkV3ZE9acERCMmlKLTllZVBOQVVPRjZ2TXFxaWF0UUVuUGMtQmdtLUpKUmJndXhVdmNqc1JISlUzWlFkYkRlR0hmNi1B?oc=5"
         }
       ]
     },
@@ -353,7 +353,7 @@
     },
     {
       "id": 15,
-      "keyword": "9년 법정 다툼 끝나나…최",
+      "keyword": "국회, 조희대 탄핵심판에 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9EanQxSnBKSHhmSHhtdTkydWF0T0kyME1lczljRXZWWTl5M1puTnFKNDRGa09EX3VnV3N2eFl4TjBGS256LXppamZZcWJzX1BWNXpST2VIa2hfdzlsaUU4dU1n?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE52M2NQOFgzR05Rcy1CX3c5emM2YlgxRnFSNTZjZUJMS0ZhdlRrVEdmRTZVNHRickpFbkxNRWRDUXZ2QU9QVndUTnlXeTJ6RXVFaEVuLVVVQnZuOENKYnk5czVIUmVWSGpuOTB5ZkRoM3VpQQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "9년 법정 다툼 끝나나…최태원·노소영 재산분할 재상고심 결론",
+          "title": "국회, 조희대 탄핵심판에 한덕수 증인 신청…민주당 ‘대선 출마 준비’ 의혹 제기",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9EanQxSnBKSHhmSHhtdTkydWF0T0kyME1lczljRXZWWTl5M1puTnFKNDRGa09EX3VnV3N2eFl4TjBGS256LXppamZZcWJzX1BWNXpST2VIa2hfdzlsaUU4dU1n?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE52M2NQOFgzR05Rcy1CX3c5emM2YlgxRnFSNTZjZUJMS0ZhdlRrVEdmRTZVNHRickpFbkxNRWRDUXZ2QU9QVndUTnlXeTJ6RXVFaEVuLVVVQnZuOENKYnk5czVIUmVWSGpuOTB5ZkRoM3VpQQ?oc=5"
         }
       ]
     }
