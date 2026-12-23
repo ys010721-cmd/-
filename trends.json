@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-23 15:59:26",
+  "updated_at": "2026-12-23 16:41:31",
   "trends": [
     {
       "id": 1,
-      "keyword": "김희애",
+      "keyword": "알아흘리 사우디 대 알나스",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%ED%9D%AC%EC%95%A0"
+          "url": "https://www.google.com/search?q=%EC%95%8C%EC%95%84%ED%9D%98%EB%A6%AC%20%EC%82%AC%EC%9A%B0%EB%94%94%20%EB%8C%80%20%EC%95%8C%EB%82%98%EC%8A%A4%EB%A5%B4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "김희애",
+          "title": "알아흘리 사우디 대 알나스르",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%ED%9D%AC%EC%95%A0"
+          "url": "https://www.google.com/search?q=%EC%95%8C%EC%95%84%ED%9D%98%EB%A6%AC%20%EC%82%AC%EC%9A%B0%EB%94%94%20%EB%8C%80%20%EC%95%8C%EB%82%98%EC%8A%A4%EB%A5%B4"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "항공 승무원",
+      "keyword": "이언주",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%ED%95%AD%EA%B3%B5%20%EC%8A%B9%EB%AC%B4%EC%9B%90"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%96%B8%EC%A3%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "항공 승무원",
+          "title": "이언주",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%ED%95%AD%EA%B3%B5%20%EC%8A%B9%EB%AC%B4%EC%9B%90"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%96%B8%EC%A3%BC"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "허경영",
+      "keyword": "연세대",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%ED%97%88%EA%B2%BD%EC%98%81"
+          "url": "https://www.google.com/search?q=%EC%97%B0%EC%84%B8%EB%8C%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "허경영",
+          "title": "연세대",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%ED%97%88%EA%B2%BD%EC%98%81"
+          "url": "https://www.google.com/search?q=%EC%97%B0%EC%84%B8%EB%8C%80"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "보육",
+      "keyword": "심형탁",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%B3%B4%EC%9C%A1"
+          "url": "https://www.google.com/search?q=%EC%8B%AC%ED%98%95%ED%83%81"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "보육",
+          "title": "심형탁",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%B3%B4%EC%9C%A1"
+          "url": "https://www.google.com/search?q=%EC%8B%AC%ED%98%95%ED%83%81"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "배구",
+      "keyword": "김희애",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%B0%B0%EA%B5%AC"
+          "url": "https://www.google.com/search?q=%EA%B9%80%ED%9D%AC%EC%95%A0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "배구",
+          "title": "김희애",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%B0%B0%EA%B5%AC"
+          "url": "https://www.google.com/search?q=%EA%B9%80%ED%9D%AC%EC%95%A0"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "수지",
+      "keyword": "제주대 학생회장",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%88%98%EC%A7%80"
+          "url": "https://www.google.com/search?q=%EC%A0%9C%EC%A3%BC%EB%8C%80%20%ED%95%99%EC%83%9D%ED%9A%8C%EC%9E%A5"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "수지",
+          "title": "제주대 학생회장",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%88%98%EC%A7%80"
+          "url": "https://www.google.com/search?q=%EC%A0%9C%EC%A3%BC%EB%8C%80%20%ED%95%99%EC%83%9D%ED%9A%8C%EC%9E%A5"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "pce",
+      "keyword": "항공 승무원",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=pce"
+          "url": "https://www.google.com/search?q=%ED%95%AD%EA%B3%B5%20%EC%8A%B9%EB%AC%B4%EC%9B%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "pce",
+          "title": "항공 승무원",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=pce"
+          "url": "https://www.google.com/search?q=%ED%95%AD%EA%B3%B5%20%EC%8A%B9%EB%AC%B4%EC%9B%90"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "유기 발광 다이오드",
+      "keyword": "허경영",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%9C%A0%EA%B8%B0%20%EB%B0%9C%EA%B4%91%20%EB%8B%A4%EC%9D%B4%EC%98%A4%EB%93%9C"
+          "url": "https://www.google.com/search?q=%ED%97%88%EA%B2%BD%EC%98%81"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "유기 발광 다이오드",
+          "title": "허경영",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%9C%A0%EA%B8%B0%20%EB%B0%9C%EA%B4%91%20%EB%8B%A4%EC%9D%B4%EC%98%A4%EB%93%9C"
+          "url": "https://www.google.com/search?q=%ED%97%88%EA%B2%BD%EC%98%81"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "유진 박",
+      "keyword": "보육",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%9C%A0%EC%A7%84%20%EB%B0%95"
+          "url": "https://www.google.com/search?q=%EB%B3%B4%EC%9C%A1"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "유진 박",
+          "title": "보육",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%9C%A0%EC%A7%84%20%EB%B0%95"
+          "url": "https://www.google.com/search?q=%EB%B3%B4%EC%9C%A1"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "서현숙",
+      "keyword": "배구",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%84%9C%ED%98%84%EC%88%99"
+          "url": "https://www.google.com/search?q=%EB%B0%B0%EA%B5%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "서현숙",
+          "title": "배구",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%84%9C%ED%98%84%EC%88%99"
+          "url": "https://www.google.com/search?q=%EB%B0%B0%EA%B5%AC"
         }
       ]
     },
