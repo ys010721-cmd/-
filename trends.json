@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-23 23:22:06",
+  "updated_at": "2026-12-23 23:56:57",
   "trends": [
     {
       "id": 1,
-      "keyword": "나스닥 100",
+      "keyword": "산타",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%82%98%EC%8A%A4%EB%8B%A5%20100"
+          "url": "https://www.google.com/search?q=%EC%82%B0%ED%83%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "나스닥 100",
+          "title": "산타",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%82%98%EC%8A%A4%EB%8B%A5%20100"
+          "url": "https://www.google.com/search?q=%EC%82%B0%ED%83%80"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "vix",
+      "keyword": "이재근",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=vix"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%9E%AC%EA%B7%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "vix",
+          "title": "이재근",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=vix"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%9E%AC%EA%B7%BC"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "nvda",
+      "keyword": "포스코",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=nvda"
+          "url": "https://www.google.com/search?q=%ED%8F%AC%EC%8A%A4%EC%BD%94"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "nvda",
+          "title": "포스코",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=nvda"
+          "url": "https://www.google.com/search?q=%ED%8F%AC%EC%8A%A4%EC%BD%94"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "전환사채",
+      "keyword": "홍윤화",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%A0%84%ED%99%98%EC%82%AC%EC%B1%84"
+          "url": "https://www.google.com/search?q=%ED%99%8D%EC%9C%A4%ED%99%94"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "전환사채",
+          "title": "홍윤화",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%A0%84%ED%99%98%EC%82%AC%EC%B1%84"
+          "url": "https://www.google.com/search?q=%ED%99%8D%EC%9C%A4%ED%99%94"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "신인감독 김연경 2",
+      "keyword": "s&p 500",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%8B%A0%EC%9D%B8%EA%B0%90%EB%8F%85%20%EA%B9%80%EC%97%B0%EA%B2%BD%202"
+          "url": "https://www.google.com/search?q=s%26p%20500"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "신인감독 김연경 2",
+          "title": "s&p 500",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%8B%A0%EC%9D%B8%EA%B0%90%EB%8F%85%20%EA%B9%80%EC%97%B0%EA%B2%BD%202"
+          "url": "https://www.google.com/search?q=s%26p%20500"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "현대카드",
+      "keyword": "암호화폐",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%ED%98%84%EB%8C%80%EC%B9%B4%EB%93%9C"
+          "url": "https://www.google.com/search?q=%EC%95%94%ED%98%B8%ED%99%94%ED%8F%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "현대카드",
+          "title": "암호화폐",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%ED%98%84%EB%8C%80%EC%B9%B4%EB%93%9C"
+          "url": "https://www.google.com/search?q=%EC%95%94%ED%98%B8%ED%99%94%ED%8F%90"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "청년",
+      "keyword": "대한민국의 교육부 장관",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%B2%AD%EB%85%84"
+          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%9D%98%20%EA%B5%90%EC%9C%A1%EB%B6%80%20%EC%9E%A5%EA%B4%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "청년",
+          "title": "대한민국의 교육부 장관",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%B2%AD%EB%85%84"
+          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%9D%98%20%EA%B5%90%EC%9C%A1%EB%B6%80%20%EC%9E%A5%EA%B4%80"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "전기 자동차",
+      "keyword": "vix",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%A0%84%EA%B8%B0%20%EC%9E%90%EB%8F%99%EC%B0%A8"
+          "url": "https://www.google.com/search?q=vix"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "전기 자동차",
+          "title": "vix",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%A0%84%EA%B8%B0%20%EC%9E%90%EB%8F%99%EC%B0%A8"
+          "url": "https://www.google.com/search?q=vix"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "수익률",
+      "keyword": "나스닥 100",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%88%98%EC%9D%B5%EB%A5%A0"
+          "url": "https://www.google.com/search?q=%EB%82%98%EC%8A%A4%EB%8B%A5%20100"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "수익률",
+          "title": "나스닥 100",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%88%98%EC%9D%B5%EB%A5%A0"
+          "url": "https://www.google.com/search?q=%EB%82%98%EC%8A%A4%EB%8B%A5%20100"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "택시",
+      "keyword": "nvda",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%ED%83%9D%EC%8B%9C"
+          "url": "https://www.google.com/search?q=nvda"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "택시",
+          "title": "nvda",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%ED%83%9D%EC%8B%9C"
+          "url": "https://www.google.com/search?q=nvda"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "민주 “탄핵 단일대오 확실",
+      "keyword": "‘내란 규탄’ 울렸던 국회",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -270,7 +270,7 @@
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "민주 “탄핵 단일대오 확실히 유지”…초선은 “대학생 주장 받아들여야”",
+          "title": "‘내란 규탄’ 울렸던 국회 앞에서 ‘탄핵 규탄’…착잡한 민주당",
           "meta": "네이버·뉴스 1위",
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1XRG9xQUZObmJOeFlwUW4tOGlpc3g3cnRPX21yOENxSFZnUExneThLVGJNNktGTDlxd0NaN2Rzd3RkaG1vSWYxUENjQXE4cHdCUWctMnhoTkJFSDhmZWlQSlRma2RpQUdmMXVKRnE5eExxME45?oc=5"
         }
@@ -328,7 +328,7 @@
     },
     {
       "id": 14,
-      "keyword": "내일부터 기온 큰 폭 떨어",
+      "keyword": "9년 법정 다툼 끝나나…최",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5uNjkwX0NaMmVXV2R2X1FTU3V3bUZwTzJFTG1EWGlxbWZOWktvWTdNNjFMY2h3dUlOSmxGUkQweUJTajVrcFNaUU9Vc1hndG5qZHB2NGtjbkswaWc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9EanQxSnBKSHhmSHhtdTkydWF0T0kyME1lczljRXZWWTl5M1puTnFKNDRGa09EX3VnV3N2eFl4TjBGS256LXppamZZcWJzX1BWNXpST2VIa2hfdzlsaUU4dU1n?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "내일부터 기온 큰 폭 떨어져",
+          "title": "9년 법정 다툼 끝나나…최태원·노소영 재산분할 재상고심 결론",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5uNjkwX0NaMmVXV2R2X1FTU3V3bUZwTzJFTG1EWGlxbWZOWktvWTdNNjFMY2h3dUlOSmxGUkQweUJTajVrcFNaUU9Vc1hndG5qZHB2NGtjbkswaWc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9EanQxSnBKSHhmSHhtdTkydWF0T0kyME1lczljRXZWWTl5M1puTnFKNDRGa09EX3VnV3N2eFl4TjBGS256LXppamZZcWJzX1BWNXpST2VIa2hfdzlsaUU4dU1n?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "국회, 조희대 탄핵심판에 ",
+      "keyword": "강남세브란스·이대목동 등 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE52M2NQOFgzR05Rcy1CX3c5emM2YlgxRnFSNTZjZUJMS0ZhdlRrVEdmRTZVNHRickpFbkxNRWRDUXZ2QU9QVndUTnlXeTJ6RXVFaEVuLVVVQnZuOENKYnk5czVIUmVWSGpuOTB5ZkRoM3VpQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQklpM0wtcUlKWXNjOWZ6RFRBck0zczlHMmJZNVhXTWIzMXhfM3N0WmtaYW5jSWVSVncxN1BFUWNSV0xUWTVsenhoaGluc0pXQjBHM3o4RE5jdzFSQk1aSlVWVmQ2MG5RUENVLURHMVlvcTBqTmJKdU1SRWdydDVhMjh1Ukw0dkc4dU4zX0p6WQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "국회, 조희대 탄핵심판에 한덕수 증인 신청…민주당 ‘대선 출마 준비’ 의혹 제기",
+          "title": "강남세브란스·이대목동 등 5곳 상급종합병원 탈락… 제주·경기 북부엔 첫 지정",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE52M2NQOFgzR05Rcy1CX3c5emM2YlgxRnFSNTZjZUJMS0ZhdlRrVEdmRTZVNHRickpFbkxNRWRDUXZ2QU9QVndUTnlXeTJ6RXVFaEVuLVVVQnZuOENKYnk5czVIUmVWSGpuOTB5ZkRoM3VpQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQklpM0wtcUlKWXNjOWZ6RFRBck0zczlHMmJZNVhXTWIzMXhfM3N0WmtaYW5jSWVSVncxN1BFUWNSV0xUWTVsenhoaGluc0pXQjBHM3o4RE5jdzFSQk1aSlVWVmQ2MG5RUENVLURHMVlvcTBqTmJKdU1SRWdydDVhMjh1Ukw0dkc4dU4zX0p6WQ?oc=5"
         }
       ]
     }
