@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-23 22:06:28",
+  "updated_at": "2026-12-23 22:43:02",
   "trends": [
     {
       "id": 1,
-      "keyword": "al-ahli saudi ",
+      "keyword": "전기 자동차",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=al-ahli%20saudi%20%C4%91%E1%BA%A5u%20v%E1%BB%9Bi%20al-nassr"
+          "url": "https://www.google.com/search?q=%EC%A0%84%EA%B8%B0%20%EC%9E%90%EB%8F%99%EC%B0%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "al-ahli saudi đấu với al-nassr",
+          "title": "전기 자동차",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=al-ahli%20saudi%20%C4%91%E1%BA%A5u%20v%E1%BB%9Bi%20al-nassr"
+          "url": "https://www.google.com/search?q=%EC%A0%84%EA%B8%B0%20%EC%9E%90%EB%8F%99%EC%B0%A8"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "앤트로픽 주가",
+      "keyword": "택시",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD%20%EC%A3%BC%EA%B0%80"
+          "url": "https://www.google.com/search?q=%ED%83%9D%EC%8B%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "앤트로픽 주가",
+          "title": "택시",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%95%A4%ED%8A%B8%EB%A1%9C%ED%94%BD%20%EC%A3%BC%EA%B0%80"
+          "url": "https://www.google.com/search?q=%ED%83%9D%EC%8B%9C"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "현금",
+      "keyword": "인천광역시",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%ED%98%84%EA%B8%88"
+          "url": "https://www.google.com/search?q=%EC%9D%B8%EC%B2%9C%EA%B4%91%EC%97%AD%EC%8B%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "현금",
+          "title": "인천광역시",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%ED%98%84%EA%B8%88"
+          "url": "https://www.google.com/search?q=%EC%9D%B8%EC%B2%9C%EA%B4%91%EC%97%AD%EC%8B%9C"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "복권",
+      "keyword": "al-ahli saudi ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%B3%B5%EA%B6%8C"
+          "url": "https://www.google.com/search?q=al-ahli%20saudi%20%C4%91%E1%BA%A5u%20v%E1%BB%9Bi%20al-nassr"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "복권",
+          "title": "al-ahli saudi đấu với al-nassr",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%B3%B5%EA%B6%8C"
+          "url": "https://www.google.com/search?q=al-ahli%20saudi%20%C4%91%E1%BA%A5u%20v%E1%BB%9Bi%20al-nassr"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "보험",
+      "keyword": "목적 기반 모빌리티",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%B3%B4%ED%97%98"
+          "url": "https://www.google.com/search?q=%EB%AA%A9%EC%A0%81%20%EA%B8%B0%EB%B0%98%20%EB%AA%A8%EB%B9%8C%EB%A6%AC%ED%8B%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "보험",
+          "title": "목적 기반 모빌리티",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%B3%B4%ED%97%98"
+          "url": "https://www.google.com/search?q=%EB%AA%A9%EC%A0%81%20%EA%B8%B0%EB%B0%98%20%EB%AA%A8%EB%B9%8C%EB%A6%AC%ED%8B%B0"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "대구광역시",
+      "keyword": "현금",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%ED%98%84%EA%B8%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "대구광역시",
+          "title": "현금",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%ED%98%84%EA%B8%88"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "김민석",
+      "keyword": "복권",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EB%AF%BC%EC%84%9D"
+          "url": "https://www.google.com/search?q=%EB%B3%B5%EA%B6%8C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "김민석",
+          "title": "복권",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EB%AF%BC%EC%84%9D"
+          "url": "https://www.google.com/search?q=%EB%B3%B5%EA%B6%8C"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "al-ahli vs al-",
+      "keyword": "보험",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=al-ahli%20vs%20al-nassr"
+          "url": "https://www.google.com/search?q=%EB%B3%B4%ED%97%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "al-ahli vs al-nassr",
+          "title": "보험",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=al-ahli%20vs%20al-nassr"
+          "url": "https://www.google.com/search?q=%EB%B3%B4%ED%97%98"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "al nassr",
+      "keyword": "대구광역시",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=al%20nassr"
+          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "al nassr",
+          "title": "대구광역시",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=al%20nassr"
+          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B5%AC%EA%B4%91%EC%97%AD%EC%8B%9C"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "국가보안법 폐지",
+      "keyword": "압구정동",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EA%B5%AD%EA%B0%80%EB%B3%B4%EC%95%88%EB%B2%95%20%ED%8F%90%EC%A7%80"
+          "url": "https://www.google.com/search?q=%EC%95%95%EA%B5%AC%EC%A0%95%EB%8F%99"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "국가보안법 폐지",
+          "title": "압구정동",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EA%B5%AD%EA%B0%80%EB%B3%B4%EC%95%88%EB%B2%95%20%ED%8F%90%EC%A7%80"
+          "url": "https://www.google.com/search?q=%EC%95%95%EA%B5%AC%EC%A0%95%EB%8F%99"
         }
       ]
     },
@@ -278,7 +278,7 @@
     },
     {
       "id": 12,
-      "keyword": "헌재 첫 확정판결 취소…대",
+      "keyword": "최측근 재판엔 \"해괴한 결",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5wSEFNOXhCVGktX2YzZzhCNmRmTlh2QXZfRjlHcXYwNnl3ZFJBNkZtbDZMZl9ORTdjb3cwVG1yMVlKanR1ZGQxMWRBZGc0eUtoSUJoRklQb2RCN25oQWtjYnk0ZmxGX3p0SWsxUl9oY0txZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BNmtUbi0ya0s4UnRpRTVvTm01OER1ZV91YWs1cDNnaTJaSEFnd05seTlLdUFrcVBVUU5QN1hIaFBkdDRpRkstSFNVYTBSbXMtVy1CUW5hdUhIdw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "헌재 첫 확정판결 취소…대법, 구체적 재판재개 절차·기준 마련 나서",
+          "title": "최측근 재판엔 \"해괴한 결론\"이라더니…李, 조희대 탄핵엔 침묵",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5wSEFNOXhCVGktX2YzZzhCNmRmTlh2QXZfRjlHcXYwNnl3ZFJBNkZtbDZMZl9ORTdjb3cwVG1yMVlKanR1ZGQxMWRBZGc0eUtoSUJoRklQb2RCN25oQWtjYnk0ZmxGX3p0SWsxUl9oY0txZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BNmtUbi0ya0s4UnRpRTVvTm01OER1ZV91YWs1cDNnaTJaSEFnd05seTlLdUFrcVBVUU5QN1hIaFBkdDRpRkstSFNVYTBSbXMtVy1CUW5hdUhIdw?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "한준호 임명 후폭풍 10일",
+      "keyword": "기본권 침해 따진 헌재…‘",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,16 +313,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1yak9sRzI3ZFlEenpnMHdYTG9yV3BXWkRBcEVfR1o1elBYeERXUHp2b2d4a0hVajYyeUI4dC1kNFBtTG9rTUhrRzAyWUdXbEJNRmFjWlRpYVBEd9IBX0FVX3lxTE1kdTU5cEQ3b1BScHV4Snd1NDc2a3Q5RXRqOUQzV0lfMEpxUTN2dU1BUktYN3hubkxqR3BIWUdrZ1UxZGFLQXdEcFloV0dMMV8xaFBPdlp4T2lReFJiVXZz?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkWUZpREkwN2VjeFhGenBNZUt5eEZsY0lvZUpPbkJrUjM1NFNDM2hBMHg3Um83ekVaanRGZmlVcndQcEJlT3R3UWkxMTJRZFBodzh1ZDYtOHJFUdIBX0FVX3lxTE9GWjVpRFlubWM5dEhPS3NpSlRHd3NPNTIwWU9hQmpkNEJlazl6NjhsRko0b0xJOVFDZWNvNU96cmd0aFJRUWg2T3Q3dE1JMHpCSjlxS09aMTlfc3VxaUY4?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "한준호 임명 후폭풍 10일째 지속···여당 내서도 “이렇게 클 줄 몰랐다” “당원 자존심 건드렸다”",
+          "title": "기본권 침해 따진 헌재…‘위헌’ 법률 전제로 한 재판도 “취소”",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1yak9sRzI3ZFlEenpnMHdYTG9yV3BXWkRBcEVfR1o1elBYeERXUHp2b2d4a0hVajYyeUI4dC1kNFBtTG9rTUhrRzAyWUdXbEJNRmFjWlRpYVBEd9IBX0FVX3lxTE1kdTU5cEQ3b1BScHV4Snd1NDc2a3Q5RXRqOUQzV0lfMEpxUTN2dU1BUktYN3hubkxqR3BIWUdrZ1UxZGFLQXdEcFloV0dMMV8xaFBPdlp4T2lReFJiVXZz?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkWUZpREkwN2VjeFhGenBNZUt5eEZsY0lvZUpPbkJrUjM1NFNDM2hBMHg3Um83ekVaanRGZmlVcndQcEJlT3R3UWkxMTJRZFBodzh1ZDYtOHJFUdIBX0FVX3lxTE9GWjVpRFlubWM5dEhPS3NpSlRHd3NPNTIwWU9hQmpkNEJlazl6NjhsRko0b0xJOVFDZWNvNU96cmd0aFJRUWg2T3Q3dE1JMHpCSjlxS09aMTlfc3VxaUY4?oc=5"
         }
       ]
     },
@@ -353,7 +353,7 @@
     },
     {
       "id": 15,
-      "keyword": "러시아, 성탄절 휴전 몇 ",
+      "keyword": "9년 법정 다툼 끝나나…최",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLV0E5Ukdacl9VcE1XX2VXcUhPbnVFYl9rSkZQSi1Cd3ZXZ1BxZXpnS1lLdUlWbG9UZnhCZmNpZnNYN29BMzZ5OXpOWldLQVJ2X1llY3c5WnhtQ2Jpck11VEVhMEdiSGJY0gFrQVVfeXFMT2RYVmt6TUNkUkl6M01NSWdNZnQzMzFDYTl1cFZ4SkMxczVYRGNPb1ZOZ2I0X0M1czV2eVhrTWtpbDhVWXJ1cjlVYmdPbk9MaGVSdXNfOFlRYXhVMjV2ckNzRjZzUHdfNXJPTTg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9EanQxSnBKSHhmSHhtdTkydWF0T0kyME1lczljRXZWWTl5M1puTnFKNDRGa09EX3VnV3N2eFl4TjBGS256LXppamZZcWJzX1BWNXpST2VIa2hfdzlsaUU4dU1n?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "러시아, 성탄절 휴전 몇 시간 앞두고 우크라 대규모 공습…최소 19명 사망",
+          "title": "9년 법정 다툼 끝나나…최태원·노소영 재산분할 재상고심 결론",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLV0E5Ukdacl9VcE1XX2VXcUhPbnVFYl9rSkZQSi1Cd3ZXZ1BxZXpnS1lLdUlWbG9UZnhCZmNpZnNYN29BMzZ5OXpOWldLQVJ2X1llY3c5WnhtQ2Jpck11VEVhMEdiSGJY0gFrQVVfeXFMT2RYVmt6TUNkUkl6M01NSWdNZnQzMzFDYTl1cFZ4SkMxczVYRGNPb1ZOZ2I0X0M1czV2eVhrTWtpbDhVWXJ1cjlVYmdPbk9MaGVSdXNfOFlRYXhVMjV2ckNzRjZzUHdfNXJPTTg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9EanQxSnBKSHhmSHhtdTkydWF0T0kyME1lczljRXZWWTl5M1puTnFKNDRGa09EX3VnV3N2eFl4TjBGS256LXppamZZcWJzX1BWNXpST2VIa2hfdzlsaUU4dU1n?oc=5"
         }
       ]
     }
