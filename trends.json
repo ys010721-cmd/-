@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-23 14:23:44",
+  "updated_at": "2026-12-23 15:15:04",
   "trends": [
     {
       "id": 1,
-      "keyword": "배구",
+      "keyword": "항공 승무원",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%B0%B0%EA%B5%AC"
+          "url": "https://www.google.com/search?q=%ED%95%AD%EA%B3%B5%20%EC%8A%B9%EB%AC%B4%EC%9B%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "배구",
+          "title": "항공 승무원",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%B0%B0%EA%B5%AC"
+          "url": "https://www.google.com/search?q=%ED%95%AD%EA%B3%B5%20%EC%8A%B9%EB%AC%B4%EC%9B%90"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "수지",
+      "keyword": "허경영",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%88%98%EC%A7%80"
+          "url": "https://www.google.com/search?q=%ED%97%88%EA%B2%BD%EC%98%81"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "수지",
+          "title": "허경영",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%88%98%EC%A7%80"
+          "url": "https://www.google.com/search?q=%ED%97%88%EA%B2%BD%EC%98%81"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "pce",
+      "keyword": "보육",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=pce"
+          "url": "https://www.google.com/search?q=%EB%B3%B4%EC%9C%A1"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "pce",
+          "title": "보육",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=pce"
+          "url": "https://www.google.com/search?q=%EB%B3%B4%EC%9C%A1"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "유기 발광 다이오드",
+      "keyword": "배구",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%9C%A0%EA%B8%B0%20%EB%B0%9C%EA%B4%91%20%EB%8B%A4%EC%9D%B4%EC%98%A4%EB%93%9C"
+          "url": "https://www.google.com/search?q=%EB%B0%B0%EA%B5%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "유기 발광 다이오드",
+          "title": "배구",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%9C%A0%EA%B8%B0%20%EB%B0%9C%EA%B4%91%20%EB%8B%A4%EC%9D%B4%EC%98%A4%EB%93%9C"
+          "url": "https://www.google.com/search?q=%EB%B0%B0%EA%B5%AC"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "유진 박",
+      "keyword": "수지",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%9C%A0%EC%A7%84%20%EB%B0%95"
+          "url": "https://www.google.com/search?q=%EC%88%98%EC%A7%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "유진 박",
+          "title": "수지",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%9C%A0%EC%A7%84%20%EB%B0%95"
+          "url": "https://www.google.com/search?q=%EC%88%98%EC%A7%80"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "괴산사랑",
+      "keyword": "pce",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EA%B4%B4%EC%82%B0%EC%82%AC%EB%9E%91"
+          "url": "https://www.google.com/search?q=pce"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "괴산사랑",
+          "title": "pce",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EA%B4%B4%EC%82%B0%EC%82%AC%EB%9E%91"
+          "url": "https://www.google.com/search?q=pce"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "서현숙",
+      "keyword": "유기 발광 다이오드",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%84%9C%ED%98%84%EC%88%99"
+          "url": "https://www.google.com/search?q=%EC%9C%A0%EA%B8%B0%20%EB%B0%9C%EA%B4%91%20%EB%8B%A4%EC%9D%B4%EC%98%A4%EB%93%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "서현숙",
+          "title": "유기 발광 다이오드",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%84%9C%ED%98%84%EC%88%99"
+          "url": "https://www.google.com/search?q=%EC%9C%A0%EA%B8%B0%20%EB%B0%9C%EA%B4%91%20%EB%8B%A4%EC%9D%B4%EC%98%A4%EB%93%9C"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "persib bandung",
+      "keyword": "유진 박",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=persib%20bandung%20vs%20bhayangkara%20fc"
+          "url": "https://www.google.com/search?q=%EC%9C%A0%EC%A7%84%20%EB%B0%95"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "persib bandung vs bhayangkara fc",
+          "title": "유진 박",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=persib%20bandung%20vs%20bhayangkara%20fc"
+          "url": "https://www.google.com/search?q=%EC%9C%A0%EC%A7%84%20%EB%B0%95"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "김연경",
+      "keyword": "서현숙",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%97%B0%EA%B2%BD"
+          "url": "https://www.google.com/search?q=%EC%84%9C%ED%98%84%EC%88%99"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "김연경",
+          "title": "서현숙",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%97%B0%EA%B2%BD"
+          "url": "https://www.google.com/search?q=%EC%84%9C%ED%98%84%EC%88%99"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "파운드리",
+      "keyword": "persib bandung",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%ED%8C%8C%EC%9A%B4%EB%93%9C%EB%A6%AC"
+          "url": "https://www.google.com/search?q=persib%20bandung%20vs%20bhayangkara%20fc"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "파운드리",
+          "title": "persib bandung vs bhayangkara fc",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%ED%8C%8C%EC%9A%B4%EB%93%9C%EB%A6%AC"
+          "url": "https://www.google.com/search?q=persib%20bandung%20vs%20bhayangkara%20fc"
         }
       ]
     },
@@ -278,7 +278,7 @@
     },
     {
       "id": 12,
-      "keyword": "조희대 탄핵 반대하는 이들",
+      "keyword": "'대학생 국회 행진'에 잔",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FWk5mMVdTSk1JbTY3MjFaY1MtTzZaeFlEVEpJTWFLU2c2TkJndUVCRG54OUZ5SUthZUk4dmlWcDFON19feGRUTVhjVVZyM3A0YUZBOHZLNVZ3X213cUNyT1NmT3YxcWs?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fbkZyWjA3cmdXLUZGcVd1U183RWFESDRfTFZWcG94ek0yakpfU2xqVnQ5YjVQYnJjTGppR25NR0R5amNrTFJUOVFUMFM1Y0pnbnhCSVJOMkk4dTjSAWBBVV95cUxNWkNiVGJsZ1o1Z2ZGR21FUnZFQzRYenQwT2x1VmFoYlFMQXVfUnUxUHNQODlPTk50TGE0cWhmQl96Q2o4alljYWZRTWZ5LTFJWWhLa0Nybm5kb0xxYzVhTmI?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "조희대 탄핵 반대하는 이들에게 되묻는다 [왜냐면]",
+          "title": "'대학생 국회 행진'에 잔뜩 몸 낮춘 與…집회 불참·입단속 당부(종합)",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FWk5mMVdTSk1JbTY3MjFaY1MtTzZaeFlEVEpJTWFLU2c2TkJndUVCRG54OUZ5SUthZUk4dmlWcDFON19feGRUTVhjVVZyM3A0YUZBOHZLNVZ3X213cUNyT1NmT3YxcWs?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fbkZyWjA3cmdXLUZGcVd1U183RWFESDRfTFZWcG94ek0yakpfU2xqVnQ5YjVQYnJjTGppR25NR0R5amNrTFJUOVFUMFM1Y0pnbnhCSVJOMkk4dTjSAWBBVV95cUxNWkNiVGJsZ1o1Z2ZGR21FUnZFQzRYenQwT2x1VmFoYlFMQXVfUnUxUHNQODlPTk50TGE0cWhmQl96Q2o4alljYWZRTWZ5LTFJWWhLa0Nybm5kb0xxYzVhTmI?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "헌재, 재판소원 첫 인용.",
+      "keyword": "헌재 첫 확정판결 취소…대",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,16 +313,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWnJDQjFuRUhVRi1WVTJsRGs3R3o2djNuNUJlYTFTY1RESmllSjlyY3VCMUktaGtCWHRaSWhLXzBuU0E1dDRsSmwyaGpNS01JQVFrSFlmVVcyMHZxR3dlWl85NTRRQm0ybjFQR2xtMGdiVEhZV2lkYlpma0NWY0d2OVFKaFUtREE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5wSEFNOXhCVGktX2YzZzhCNmRmTlh2QXZfRjlHcXYwNnl3ZFJBNkZtbDZMZl9ORTdjb3cwVG1yMVlKanR1ZGQxMWRBZGc0eUtoSUJoRklQb2RCN25oQWtjYnk0ZmxGX3p0SWsxUl9oY0txZw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "헌재, 재판소원 첫 인용... 대법 판결 무효화했다",
+          "title": "헌재 첫 확정판결 취소…대법, 구체적 재판재개 절차·기준 마련 나서",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWnJDQjFuRUhVRi1WVTJsRGs3R3o2djNuNUJlYTFTY1RESmllSjlyY3VCMUktaGtCWHRaSWhLXzBuU0E1dDRsSmwyaGpNS01JQVFrSFlmVVcyMHZxR3dlWl85NTRRQm0ybjFQR2xtMGdiVEhZV2lkYlpma0NWY0d2OVFKaFUtREE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5wSEFNOXhCVGktX2YzZzhCNmRmTlh2QXZfRjlHcXYwNnl3ZFJBNkZtbDZMZl9ORTdjb3cwVG1yMVlKanR1ZGQxMWRBZGc0eUtoSUJoRklQb2RCN25oQWtjYnk0ZmxGX3p0SWsxUl9oY0txZw?oc=5"
         }
       ]
     },
@@ -353,7 +353,7 @@
     },
     {
       "id": 15,
-      "keyword": "“한덕수·대법관 나와라” ",
+      "keyword": "정의당 \"曺 탄핵 철회해야",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kWHdSNjMyeVlsMXBzYU1Lbmd5NTJQdkl5VFFBMXpYUmh1ODJPNVF3M1dVaFJVblFJV2pPNmFDSHZFOVFFWUwzUkpGOXA4RFZVNXZ6WjJrMVNDb3M?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdWduZzYxMlRaVkZCMmhidWNQekQwbTZHWl9aNFpvYUl1cTFsR3lrZHJVbGtKWW9mbzBHc0tfVzdadlQ5bDlvRmlNNjRFSVV1QVZRenFVMjBhMWVuM2UxclB1QlRVWG5TcGRhSHR5SERaam90YjYwR2ZDMmRQaERURWxxV3JPZw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "“한덕수·대법관 나와라” vs “재판 독립 침해”…2차 쟁점은 ‘증인’",
+          "title": "정의당 \"曺 탄핵 철회해야\"... 진보정당 중 與에 첫 요구",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kWHdSNjMyeVlsMXBzYU1Lbmd5NTJQdkl5VFFBMXpYUmh1ODJPNVF3M1dVaFJVblFJV2pPNmFDSHZFOVFFWUwzUkpGOXA4RFZVNXZ6WjJrMVNDb3M?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdWduZzYxMlRaVkZCMmhidWNQekQwbTZHWl9aNFpvYUl1cTFsR3lrZHJVbGtKWW9mbzBHc0tfVzdadlQ5bDlvRmlNNjRFSVV1QVZRenFVMjBhMWVuM2UxclB1QlRVWG5TcGRhSHR5SERaam90YjYwR2ZDMmRQaERURWxxV3JPZw?oc=5"
         }
       ]
     }
