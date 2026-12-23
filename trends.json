@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-22 23:58:00",
+  "updated_at": "2026-12-23 00:40:40",
   "trends": [
     {
       "id": 1,
-      "keyword": "보험",
+      "keyword": "정미애",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%B3%B4%ED%97%98"
+          "url": "https://www.google.com/search?q=%EC%A0%95%EB%AF%B8%EC%95%A0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "보험",
+          "title": "정미애",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%B3%B4%ED%97%98"
+          "url": "https://www.google.com/search?q=%EC%A0%95%EB%AF%B8%EC%95%A0"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "삼성sdi",
+      "keyword": "지방이전",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1sdi"
+          "url": "https://www.google.com/search?q=%EC%A7%80%EB%B0%A9%EC%9D%B4%EC%A0%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "삼성sdi",
+          "title": "지방이전",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1sdi"
+          "url": "https://www.google.com/search?q=%EC%A7%80%EB%B0%A9%EC%9D%B4%EC%A0%84"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "불",
+      "keyword": "인천e음",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%B6%88"
+          "url": "https://www.google.com/search?q=%EC%9D%B8%EC%B2%9Ce%EC%9D%8C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "불",
+          "title": "인천e음",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%B6%88"
+          "url": "https://www.google.com/search?q=%EC%9D%B8%EC%B2%9Ce%EC%9D%8C"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "nvda",
+      "keyword": "강소휘",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=nvda"
+          "url": "https://www.google.com/search?q=%EA%B0%95%EC%86%8C%ED%9C%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "nvda",
+          "title": "강소휘",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=nvda"
+          "url": "https://www.google.com/search?q=%EA%B0%95%EC%86%8C%ED%9C%98"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "오픈ai",
+      "keyword": "ionq",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%98%A4%ED%94%88ai"
+          "url": "https://www.google.com/search?q=ionq"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "오픈ai",
+          "title": "ionq",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%98%A4%ED%94%88ai"
+          "url": "https://www.google.com/search?q=ionq"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "환태평양 조산대",
+      "keyword": "보험",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%ED%99%98%ED%83%9C%ED%8F%89%EC%96%91%20%EC%A1%B0%EC%82%B0%EB%8C%80"
+          "url": "https://www.google.com/search?q=%EB%B3%B4%ED%97%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "환태평양 조산대",
+          "title": "보험",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%ED%99%98%ED%83%9C%ED%8F%89%EC%96%91%20%EC%A1%B0%EC%82%B0%EB%8C%80"
+          "url": "https://www.google.com/search?q=%EB%B3%B4%ED%97%98"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "나스닥 100",
+      "keyword": "삼성sdi",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%82%98%EC%8A%A4%EB%8B%A5%20100"
+          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1sdi"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "나스닥 100",
+          "title": "삼성sdi",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%82%98%EC%8A%A4%EB%8B%A5%20100"
+          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1sdi"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "필라델피아 반도체 지수",
+      "keyword": "불",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%ED%95%84%EB%9D%BC%EB%8D%B8%ED%94%BC%EC%95%84%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%A7%80%EC%88%98"
+          "url": "https://www.google.com/search?q=%EB%B6%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "필라델피아 반도체 지수",
+          "title": "불",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%ED%95%84%EB%9D%BC%EB%8D%B8%ED%94%BC%EC%95%84%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%A7%80%EC%88%98"
+          "url": "https://www.google.com/search?q=%EB%B6%88"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "농협",
+      "keyword": "nvda",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%86%8D%ED%98%91"
+          "url": "https://www.google.com/search?q=nvda"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "농협",
+          "title": "nvda",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%86%8D%ED%98%91"
+          "url": "https://www.google.com/search?q=nvda"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "디지털타임스",
+      "keyword": "환태평양 조산대",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%94%94%EC%A7%80%ED%84%B8%ED%83%80%EC%9E%84%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%ED%99%98%ED%83%9C%ED%8F%89%EC%96%91%20%EC%A1%B0%EC%82%B0%EB%8C%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "디지털타임스",
+          "title": "환태평양 조산대",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%94%94%EC%A7%80%ED%84%B8%ED%83%80%EC%9E%84%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%ED%99%98%ED%83%9C%ED%8F%89%EC%96%91%20%EC%A1%B0%EC%82%B0%EB%8C%80"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "단국대·이화여대도 학생총회",
+      "keyword": "서울대도 학생총회… “이중",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,16 +263,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOUVVcEd2QUlnZjNTQk1RYXhyTk8xX2JUenRWSHRhZnR6VlppZ3l2cFFieDVlUWdjNnQ3WHNDY2ROMktHdWZFRlBYYkk1MmM4ZlBZdWtTbDhEYWZQMmxwYUNVbUc3VFhRQ0NfVHk0ZW9KUTdBTC1HZzlDOGIwcTRjOXZOUVB0cWtDOE55MmVnLWI?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE82UFZTbXFzZ1pVU1pJcHBuaDVyMXFKem9KZlZVVUdfQlhuWU9JSXZET0o5SUFxR1p0c25iM1A5TUYzejNGNklnZDIwc05SQ1kwQTZ4T0xnQUN0Vjc4VV8yTEtPNlZIbGpTZTVqazI4SkQyclF1N1HSAWZBVV95cUxQOHgxZHQwTXB5VDBzVVlOUWp0YnFmQ1BWcGRHVV9SckJ5TGhMUVp3Nk1PTmdxdzVETkk5clUxQkdUQzI2aWM2b3ViemdvNVVqUTRsWW9PbWxLaFB5cVYweUpSVDg3WkE?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "단국대·이화여대도 학생총회 개회... 대법원장 탄핵 규탄 논의",
+          "title": "서울대도 학생총회… “이중잣대 탄핵 규탄” 계속 확산",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOUVVcEd2QUlnZjNTQk1RYXhyTk8xX2JUenRWSHRhZnR6VlppZ3l2cFFieDVlUWdjNnQ3WHNDY2ROMktHdWZFRlBYYkk1MmM4ZlBZdWtTbDhEYWZQMmxwYUNVbUc3VFhRQ0NfVHk0ZW9KUTdBTC1HZzlDOGIwcTRjOXZOUVB0cWtDOE55MmVnLWI?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE82UFZTbXFzZ1pVU1pJcHBuaDVyMXFKem9KZlZVVUdfQlhuWU9JSXZET0o5SUFxR1p0c25iM1A5TUYzejNGNklnZDIwc05SQ1kwQTZ4T0xnQUN0Vjc4VV8yTEtPNlZIbGpTZTVqazI4SkQyclF1N1HSAWZBVV95cUxQOHgxZHQwTXB5VDBzVVlOUWp0YnFmQ1BWcGRHVV9SckJ5TGhMUVp3Nk1PTmdxdzVETkk5clUxQkdUQzI2aWM2b3ViemdvNVVqUTRsWW9PbWxLaFB5cVYweUpSVDg3WkE?oc=5"
         }
       ]
     },
@@ -303,7 +303,7 @@
     },
     {
       "id": 13,
-      "keyword": "손 꼭 맞잡은 트럼프와 이",
+      "keyword": "트럼프, 이스라엘 새 총리",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -320,7 +320,7 @@
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "손 꼭 맞잡은 트럼프와 이스라엘 새 총리…트럼프 “그는 좋은 사람, 굉장히 강인한 인물”",
+          "title": "트럼프, 이스라엘 새 총리 손 꼭 잡고…“좋은 사람, 강인한 인물”",
           "meta": "네이버·뉴스 3위",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZEJiZUxTVU0tSXhIMlZ1VmtCbVVFTTFkMHJFSlViQTZFYWNBc1E0NjRnNU5oNUpFRTg1NzVXcEdrbDVCVS03MFhaelBhOFhfRXVNNHFwMTZWNXQxV2lobW5jMVAxRnRQdGh1dGhsNTBZRUVKYWpVQXRkbkNQNGM3TUpn?oc=5"
         }
@@ -353,7 +353,7 @@
     },
     {
       "id": 15,
-      "keyword": "충남 서천 동쪽서 규모 3",
+      "keyword": "사찰 함께 찾은 정청래·최",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5NdTNwRThEbWl3bUhBMUlkcXJhUWljUHVqZ3Q5eHpQeDdoeFV6ZWJHTnZieTRSa09FNGxhb3lfaUJ4NGpuUXBkOHk1aWt3RUVHZDhPUEN4dVdpSVExMTJKdzdwU05DVG02Rmt5QVNKMEI4S0lu?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9LMVZWWXZvUXdWangySEhhYmFjcnNlQmJ5U1hwRTlHZWVPcHBGdFQ4RTA0WXlKb0VUVFlaUnVqSENTZlpMNnJrSW93bG1Qd2libndHNTJwLW5NOTFHb0xDakxyRG9Ia2k1aXpLRmppZW1DQkFp?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "충남 서천 동쪽서 규모 3.6 지진…기상청 \"일부 피해 가능성\"",
+          "title": "사찰 함께 찾은 정청래·최민희 “마음을 다잡고 왔다”",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5NdTNwRThEbWl3bUhBMUlkcXJhUWljUHVqZ3Q5eHpQeDdoeFV6ZWJHTnZieTRSa09FNGxhb3lfaUJ4NGpuUXBkOHk1aWt3RUVHZDhPUEN4dVdpSVExMTJKdzdwU05DVG02Rmt5QVNKMEI4S0lu?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9LMVZWWXZvUXdWangySEhhYmFjcnNlQmJ5U1hwRTlHZWVPcHBGdFQ4RTA0WXlKb0VUVFlaUnVqSENTZlpMNnJrSW93bG1Qd2libndHNTJwLW5NOTFHb0xDakxyRG9Ia2k1aXpLRmppZW1DQkFp?oc=5"
         }
       ]
     }
