@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-23 05:08:04",
+  "updated_at": "2026-12-23 05:53:27",
   "trends": [
     {
       "id": 1,
-      "keyword": "전남대",
+      "keyword": "김용빈",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%A0%84%EB%82%A8%EB%8C%80"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%9A%A9%EB%B9%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "전남대",
+          "title": "김용빈",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%A0%84%EB%82%A8%EB%8C%80"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%9A%A9%EB%B9%88"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "뮤즈",
+      "keyword": "부산일보",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%AE%A4%EC%A6%88"
+          "url": "https://www.google.com/search?q=%EB%B6%80%EC%82%B0%EC%9D%BC%EB%B3%B4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "뮤즈",
+          "title": "부산일보",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%AE%A4%EC%A6%88"
+          "url": "https://www.google.com/search?q=%EB%B6%80%EC%82%B0%EC%9D%BC%EB%B3%B4"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "김문수",
+      "keyword": "충남혁신도시",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EB%AC%B8%EC%88%98"
+          "url": "https://www.google.com/search?q=%EC%B6%A9%EB%82%A8%ED%98%81%EC%8B%A0%EB%8F%84%EC%8B%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "김문수",
+          "title": "충남혁신도시",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EB%AC%B8%EC%88%98"
+          "url": "https://www.google.com/search?q=%EC%B6%A9%EB%82%A8%ED%98%81%EC%8B%A0%EB%8F%84%EC%8B%9C"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "신상진",
+      "keyword": "김주원",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%8B%A0%EC%83%81%EC%A7%84"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%A3%BC%EC%9B%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "신상진",
+          "title": "김주원",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%8B%A0%EC%83%81%EC%A7%84"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%A3%BC%EC%9B%90"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "트로트",
+      "keyword": "경남신문",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%ED%8A%B8%EB%A1%9C%ED%8A%B8"
+          "url": "https://www.google.com/search?q=%EA%B2%BD%EB%82%A8%EC%8B%A0%EB%AC%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "트로트",
+          "title": "경남신문",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%ED%8A%B8%EB%A1%9C%ED%8A%B8"
+          "url": "https://www.google.com/search?q=%EA%B2%BD%EB%82%A8%EC%8B%A0%EB%AC%B8"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "토트넘 홋스퍼 fc",
+      "keyword": "에어서울",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%ED%86%A0%ED%8A%B8%EB%84%98%20%ED%99%8B%EC%8A%A4%ED%8D%BC%20fc"
+          "url": "https://www.google.com/search?q=%EC%97%90%EC%96%B4%EC%84%9C%EC%9A%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "토트넘 홋스퍼 fc",
+          "title": "에어서울",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%ED%86%A0%ED%8A%B8%EB%84%98%20%ED%99%8B%EC%8A%A4%ED%8D%BC%20fc"
+          "url": "https://www.google.com/search?q=%EC%97%90%EC%96%B4%EC%84%9C%EC%9A%B8"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "문재인",
+      "keyword": "범죄",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%AC%B8%EC%9E%AC%EC%9D%B8"
+          "url": "https://www.google.com/search?q=%EB%B2%94%EC%A3%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "문재인",
+          "title": "범죄",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%AC%B8%EC%9E%AC%EC%9D%B8"
+          "url": "https://www.google.com/search?q=%EB%B2%94%EC%A3%84"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "삼전닉스",
+      "keyword": "안경",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EC%95%88%EA%B2%BD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "삼전닉스",
+          "title": "안경",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EC%95%88%EA%B2%BD"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "이재용",
+      "keyword": "전남대",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%9E%AC%EC%9A%A9"
+          "url": "https://www.google.com/search?q=%EC%A0%84%EB%82%A8%EB%8C%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "이재용",
+          "title": "전남대",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%9E%AC%EC%9A%A9"
+          "url": "https://www.google.com/search?q=%EC%A0%84%EB%82%A8%EB%8C%80"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "전북 현대 모터스 fc",
+      "keyword": "뮤즈",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%A0%84%EB%B6%81%20%ED%98%84%EB%8C%80%20%EB%AA%A8%ED%84%B0%EC%8A%A4%20fc"
+          "url": "https://www.google.com/search?q=%EB%AE%A4%EC%A6%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "전북 현대 모터스 fc",
+          "title": "뮤즈",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%A0%84%EB%B6%81%20%ED%98%84%EB%8C%80%20%EB%AA%A8%ED%84%B0%EC%8A%A4%20fc"
+          "url": "https://www.google.com/search?q=%EB%AE%A4%EC%A6%88"
         }
       ]
     },
@@ -278,7 +278,7 @@
     },
     {
       "id": 12,
-      "keyword": "이재명 대통령 지지율 28",
+      "keyword": "총학 공동행동, 김민석 안",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5iMWtzUHZMemc4eDhHU1hzTEp6ZlNTMHRoS2NKMFlsM1dvQVYtdHBId1M0bGRvN01DY2tZYy1RWVkwWHhFSkptb3c3aEZRQ2I3RVlJMlRvSlJEdFBURS12NGtibGVva1lzMmZkUGJ3dzMwQ3U3akdzRTlB0gF6QVVfeXFMTjBZMF9hU2JUeUJWVlI0LXZ2SVI0Vmk0TnZZOXVPdW00QkhHU2pnSHppT1o3RUwyZVJzVnlCU0dQUUxzUjJSSkptQWtuOUU4Umw4dTc5RjVEN2pQTXNCeFBmZDlKeHd5b3NUV0h6WkRTQWZubm1fV0RGcFE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE42anF4YlFSc3NWdmM4bXRRdEt4a0c1WENiX2FQTWNndzJ5bWFhSzJUZk5TWUdGVkhnNEVlcTdCRUR6VTdndEV1VzdBSEI4LUVjYmlrTGc3ZGZ0QVlQTGFhc2RYRERWUTVKRzJJaFIxRFdabFVyTEVF0gFmQVVfeXFMT3F4dEM0T3NlSUlFMjRBaFc1dktTT3k0cUFVZFg3SDdZZnRicVpNc051aVdleDhoU1dBcHhhb2wyaEJpVi1QZVlmZ003NDZlTHlPbWZUQ3NQMXFrbU1ZeTBkaVQwYVdn?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "이재명 대통령 지지율 28.1%‥2주 전보다 10%p 가까이 하락 [KSOI]",
+          "title": "총학 공동행동, 김민석 안 만난다…金 “독자 집회 뜻 존중”",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5iMWtzUHZMemc4eDhHU1hzTEp6ZlNTMHRoS2NKMFlsM1dvQVYtdHBId1M0bGRvN01DY2tZYy1RWVkwWHhFSkptb3c3aEZRQ2I3RVlJMlRvSlJEdFBURS12NGtibGVva1lzMmZkUGJ3dzMwQ3U3akdzRTlB0gF6QVVfeXFMTjBZMF9hU2JUeUJWVlI0LXZ2SVI0Vmk0TnZZOXVPdW00QkhHU2pnSHppT1o3RUwyZVJzVnlCU0dQUUxzUjJSSkptQWtuOUU4Umw4dTc5RjVEN2pQTXNCeFBmZDlKeHd5b3NUV0h6WkRTQWZubm1fV0RGcFE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE42anF4YlFSc3NWdmM4bXRRdEt4a0c1WENiX2FQTWNndzJ5bWFhSzJUZk5TWUdGVkhnNEVlcTdCRUR6VTdndEV1VzdBSEI4LUVjYmlrTGc3ZGZ0QVlQTGFhc2RYRERWUTVKRzJJaFIxRFdabFVyTEVF0gFmQVVfeXFMT3F4dEM0T3NlSUlFMjRBaFc1dktTT3k0cUFVZFg3SDdZZnRicVpNc051aVdleDhoU1dBcHhhb2wyaEJpVi1QZVlmZ003NDZlTHlPbWZUQ3NQMXFrbU1ZeTBkaVQwYVdn?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "최고위원 박탈당한 최민희‥",
+      "keyword": "이재명 대통령 지지율 28",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0xcEN4R1JSRTVtWGt2TWNuSG1yalItTzNuQ2c1VUk2a0d6eFpQeFo3dzhvNm1IelZhWTByTm5YaXc3S0dWT25VWDc0S1pfREVqWndta0hiUVBBOUJkUFFwZTduQXJVek5KTER3VWJ4R3JFRlhwNzUtcGJ30gF6QVVfeXFMTjRCZnFWYnVtTU5lR2U5UGlEbVctLWRBWHZYazFLNTF0d2VvbWVXWG5KZzdlN3BVbFExUnJhdmMtNDUxNjUwazVDN00tLTNzYWlOU3g1d1hEckFBSXd5RFNxOEFIMUZobjZnb1BxbW9kMUxDMk9KUE81OHc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5iMWtzUHZMemc4eDhHU1hzTEp6ZlNTMHRoS2NKMFlsM1dvQVYtdHBId1M0bGRvN01DY2tZYy1RWVkwWHhFSkptb3c3aEZRQ2I3RVlJMlRvSlJEdFBURS12NGtibGVva1lzMmZkUGJ3dzMwQ3U3akdzRTlB0gF6QVVfeXFMTjBZMF9hU2JUeUJWVlI0LXZ2SVI0Vmk0TnZZOXVPdW00QkhHU2pnSHppT1o3RUwyZVJzVnlCU0dQUUxzUjJSSkptQWtuOUU4Umw4dTc5RjVEN2pQTXNCeFBmZDlKeHd5b3NUV0h6WkRTQWZubm1fV0RGcFE?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "최고위원 박탈당한 최민희‥친청계 \"그다음은 정청래·한민수냐\"",
+          "title": "이재명 대통령 지지율 28.1%‥2주 전보다 10%p 가까이 하락 [KSOI]",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0xcEN4R1JSRTVtWGt2TWNuSG1yalItTzNuQ2c1VUk2a0d6eFpQeFo3dzhvNm1IelZhWTByTm5YaXc3S0dWT25VWDc0S1pfREVqWndta0hiUVBBOUJkUFFwZTduQXJVek5KTER3VWJ4R3JFRlhwNzUtcGJ30gF6QVVfeXFMTjRCZnFWYnVtTU5lR2U5UGlEbVctLWRBWHZYazFLNTF0d2VvbWVXWG5KZzdlN3BVbFExUnJhdmMtNDUxNjUwazVDN00tLTNzYWlOU3g1d1hEckFBSXd5RFNxOEFIMUZobjZnb1BxbW9kMUxDMk9KUE81OHc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5iMWtzUHZMemc4eDhHU1hzTEp6ZlNTMHRoS2NKMFlsM1dvQVYtdHBId1M0bGRvN01DY2tZYy1RWVkwWHhFSkptb3c3aEZRQ2I3RVlJMlRvSlJEdFBURS12NGtibGVva1lzMmZkUGJ3dzMwQ3U3akdzRTlB0gF6QVVfeXFMTjBZMF9hU2JUeUJWVlI0LXZ2SVI0Vmk0TnZZOXVPdW00QkhHU2pnSHppT1o3RUwyZVJzVnlCU0dQUUxzUjJSSkptQWtuOUU4Umw4dTc5RjVEN2pQTXNCeFBmZDlKeHd5b3NUV0h6WkRTQWZubm1fV0RGcFE?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "대법관 의견은 확인 안 한",
+      "keyword": "최고위원 박탈당한 최민희‥",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQREREeDdlcDRPWUZnVFBfUzZBSGpCLXd4TzJsdFZRNVpxcDd6VGdLeF9JUEQtUG5hRU1jQ21BTFRQbmZ5Vm4xZ3l2YTBsSGVDT2JPZGZnMXpGd28zWmJQbWlKZ0VWYWR6SE92Qjdib3Q5MzVWZDIzdXFieXF4OE4zU1lJTjdmUXM?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0xcEN4R1JSRTVtWGt2TWNuSG1yalItTzNuQ2c1VUk2a0d6eFpQeFo3dzhvNm1IelZhWTByTm5YaXc3S0dWT25VWDc0S1pfREVqWndta0hiUVBBOUJkUFFwZTduQXJVek5KTER3VWJ4R3JFRlhwNzUtcGJ30gF6QVVfeXFMTjRCZnFWYnVtTU5lR2U5UGlEbVctLWRBWHZYazFLNTF0d2VvbWVXWG5KZzdlN3BVbFExUnJhdmMtNDUxNjUwazVDN00tLTNzYWlOU3g1d1hEckFBSXd5RFNxOEFIMUZobjZnb1BxbW9kMUxDMk9KUE81OHc?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "대법관 의견은 확인 안 한다더니… 오경미에 \"합의에 이의 제기했나\" 묻겠다는 국회",
+          "title": "최고위원 박탈당한 최민희‥친청계 \"그다음은 정청래·한민수냐\"",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQREREeDdlcDRPWUZnVFBfUzZBSGpCLXd4TzJsdFZRNVpxcDd6VGdLeF9JUEQtUG5hRU1jQ21BTFRQbmZ5Vm4xZ3l2YTBsSGVDT2JPZGZnMXpGd28zWmJQbWlKZ0VWYWR6SE92Qjdib3Q5MzVWZDIzdXFieXF4OE4zU1lJTjdmUXM?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0xcEN4R1JSRTVtWGt2TWNuSG1yalItTzNuQ2c1VUk2a0d6eFpQeFo3dzhvNm1IelZhWTByTm5YaXc3S0dWT25VWDc0S1pfREVqWndta0hiUVBBOUJkUFFwZTduQXJVek5KTER3VWJ4R3JFRlhwNzUtcGJ30gF6QVVfeXFMTjRCZnFWYnVtTU5lR2U5UGlEbVctLWRBWHZYazFLNTF0d2VvbWVXWG5KZzdlN3BVbFExUnJhdmMtNDUxNjUwazVDN00tLTNzYWlOU3g1d1hEckFBSXd5RFNxOEFIMUZobjZnb1BxbW9kMUxDMk9KUE81OHc?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "23시 58분, 충남 서천",
+      "keyword": "조희대 측 \"한 나라의 최",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Rd0dGVFFuR3ZEejRKX2Vnb280Vm1kbkN5TEZBMnN4SEp6SU1vNkUyWE9pbTN2ZDN3Wno0bDVQSUkyUWhtcFJac2U4b2RRLVV0Y2pOWUZkeG5pc1k?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTnJqOGcwSmdEclhBLWtDQjBueVIyZzdJa1FJMFE5S1FsaGpRQ05saXdGT1ZESGVJOGlQbUVlYlRMdzFpaWdRbUtxOWVFekF3WjhicXhJOGRudFdQbk1nZzFmUnBMWXh5SHljTzVMSlVCNkQ2UUFRbVhhMDZPa09hVGQ1Si02RlE?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "23시 58분, 충남 서천군 규모 3.6 지진",
+          "title": "조희대 측 \"한 나라의 최고 법관, 법정에서 공개 신문...그 자체로 부적절\"",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Rd0dGVFFuR3ZEejRKX2Vnb280Vm1kbkN5TEZBMnN4SEp6SU1vNkUyWE9pbTN2ZDN3Wno0bDVQSUkyUWhtcFJac2U4b2RRLVV0Y2pOWUZkeG5pc1k?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTnJqOGcwSmdEclhBLWtDQjBueVIyZzdJa1FJMFE5S1FsaGpRQ05saXdGT1ZESGVJOGlQbUVlYlRMdzFpaWdRbUtxOWVFekF3WjhicXhJOGRudFdQbk1nZzFmUnBMWXh5SHljTzVMSlVCNkQ2UUFRbVhhMDZPa09hVGQ1Si02RlE?oc=5"
         }
       ]
     }
