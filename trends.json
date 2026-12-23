@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-23 02:32:01",
+  "updated_at": "2026-12-23 03:21:55",
   "trends": [
     {
       "id": 1,
-      "keyword": "원자력",
+      "keyword": "구축함",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%9B%90%EC%9E%90%EB%A0%A5"
+          "url": "https://www.google.com/search?q=%EA%B5%AC%EC%B6%95%ED%95%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "원자력",
+          "title": "구축함",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%9B%90%EC%9E%90%EB%A0%A5"
+          "url": "https://www.google.com/search?q=%EA%B5%AC%EC%B6%95%ED%95%A8"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "카를로스 카라스코",
+      "keyword": "clint eastwood",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%B9%B4%EB%A5%BC%EB%A1%9C%EC%8A%A4%20%EC%B9%B4%EB%9D%BC%EC%8A%A4%EC%BD%94"
+          "url": "https://www.google.com/search?q=clint%20eastwood"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "카를로스 카라스코",
+          "title": "clint eastwood",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%B9%B4%EB%A5%BC%EB%A1%9C%EC%8A%A4%20%EC%B9%B4%EB%9D%BC%EC%8A%A4%EC%BD%94"
+          "url": "https://www.google.com/search?q=clint%20eastwood"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "헌법",
+      "keyword": "클린트 이스트우드",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%ED%97%8C%EB%B2%95"
+          "url": "https://www.google.com/search?q=%ED%81%B4%EB%A6%B0%ED%8A%B8%20%EC%9D%B4%EC%8A%A4%ED%8A%B8%EC%9A%B0%EB%93%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "헌법",
+          "title": "클린트 이스트우드",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%ED%97%8C%EB%B2%95"
+          "url": "https://www.google.com/search?q=%ED%81%B4%EB%A6%B0%ED%8A%B8%20%EC%9D%B4%EC%8A%A4%ED%8A%B8%EC%9A%B0%EB%93%9C"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "박유천",
+      "keyword": "롯데리아",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%B0%95%EC%9C%A0%EC%B2%9C"
+          "url": "https://www.google.com/search?q=%EB%A1%AF%EB%8D%B0%EB%A6%AC%EC%95%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "박유천",
+          "title": "롯데리아",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%B0%95%EC%9C%A0%EC%B2%9C"
+          "url": "https://www.google.com/search?q=%EB%A1%AF%EB%8D%B0%EB%A6%AC%EC%95%84"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "정동영",
+      "keyword": "사관학교",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%A0%95%EB%8F%99%EC%98%81"
+          "url": "https://www.google.com/search?q=%EC%82%AC%EA%B4%80%ED%95%99%EA%B5%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "정동영",
+          "title": "사관학교",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%A0%95%EB%8F%99%EC%98%81"
+          "url": "https://www.google.com/search?q=%EC%82%AC%EA%B4%80%ED%95%99%EA%B5%90"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "청년미래적금",
+      "keyword": "페어차일드",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%B2%AD%EB%85%84%EB%AF%B8%EB%9E%98%EC%A0%81%EA%B8%88"
+          "url": "https://www.google.com/search?q=%ED%8E%98%EC%96%B4%EC%B0%A8%EC%9D%BC%EB%93%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "청년미래적금",
+          "title": "페어차일드",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%B2%AD%EB%85%84%EB%AF%B8%EB%9E%98%EC%A0%81%EA%B8%88"
+          "url": "https://www.google.com/search?q=%ED%8E%98%EC%96%B4%EC%B0%A8%EC%9D%BC%EB%93%9C"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "케이크",
+      "keyword": "카를로스 카라스코",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%BC%80%EC%9D%B4%ED%81%AC"
+          "url": "https://www.google.com/search?q=%EC%B9%B4%EB%A5%BC%EB%A1%9C%EC%8A%A4%20%EC%B9%B4%EB%9D%BC%EC%8A%A4%EC%BD%94"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "케이크",
+          "title": "카를로스 카라스코",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%BC%80%EC%9D%B4%ED%81%AC"
+          "url": "https://www.google.com/search?q=%EC%B9%B4%EB%A5%BC%EB%A1%9C%EC%8A%A4%20%EC%B9%B4%EB%9D%BC%EC%8A%A4%EC%BD%94"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "계약직",
+      "keyword": "원자력",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EA%B3%84%EC%95%BD%EC%A7%81"
+          "url": "https://www.google.com/search?q=%EC%9B%90%EC%9E%90%EB%A0%A5"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "계약직",
+          "title": "원자력",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EA%B3%84%EC%95%BD%EC%A7%81"
+          "url": "https://www.google.com/search?q=%EC%9B%90%EC%9E%90%EB%A0%A5"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "성리",
+      "keyword": "헌법",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%84%B1%EB%A6%AC"
+          "url": "https://www.google.com/search?q=%ED%97%8C%EB%B2%95"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "성리",
+          "title": "헌법",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%84%B1%EB%A6%AC"
+          "url": "https://www.google.com/search?q=%ED%97%8C%EB%B2%95"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "히샬리송",
+      "keyword": "박유천",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%ED%9E%88%EC%83%AC%EB%A6%AC%EC%86%A1"
+          "url": "https://www.google.com/search?q=%EB%B0%95%EC%9C%A0%EC%B2%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "히샬리송",
+          "title": "박유천",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%ED%9E%88%EC%83%AC%EB%A6%AC%EC%86%A1"
+          "url": "https://www.google.com/search?q=%EB%B0%95%EC%9C%A0%EC%B2%9C"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "서울대·서강대·경희대·단국",
+      "keyword": "이 대통령 국정운영 긍정 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMdEFJU0hUT0FTdnE5Sm5MRU5YcW1mMkhzV20tSTE1dmRkTm9rWTZtRjF6YkF0TlphWmd2eTY3Tmh3SUdTNDBQWEdRbW1DYkVod2JBeVMtZVNIQdIBX0FVX3lxTE04bkd6cnBOUVVXS3FDcmMteWRNeUtNUE5zOVNCTEFreThCYkpOOXM4MFBiSE41ckNFdVdKRi1WdzE3Ty1TdVZLNkFDSHl6X0VNTzAyQy01YkdranpGNHdR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBfNko0ZWotT3dYWXh4c0NvRklSM0FLS2FJMUhfVExHUE53RVlPNlEwZ01nSXJQSjZDSUVkZU95U05wcHM0eHFfTkpIOFlaT2ZIZWdwRFNRVFNsODlMcFhUdERvOVNTNU5zcDF6QmVyc2VldzBf?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "서울대·서강대·경희대·단국대·이대, 조희대 탄핵소추 규탄 결의",
+          "title": "이 대통령 국정운영 긍정 평가 28.1%…2주 새 9.6%p 급락 [KSOI]",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMdEFJU0hUT0FTdnE5Sm5MRU5YcW1mMkhzV20tSTE1dmRkTm9rWTZtRjF6YkF0TlphWmd2eTY3Tmh3SUdTNDBQWEdRbW1DYkVod2JBeVMtZVNIQdIBX0FVX3lxTE04bkd6cnBOUVVXS3FDcmMteWRNeUtNUE5zOVNCTEFreThCYkpOOXM4MFBiSE41ckNFdVdKRi1WdzE3Ty1TdVZLNkFDSHl6X0VNTzAyQy01YkdranpGNHdR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBfNko0ZWotT3dYWXh4c0NvRklSM0FLS2FJMUhfVExHUE53RVlPNlEwZ01nSXJQSjZDSUVkZU95U05wcHM0eHFfTkpIOFlaT2ZIZWdwRFNRVFNsODlMcFhUdERvOVNTNU5zcDF6QmVyc2VldzBf?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "조희대 측 \"한 나라의 최",
+      "keyword": "서울대·서강대·경희대·단국",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTnJqOGcwSmdEclhBLWtDQjBueVIyZzdJa1FJMFE5S1FsaGpRQ05saXdGT1ZESGVJOGlQbUVlYlRMdzFpaWdRbUtxOWVFekF3WjhicXhJOGRudFdQbk1nZzFmUnBMWXh5SHljTzVMSlVCNkQ2UUFRbVhhMDZPa09hVGQ1Si02RlE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMdEFJU0hUT0FTdnE5Sm5MRU5YcW1mMkhzV20tSTE1dmRkTm9rWTZtRjF6YkF0TlphWmd2eTY3Tmh3SUdTNDBQWEdRbW1DYkVod2JBeVMtZVNIQdIBX0FVX3lxTE04bkd6cnBOUVVXS3FDcmMteWRNeUtNUE5zOVNCTEFreThCYkpOOXM4MFBiSE41ckNFdVdKRi1WdzE3Ty1TdVZLNkFDSHl6X0VNTzAyQy01YkdranpGNHdR?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "조희대 측 \"한 나라의 최고 법관, 법정에서 공개 신문...그 자체로 부적절\"",
+          "title": "서울대·서강대·경희대·단국대·이대, 조희대 탄핵소추 규탄 결의",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTnJqOGcwSmdEclhBLWtDQjBueVIyZzdJa1FJMFE5S1FsaGpRQ05saXdGT1ZESGVJOGlQbUVlYlRMdzFpaWdRbUtxOWVFekF3WjhicXhJOGRudFdQbk1nZzFmUnBMWXh5SHljTzVMSlVCNkQ2UUFRbVhhMDZPa09hVGQ1Si02RlE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMdEFJU0hUT0FTdnE5Sm5MRU5YcW1mMkhzV20tSTE1dmRkTm9rWTZtRjF6YkF0TlphWmd2eTY3Tmh3SUdTNDBQWEdRbW1DYkVod2JBeVMtZVNIQdIBX0FVX3lxTE04bkd6cnBOUVVXS3FDcmMteWRNeUtNUE5zOVNCTEFreThCYkpOOXM4MFBiSE41ckNFdVdKRi1WdzE3Ty1TdVZLNkFDSHl6X0VNTzAyQy01YkdranpGNHdR?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "“탄핵 철회” 말 나오자 ",
+      "keyword": "조희대 측 \"한 나라의 최",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBBcmQzRXIxSW9kVlF3enNOazFlSWI2VjdUZkdPN1BUVjV1SkxnLW1qRDR6d1pLT1UzcVprdzVDdkRNTkEwMmFBNHVoOG04ZXl1ZWJsbXdpd19UVENBcXFSelIyMmlsNEtGOG5IS09UdzQyYjZK?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTnJqOGcwSmdEclhBLWtDQjBueVIyZzdJa1FJMFE5S1FsaGpRQ05saXdGT1ZESGVJOGlQbUVlYlRMdzFpaWdRbUtxOWVFekF3WjhicXhJOGRudFdQbk1nZzFmUnBMWXh5SHljTzVMSlVCNkQ2UUFRbVhhMDZPa09hVGQ1Si02RlE?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "“탄핵 철회” 말 나오자 “그만하라” 제지…‘중구난방’ 민주당",
+          "title": "조희대 측 \"한 나라의 최고 법관, 법정에서 공개 신문...그 자체로 부적절\"",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBBcmQzRXIxSW9kVlF3enNOazFlSWI2VjdUZkdPN1BUVjV1SkxnLW1qRDR6d1pLT1UzcVprdzVDdkRNTkEwMmFBNHVoOG04ZXl1ZWJsbXdpd19UVENBcXFSelIyMmlsNEtGOG5IS09UdzQyYjZK?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTnJqOGcwSmdEclhBLWtDQjBueVIyZzdJa1FJMFE5S1FsaGpRQ05saXdGT1ZESGVJOGlQbUVlYlRMdzFpaWdRbUtxOWVFekF3WjhicXhJOGRudFdQbk1nZzFmUnBMWXh5SHljTzVMSlVCNkQ2UUFRbVhhMDZPa09hVGQ1Si02RlE?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "사찰 함께 찾은 정청래·최",
+      "keyword": "23시 58분, 충남 서천",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9LMVZWWXZvUXdWangySEhhYmFjcnNlQmJ5U1hwRTlHZWVPcHBGdFQ4RTA0WXlKb0VUVFlaUnVqSENTZlpMNnJrSW93bG1Qd2libndHNTJwLW5NOTFHb0xDakxyRG9Ia2k1aXpLRmppZW1DQkFp?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Rd0dGVFFuR3ZEejRKX2Vnb280Vm1kbkN5TEZBMnN4SEp6SU1vNkUyWE9pbTN2ZDN3Wno0bDVQSUkyUWhtcFJac2U4b2RRLVV0Y2pOWUZkeG5pc1k?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "사찰 함께 찾은 정청래·최민희 “마음을 다잡고 왔다”",
+          "title": "23시 58분, 충남 서천군 규모 3.6 지진",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9LMVZWWXZvUXdWangySEhhYmFjcnNlQmJ5U1hwRTlHZWVPcHBGdFQ4RTA0WXlKb0VUVFlaUnVqSENTZlpMNnJrSW93bG1Qd2libndHNTJwLW5NOTFHb0xDakxyRG9Ia2k1aXpLRmppZW1DQkFp?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Rd0dGVFFuR3ZEejRKX2Vnb280Vm1kbkN5TEZBMnN4SEp6SU1vNkUyWE9pbTN2ZDN3Wno0bDVQSUkyUWhtcFJac2U4b2RRLVV0Y2pOWUZkeG5pc1k?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "고위공직자들 재산 공개..",
+      "keyword": "사찰 함께 찾은 정청래·최",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBHU1IxRE9DYk0zUVJ5YUlEV2J1LTNsNXhtZXRCT3I4dERVNXVkemhNQUFEb3JHb0RoY3U5SWo0MEdheFFQR2pORWNVb2JsS0NyTlh5MVViVjdrYmZtVEE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9LMVZWWXZvUXdWangySEhhYmFjcnNlQmJ5U1hwRTlHZWVPcHBGdFQ4RTA0WXlKb0VUVFlaUnVqSENTZlpMNnJrSW93bG1Qd2libndHNTJwLW5NOTFHb0xDakxyRG9Ia2k1aXpLRmppZW1DQkFp?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "고위공직자들 재산 공개...강상희 전기연구원장 '69억' 1위",
+          "title": "사찰 함께 찾은 정청래·최민희 “마음을 다잡고 왔다”",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBHU1IxRE9DYk0zUVJ5YUlEV2J1LTNsNXhtZXRCT3I4dERVNXVkemhNQUFEb3JHb0RoY3U5SWo0MEdheFFQR2pORWNVb2JsS0NyTlh5MVViVjdrYmZtVEE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9LMVZWWXZvUXdWangySEhhYmFjcnNlQmJ5U1hwRTlHZWVPcHBGdFQ4RTA0WXlKb0VUVFlaUnVqSENTZlpMNnJrSW93bG1Qd2libndHNTJwLW5NOTFHb0xDakxyRG9Ia2k1aXpLRmppZW1DQkFp?oc=5"
         }
       ]
     }
