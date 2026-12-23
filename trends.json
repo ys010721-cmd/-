@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-23 07:50:38",
+  "updated_at": "2026-12-23 08:42:48",
   "trends": [
     {
       "id": 1,
-      "keyword": "chuyển khoản",
+      "keyword": "닛케이 평균주가",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=chuy%E1%BB%83n%20kho%E1%BA%A3n"
+          "url": "https://www.google.com/search?q=%EB%8B%9B%EC%BC%80%EC%9D%B4%20%ED%8F%89%EA%B7%A0%EC%A3%BC%EA%B0%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "chuyển khoản",
+          "title": "닛케이 평균주가",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=chuy%E1%BB%83n%20kho%E1%BA%A3n"
+          "url": "https://www.google.com/search?q=%EB%8B%9B%EC%BC%80%EC%9D%B4%20%ED%8F%89%EA%B7%A0%EC%A3%BC%EA%B0%80"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "입원",
+      "keyword": "권한쟁의심판",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%9E%85%EC%9B%90"
+          "url": "https://www.google.com/search?q=%EA%B6%8C%ED%95%9C%EC%9F%81%EC%9D%98%EC%8B%AC%ED%8C%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "입원",
+          "title": "권한쟁의심판",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%9E%85%EC%9B%90"
+          "url": "https://www.google.com/search?q=%EA%B6%8C%ED%95%9C%EC%9F%81%EC%9D%98%EC%8B%AC%ED%8C%90"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "대통령",
+      "keyword": "강동윤",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%ED%86%B5%EB%A0%B9"
+          "url": "https://www.google.com/search?q=%EA%B0%95%EB%8F%99%EC%9C%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "대통령",
+          "title": "강동윤",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%ED%86%B5%EB%A0%B9"
+          "url": "https://www.google.com/search?q=%EA%B0%95%EB%8F%99%EC%9C%A4"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "충남 혁신 도시",
+      "keyword": "hd현대중공업",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%B6%A9%EB%82%A8%20%ED%98%81%EC%8B%A0%20%EB%8F%84%EC%8B%9C"
+          "url": "https://www.google.com/search?q=hd%ED%98%84%EB%8C%80%EC%A4%91%EA%B3%B5%EC%97%85"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "충남 혁신 도시",
+          "title": "hd현대중공업",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%B6%A9%EB%82%A8%20%ED%98%81%EC%8B%A0%20%EB%8F%84%EC%8B%9C"
+          "url": "https://www.google.com/search?q=hd%ED%98%84%EB%8C%80%EC%A4%91%EA%B3%B5%EC%97%85"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "김수현",
+      "keyword": "이부진",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%88%98%ED%98%84"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EB%B6%80%EC%A7%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "김수현",
+          "title": "이부진",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%88%98%ED%98%84"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EB%B6%80%EC%A7%84"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "그랜드 테프트 오토 vi",
+      "keyword": "chuyển khoản",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EA%B7%B8%EB%9E%9C%EB%93%9C%20%ED%85%8C%ED%94%84%ED%8A%B8%20%EC%98%A4%ED%86%A0%20vi"
+          "url": "https://www.google.com/search?q=chuy%E1%BB%83n%20kho%E1%BA%A3n"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "그랜드 테프트 오토 vi",
+          "title": "chuyển khoản",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EA%B7%B8%EB%9E%9C%EB%93%9C%20%ED%85%8C%ED%94%84%ED%8A%B8%20%EC%98%A4%ED%86%A0%20vi"
+          "url": "https://www.google.com/search?q=chuy%E1%BB%83n%20kho%E1%BA%A3n"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "파면",
+      "keyword": "입원",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%ED%8C%8C%EB%A9%B4"
+          "url": "https://www.google.com/search?q=%EC%9E%85%EC%9B%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "파면",
+          "title": "입원",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%ED%8C%8C%EB%A9%B4"
+          "url": "https://www.google.com/search?q=%EC%9E%85%EC%9B%90"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "한국은행 기준금리",
+      "keyword": "대통령",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%20%EA%B8%B0%EC%A4%80%EA%B8%88%EB%A6%AC"
+          "url": "https://www.google.com/search?q=%EB%8C%80%ED%86%B5%EB%A0%B9"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "한국은행 기준금리",
+          "title": "대통령",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%20%EA%B8%B0%EC%A4%80%EA%B8%88%EB%A6%AC"
+          "url": "https://www.google.com/search?q=%EB%8C%80%ED%86%B5%EB%A0%B9"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "군용 수송기",
+      "keyword": "충남 혁신 도시",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EA%B5%B0%EC%9A%A9%20%EC%88%98%EC%86%A1%EA%B8%B0"
+          "url": "https://www.google.com/search?q=%EC%B6%A9%EB%82%A8%20%ED%98%81%EC%8B%A0%20%EB%8F%84%EC%8B%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "군용 수송기",
+          "title": "충남 혁신 도시",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EA%B5%B0%EC%9A%A9%20%EC%88%98%EC%86%A1%EA%B8%B0"
+          "url": "https://www.google.com/search?q=%EC%B6%A9%EB%82%A8%20%ED%98%81%EC%8B%A0%20%EB%8F%84%EC%8B%9C"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "헌혈",
+      "keyword": "김수현",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%ED%97%8C%ED%98%88"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%88%98%ED%98%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "헌혈",
+          "title": "김수현",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%ED%97%8C%ED%98%88"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%88%98%ED%98%84"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "[속보] 헌재, 재판소원 ",
+      "keyword": "로이터 \"한국 학생운동, ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWnJDQjFuRUhVRi1WVTJsRGs3R3o2djNuNUJlYTFTY1RESmllSjlyY3VCMUktaGtCWHRaSWhLXzBuU0E1dDRsSmwyaGpNS01JQVFrSFlmVVcyMHZxR3dlWl85NTRRQm0ybjFQR2xtMGdiVEhZV2lkYlpma0NWY0d2OVFKaFUtREE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSHQycFdfeklOeFRINkZ0YkVCUFFrMDFyZk5YLVMzWmk2ZWhQdVJIVEhNLUhQdEtTTTN4dG1nZXpIeXI5NGIyenFYaEozYXBJOU5EbFFUd0NmUVJvamZCUXM2LXBQRTNDMVhodnlrbktWbEVHX19hZmNBbXlVN0ExVmNHVGdqVDdPd243aVZzM0R6LTcyUFlwdFpfSkI3UQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "[속보] 헌재, 재판소원 첫 인용 \"대법 심리불속행은 재판청구권 침해\"",
+          "title": "로이터 \"한국 학생운동, 역사적 고비마다 핵심 역할\"",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWnJDQjFuRUhVRi1WVTJsRGs3R3o2djNuNUJlYTFTY1RESmllSjlyY3VCMUktaGtCWHRaSWhLXzBuU0E1dDRsSmwyaGpNS01JQVFrSFlmVVcyMHZxR3dlWl85NTRRQm0ybjFQR2xtMGdiVEhZV2lkYlpma0NWY0d2OVFKaFUtREE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSHQycFdfeklOeFRINkZ0YkVCUFFrMDFyZk5YLVMzWmk2ZWhQdVJIVEhNLUhQdEtTTTN4dG1nZXpIeXI5NGIyenFYaEozYXBJOU5EbFFUd0NmUVJvamZCUXM2LXBQRTNDMVhodnlrbktWbEVHX19hZmNBbXlVN0ExVmNHVGdqVDdPd243aVZzM0R6LTcyUFlwdFpfSkI3UQ?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "오늘 저녁 ‘탄핵 소추 규",
+      "keyword": "[속보] 헌재, ‘대통령의",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1qd0FTQlJlRzRTR3VJQnJxbDJEVjJ2RmRNSDhuN1ktWjNjNHZ4VFF1czZxM3pnRmVNZkJ1M1RBMFA1bHpwa3BUMmZHWUlTVTBzTEhyRnRkRENmbjBGX1Q3M3NTVVhRZ3A0WFhoWS1tdExRZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5fQ0ZBMlJQakpGX3NRU0Z5S0llQ3dOdWVUTmg0V1MwNWUzT0o5NGstR3BUYUo4VkZVc1BGZzR2X2FZamtzMnBkaVRPcjZ4d1JCTTd3SEVkWTdmMzNGUmZnTnZHMXpaN0I2a2laMlY5Q2tLZw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "오늘 저녁 ‘탄핵 소추 규탄’ 대학생 총궐기…다리 건너 국회로",
+          "title": "[속보] 헌재, ‘대통령의 대법관 재제청 요구’ 관련 국힘 권한쟁의 각하",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1qd0FTQlJlRzRTR3VJQnJxbDJEVjJ2RmRNSDhuN1ktWjNjNHZ4VFF1czZxM3pnRmVNZkJ1M1RBMFA1bHpwa3BUMmZHWUlTVTBzTEhyRnRkRENmbjBGX1Q3M3NTVVhRZ3A0WFhoWS1tdExRZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5fQ0ZBMlJQakpGX3NRU0Z5S0llQ3dOdWVUTmg0V1MwNWUzT0o5NGstR3BUYUo4VkZVc1BGZzR2X2FZamtzMnBkaVRPcjZ4d1JCTTd3SEVkWTdmMzNGUmZnTnZHMXpaN0I2a2laMlY5Q2tLZw?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "민주당서 터져 나온 '탄핵",
+      "keyword": "헌재, 국회·조희대 측에 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,16 +313,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9wVDVsM2NXUVl2N3ZuNFRCcW5ybGZXOHNfTTVoX3RCVk9MTlZzQ3gtZ1J2aWtwQnB3aXNQMUtyX1N0UEFjaVllZ3ZoVVRyUjN1b3VHckJteEQ3SkRxdWl6aG9B?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wS2xoZDBUM3dCMkluNEl5UjlVYVMxMW5DeHduZ09YeVVJUUpkRDNIdFlzZzlXV3l3WVdsdmI2dFJMcW45NUxLUVpSMGdnanpYYjZ6QS1jdXN6d9IBX0FVX3lxTE10ZW82YnVadE9zU2xseFF4UnhvUk04OGtjLUdTYkc1M2l5dHZoNlkwM1pyQ3Z0UmFhZElaQnFlTy12M1FFRF9pcWZ4Y2NTZWljbW9kUTRaOGtQYm9kcGVN?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "민주당서 터져 나온 '탄핵 철회론'…\"출구 전략 물꼬\" vs \"단일대오 유지해야\" [박영환의 시사1번지]",
+          "title": "헌재, 국회·조희대 측에 “상대 주장에 대한 의견 28일까지 제출하라”",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9wVDVsM2NXUVl2N3ZuNFRCcW5ybGZXOHNfTTVoX3RCVk9MTlZzQ3gtZ1J2aWtwQnB3aXNQMUtyX1N0UEFjaVllZ3ZoVVRyUjN1b3VHckJteEQ3SkRxdWl6aG9B?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wS2xoZDBUM3dCMkluNEl5UjlVYVMxMW5DeHduZ09YeVVJUUpkRDNIdFlzZzlXV3l3WVdsdmI2dFJMcW45NUxLUVpSMGdnanpYYjZ6QS1jdXN6d9IBX0FVX3lxTE10ZW82YnVadE9zU2xseFF4UnhvUk04OGtjLUdTYkc1M2l5dHZoNlkwM1pyQ3Z0UmFhZElaQnFlTy12M1FFRF9pcWZ4Y2NTZWljbW9kUTRaOGtQYm9kcGVN?oc=5"
         }
       ]
     },
@@ -353,7 +353,7 @@
     },
     {
       "id": 15,
-      "keyword": "헌재, 국회·조희대 측에 ",
+      "keyword": "부실 기업 구조조정 한시름",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wS2xoZDBUM3dCMkluNEl5UjlVYVMxMW5DeHduZ09YeVVJUUpkRDNIdFlzZzlXV3l3WVdsdmI2dFJMcW45NUxLUVpSMGdnanpYYjZ6QS1jdXN6d9IBX0FVX3lxTE10ZW82YnVadE9zU2xseFF4UnhvUk04OGtjLUdTYkc1M2l5dHZoNlkwM1pyQ3Z0UmFhZElaQnFlTy12M1FFRF9pcWZ4Y2NTZWljbW9kUTRaOGtQYm9kcGVN?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR1loZHFRWmxjVkxTbnZmNDJQRDZtdFlHZVpzcG9oT0I0QzBObUJWTlhQZDJfWkFtTzdxcnRhem8zZEwtYWtaRks4SE8wZlNzVEtid1hyVll5LU1aOWlKRGotYWNpaFUzMDBxXy1iT21sYUFORUhrTUNiMUstTU9wNVk3MnBNUWE2dUNNUE1n?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "헌재, 국회·조희대 측에 “상대 주장에 대한 의견 28일까지 제출하라”",
+          "title": "부실 기업 구조조정 한시름 덜었다…워크아웃제 4년 연장안 국회 문턱 넘어",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9wS2xoZDBUM3dCMkluNEl5UjlVYVMxMW5DeHduZ09YeVVJUUpkRDNIdFlzZzlXV3l3WVdsdmI2dFJMcW45NUxLUVpSMGdnanpYYjZ6QS1jdXN6d9IBX0FVX3lxTE10ZW82YnVadE9zU2xseFF4UnhvUk04OGtjLUdTYkc1M2l5dHZoNlkwM1pyQ3Z0UmFhZElaQnFlTy12M1FFRF9pcWZ4Y2NTZWljbW9kUTRaOGtQYm9kcGVN?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR1loZHFRWmxjVkxTbnZmNDJQRDZtdFlHZVpzcG9oT0I0QzBObUJWTlhQZDJfWkFtTzdxcnRhem8zZEwtYWtaRks4SE8wZlNzVEtid1hyVll5LU1aOWlKRGotYWNpaFUzMDBxXy1iT21sYUFORUhrTUNiMUstTU9wNVk3MnBNUWE2dUNNUE1n?oc=5"
         }
       ]
     }
