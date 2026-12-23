@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-23 12:26:26",
+  "updated_at": "2026-12-23 13:30:35",
   "trends": [
     {
       "id": 1,
-      "keyword": "파운드리",
+      "keyword": "괴산사랑",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%ED%8C%8C%EC%9A%B4%EB%93%9C%EB%A6%AC"
+          "url": "https://www.google.com/search?q=%EA%B4%B4%EC%82%B0%EC%82%AC%EB%9E%91"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "파운드리",
+          "title": "괴산사랑",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%ED%8C%8C%EC%9A%B4%EB%93%9C%EB%A6%AC"
+          "url": "https://www.google.com/search?q=%EA%B4%B4%EC%82%B0%EC%82%AC%EB%9E%91"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "괴산군수",
+      "keyword": "서현숙",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EA%B4%B4%EC%82%B0%EA%B5%B0%EC%88%98"
+          "url": "https://www.google.com/search?q=%EC%84%9C%ED%98%84%EC%88%99"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "괴산군수",
+          "title": "서현숙",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EA%B4%B4%EC%82%B0%EA%B5%B0%EC%88%98"
+          "url": "https://www.google.com/search?q=%EC%84%9C%ED%98%84%EC%88%99"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "대탈출",
+      "keyword": "persib bandung",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%ED%83%88%EC%B6%9C"
+          "url": "https://www.google.com/search?q=persib%20bandung%20vs%20bhayangkara%20fc"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "대탈출",
+          "title": "persib bandung vs bhayangkara fc",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%ED%83%88%EC%B6%9C"
+          "url": "https://www.google.com/search?q=persib%20bandung%20vs%20bhayangkara%20fc"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "kg모빌리티",
+      "keyword": "김연경",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=kg%EB%AA%A8%EB%B9%8C%EB%A6%AC%ED%8B%B0"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%97%B0%EA%B2%BD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "kg모빌리티",
+          "title": "김연경",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=kg%EB%AA%A8%EB%B9%8C%EB%A6%AC%ED%8B%B0"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%97%B0%EA%B2%BD"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "윤정수",
+      "keyword": "파운드리",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%9C%A4%EC%A0%95%EC%88%98"
+          "url": "https://www.google.com/search?q=%ED%8C%8C%EC%9A%B4%EB%93%9C%EB%A6%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "윤정수",
+          "title": "파운드리",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%9C%A4%EC%A0%95%EC%88%98"
+          "url": "https://www.google.com/search?q=%ED%8C%8C%EC%9A%B4%EB%93%9C%EB%A6%AC"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "목사",
+      "keyword": "괴산군수",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%AA%A9%EC%82%AC"
+          "url": "https://www.google.com/search?q=%EA%B4%B4%EC%82%B0%EA%B5%B0%EC%88%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "목사",
+          "title": "괴산군수",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%AA%A9%EC%82%AC"
+          "url": "https://www.google.com/search?q=%EA%B4%B4%EC%82%B0%EA%B5%B0%EC%88%98"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "고양 소노 대 대구 한국가",
+      "keyword": "대탈출",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B3%A0%EC%96%91%20%EC%86%8C%EB%85%B8%20%EB%8C%80%20%EB%8C%80%EA%B5%AC%20%ED%95%9C%EA%B5%AD%EA%B0%80%EC%8A%A4%EA%B3%B5%EC%82%AC"
+          "url": "https://www.google.com/search?q=%EB%8C%80%ED%83%88%EC%B6%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "고양 소노 대 대구 한국가스공사",
+          "title": "대탈출",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B3%A0%EC%96%91%20%EC%86%8C%EB%85%B8%20%EB%8C%80%20%EB%8C%80%EA%B5%AC%20%ED%95%9C%EA%B5%AD%EA%B0%80%EC%8A%A4%EA%B3%B5%EC%82%AC"
+          "url": "https://www.google.com/search?q=%EB%8C%80%ED%83%88%EC%B6%9C"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "중앙그룹",
+      "keyword": "kg모빌리티",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%A4%91%EC%95%99%EA%B7%B8%EB%A3%B9"
+          "url": "https://www.google.com/search?q=kg%EB%AA%A8%EB%B9%8C%EB%A6%AC%ED%8B%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "중앙그룹",
+          "title": "kg모빌리티",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%A4%91%EC%95%99%EA%B7%B8%EB%A3%B9"
+          "url": "https://www.google.com/search?q=kg%EB%AA%A8%EB%B9%8C%EB%A6%AC%ED%8B%B0"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "이재 시",
+      "keyword": "윤정수",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%9E%AC%20%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EC%9C%A4%EC%A0%95%EC%88%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "이재 시",
+          "title": "윤정수",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%9E%AC%20%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EC%9C%A4%EC%A0%95%EC%88%98"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "휴머노이드 로봇",
+      "keyword": "목사",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%ED%9C%B4%EB%A8%B8%EB%85%B8%EC%9D%B4%EB%93%9C%20%EB%A1%9C%EB%B4%87"
+          "url": "https://www.google.com/search?q=%EB%AA%A9%EC%82%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "휴머노이드 로봇",
+          "title": "목사",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%ED%9C%B4%EB%A8%B8%EB%85%B8%EC%9D%B4%EB%93%9C%20%EB%A1%9C%EB%B4%87"
+          "url": "https://www.google.com/search?q=%EB%AA%A9%EC%82%AC"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "‘대법원장 탄핵 규탄’ 신",
+      "keyword": "“민주주의는 그런것이 아닙",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,16 +263,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWEJSNGhFSnZuNDY3eVFsUHI1N0kzSUVQOWlxbjNrdk1Zd1ZPbDJ0eFFvV3UwOTBYME95MS1wa0tVTWROTzlWYXlKZlB0d1hmTTRJUVZmQ2lKYkQ2d3FpVHFUbmZmOVVmVWVkZU1UekFUTFF0VVY1U2Y1LU43c1NwbFRvWUZmem1aaldaVjZRcE8?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1iYS1BZ1hUR0VJUjhnSm1QOW1vSkY4RTh4YWFFX0x4M05sbDE3VHhROHpGUkVTcHFXdzFJa0RuX0U2NzlRNFd5WkwxanYxMy10TU53dWZIWGxvOG9pWmRBSnAwWDB0M3pyT1BfRXQ1QXlzS0ZDNFHSAWZBVV95cUxNUGhLVURSb2FZNzBvaTc1R2xHWFFXb2RHcWJTTFBoTEczdkdGTHdyUmJ2bE9yWXdtR0lsbU5DM2Jta2RmQXdvSEx1WG9lbjZkSFYxXzlSN2h5M3lXVEZ3Vy1tS2pkRUE?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "‘대법원장 탄핵 규탄’ 신촌서 총궐기 대회 열려...주최 측 추산 2500여명",
+          "title": "“민주주의는 그런것이 아닙니다”…‘5천 대학생’의 외침, 국회 앞 도착",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWEJSNGhFSnZuNDY3eVFsUHI1N0kzSUVQOWlxbjNrdk1Zd1ZPbDJ0eFFvV3UwOTBYME95MS1wa0tVTWROTzlWYXlKZlB0d1hmTTRJUVZmQ2lKYkQ2d3FpVHFUbmZmOVVmVWVkZU1UekFUTFF0VVY1U2Y1LU43c1NwbFRvWUZmem1aaldaVjZRcE8?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1iYS1BZ1hUR0VJUjhnSm1QOW1vSkY4RTh4YWFFX0x4M05sbDE3VHhROHpGUkVTcHFXdzFJa0RuX0U2NzlRNFd5WkwxanYxMy10TU53dWZIWGxvOG9pWmRBSnAwWDB0M3pyT1BfRXQ1QXlzS0ZDNFHSAWZBVV95cUxNUGhLVURSb2FZNzBvaTc1R2xHWFFXb2RHcWJTTFBoTEczdkdGTHdyUmJ2bE9yWXdtR0lsbU5DM2Jta2RmQXdvSEx1WG9lbjZkSFYxXzlSN2h5M3lXVEZ3Vy1tS2pkRUE?oc=5"
         }
       ]
     },
@@ -303,7 +303,7 @@
     },
     {
       "id": 13,
-      "keyword": "‘집권당 오만’ 외치는 청",
+      "keyword": "한준호 임명 후폭풍 10일",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,16 +313,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaQWZ5MnBaSFlJMWRLa283cXBXOG9nNmRPRm5xcVYwR2Z1QW54bVVZQ3VYQllIdnR5Q1V6WEs3b1pscnJ2RmhHSlRaSFBtYzlnVG5ZU0UxRWNXQdIBX0FVX3lxTE5ieURiTy1fRVVJVDVUTGppOElITmdsLU9KcFdHRFpQYzE0ejYtbjFCdHRwNTNVSEpUYUxiNzVZLXZjTUNtUnNTTS1OeVZvVnRpNUU4LXRjcG5zWDZ6cDdj?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1yak9sRzI3ZFlEenpnMHdYTG9yV3BXWkRBcEVfR1o1elBYeERXUHp2b2d4a0hVajYyeUI4dC1kNFBtTG9rTUhrRzAyWUdXbEJNRmFjWlRpYVBEd9IBX0FVX3lxTE1kdTU5cEQ3b1BScHV4Snd1NDc2a3Q5RXRqOUQzV0lfMEpxUTN2dU1BUktYN3hubkxqR3BIWUdrZ1UxZGFLQXdEcFloV0dMMV8xaFBPdlp4T2lReFJiVXZz?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "‘집권당 오만’ 외치는 청년들, ‘탄핵 정당성’만 외치는 민주당…총궐기 전 만남도 불발",
+          "title": "한준호 임명 후폭풍 10일째 지속···여당 내서도 “이렇게 클 줄 몰랐다” “당원 자존심 건드렸다”",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaQWZ5MnBaSFlJMWRLa283cXBXOG9nNmRPRm5xcVYwR2Z1QW54bVVZQ3VYQllIdnR5Q1V6WEs3b1pscnJ2RmhHSlRaSFBtYzlnVG5ZU0UxRWNXQdIBX0FVX3lxTE5ieURiTy1fRVVJVDVUTGppOElITmdsLU9KcFdHRFpQYzE0ejYtbjFCdHRwNTNVSEpUYUxiNzVZLXZjTUNtUnNTTS1OeVZvVnRpNUU4LXRjcG5zWDZ6cDdj?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1yak9sRzI3ZFlEenpnMHdYTG9yV3BXWkRBcEVfR1o1elBYeERXUHp2b2d4a0hVajYyeUI4dC1kNFBtTG9rTUhrRzAyWUdXbEJNRmFjWlRpYVBEd9IBX0FVX3lxTE1kdTU5cEQ3b1BScHV4Snd1NDc2a3Q5RXRqOUQzV0lfMEpxUTN2dU1BUktYN3hubkxqR3BIWUdrZ1UxZGFLQXdEcFloV0dMMV8xaFBPdlp4T2lReFJiVXZz?oc=5"
         }
       ]
     },
@@ -353,7 +353,7 @@
     },
     {
       "id": 15,
-      "keyword": "당분간 기온 낮아…모레 오",
+      "keyword": "이재명 대통령 지지율 28",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EbHBVSDd0WVlLMzFVa1pyajlRMnZXaGc5MXJ4SktfVVEtYlZmRDJQaVo4ZlZZSnRiWlhvUGVJZkVGSHNRTXVNemtlLU5XLXF2eFo2Q3VsRjJVWHc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5iMWtzUHZMemc4eDhHU1hzTEp6ZlNTMHRoS2NKMFlsM1dvQVYtdHBId1M0bGRvN01DY2tZYy1RWVkwWHhFSkptb3c3aEZRQ2I3RVlJMlRvSlJEdFBURS12NGtibGVva1lzMmZkUGJ3dzMwQ3U3akdzRTlB0gF6QVVfeXFMTjBZMF9hU2JUeUJWVlI0LXZ2SVI0Vmk0TnZZOXVPdW00QkhHU2pnSHppT1o3RUwyZVJzVnlCU0dQUUxzUjJSSkptQWtuOUU4Umw4dTc5RjVEN2pQTXNCeFBmZDlKeHd5b3NUV0h6WkRTQWZubm1fV0RGcFE?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "당분간 기온 낮아…모레 오후 서해안 비 또는 눈",
+          "title": "이재명 대통령 지지율 28.1%‥2주 전보다 10%p 가까이 하락 [KSOI]",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EbHBVSDd0WVlLMzFVa1pyajlRMnZXaGc5MXJ4SktfVVEtYlZmRDJQaVo4ZlZZSnRiWlhvUGVJZkVGSHNRTXVNemtlLU5XLXF2eFo2Q3VsRjJVWHc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5iMWtzUHZMemc4eDhHU1hzTEp6ZlNTMHRoS2NKMFlsM1dvQVYtdHBId1M0bGRvN01DY2tZYy1RWVkwWHhFSkptb3c3aEZRQ2I3RVlJMlRvSlJEdFBURS12NGtibGVva1lzMmZkUGJ3dzMwQ3U3akdzRTlB0gF6QVVfeXFMTjBZMF9hU2JUeUJWVlI0LXZ2SVI0Vmk0TnZZOXVPdW00QkhHU2pnSHppT1o3RUwyZVJzVnlCU0dQUUxzUjJSSkptQWtuOUU4Umw4dTc5RjVEN2pQTXNCeFBmZDlKeHd5b3NUV0h6WkRTQWZubm1fV0RGcFE?oc=5"
         }
       ]
     }
