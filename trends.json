@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-24 12:42:30",
+  "updated_at": "2026-12-24 13:43:19",
   "trends": [
     {
       "id": 1,
-      "keyword": "이재용",
+      "keyword": "서태지",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%9E%AC%EC%9A%A9"
+          "url": "https://www.google.com/search?q=%EC%84%9C%ED%83%9C%EC%A7%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "이재용",
+          "title": "서태지",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%9E%AC%EC%9A%A9"
+          "url": "https://www.google.com/search?q=%EC%84%9C%ED%83%9C%EC%A7%80"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "김재환",
+      "keyword": "원희",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%9E%AC%ED%99%98"
+          "url": "https://www.google.com/search?q=%EC%9B%90%ED%9D%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "김재환",
+          "title": "원희",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%9E%AC%ED%99%98"
+          "url": "https://www.google.com/search?q=%EC%9B%90%ED%9D%AC"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "김민",
+      "keyword": "임혜진",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EB%AF%BC"
+          "url": "https://www.google.com/search?q=%EC%9E%84%ED%98%9C%EC%A7%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "김민",
+          "title": "임혜진",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EB%AF%BC"
+          "url": "https://www.google.com/search?q=%EC%9E%84%ED%98%9C%EC%A7%84"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "농업협동조합",
+      "keyword": "설현",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%86%8D%EC%97%85%ED%98%91%EB%8F%99%EC%A1%B0%ED%95%A9"
+          "url": "https://www.google.com/search?q=%EC%84%A4%ED%98%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "농업협동조합",
+          "title": "설현",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%86%8D%EC%97%85%ED%98%91%EB%8F%99%EC%A1%B0%ED%95%A9"
+          "url": "https://www.google.com/search?q=%EC%84%A4%ED%98%84"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "박성광",
+      "keyword": "해리포터",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%B0%95%EC%84%B1%EA%B4%91"
+          "url": "https://www.google.com/search?q=%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "박성광",
+          "title": "해리포터",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%B0%95%EC%84%B1%EA%B4%91"
+          "url": "https://www.google.com/search?q=%ED%95%B4%EB%A6%AC%ED%8F%AC%ED%84%B0"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "강남구",
+      "keyword": "cuaca besok",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EA%B0%95%EB%82%A8%EA%B5%AC"
+          "url": "https://www.google.com/search?q=cuaca%20besok"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "강남구",
+          "title": "cuaca besok",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EA%B0%95%EB%82%A8%EA%B5%AC"
+          "url": "https://www.google.com/search?q=cuaca%20besok"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "수원 kt 대 안양 정관장",
+      "keyword": "이재용",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%88%98%EC%9B%90%20kt%20%EB%8C%80%20%EC%95%88%EC%96%91%20%EC%A0%95%EA%B4%80%EC%9E%A5"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%9E%AC%EC%9A%A9"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "수원 kt 대 안양 정관장",
+          "title": "이재용",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%88%98%EC%9B%90%20kt%20%EB%8C%80%20%EC%95%88%EC%96%91%20%EC%A0%95%EA%B4%80%EC%9E%A5"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%9E%AC%EC%9A%A9"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "김태규",
+      "keyword": "김재환",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%ED%83%9C%EA%B7%9C"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%9E%AC%ED%99%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "김태규",
+          "title": "김재환",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%ED%83%9C%EA%B7%9C"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%9E%AC%ED%99%98"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "트로트",
+      "keyword": "김민",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%ED%8A%B8%EB%A1%9C%ED%8A%B8"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EB%AF%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "트로트",
+          "title": "김민",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%ED%8A%B8%EB%A1%9C%ED%8A%B8"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EB%AF%BC"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "조영남",
+      "keyword": "농업협동조합",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%A1%B0%EC%98%81%EB%82%A8"
+          "url": "https://www.google.com/search?q=%EB%86%8D%EC%97%85%ED%98%91%EB%8F%99%EC%A1%B0%ED%95%A9"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "조영남",
+          "title": "농업협동조합",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%A1%B0%EC%98%81%EB%82%A8"
+          "url": "https://www.google.com/search?q=%EB%86%8D%EC%97%85%ED%98%91%EB%8F%99%EC%A1%B0%ED%95%A9"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "여당·헌법전문가 “탄핵 남",
+      "keyword": "민주당, 대학생 ‘탄핵 반",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1dXFmbnlMTTY1azdrTmZkbTRpVERTVzRFMVdlNzdrODdDd3k2dktzLWhlR1NtQnZvLUdtVlItMHRFMk51eHExNTh0YXJrVF9QZk5WZnVSTjFEbExKaWx3MklrOEw4R2V5WmtCU0prU2ZvalZk?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85Y1VFdzllQWZaVWJkcE5RZmQ3cmIwTXVwbE5keHNFTFZyVXhMSF84NWNuMUVjckc0aXBPcFA1M1BoR2ZNY28tUktiODBTRDNDdGFrN3ctUXM1QdIBX0FVX3lxTE5OZzhjUlBUSmRUeFRHVUtZd2l0cDltTXY0RFA1ODliV3FHZWFiWllvRk5ZZWpDVnNfRzgwVmtWNjBfbWp5MWdjVFZabHNHYS1vRGp2OGszS2FwTmg3OG5J?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "여당·헌법전문가 “탄핵 남용? 현 정부 들어 첫번째”",
+          "title": "민주당, 대학생 ‘탄핵 반대’ 집회에 “충격 그 자체”…‘반성문’ 쓰며 대응책 고심하지만 뾰족수 없어",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1dXFmbnlMTTY1azdrTmZkbTRpVERTVzRFMVdlNzdrODdDd3k2dktzLWhlR1NtQnZvLUdtVlItMHRFMk51eHExNTh0YXJrVF9QZk5WZnVSTjFEbExKaWx3MklrOEw4R2V5WmtCU0prU2ZvalZk?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85Y1VFdzllQWZaVWJkcE5RZmQ3cmIwTXVwbE5keHNFTFZyVXhMSF84NWNuMUVjckc0aXBPcFA1M1BoR2ZNY28tUktiODBTRDNDdGFrN3ctUXM1QdIBX0FVX3lxTE5OZzhjUlBUSmRUeFRHVUtZd2l0cDltTXY0RFA1ODliV3FHZWFiWllvRk5ZZWpDVnNfRzgwVmtWNjBfbWp5MWdjVFZabHNHYS1vRGp2OGszS2FwTmg3OG5J?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "민주당, 대학생 ‘탄핵 반",
+      "keyword": "이 대통령 “공공기관, 국",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85Y1VFdzllQWZaVWJkcE5RZmQ3cmIwTXVwbE5keHNFTFZyVXhMSF84NWNuMUVjckc0aXBPcFA1M1BoR2ZNY28tUktiODBTRDNDdGFrN3ctUXM1QdIBX0FVX3lxTE5OZzhjUlBUSmRUeFRHVUtZd2l0cDltTXY0RFA1ODliV3FHZWFiWllvRk5ZZWpDVnNfRzgwVmtWNjBfbWp5MWdjVFZabHNHYS1vRGp2OGszS2FwTmg3OG5J?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBabHI5NDZ6MVBydng3LVAwRWpnNGhrTmJEdTRHNURpUnU0UG52dGZnTWZVZkV2cjZvTmJtbDh5ZlI2TXJtVVFtSDkxak9fbERkRDVCNmsyNnZYakNKbl9IbGpHWUdUcFZkVGRXS3dsNk5lOTJV?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "민주당, 대학생 ‘탄핵 반대’ 집회에 “충격 그 자체”…‘반성문’ 쓰며 대응책 고심하지만 뾰족수 없어",
+          "title": "이 대통령 “공공기관, 국가발전 동참을”…당·정, 후속조처 속도",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85Y1VFdzllQWZaVWJkcE5RZmQ3cmIwTXVwbE5keHNFTFZyVXhMSF84NWNuMUVjckc0aXBPcFA1M1BoR2ZNY28tUktiODBTRDNDdGFrN3ctUXM1QdIBX0FVX3lxTE5OZzhjUlBUSmRUeFRHVUtZd2l0cDltTXY0RFA1ODliV3FHZWFiWllvRk5ZZWpDVnNfRzgwVmtWNjBfbWp5MWdjVFZabHNHYS1vRGp2OGszS2FwTmg3OG5J?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBabHI5NDZ6MVBydng3LVAwRWpnNGhrTmJEdTRHNURpUnU0UG52dGZnTWZVZkV2cjZvTmJtbDh5ZlI2TXJtVVFtSDkxak9fbERkRDVCNmsyNnZYakNKbl9IbGpHWUdUcFZkVGRXS3dsNk5lOTJV?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "한국은행 이전 논란, 국가",
+      "keyword": "여당·헌법전문가 “탄핵 남",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9rR3g0R3l3NjJ0eWEtRXNQbUxIQ2hiN29NcHY5SmFMM2dXOUU2WEJ1cmNSdFBZYkxqaDNVTWR3RlFWcmV5NWpqeFRUaE9CMEdubEFCa1V6SG5YOXAwWi1faGVvMnhtQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1dXFmbnlMTTY1azdrTmZkbTRpVERTVzRFMVdlNzdrODdDd3k2dktzLWhlR1NtQnZvLUdtVlItMHRFMk51eHExNTh0YXJrVF9QZk5WZnVSTjFEbExKaWx3MklrOEw4R2V5WmtCU0prU2ZvalZk?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "한국은행 이전 논란, 국가적 ‘대의’와 독립성 [세상읽기]",
+          "title": "여당·헌법전문가 “탄핵 남용? 현 정부 들어 첫번째”",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9rR3g0R3l3NjJ0eWEtRXNQbUxIQ2hiN29NcHY5SmFMM2dXOUU2WEJ1cmNSdFBZYkxqaDNVTWR3RlFWcmV5NWpqeFRUaE9CMEdubEFCa1V6SG5YOXAwWi1faGVvMnhtQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1dXFmbnlMTTY1azdrTmZkbTRpVERTVzRFMVdlNzdrODdDd3k2dktzLWhlR1NtQnZvLUdtVlItMHRFMk51eHExNTh0YXJrVF9QZk5WZnVSTjFEbExKaWx3MklrOEw4R2V5WmtCU0prU2ZvalZk?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "공공기관 이전 ‘단 1곳’",
+      "keyword": "‘曺탄핵 규탄’ 대학생 연",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE16N1g1cWx5RmZ6VmMwZXhxRVNiRVp1dHg3dDlKZS10c2h0NjkyeWczSW9BVnZKSVBnQXNYbm9hVjNpVk5vY2ZHSkVTMExRU0RfSUh4ZnM5RXkzQdIBX0FVX3lxTFBKUmVtdmR3azh2OWp3ZjFERUJlUFpSMnRXdHZJZERwV1p3eXJKdi12SGpMUThodzR6S3A2cnZvUGxwVk1qMkNBczVkcjFrM01uaTAyX1BSU0JmbDd1SDhv?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOejFIQ0RKNFFEbjFPaVlxU3hPR3ZoWlUwczFIa3RXVkZoQTZUOWhmMF9sLVBPWHZyX054am02dUVxT0hoSWZ5NTdnRk81MEdudFVHNXdGckxaNFB5aHFGVDZLU1FJaHRmWHNWTFhFODIxUzM4MmJjWUJOdWs1ZDZEd09OaVJXZ0FZT3E0ZkplNkI?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "공공기관 이전 ‘단 1곳’ ···“명백한 제주 홀대이자 우롱” 들끓는 제주 반발 확산",
+          "title": "‘曺탄핵 규탄’ 대학생 연합 단체 “정치권 만날 것… 책임 있게 응답하라”",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE16N1g1cWx5RmZ6VmMwZXhxRVNiRVp1dHg3dDlKZS10c2h0NjkyeWczSW9BVnZKSVBnQXNYbm9hVjNpVk5vY2ZHSkVTMExRU0RfSUh4ZnM5RXkzQdIBX0FVX3lxTFBKUmVtdmR3azh2OWp3ZjFERUJlUFpSMnRXdHZJZERwV1p3eXJKdi12SGpMUThodzR6S3A2cnZvUGxwVk1qMkNBczVkcjFrM01uaTAyX1BSU0JmbDd1SDhv?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOejFIQ0RKNFFEbjFPaVlxU3hPR3ZoWlUwczFIa3RXVkZoQTZUOWhmMF9sLVBPWHZyX054am02dUVxT0hoSWZ5NTdnRk81MEdudFVHNXdGckxaNFB5aHFGVDZLU1FJaHRmWHNWTFhFODIxUzM4MmJjWUJOdWs1ZDZEd09OaVJXZ0FZT3E0ZkplNkI?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "이 대통령 “기득권 저항에",
+      "keyword": "[종합] 제주 홀대에 뿔난",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMSTN6dmpnX1lGMUx1dWRrT2dsUC1XYV84SDd3OGh6MVloaHA2U3FscHpkclR0TENXQ21OQWx3VkFiLXVCNjFMZTZpZlRjYXYzcW12UEtabmlQZ9IBX0FVX3lxTE05b09iMFpUaHVMUEt1bHZNU1RjbTZwdnlSMElHajVCbk93SjZDeVNIQ2EtZlNaNjZIQ3FwcHd4Sk1sVUtxUWtSR2xFbWgzN1lrVjFOVHBwN05jaWR3Y0NR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB4LXZZQ2tmYUNxSFhocnN0Vm8tZVVHbXFMOHZUR3oyWGh2RlRxR1lVN2VxSXVuX2NBOUoyZWowbEFvWDdzeHU1UmxVWjV5ODc4RWdxOFZBZEJ4QzkyaHZMbU5WUi1Xa0lCSXZ0ZzU4OUZMTWM?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "이 대통령 “기득권 저항에 주저말고 꿋꿋하게”…대학생 시위 침묵했지만 ‘조희대·한준호 블랙홀’ 답해야",
+          "title": "[종합] 제주 홀대에 뿔난 제주사회...위성곤 지사, 청와대 찾아 항의",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMSTN6dmpnX1lGMUx1dWRrT2dsUC1XYV84SDd3OGh6MVloaHA2U3FscHpkclR0TENXQ21OQWx3VkFiLXVCNjFMZTZpZlRjYXYzcW12UEtabmlQZ9IBX0FVX3lxTE05b09iMFpUaHVMUEt1bHZNU1RjbTZwdnlSMElHajVCbk93SjZDeVNIQ2EtZlNaNjZIQ3FwcHd4Sk1sVUtxUWtSR2xFbWgzN1lrVjFOVHBwN05jaWR3Y0NR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB4LXZZQ2tmYUNxSFhocnN0Vm8tZVVHbXFMOHZUR3oyWGh2RlRxR1lVN2VxSXVuX2NBOUoyZWowbEFvWDdzeHU1UmxVWjV5ODc4RWdxOFZBZEJ4QzkyaHZMbU5WUi1Xa0lCSXZ0ZzU4OUZMTWM?oc=5"
         }
       ]
     }
