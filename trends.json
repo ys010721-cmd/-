@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-24 05:11:30",
+  "updated_at": "2026-12-24 06:00:03",
   "trends": [
     {
       "id": 1,
-      "keyword": "삼성중공업",
+      "keyword": "신현 송",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85"
+          "url": "https://www.google.com/search?q=%EC%8B%A0%ED%98%84%20%EC%86%A1"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "삼성중공업",
+          "title": "신현 송",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85"
+          "url": "https://www.google.com/search?q=%EC%8B%A0%ED%98%84%20%EC%86%A1"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "광주광역시",
+      "keyword": "풍자",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EA%B4%91%EC%A3%BC%EA%B4%91%EC%97%AD%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%ED%92%8D%EC%9E%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "광주광역시",
+          "title": "풍자",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EA%B4%91%EC%A3%BC%EA%B4%91%EC%97%AD%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%ED%92%8D%EC%9E%90"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "대구 fc",
+      "keyword": "сеул",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B5%AC%20fc"
+          "url": "https://www.google.com/search?q=%D1%81%D0%B5%D1%83%D0%BB"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "대구 fc",
+          "title": "сеул",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B5%AC%20fc"
+          "url": "https://www.google.com/search?q=%D1%81%D0%B5%D1%83%D0%BB"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "강성형",
+      "keyword": "장동혁",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EA%B0%95%EC%84%B1%ED%98%95"
+          "url": "https://www.google.com/search?q=%EC%9E%A5%EB%8F%99%ED%98%81"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "강성형",
+          "title": "장동혁",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EA%B0%95%EC%84%B1%ED%98%95"
+          "url": "https://www.google.com/search?q=%EC%9E%A5%EB%8F%99%ED%98%81"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "chuyển khoản",
+      "keyword": "삼성중공업",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=chuy%E1%BB%83n%20kho%E1%BA%A3n"
+          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "chuyển khoản",
+          "title": "삼성중공업",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=chuy%E1%BB%83n%20kho%E1%BA%A3n"
+          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1%EC%A4%91%EA%B3%B5%EC%97%85"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "kgm 렉스턴",
+      "keyword": "광주광역시",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=kgm%20%EB%A0%89%EC%8A%A4%ED%84%B4"
+          "url": "https://www.google.com/search?q=%EA%B4%91%EC%A3%BC%EA%B4%91%EC%97%AD%EC%8B%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "kgm 렉스턴",
+          "title": "광주광역시",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=kgm%20%EB%A0%89%EC%8A%A4%ED%84%B4"
+          "url": "https://www.google.com/search?q=%EA%B4%91%EC%A3%BC%EA%B4%91%EC%97%AD%EC%8B%9C"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "장기 기증",
+      "keyword": "대구 fc",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%9E%A5%EA%B8%B0%20%EA%B8%B0%EC%A6%9D"
+          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B5%AC%20fc"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "장기 기증",
+          "title": "대구 fc",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%9E%A5%EA%B8%B0%20%EA%B8%B0%EC%A6%9D"
+          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B5%AC%20fc"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "박영수",
+      "keyword": "강성형",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%B0%95%EC%98%81%EC%88%98"
+          "url": "https://www.google.com/search?q=%EA%B0%95%EC%84%B1%ED%98%95"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "박영수",
+          "title": "강성형",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%B0%95%EC%98%81%EC%88%98"
+          "url": "https://www.google.com/search?q=%EA%B0%95%EC%84%B1%ED%98%95"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "경찰관",
+      "keyword": "chuyển khoản",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EA%B2%BD%EC%B0%B0%EA%B4%80"
+          "url": "https://www.google.com/search?q=chuy%E1%BB%83n%20kho%E1%BA%A3n"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "경찰관",
+          "title": "chuyển khoản",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EA%B2%BD%EC%B0%B0%EA%B4%80"
+          "url": "https://www.google.com/search?q=chuy%E1%BB%83n%20kho%E1%BA%A3n"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "안랩",
+      "keyword": "kgm 렉스턴",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%95%88%EB%9E%A9"
+          "url": "https://www.google.com/search?q=kgm%20%EB%A0%89%EC%8A%A4%ED%84%B4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "안랩",
+          "title": "kgm 렉스턴",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%95%88%EB%9E%A9"
+          "url": "https://www.google.com/search?q=kgm%20%EB%A0%89%EC%8A%A4%ED%84%B4"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "[속보] 윤석열, ‘명태균",
+      "keyword": "조희대 쪽, ‘대학생 총궐",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ac2Judl92UF9UX2pBYzRmY2Z2M05UR1VXQTJ2a2d5WWZXZnM5c3FNOWEwazY0QWNtenpyWVlNUjNBNHlBZzFyVFRrQUxLdV9CQkJ4amFPUjl0UVJXU05oZFJZWEczbHE2ZUFXbW9obEF4dw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBVLXhDWVNiQkk2X0hxclFnODRZLWR5R3M2WjJrU0VESXEwUEF1cXV6TkpTZWZKdEw5MmFJV19OX2tIb1loQ09LT3hkN296Ymg1Ny1QYkRLQndBZC01YTRCNDdPWkdLUENFYmlKbjhWYUdCUQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "[속보] 윤석열, ‘명태균 무상 여론조사 수수’ 혐의 무죄 확정",
+          "title": "조희대 쪽, ‘대학생 총궐기’ 언급…“학생들이 탄핵 소추 본질 꿰뚫어 봐”",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ac2Judl92UF9UX2pBYzRmY2Z2M05UR1VXQTJ2a2d5WWZXZnM5c3FNOWEwazY0QWNtenpyWVlNUjNBNHlBZzFyVFRrQUxLdV9CQkJ4amFPUjl0UVJXU05oZFJZWEczbHE2ZUFXbW9obEF4dw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBVLXhDWVNiQkk2X0hxclFnODRZLWR5R3M2WjJrU0VESXEwUEF1cXV6TkpTZWZKdEw5MmFJV19OX2tIb1loQ09LT3hkN296Ymg1Ny1QYkRLQndBZC01YTRCNDdPWkdLUENFYmlKbjhWYUdCUQ?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "조희대 쪽, ‘대학생 총궐",
+      "keyword": "[속보]김건희 이어 윤석열",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBVLXhDWVNiQkk2X0hxclFnODRZLWR5R3M2WjJrU0VESXEwUEF1cXV6TkpTZWZKdEw5MmFJV19OX2tIb1loQ09LT3hkN296Ymg1Ny1QYkRLQndBZC01YTRCNDdPWkdLUENFYmlKbjhWYUdCUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9hOW41UXk5WUtqWDRpMFRnaVJaYnhVZURuY1lKSWhWT1FFWDVKVmUzZFAxR1ZPTEZTVnhBZnRsS1NSZ3lneDlod3RkXzNLZVJ4NVFTRmx4X1UxUnptNlV6dl84TmVMY0dHbG1NejlKaEZWZDNNNHZZ0gFmQVVfeXFMT211MzRjalVyaXNwUmRrSUN5a1dxN19YNnV5R2FoazlTSFFMQW1ZV2pjZUxhVkh6eUI1Rm5BUWw5RmJOVDg3Qm52QnZzZm1VSjF4WEZvdDZSanVHemdGWmxYb1hEam9n?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "조희대 쪽, ‘대학생 총궐기’ 언급…“학생들이 탄핵 소추 본질 꿰뚫어 봐”",
+          "title": "[속보]김건희 이어 윤석열도 ‘명태균 공짜 여론조사’ 무죄 확정",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBVLXhDWVNiQkk2X0hxclFnODRZLWR5R3M2WjJrU0VESXEwUEF1cXV6TkpTZWZKdEw5MmFJV19OX2tIb1loQ09LT3hkN296Ymg1Ny1QYkRLQndBZC01YTRCNDdPWkdLUENFYmlKbjhWYUdCUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9hOW41UXk5WUtqWDRpMFRnaVJaYnhVZURuY1lKSWhWT1FFWDVKVmUzZFAxR1ZPTEZTVnhBZnRsS1NSZ3lneDlod3RkXzNLZVJ4NVFTRmx4X1UxUnptNlV6dl84TmVMY0dHbG1NejlKaEZWZDNNNHZZ0gFmQVVfeXFMT211MzRjalVyaXNwUmRrSUN5a1dxN19YNnV5R2FoazlTSFFMQW1ZV2pjZUxhVkh6eUI1Rm5BUWw5RmJOVDg3Qm52QnZzZm1VSjF4WEZvdDZSanVHemdGWmxYb1hEam9n?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "김민석 “대학생들과 더 많",
+      "keyword": "김의겸, 대학생 집회에 \"",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,16 +313,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9TMTZ3SXd2cUJaRi1NZGIyV016aU1UcVdnU3ZYTjc3NVJpZWF1ZUtCZTg5UE5oXzNnWDRxa2FhSVdsLV9SM29SZGVscHhwZXZLTm5yRDlpakx1SXlSMUI1dVNFY2pOU19sVk9JSlp5bEJFbDQ1TTBJ0gFmQVVfeXFMTS1Qbm8yUWVwRUhYQlR0RWFfeF9vc1hCaGdNYnBEV29scnhBcFRpbm5WVzhnZVI1aW1NT2E4eDJQek9CRmtqaEptREI1cU92U2ZyX2J4dXh6Nm94ei1iQi05bmlNckVB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9qU0FfSTJKOUptVHdEckQ1NzFucnFQdXJXX0c1NEVVWk9YZktsay1DUjhTR1oya0lOZHRURWU1VjE4VlZUV0xycEZ0LVgxMVp5MDVKaC1ISzg3TEI5ckd0ZFN2UWpRa3ZJUk43cVY2Rml1N1c3VERwS3ZR0gF6QVVfeXFMTUF1OFVaTGxrWFhwNENOQkoxQ2J0OGRPdkRLanlNUWdOamk2enJKMzR3YmxLQm81MTdFU3hwZ1RMZEZsNEtDcUxKbVNRejRQRVdYTUFzdS1UNW8yM3N2YVJTUXRzRGFnRlhGeW9NeDlwVUlCWDN5N2JoQ0E?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "김민석 “대학생들과 더 많은 대화 나눠야”…탄핵 철회엔 선 그어",
+          "title": "김의겸, 대학생 집회에 \"조희대는 핑계‥'민주당 싫다' 정서 축적\"",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9TMTZ3SXd2cUJaRi1NZGIyV016aU1UcVdnU3ZYTjc3NVJpZWF1ZUtCZTg5UE5oXzNnWDRxa2FhSVdsLV9SM29SZGVscHhwZXZLTm5yRDlpakx1SXlSMUI1dVNFY2pOU19sVk9JSlp5bEJFbDQ1TTBJ0gFmQVVfeXFMTS1Qbm8yUWVwRUhYQlR0RWFfeF9vc1hCaGdNYnBEV29scnhBcFRpbm5WVzhnZVI1aW1NT2E4eDJQek9CRmtqaEptREI1cU92U2ZyX2J4dXh6Nm94ei1iQi05bmlNckVB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9qU0FfSTJKOUptVHdEckQ1NzFucnFQdXJXX0c1NEVVWk9YZktsay1DUjhTR1oya0lOZHRURWU1VjE4VlZUV0xycEZ0LVgxMVp5MDVKaC1ISzg3TEI5ckd0ZFN2UWpRa3ZJUk43cVY2Rml1N1c3VERwS3ZR0gF6QVVfeXFMTUF1OFVaTGxrWFhwNENOQkoxQ2J0OGRPdkRLanlNUWdOamk2enJKMzR3YmxLQm81MTdFU3hwZ1RMZEZsNEtDcUxKbVNRejRQRVdYTUFzdS1UNW8yM3N2YVJTUXRzRGFnRlhGeW9NeDlwVUlCWDN5N2JoQ0E?oc=5"
         }
       ]
     },
@@ -353,7 +353,7 @@
     },
     {
       "id": 15,
-      "keyword": "트럼프, 中엔 또 무역 휴",
+      "keyword": "이 대통령, 한은 반발에 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORmJsSXdBei1ZR19JTXJhdEVRY2R0cHg3b1c0V2tTX3Npc2l3akVVcW5mbFpvQXdDZ3ZYRmowS0lKMkVCaXRhenpYN180UkJ4Y3J4bDFnVnFxalBYSHpSUkZkMWk4RVAxbDdyV3BoRXkyLS03b3ZhSnU5THRkOExINGc0YlhSRWFoY1Iyb2EwdkRscGVuZk4ybFlKYmtOUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Nc2k0THBmZHRVUFp3N1BDaTlfenZpZWtSOGp3bjc1ZDExd0NjWm9qY1pPVXl4V3lNazVZd1lJTnJGRzBlUzR6ZVNQMWxNNzJSUFZxNC0tc1pQa080bUdGeC1xUXlzLV9YeUtz?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "트럼프, 中엔 또 무역 휴전 연장… 한국엔 돈 받고도 미군 철수 엄포",
+          "title": "이 대통령, 한은 반발에 “중앙은행 독립성, 소재지 따라 결정되는 것 아냐”",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORmJsSXdBei1ZR19JTXJhdEVRY2R0cHg3b1c0V2tTX3Npc2l3akVVcW5mbFpvQXdDZ3ZYRmowS0lKMkVCaXRhenpYN180UkJ4Y3J4bDFnVnFxalBYSHpSUkZkMWk4RVAxbDdyV3BoRXkyLS03b3ZhSnU5THRkOExINGc0YlhSRWFoY1Iyb2EwdkRscGVuZk4ybFlKYmtOUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Nc2k0THBmZHRVUFp3N1BDaTlfenZpZWtSOGp3bjc1ZDExd0NjWm9qY1pPVXl4V3lNazVZd1lJTnJGRzBlUzR6ZVNQMWxNNzJSUFZxNC0tc1pQa080bUdGeC1xUXlzLV9YeUtz?oc=5"
         }
       ]
     }
