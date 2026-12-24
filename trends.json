@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-24 21:55:26",
+  "updated_at": "2026-12-24 22:27:08",
   "trends": [
     {
       "id": 1,
-      "keyword": "이데일리",
+      "keyword": "погода",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EB%8D%B0%EC%9D%BC%EB%A6%AC"
+          "url": "https://www.google.com/search?q=%D0%BF%D0%BE%D0%B3%D0%BE%D0%B4%D0%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "이데일리",
+          "title": "погода",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EB%8D%B0%EC%9D%BC%EB%A6%AC"
+          "url": "https://www.google.com/search?q=%D0%BF%D0%BE%D0%B3%D0%BE%D0%B4%D0%B0"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "roblox",
+      "keyword": "이마트",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=roblox"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EB%A7%88%ED%8A%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "roblox",
+          "title": "이마트",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=roblox"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EB%A7%88%ED%8A%B8"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "엘레나 리바키나",
+      "keyword": "표승주",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%97%98%EB%A0%88%EB%82%98%20%EB%A6%AC%EB%B0%94%ED%82%A4%EB%82%98"
+          "url": "https://www.google.com/search?q=%ED%91%9C%EC%8A%B9%EC%A3%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "엘레나 리바키나",
+          "title": "표승주",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%97%98%EB%A0%88%EB%82%98%20%EB%A6%AC%EB%B0%94%ED%82%A4%EB%82%98"
+          "url": "https://www.google.com/search?q=%ED%91%9C%EC%8A%B9%EC%A3%BC"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "피파",
+      "keyword": "대구날씨",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%ED%94%BC%ED%8C%8C"
+          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B5%AC%EB%82%A0%EC%94%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "피파",
+          "title": "대구날씨",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%ED%94%BC%ED%8C%8C"
+          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B5%AC%EB%82%A0%EC%94%A8"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "천천히 강렬하게 파트3",
+      "keyword": "roblox",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%B2%9C%EC%B2%9C%ED%9E%88%20%EA%B0%95%EB%A0%AC%ED%95%98%EA%B2%8C%20%ED%8C%8C%ED%8A%B83"
+          "url": "https://www.google.com/search?q=roblox"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "천천히 강렬하게 파트3",
+          "title": "roblox",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%B2%9C%EC%B2%9C%ED%9E%88%20%EA%B0%95%EB%A0%AC%ED%95%98%EA%B2%8C%20%ED%8C%8C%ED%8A%B83"
+          "url": "https://www.google.com/search?q=roblox"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "성시경 사랑이 눈에 보이는",
+      "keyword": "엘레나 리바키나",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%84%B1%EC%8B%9C%EA%B2%BD%20%EC%82%AC%EB%9E%91%EC%9D%B4%20%EB%88%88%EC%97%90%20%EB%B3%B4%EC%9D%B4%EB%8A%94%20%EA%B2%83%EB%B3%B4%EB%8B%A4%20%EA%B0%80%EA%B9%8C%EC%9D%B4%20%EC%9E%88%EC%9D%8C"
+          "url": "https://www.google.com/search?q=%EC%97%98%EB%A0%88%EB%82%98%20%EB%A6%AC%EB%B0%94%ED%82%A4%EB%82%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "성시경 사랑이 눈에 보이는 것보다 가까이 있음",
+          "title": "엘레나 리바키나",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%84%B1%EC%8B%9C%EA%B2%BD%20%EC%82%AC%EB%9E%91%EC%9D%B4%20%EB%88%88%EC%97%90%20%EB%B3%B4%EC%9D%B4%EB%8A%94%20%EA%B2%83%EB%B3%B4%EB%8B%A4%20%EA%B0%80%EA%B9%8C%EC%9D%B4%20%EC%9E%88%EC%9D%8C"
+          "url": "https://www.google.com/search?q=%EC%97%98%EB%A0%88%EB%82%98%20%EB%A6%AC%EB%B0%94%ED%82%A4%EB%82%98"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "에어버스 a321neo",
+      "keyword": "피파",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%97%90%EC%96%B4%EB%B2%84%EC%8A%A4%20a321neo"
+          "url": "https://www.google.com/search?q=%ED%94%BC%ED%8C%8C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "에어버스 a321neo",
+          "title": "피파",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%97%90%EC%96%B4%EB%B2%84%EC%8A%A4%20a321neo"
+          "url": "https://www.google.com/search?q=%ED%94%BC%ED%8C%8C"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "소방",
+      "keyword": "네이버 시계",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%86%8C%EB%B0%A9"
+          "url": "https://www.google.com/search?q=%EB%84%A4%EC%9D%B4%EB%B2%84%20%EC%8B%9C%EA%B3%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "소방",
+          "title": "네이버 시계",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%86%8C%EB%B0%A9"
+          "url": "https://www.google.com/search?q=%EB%84%A4%EC%9D%B4%EB%B2%84%20%EC%8B%9C%EA%B3%84"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "서장훈",
+      "keyword": "성시경 사랑이 눈에 보이는",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%84%9C%EC%9E%A5%ED%9B%88"
+          "url": "https://www.google.com/search?q=%EC%84%B1%EC%8B%9C%EA%B2%BD%20%EC%82%AC%EB%9E%91%EC%9D%B4%20%EB%88%88%EC%97%90%20%EB%B3%B4%EC%9D%B4%EB%8A%94%20%EA%B2%83%EB%B3%B4%EB%8B%A4%20%EA%B0%80%EA%B9%8C%EC%9D%B4%20%EC%9E%88%EC%9D%8C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "서장훈",
+          "title": "성시경 사랑이 눈에 보이는 것보다 가까이 있음",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%84%9C%EC%9E%A5%ED%9B%88"
+          "url": "https://www.google.com/search?q=%EC%84%B1%EC%8B%9C%EA%B2%BD%20%EC%82%AC%EB%9E%91%EC%9D%B4%20%EB%88%88%EC%97%90%20%EB%B3%B4%EC%9D%B4%EB%8A%94%20%EA%B2%83%EB%B3%B4%EB%8B%A4%20%EA%B0%80%EA%B9%8C%EC%9D%B4%20%EC%9E%88%EC%9D%8C"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "유럽 중앙은행",
+      "keyword": "에어버스 a321neo",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%9C%A0%EB%9F%BD%20%EC%A4%91%EC%95%99%EC%9D%80%ED%96%89"
+          "url": "https://www.google.com/search?q=%EC%97%90%EC%96%B4%EB%B2%84%EC%8A%A4%20a321neo"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "유럽 중앙은행",
+          "title": "에어버스 a321neo",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%9C%A0%EB%9F%BD%20%EC%A4%91%EC%95%99%EC%9D%80%ED%96%89"
+          "url": "https://www.google.com/search?q=%EC%97%90%EC%96%B4%EB%B2%84%EC%8A%A4%20a321neo"
         }
       ]
     },
@@ -353,7 +353,7 @@
     },
     {
       "id": 15,
-      "keyword": "조희대 측 \"재판관 기피 ",
+      "keyword": "이 대통령 \"공공기관 이전",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTWVxV1dsQ29CSTdqLVo5cVNTSHU1eE1qZTNHbTQ1OE5rdFoxTVRpbmJTOVI0RnJGTG5PUUNNd1dNdFRaLWg3eXUwQ3o4LUx3c0dycG10SzcxQkEtdWNGMUg1eXpmWHA2UDNTbzJ4TWdsazZobEU1UVVFRW9TWDV2MWxwWkpnak0?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVX2ZNejR1X3ROU2VzVzFibW1OQjRLOVZZZGNsTkhoVGwwVzBRWGx1N2R0bGVLTjVqd3dnS1NNRkhVTVdSNGl3UjlRcTIyOFFKSm1idzRHNjdFTmlRaXc?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "조희대 측 \"재판관 기피 신청 보류, 직무정지 가처분은 추후 결론\"",
+          "title": "이 대통령 \"공공기관 이전, 시대적 과제...기득권 저항 주저 말아야\"",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTWVxV1dsQ29CSTdqLVo5cVNTSHU1eE1qZTNHbTQ1OE5rdFoxTVRpbmJTOVI0RnJGTG5PUUNNd1dNdFRaLWg3eXUwQ3o4LUx3c0dycG10SzcxQkEtdWNGMUg1eXpmWHA2UDNTbzJ4TWdsazZobEU1UVVFRW9TWDV2MWxwWkpnak0?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVX2ZNejR1X3ROU2VzVzFibW1OQjRLOVZZZGNsTkhoVGwwVzBRWGx1N2R0bGVLTjVqd3dnS1NNRkhVTVdSNGl3UjlRcTIyOFFKSm1idzRHNjdFTmlRaXc?oc=5"
         }
       ]
     }
