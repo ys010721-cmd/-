@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-24 06:54:20",
+  "updated_at": "2026-12-24 07:54:57",
   "trends": [
     {
       "id": 1,
-      "keyword": "윤석열 무죄",
+      "keyword": "스파이더맨",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%9C%A4%EC%84%9D%EC%97%B4%20%EB%AC%B4%EC%A3%84"
+          "url": "https://www.google.com/search?q=%EC%8A%A4%ED%8C%8C%EC%9D%B4%EB%8D%94%EB%A7%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "윤석열 무죄",
+          "title": "스파이더맨",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%9C%A4%EC%84%9D%EC%97%B4%20%EB%AC%B4%EC%A3%84"
+          "url": "https://www.google.com/search?q=%EC%8A%A4%ED%8C%8C%EC%9D%B4%EB%8D%94%EB%A7%A8"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "나 홀로 집에",
+      "keyword": "sbs",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%82%98%20%ED%99%80%EB%A1%9C%20%EC%A7%91%EC%97%90"
+          "url": "https://www.google.com/search?q=sbs"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "나 홀로 집에",
+          "title": "sbs",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%82%98%20%ED%99%80%EB%A1%9C%20%EC%A7%91%EC%97%90"
+          "url": "https://www.google.com/search?q=sbs"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "김지민",
+      "keyword": "김연아",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%A7%80%EB%AF%BC"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%97%B0%EC%95%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "김지민",
+          "title": "김연아",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%A7%80%EB%AF%BC"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%97%B0%EC%95%84"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "처방전",
+      "keyword": "패션",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%B2%98%EB%B0%A9%EC%A0%84"
+          "url": "https://www.google.com/search?q=%ED%8C%A8%EC%85%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "처방전",
+          "title": "패션",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%B2%98%EB%B0%A9%EC%A0%84"
+          "url": "https://www.google.com/search?q=%ED%8C%A8%EC%85%98"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "경국대",
+      "keyword": "스테픈 커리",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B2%BD%EA%B5%AD%EB%8C%80"
+          "url": "https://www.google.com/search?q=%EC%8A%A4%ED%85%8C%ED%94%88%20%EC%BB%A4%EB%A6%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "경국대",
+          "title": "스테픈 커리",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B2%BD%EA%B5%AD%EB%8C%80"
+          "url": "https://www.google.com/search?q=%EC%8A%A4%ED%85%8C%ED%94%88%20%EC%BB%A4%EB%A6%AC"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "손해배상",
+      "keyword": "조석래",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%86%90%ED%95%B4%EB%B0%B0%EC%83%81"
+          "url": "https://www.google.com/search?q=%EC%A1%B0%EC%84%9D%EB%9E%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "손해배상",
+          "title": "조석래",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%86%90%ED%95%B4%EB%B0%B0%EC%83%81"
+          "url": "https://www.google.com/search?q=%EC%A1%B0%EC%84%9D%EB%9E%98"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "위례신도시",
+      "keyword": "더중앙플러스",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%9C%84%EB%A1%80%EC%8B%A0%EB%8F%84%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EB%8D%94%EC%A4%91%EC%95%99%ED%94%8C%EB%9F%AC%EC%8A%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "위례신도시",
+          "title": "더중앙플러스",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%9C%84%EB%A1%80%EC%8B%A0%EB%8F%84%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EB%8D%94%EC%A4%91%EC%95%99%ED%94%8C%EB%9F%AC%EC%8A%A4"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "신현 송",
+      "keyword": "압구정 현대아파트",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%8B%A0%ED%98%84%20%EC%86%A1"
+          "url": "https://www.google.com/search?q=%EC%95%95%EA%B5%AC%EC%A0%95%20%ED%98%84%EB%8C%80%EC%95%84%ED%8C%8C%ED%8A%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "신현 송",
+          "title": "압구정 현대아파트",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%8B%A0%ED%98%84%20%EC%86%A1"
+          "url": "https://www.google.com/search?q=%EC%95%95%EA%B5%AC%EC%A0%95%20%ED%98%84%EB%8C%80%EC%95%84%ED%8C%8C%ED%8A%B8"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "풍자",
+      "keyword": "나 홀로 집에",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%ED%92%8D%EC%9E%90"
+          "url": "https://www.google.com/search?q=%EB%82%98%20%ED%99%80%EB%A1%9C%20%EC%A7%91%EC%97%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "풍자",
+          "title": "나 홀로 집에",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%ED%92%8D%EC%9E%90"
+          "url": "https://www.google.com/search?q=%EB%82%98%20%ED%99%80%EB%A1%9C%20%EC%A7%91%EC%97%90"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "сеул",
+      "keyword": "김지민",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,141 +238,141 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%D1%81%D0%B5%D1%83%D0%BB"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%A7%80%EB%AF%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "сеул",
+          "title": "김지민",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%D1%81%D0%B5%D1%83%D0%BB"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%A7%80%EB%AF%BC"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "ë©ë¦¬í¬ë¦¬ì",
+      "keyword": "탄핵 대신 公기관 이전 규",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "x": 67
+        "naver": 67
       },
       "badges": [
         {
-          "site": "x",
-          "label": "X 트렌드 1위",
-          "url": "https://x.com/search?q=%C3%AB%C2%A9%C2%94%C3%AB%C2%A6%C2%AC%C3%AD%C2%81%C2%AC%C3%AB%C2%A6%C2%AC%C3%AC%C2%8A%C2%A4%C3%AB%C2%A7%C2%88%C3%AC%C2%8A%C2%A4"
+          "site": "naver",
+          "label": "네이버·뉴스 1위",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbDNHR1J5WGtEcjM4OG5FY1ZIUFJhWXQ0Ukh2TVZ3d2tKUXYwTmlqaHAtMU9ndmhhelZaaFhvMnYyUHBfLTZJWEhNeWg5aFVoM09nNllJNzJsNG83TjQzd1VNeDRVM1QzbUFYSDJYYnFsV0ZXZkNETUpVcmpVeW9KMDlpWXl2Zw?oc=5"
         }
       ],
       "posts": [
         {
-          "site": "x",
-          "board": "X 트렌드 1위",
-          "title": "ë©ë¦¬í¬ë¦¬ì¤ë§ì¤",
-          "meta": "X 트렌드 1위",
-          "url": "https://x.com/search?q=%C3%AB%C2%A9%C2%94%C3%AB%C2%A6%C2%AC%C3%AD%C2%81%C2%AC%C3%AB%C2%A6%C2%AC%C3%AC%C2%8A%C2%A4%C3%AB%C2%A7%C2%88%C3%AC%C2%8A%C2%A4"
+          "site": "naver",
+          "board": "네이버·뉴스 1위",
+          "title": "탄핵 대신 公기관 이전 규탄... 제주대 학총 ‘뿔났다’",
+          "meta": "네이버·뉴스 1위",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbDNHR1J5WGtEcjM4OG5FY1ZIUFJhWXQ0Ukh2TVZ3d2tKUXYwTmlqaHAtMU9ndmhhelZaaFhvMnYyUHBfLTZJWEhNeWg5aFVoM09nNllJNzJsNG83TjQzd1VNeDRVM1QzbUFYSDJYYnFsV0ZXZkNETUpVcmpVeW9KMDlpWXl2Zw?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "ê°ìëì ",
+      "keyword": "이 대통령 “기득권 저항·",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "x": 64
+        "naver": 64
       },
       "badges": [
         {
-          "site": "x",
-          "label": "X 트렌드 2위",
-          "url": "https://x.com/search?q=%C3%AA%C2%B0%C2%80%C3%AC%C2%9A%C2%94%C3%AB%C2%8C%C2%80%C3%AC%C2%A0%C2%84"
+          "site": "naver",
+          "label": "네이버·뉴스 2위",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE56aXpoejlENVVlVEhfZV94NzZNT2Fqa290MG01ai1NN1I2YlhWeVMtODdhbGNGbkVCV2huaEtUNUI0aUJ4Tmx3dkpYdHM4S08yeUZ3OFNIWndqU0tKZTRTRzV3cU1wcDhSLUdZ?oc=5"
         }
       ],
       "posts": [
         {
-          "site": "x",
-          "board": "X 트렌드 2위",
-          "title": "ê°ìëì ",
-          "meta": "X 트렌드 2위",
-          "url": "https://x.com/search?q=%C3%AA%C2%B0%C2%80%C3%AC%C2%9A%C2%94%C3%AB%C2%8C%C2%80%C3%AC%C2%A0%C2%84"
+          "site": "naver",
+          "board": "네이버·뉴스 2위",
+          "title": "이 대통령 “기득권 저항·부당한 압력에 주저 말고 정책 추진”",
+          "meta": "네이버·뉴스 2위",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE56aXpoejlENVVlVEhfZV94NzZNT2Fqa290MG01ai1NN1I2YlhWeVMtODdhbGNGbkVCV2huaEtUNUI0aUJ4Tmx3dkpYdHM4S08yeUZ3OFNIWndqU0tKZTRTRzV3cU1wcDhSLUdZ?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "ë§ì ì°ì¼ë",
+      "keyword": "김건희 이어 윤석열도 ‘명",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "x": 61
+        "naver": 61
       },
       "badges": [
         {
-          "site": "x",
-          "label": "X 트렌드 3위",
-          "url": "https://x.com/search?q=%C3%AB%C2%A7%C2%88%C3%AC%C2%9D%C2%8C%20%C3%AC%C2%B0%C2%8D%C3%AC%C2%9C%C2%BC%C3%AB%C2%A9%C2%B4%20%C3%AB%C2%A3%C2%A8%C3%AB%C2%8F%C2%8C%C3%AD%C2%94%C2%84"
+          "site": "naver",
+          "label": "네이버·뉴스 3위",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9hOW41UXk5WUtqWDRpMFRnaVJaYnhVZURuY1lKSWhWT1FFWDVKVmUzZFAxR1ZPTEZTVnhBZnRsS1NSZ3lneDlod3RkXzNLZVJ4NVFTRmx4X1UxUnptNlV6dl84TmVMY0dHbG1NejlKaEZWZDNNNHZZ0gFmQVVfeXFMT211MzRjalVyaXNwUmRrSUN5a1dxN19YNnV5R2FoazlTSFFMQW1ZV2pjZUxhVkh6eUI1Rm5BUWw5RmJOVDg3Qm52QnZzZm1VSjF4WEZvdDZSanVHemdGWmxYb1hEam9n?oc=5"
         }
       ],
       "posts": [
         {
-          "site": "x",
-          "board": "X 트렌드 3위",
-          "title": "ë§ì ì°ì¼ë©´ ë£¨ëí",
-          "meta": "X 트렌드 3위",
-          "url": "https://x.com/search?q=%C3%AB%C2%A7%C2%88%C3%AC%C2%9D%C2%8C%20%C3%AC%C2%B0%C2%8D%C3%AC%C2%9C%C2%BC%C3%AB%C2%A9%C2%B4%20%C3%AB%C2%A3%C2%A8%C3%AB%C2%8F%C2%8C%C3%AD%C2%94%C2%84"
+          "site": "naver",
+          "board": "네이버·뉴스 3위",
+          "title": "김건희 이어 윤석열도 ‘명태균 공짜 여론조사’ 무죄 확정",
+          "meta": "네이버·뉴스 3위",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9hOW41UXk5WUtqWDRpMFRnaVJaYnhVZURuY1lKSWhWT1FFWDVKVmUzZFAxR1ZPTEZTVnhBZnRsS1NSZ3lneDlod3RkXzNLZVJ4NVFTRmx4X1UxUnptNlV6dl84TmVMY0dHbG1NejlKaEZWZDNNNHZZ0gFmQVVfeXFMT211MzRjalVyaXNwUmRrSUN5a1dxN19YNnV5R2FoazlTSFFMQW1ZV2pjZUxhVkh6eUI1Rm5BUWw5RmJOVDg3Qm52QnZzZm1VSjF4WEZvdDZSanVHemdGWmxYb1hEam9n?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "#ë¼ë¤ì¦í¬ë",
+      "keyword": "이 대통령 순방 효과 없었",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "x": 58
+        "naver": 58
       },
       "badges": [
         {
-          "site": "x",
-          "label": "X 트렌드 4위",
-          "url": "https://x.com/search?q=%23%C3%AB%C2%9D%C2%BC%C3%AB%C2%84%C2%A4%C3%AC%C2%A6%C2%88%C3%AD%C2%81%C2%AC%C3%AB%C2%A6%C2%BC%C3%AC%C2%8A%C2%A4%C3%AD%C2%82%C2%A8"
+          "site": "naver",
+          "label": "네이버·뉴스 4위",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE96cVRoeUtXaC04cFJ5S3dHODlNdEF0MzREVXBQWmJRdWd3bklTRGlpTlBVTDZsZy1JVUZJWWt3aGthS3djZzZBN2loNzcwSlUxeWtUTzI2Q3lGMEh1ZnV6a1B6RVc4SE8xSk8wWTE5UW1JbEFyUEI2ZUV30gF6QVVfeXFMUGNBRzdOSFlZS25RY3RMMHJwVzBlVVNoeW9fTFlZckdVMWVIQTRHVGJWUFlTU0pOM1o5N2dCVXpUWkhZY0k1QWFKdEg4QVpvUGpJUjY0eUhqMmZEQXh0UkVaOEVDX3h2Ri1LeE5selhWT1ctcUFWNFpveVE?oc=5"
         }
       ],
       "posts": [
         {
-          "site": "x",
-          "board": "X 트렌드 4위",
-          "title": "#ë¼ë¤ì¦í¬ë¦¼ì¤í¨",
-          "meta": "X 트렌드 4위",
-          "url": "https://x.com/search?q=%23%C3%AB%C2%9D%C2%BC%C3%AB%C2%84%C2%A4%C3%AC%C2%A6%C2%88%C3%AD%C2%81%C2%AC%C3%AB%C2%A6%C2%BC%C3%AC%C2%8A%C2%A4%C3%AD%C2%82%C2%A8"
+          "site": "naver",
+          "board": "네이버·뉴스 4위",
+          "title": "이 대통령 순방 효과 없었나‥지지율 7%p 하락해 36% [NBS]",
+          "meta": "네이버·뉴스 4위",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE96cVRoeUtXaC04cFJ5S3dHODlNdEF0MzREVXBQWmJRdWd3bklTRGlpTlBVTDZsZy1JVUZJWWt3aGthS3djZzZBN2loNzcwSlUxeWtUTzI2Q3lGMEh1ZnV6a1B6RVc4SE8xSk8wWTE5UW1JbEFyUEI2ZUV30gF6QVVfeXFMUGNBRzdOSFlZS25RY3RMMHJwVzBlVVNoeW9fTFlZckdVMWVIQTRHVGJWUFlTU0pOM1o5N2dCVXpUWkhZY0k1QWFKdEg4QVpvUGpJUjY0eUhqMmZEQXh0UkVaOEVDX3h2Ri1LeE5selhWT1ctcUFWNFpveVE?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "#ìí´ì²«ë³´ì",
+      "keyword": "[도쿄증시-마감] 미·중 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "x": 55
+        "naver": 55
       },
       "badges": [
         {
-          "site": "x",
-          "label": "X 트렌드 5위",
-          "url": "https://x.com/search?q=%23%C3%AC%C2%83%C2%88%C3%AD%C2%95%C2%B4%C3%AC%C2%B2%C2%AB%C3%AB%C2%B3%C2%B4%C3%AC%C2%8A%C2%B5%C3%AC%C2%9D%C2%80%C3%AD%C2%81%C2%AC%C3%AB%C2%A6%C2%BC%C3%AC%C2%8A%C2%A4%C3%AD%C2%82%C2%A8"
+          "site": "naver",
+          "label": "네이버·뉴스 5위",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0zQmhOaFdpbXBlWTF6WFlrYXhra2o1ODZlNEZWYzNVWmR5alZWMm9IdWVNX0JUVjZEN0RQeHJVZG5JWWNnc1FwcXZZODQzc3ZqWndON0FZbkJDRUpBZVFCR01HM3NUMVRzYktWUTU4NjI?oc=5"
         }
       ],
       "posts": [
         {
-          "site": "x",
-          "board": "X 트렌드 5위",
-          "title": "#ìí´ì²«ë³´ìµìí¬ë¦¼ì¤í¨",
-          "meta": "X 트렌드 5위",
-          "url": "https://x.com/search?q=%23%C3%AC%C2%83%C2%88%C3%AD%C2%95%C2%B4%C3%AC%C2%B2%C2%AB%C3%AB%C2%B3%C2%B4%C3%AC%C2%8A%C2%B5%C3%AC%C2%9D%C2%80%C3%AD%C2%81%C2%AC%C3%AB%C2%A6%C2%BC%C3%AC%C2%8A%C2%A4%C3%AD%C2%82%C2%A8"
+          "site": "naver",
+          "board": "네이버·뉴스 5위",
+          "title": "[도쿄증시-마감] 미·중 무역 휴전 연장에 상승…61,000선 탈환은 불발",
+          "meta": "네이버·뉴스 5위",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0zQmhOaFdpbXBlWTF6WFlrYXhra2o1ODZlNEZWYzNVWmR5alZWMm9IdWVNX0JUVjZEN0RQeHJVZG5JWWNnc1FwcXZZODQzc3ZqWndON0FZbkJDRUpBZVFCR01HM3NUMVRzYktWUTU4NjI?oc=5"
         }
       ]
     }
