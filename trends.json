@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-24 08:44:43",
+  "updated_at": "2026-12-24 09:33:47",
   "trends": [
     {
       "id": 1,
-      "keyword": "005930",
+      "keyword": "당진시",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=005930"
+          "url": "https://www.google.com/search?q=%EB%8B%B9%EC%A7%84%EC%8B%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "005930",
+          "title": "당진시",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=005930"
+          "url": "https://www.google.com/search?q=%EB%8B%B9%EC%A7%84%EC%8B%9C"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "방화",
+      "keyword": "고등법원 판사",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%B0%A9%ED%99%94"
+          "url": "https://www.google.com/search?q=%EA%B3%A0%EB%93%B1%EB%B2%95%EC%9B%90%20%ED%8C%90%EC%82%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "방화",
+          "title": "고등법원 판사",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%B0%A9%ED%99%94"
+          "url": "https://www.google.com/search?q=%EA%B3%A0%EB%93%B1%EB%B2%95%EC%9B%90%20%ED%8C%90%EC%82%AC"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "이해욱",
+      "keyword": "대한민국의 전시작전권 전환",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%ED%95%B4%EC%9A%B1"
+          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%9D%98%20%EC%A0%84%EC%8B%9C%EC%9E%91%EC%A0%84%EA%B6%8C%20%EC%A0%84%ED%99%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "이해욱",
+          "title": "대한민국의 전시작전권 전환",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%ED%95%B4%EC%9A%B1"
+          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%9D%98%20%EC%A0%84%EC%8B%9C%EC%9E%91%EC%A0%84%EA%B6%8C%20%EC%A0%84%ED%99%98"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "삼전닉스",
+      "keyword": "옌스 카스트로프",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EC%98%8C%EC%8A%A4%20%EC%B9%B4%EC%8A%A4%ED%8A%B8%EB%A1%9C%ED%94%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "삼전닉스",
+          "title": "옌스 카스트로프",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EC%98%8C%EC%8A%A4%20%EC%B9%B4%EC%8A%A4%ED%8A%B8%EB%A1%9C%ED%94%84"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "울진군",
+      "keyword": "005930",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%9A%B8%EC%A7%84%EA%B5%B0"
+          "url": "https://www.google.com/search?q=005930"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "울진군",
+          "title": "005930",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%9A%B8%EC%A7%84%EA%B5%B0"
+          "url": "https://www.google.com/search?q=005930"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "전국노래자랑",
+      "keyword": "방화",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%A0%84%EA%B5%AD%EB%85%B8%EB%9E%98%EC%9E%90%EB%9E%91"
+          "url": "https://www.google.com/search?q=%EB%B0%A9%ED%99%94"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "전국노래자랑",
+          "title": "방화",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%A0%84%EA%B5%AD%EB%85%B8%EB%9E%98%EC%9E%90%EB%9E%91"
+          "url": "https://www.google.com/search?q=%EB%B0%A9%ED%99%94"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "여수시",
+      "keyword": "이해욱",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%97%AC%EC%88%98%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%ED%95%B4%EC%9A%B1"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "여수시",
+          "title": "이해욱",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%97%AC%EC%88%98%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%ED%95%B4%EC%9A%B1"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "권고",
+      "keyword": "삼전닉스",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EA%B6%8C%EA%B3%A0"
+          "url": "https://www.google.com/search?q=%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "권고",
+          "title": "삼전닉스",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EA%B6%8C%EA%B3%A0"
+          "url": "https://www.google.com/search?q=%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "스파이더맨",
+      "keyword": "전국노래자랑",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%8A%A4%ED%8C%8C%EC%9D%B4%EB%8D%94%EB%A7%A8"
+          "url": "https://www.google.com/search?q=%EC%A0%84%EA%B5%AD%EB%85%B8%EB%9E%98%EC%9E%90%EB%9E%91"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "스파이더맨",
+          "title": "전국노래자랑",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%8A%A4%ED%8C%8C%EC%9D%B4%EB%8D%94%EB%A7%A8"
+          "url": "https://www.google.com/search?q=%EC%A0%84%EA%B5%AD%EB%85%B8%EB%9E%98%EC%9E%90%EB%9E%91"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "sbs",
+      "keyword": "울진군",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=sbs"
+          "url": "https://www.google.com/search?q=%EC%9A%B8%EC%A7%84%EA%B5%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "sbs",
+          "title": "울진군",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=sbs"
+          "url": "https://www.google.com/search?q=%EC%9A%B8%EC%A7%84%EA%B5%B0"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "탄핵 대신 公기관 이전 규",
+      "keyword": "민주당, 대학생 ‘탄핵 반",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbDNHR1J5WGtEcjM4OG5FY1ZIUFJhWXQ0Ukh2TVZ3d2tKUXYwTmlqaHAtMU9ndmhhelZaaFhvMnYyUHBfLTZJWEhNeWg5aFVoM09nNllJNzJsNG83TjQzd1VNeDRVM1QzbUFYSDJYYnFsV0ZXZkNETUpVcmpVeW9KMDlpWXl2Zw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85Y1VFdzllQWZaVWJkcE5RZmQ3cmIwTXVwbE5keHNFTFZyVXhMSF84NWNuMUVjckc0aXBPcFA1M1BoR2ZNY28tUktiODBTRDNDdGFrN3ctUXM1QdIBX0FVX3lxTE5OZzhjUlBUSmRUeFRHVUtZd2l0cDltTXY0RFA1ODliV3FHZWFiWllvRk5ZZWpDVnNfRzgwVmtWNjBfbWp5MWdjVFZabHNHYS1vRGp2OGszS2FwTmg3OG5J?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "탄핵 대신 公기관 이전 규탄... 제주대 학총 ‘뿔났다’",
+          "title": "민주당, 대학생 ‘탄핵 반대’ 집회에 “충격 그 자체”…‘반성문’ 쓰며 대응책 고심하지만 뾰족수 없어",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbDNHR1J5WGtEcjM4OG5FY1ZIUFJhWXQ0Ukh2TVZ3d2tKUXYwTmlqaHAtMU9ndmhhelZaaFhvMnYyUHBfLTZJWEhNeWg5aFVoM09nNllJNzJsNG83TjQzd1VNeDRVM1QzbUFYSDJYYnFsV0ZXZkNETUpVcmpVeW9KMDlpWXl2Zw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85Y1VFdzllQWZaVWJkcE5RZmQ3cmIwTXVwbE5keHNFTFZyVXhMSF84NWNuMUVjckc0aXBPcFA1M1BoR2ZNY28tUktiODBTRDNDdGFrN3ctUXM1QdIBX0FVX3lxTE5OZzhjUlBUSmRUeFRHVUtZd2l0cDltTXY0RFA1ODliV3FHZWFiWllvRk5ZZWpDVnNfRzgwVmtWNjBfbWp5MWdjVFZabHNHYS1vRGp2OGszS2FwTmg3OG5J?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "이 대통령 “기득권 저항·",
+      "keyword": "탄핵 대신 公기관 이전 규",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE56aXpoejlENVVlVEhfZV94NzZNT2Fqa290MG01ai1NN1I2YlhWeVMtODdhbGNGbkVCV2huaEtUNUI0aUJ4Tmx3dkpYdHM4S08yeUZ3OFNIWndqU0tKZTRTRzV3cU1wcDhSLUdZ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbDNHR1J5WGtEcjM4OG5FY1ZIUFJhWXQ0Ukh2TVZ3d2tKUXYwTmlqaHAtMU9ndmhhelZaaFhvMnYyUHBfLTZJWEhNeWg5aFVoM09nNllJNzJsNG83TjQzd1VNeDRVM1QzbUFYSDJYYnFsV0ZXZkNETUpVcmpVeW9KMDlpWXl2Zw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "이 대통령 “기득권 저항·부당한 압력에 주저 말고 정책 추진”",
+          "title": "탄핵 대신 公기관 이전 규탄... 제주대 학총 ‘뿔났다’",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE56aXpoejlENVVlVEhfZV94NzZNT2Fqa290MG01ai1NN1I2YlhWeVMtODdhbGNGbkVCV2huaEtUNUI0aUJ4Tmx3dkpYdHM4S08yeUZ3OFNIWndqU0tKZTRTRzV3cU1wcDhSLUdZ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbDNHR1J5WGtEcjM4OG5FY1ZIUFJhWXQ0Ukh2TVZ3d2tKUXYwTmlqaHAtMU9ndmhhelZaaFhvMnYyUHBfLTZJWEhNeWg5aFVoM09nNllJNzJsNG83TjQzd1VNeDRVM1QzbUFYSDJYYnFsV0ZXZkNETUpVcmpVeW9KMDlpWXl2Zw?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "대학생 외침에도…與서 “조",
+      "keyword": "한은 이전, ‘사상 첫 파",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9TMTZ3SXd2cUJaRi1NZGIyV016aU1UcVdnU3ZYTjc3NVJpZWF1ZUtCZTg5UE5oXzNnWDRxa2FhSVdsLV9SM29SZGVscHhwZXZLTm5yRDlpakx1SXlSMUI1dVNFY2pOU19sVk9JSlp5bEJFbDQ1TTBJ0gFmQVVfeXFMTS1Qbm8yUWVwRUhYQlR0RWFfeF9vc1hCaGdNYnBEV29scnhBcFRpbm5WVzhnZVI1aW1NT2E4eDJQek9CRmtqaEptREI1cU92U2ZyX2J4dXh6Nm94ei1iQi05bmlNckVB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1DX2RxN05NeFFUVTVhZ2gxVlI2YU44VzRONDN4OGlSNWNha1RLSGhFMC1tUGJoZXRMX2FDVnRFdlFYd1BBbURyeVV6eDlvb0g1Z1A5MXR6V19RaDM3M0RtSEE4RGpTblhlYWVYTXlUTzdmdw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "대학생 외침에도…與서 “조희대는 핑계, 민주당 반감 쌓인것”",
+          "title": "한은 이전, ‘사상 첫 파업’ 채비-‘세종 사무소 명시’ 입법 공방으로 확전",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9TMTZ3SXd2cUJaRi1NZGIyV016aU1UcVdnU3ZYTjc3NVJpZWF1ZUtCZTg5UE5oXzNnWDRxa2FhSVdsLV9SM29SZGVscHhwZXZLTm5yRDlpakx1SXlSMUI1dVNFY2pOU19sVk9JSlp5bEJFbDQ1TTBJ0gFmQVVfeXFMTS1Qbm8yUWVwRUhYQlR0RWFfeF9vc1hCaGdNYnBEV29scnhBcFRpbm5WVzhnZVI1aW1NT2E4eDJQek9CRmtqaEptREI1cU92U2ZyX2J4dXh6Nm94ei1iQi05bmlNckVB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1DX2RxN05NeFFUVTVhZ2gxVlI2YU44VzRONDN4OGlSNWNha1RLSGhFMC1tUGJoZXRMX2FDVnRFdlFYd1BBbURyeVV6eDlvb0g1Z1A5MXR6V19RaDM3M0RtSEE4RGpTblhlYWVYTXlUTzdmdw?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "한병도 “민생 법안 처리 ",
+      "keyword": "탄핵소추단 “법관 증인 반",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QS1NnTHF6eFZPUFVTX2UtRE5peUw1c01RdXhLbDRBbUhCV0VURGJqYi0tVzFnUklQX0RQLU9JWUhvUVZRaDdoMDlsT3l5RndrUEJHVFlaR0Ytc0k?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5iakhIUWVEX3lfazE3MGJINzl2RHZnNk5sb3VCU282TnNocTgtZnlQTWJ6aV9DX3NNM1NzdVRheUE3di1jZDJWNU5BN1doRWhENm91T3haQTU2NHM?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "한병도 “민생 법안 처리 막겠다고 본회의 열어달라? 황당하다”",
+          "title": "탄핵소추단 “법관 증인 반대? 숨기려 하지 말고 당당하게 임하라”",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QS1NnTHF6eFZPUFVTX2UtRE5peUw1c01RdXhLbDRBbUhCV0VURGJqYi0tVzFnUklQX0RQLU9JWUhvUVZRaDdoMDlsT3l5RndrUEJHVFlaR0Ytc0k?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5iakhIUWVEX3lfazE3MGJINzl2RHZnNk5sb3VCU282TnNocTgtZnlQTWJ6aV9DX3NNM1NzdVRheUE3di1jZDJWNU5BN1doRWhENm91T3haQTU2NHM?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "대법 “재판소원 인용 사건",
+      "keyword": "이 대통령 “기득권 저항·",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sczZTbFBoWGZLbVFIVTY2dDF4VVp0Z2M1dm43eEExX2dpeWZNam1ma3h2b1ZoYjQwN3EtWTJIWXpLNGtCZ1g5N28zalVpN1AzMmxLampEMTg5NUk?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE56aXpoejlENVVlVEhfZV94NzZNT2Fqa290MG01ai1NN1I2YlhWeVMtODdhbGNGbkVCV2huaEtUNUI0aUJ4Tmx3dkpYdHM4S08yeUZ3OFNIWndqU0tKZTRTRzV3cU1wcDhSLUdZ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "대법 “재판소원 인용 사건 새로 배당…기존 대법관은 주심 배제”",
+          "title": "이 대통령 “기득권 저항·부당한 압력에 주저 말고 정책 추진”",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sczZTbFBoWGZLbVFIVTY2dDF4VVp0Z2M1dm43eEExX2dpeWZNam1ma3h2b1ZoYjQwN3EtWTJIWXpLNGtCZ1g5N28zalVpN1AzMmxLampEMTg5NUk?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE56aXpoejlENVVlVEhfZV94NzZNT2Fqa290MG01ai1NN1I2YlhWeVMtODdhbGNGbkVCV2huaEtUNUI0aUJ4Tmx3dkpYdHM4S08yeUZ3OFNIWndqU0tKZTRTRzV3cU1wcDhSLUdZ?oc=5"
         }
       ]
     }
