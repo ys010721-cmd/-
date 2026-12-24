@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-24 07:54:57",
+  "updated_at": "2026-12-24 08:44:43",
   "trends": [
     {
       "id": 1,
-      "keyword": "스파이더맨",
+      "keyword": "005930",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%8A%A4%ED%8C%8C%EC%9D%B4%EB%8D%94%EB%A7%A8"
+          "url": "https://www.google.com/search?q=005930"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "스파이더맨",
+          "title": "005930",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%8A%A4%ED%8C%8C%EC%9D%B4%EB%8D%94%EB%A7%A8"
+          "url": "https://www.google.com/search?q=005930"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "sbs",
+      "keyword": "방화",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=sbs"
+          "url": "https://www.google.com/search?q=%EB%B0%A9%ED%99%94"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "sbs",
+          "title": "방화",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=sbs"
+          "url": "https://www.google.com/search?q=%EB%B0%A9%ED%99%94"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "김연아",
+      "keyword": "이해욱",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%97%B0%EC%95%84"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%ED%95%B4%EC%9A%B1"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "김연아",
+          "title": "이해욱",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%97%B0%EC%95%84"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%ED%95%B4%EC%9A%B1"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "패션",
+      "keyword": "삼전닉스",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%ED%8C%A8%EC%85%98"
+          "url": "https://www.google.com/search?q=%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "패션",
+          "title": "삼전닉스",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%ED%8C%A8%EC%85%98"
+          "url": "https://www.google.com/search?q=%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "스테픈 커리",
+      "keyword": "울진군",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%8A%A4%ED%85%8C%ED%94%88%20%EC%BB%A4%EB%A6%AC"
+          "url": "https://www.google.com/search?q=%EC%9A%B8%EC%A7%84%EA%B5%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "스테픈 커리",
+          "title": "울진군",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%8A%A4%ED%85%8C%ED%94%88%20%EC%BB%A4%EB%A6%AC"
+          "url": "https://www.google.com/search?q=%EC%9A%B8%EC%A7%84%EA%B5%B0"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "조석래",
+      "keyword": "전국노래자랑",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%A1%B0%EC%84%9D%EB%9E%98"
+          "url": "https://www.google.com/search?q=%EC%A0%84%EA%B5%AD%EB%85%B8%EB%9E%98%EC%9E%90%EB%9E%91"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "조석래",
+          "title": "전국노래자랑",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%A1%B0%EC%84%9D%EB%9E%98"
+          "url": "https://www.google.com/search?q=%EC%A0%84%EA%B5%AD%EB%85%B8%EB%9E%98%EC%9E%90%EB%9E%91"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "더중앙플러스",
+      "keyword": "여수시",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%8D%94%EC%A4%91%EC%95%99%ED%94%8C%EB%9F%AC%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EC%97%AC%EC%88%98%EC%8B%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "더중앙플러스",
+          "title": "여수시",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%8D%94%EC%A4%91%EC%95%99%ED%94%8C%EB%9F%AC%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EC%97%AC%EC%88%98%EC%8B%9C"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "압구정 현대아파트",
+      "keyword": "권고",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%95%95%EA%B5%AC%EC%A0%95%20%ED%98%84%EB%8C%80%EC%95%84%ED%8C%8C%ED%8A%B8"
+          "url": "https://www.google.com/search?q=%EA%B6%8C%EA%B3%A0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "압구정 현대아파트",
+          "title": "권고",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%95%95%EA%B5%AC%EC%A0%95%20%ED%98%84%EB%8C%80%EC%95%84%ED%8C%8C%ED%8A%B8"
+          "url": "https://www.google.com/search?q=%EA%B6%8C%EA%B3%A0"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "나 홀로 집에",
+      "keyword": "스파이더맨",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%82%98%20%ED%99%80%EB%A1%9C%20%EC%A7%91%EC%97%90"
+          "url": "https://www.google.com/search?q=%EC%8A%A4%ED%8C%8C%EC%9D%B4%EB%8D%94%EB%A7%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "나 홀로 집에",
+          "title": "스파이더맨",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%82%98%20%ED%99%80%EB%A1%9C%20%EC%A7%91%EC%97%90"
+          "url": "https://www.google.com/search?q=%EC%8A%A4%ED%8C%8C%EC%9D%B4%EB%8D%94%EB%A7%A8"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "김지민",
+      "keyword": "sbs",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%A7%80%EB%AF%BC"
+          "url": "https://www.google.com/search?q=sbs"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "김지민",
+          "title": "sbs",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%A7%80%EB%AF%BC"
+          "url": "https://www.google.com/search?q=sbs"
         }
       ]
     },
@@ -303,7 +303,7 @@
     },
     {
       "id": 13,
-      "keyword": "김건희 이어 윤석열도 ‘명",
+      "keyword": "대학생 외침에도…與서 “조",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9hOW41UXk5WUtqWDRpMFRnaVJaYnhVZURuY1lKSWhWT1FFWDVKVmUzZFAxR1ZPTEZTVnhBZnRsS1NSZ3lneDlod3RkXzNLZVJ4NVFTRmx4X1UxUnptNlV6dl84TmVMY0dHbG1NejlKaEZWZDNNNHZZ0gFmQVVfeXFMT211MzRjalVyaXNwUmRrSUN5a1dxN19YNnV5R2FoazlTSFFMQW1ZV2pjZUxhVkh6eUI1Rm5BUWw5RmJOVDg3Qm52QnZzZm1VSjF4WEZvdDZSanVHemdGWmxYb1hEam9n?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9TMTZ3SXd2cUJaRi1NZGIyV016aU1UcVdnU3ZYTjc3NVJpZWF1ZUtCZTg5UE5oXzNnWDRxa2FhSVdsLV9SM29SZGVscHhwZXZLTm5yRDlpakx1SXlSMUI1dVNFY2pOU19sVk9JSlp5bEJFbDQ1TTBJ0gFmQVVfeXFMTS1Qbm8yUWVwRUhYQlR0RWFfeF9vc1hCaGdNYnBEV29scnhBcFRpbm5WVzhnZVI1aW1NT2E4eDJQek9CRmtqaEptREI1cU92U2ZyX2J4dXh6Nm94ei1iQi05bmlNckVB?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "김건희 이어 윤석열도 ‘명태균 공짜 여론조사’ 무죄 확정",
+          "title": "대학생 외침에도…與서 “조희대는 핑계, 민주당 반감 쌓인것”",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9hOW41UXk5WUtqWDRpMFRnaVJaYnhVZURuY1lKSWhWT1FFWDVKVmUzZFAxR1ZPTEZTVnhBZnRsS1NSZ3lneDlod3RkXzNLZVJ4NVFTRmx4X1UxUnptNlV6dl84TmVMY0dHbG1NejlKaEZWZDNNNHZZ0gFmQVVfeXFMT211MzRjalVyaXNwUmRrSUN5a1dxN19YNnV5R2FoazlTSFFMQW1ZV2pjZUxhVkh6eUI1Rm5BUWw5RmJOVDg3Qm52QnZzZm1VSjF4WEZvdDZSanVHemdGWmxYb1hEam9n?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9TMTZ3SXd2cUJaRi1NZGIyV016aU1UcVdnU3ZYTjc3NVJpZWF1ZUtCZTg5UE5oXzNnWDRxa2FhSVdsLV9SM29SZGVscHhwZXZLTm5yRDlpakx1SXlSMUI1dVNFY2pOU19sVk9JSlp5bEJFbDQ1TTBJ0gFmQVVfeXFMTS1Qbm8yUWVwRUhYQlR0RWFfeF9vc1hCaGdNYnBEV29scnhBcFRpbm5WVzhnZVI1aW1NT2E4eDJQek9CRmtqaEptREI1cU92U2ZyX2J4dXh6Nm94ei1iQi05bmlNckVB?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "이 대통령 순방 효과 없었",
+      "keyword": "한병도 “민생 법안 처리 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE96cVRoeUtXaC04cFJ5S3dHODlNdEF0MzREVXBQWmJRdWd3bklTRGlpTlBVTDZsZy1JVUZJWWt3aGthS3djZzZBN2loNzcwSlUxeWtUTzI2Q3lGMEh1ZnV6a1B6RVc4SE8xSk8wWTE5UW1JbEFyUEI2ZUV30gF6QVVfeXFMUGNBRzdOSFlZS25RY3RMMHJwVzBlVVNoeW9fTFlZckdVMWVIQTRHVGJWUFlTU0pOM1o5N2dCVXpUWkhZY0k1QWFKdEg4QVpvUGpJUjY0eUhqMmZEQXh0UkVaOEVDX3h2Ri1LeE5selhWT1ctcUFWNFpveVE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QS1NnTHF6eFZPUFVTX2UtRE5peUw1c01RdXhLbDRBbUhCV0VURGJqYi0tVzFnUklQX0RQLU9JWUhvUVZRaDdoMDlsT3l5RndrUEJHVFlaR0Ytc0k?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "이 대통령 순방 효과 없었나‥지지율 7%p 하락해 36% [NBS]",
+          "title": "한병도 “민생 법안 처리 막겠다고 본회의 열어달라? 황당하다”",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE96cVRoeUtXaC04cFJ5S3dHODlNdEF0MzREVXBQWmJRdWd3bklTRGlpTlBVTDZsZy1JVUZJWWt3aGthS3djZzZBN2loNzcwSlUxeWtUTzI2Q3lGMEh1ZnV6a1B6RVc4SE8xSk8wWTE5UW1JbEFyUEI2ZUV30gF6QVVfeXFMUGNBRzdOSFlZS25RY3RMMHJwVzBlVVNoeW9fTFlZckdVMWVIQTRHVGJWUFlTU0pOM1o5N2dCVXpUWkhZY0k1QWFKdEg4QVpvUGpJUjY0eUhqMmZEQXh0UkVaOEVDX3h2Ri1LeE5selhWT1ctcUFWNFpveVE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QS1NnTHF6eFZPUFVTX2UtRE5peUw1c01RdXhLbDRBbUhCV0VURGJqYi0tVzFnUklQX0RQLU9JWUhvUVZRaDdoMDlsT3l5RndrUEJHVFlaR0Ytc0k?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "[도쿄증시-마감] 미·중 ",
+      "keyword": "대법 “재판소원 인용 사건",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0zQmhOaFdpbXBlWTF6WFlrYXhra2o1ODZlNEZWYzNVWmR5alZWMm9IdWVNX0JUVjZEN0RQeHJVZG5JWWNnc1FwcXZZODQzc3ZqWndON0FZbkJDRUpBZVFCR01HM3NUMVRzYktWUTU4NjI?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sczZTbFBoWGZLbVFIVTY2dDF4VVp0Z2M1dm43eEExX2dpeWZNam1ma3h2b1ZoYjQwN3EtWTJIWXpLNGtCZ1g5N28zalVpN1AzMmxLampEMTg5NUk?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "[도쿄증시-마감] 미·중 무역 휴전 연장에 상승…61,000선 탈환은 불발",
+          "title": "대법 “재판소원 인용 사건 새로 배당…기존 대법관은 주심 배제”",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0zQmhOaFdpbXBlWTF6WFlrYXhra2o1ODZlNEZWYzNVWmR5alZWMm9IdWVNX0JUVjZEN0RQeHJVZG5JWWNnc1FwcXZZODQzc3ZqWndON0FZbkJDRUpBZVFCR01HM3NUMVRzYktWUTU4NjI?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sczZTbFBoWGZLbVFIVTY2dDF4VVp0Z2M1dm43eEExX2dpeWZNam1ma3h2b1ZoYjQwN3EtWTJIWXpLNGtCZ1g5N28zalVpN1AzMmxLampEMTg5NUk?oc=5"
         }
       ]
     }
