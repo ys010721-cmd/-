@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-24 02:31:10",
+  "updated_at": "2026-12-24 03:25:37",
   "trends": [
     {
       "id": 1,
-      "keyword": "신현송",
+      "keyword": "셀트리온",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%8B%A0%ED%98%84%EC%86%A1"
+          "url": "https://www.google.com/search?q=%EC%85%80%ED%8A%B8%EB%A6%AC%EC%98%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "신현송",
+          "title": "셀트리온",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%8B%A0%ED%98%84%EC%86%A1"
+          "url": "https://www.google.com/search?q=%EC%85%80%ED%8A%B8%EB%A6%AC%EC%98%A8"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "우리",
+      "keyword": "사모펀드",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%9A%B0%EB%A6%AC"
+          "url": "https://www.google.com/search?q=%EC%82%AC%EB%AA%A8%ED%8E%80%EB%93%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "우리",
+          "title": "사모펀드",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%9A%B0%EB%A6%AC"
+          "url": "https://www.google.com/search?q=%EC%82%AC%EB%AA%A8%ED%8E%80%EB%93%9C"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "필라데피아 대 휴스턴",
+      "keyword": "최태원",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%ED%95%84%EB%9D%BC%EB%8D%B0%ED%94%BC%EC%95%84%20%EB%8C%80%20%ED%9C%B4%EC%8A%A4%ED%84%B4"
+          "url": "https://www.google.com/search?q=%EC%B5%9C%ED%83%9C%EC%9B%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "필라데피아 대 휴스턴",
+          "title": "최태원",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%ED%95%84%EB%9D%BC%EB%8D%B0%ED%94%BC%EC%95%84%20%EB%8C%80%20%ED%9C%B4%EC%8A%A4%ED%84%B4"
+          "url": "https://www.google.com/search?q=%EC%B5%9C%ED%83%9C%EC%9B%90"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "대동",
+      "keyword": "국민연금공단",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%EB%8F%99"
+          "url": "https://www.google.com/search?q=%EA%B5%AD%EB%AF%BC%EC%97%B0%EA%B8%88%EA%B3%B5%EB%8B%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "대동",
+          "title": "국민연금공단",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%EB%8F%99"
+          "url": "https://www.google.com/search?q=%EA%B5%AD%EB%AF%BC%EC%97%B0%EA%B8%88%EA%B3%B5%EB%8B%A8"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "디즈니",
+      "keyword": "중국인",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%94%94%EC%A6%88%EB%8B%88"
+          "url": "https://www.google.com/search?q=%EC%A4%91%EA%B5%AD%EC%9D%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "디즈니",
+          "title": "중국인",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%94%94%EC%A6%88%EB%8B%88"
+          "url": "https://www.google.com/search?q=%EC%A4%91%EA%B5%AD%EC%9D%B8"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "제논",
+      "keyword": "천소윤",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%A0%9C%EB%85%BC"
+          "url": "https://www.google.com/search?q=%EC%B2%9C%EC%86%8C%EC%9C%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "제논",
+          "title": "천소윤",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%A0%9C%EB%85%BC"
+          "url": "https://www.google.com/search?q=%EC%B2%9C%EC%86%8C%EC%9C%A4"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "하나은행",
+      "keyword": "헌법재판소",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%ED%95%98%EB%82%98%EC%9D%80%ED%96%89"
+          "url": "https://www.google.com/search?q=%ED%97%8C%EB%B2%95%EC%9E%AC%ED%8C%90%EC%86%8C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "하나은행",
+          "title": "헌법재판소",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%ED%95%98%EB%82%98%EC%9D%80%ED%96%89"
+          "url": "https://www.google.com/search?q=%ED%97%8C%EB%B2%95%EC%9E%AC%ED%8C%90%EC%86%8C"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "김민수",
+      "keyword": "배현진",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EB%AF%BC%EC%88%98"
+          "url": "https://www.google.com/search?q=%EB%B0%B0%ED%98%84%EC%A7%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "김민수",
+          "title": "배현진",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EB%AF%BC%EC%88%98"
+          "url": "https://www.google.com/search?q=%EB%B0%B0%ED%98%84%EC%A7%84"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "인천국제공항",
+      "keyword": "도둑",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%9D%B8%EC%B2%9C%EA%B5%AD%EC%A0%9C%EA%B3%B5%ED%95%AD"
+          "url": "https://www.google.com/search?q=%EB%8F%84%EB%91%91"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "인천국제공항",
+          "title": "도둑",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%9D%B8%EC%B2%9C%EA%B5%AD%EC%A0%9C%EA%B3%B5%ED%95%AD"
+          "url": "https://www.google.com/search?q=%EB%8F%84%EB%91%91"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "루닛",
+      "keyword": "혼외자",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%A3%A8%EB%8B%9B"
+          "url": "https://www.google.com/search?q=%ED%98%BC%EC%99%B8%EC%9E%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "루닛",
+          "title": "혼외자",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%A3%A8%EB%8B%9B"
+          "url": "https://www.google.com/search?q=%ED%98%BC%EC%99%B8%EC%9E%90"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "제주대 학생총회 밤샘 진통",
+      "keyword": "제주대 학생총회 성사...",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbDNHR1J5WGtEcjM4OG5FY1ZIUFJhWXQ0Ukh2TVZ3d2tKUXYwTmlqaHAtMU9ndmhhelZaaFhvMnYyUHBfLTZJWEhNeWg5aFVoM09nNllJNzJsNG83TjQzd1VNeDRVM1QzbUFYSDJYYnFsV0ZXZkNETUpVcmpVeW9KMDlpWXl2Zw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5lT2VIdVRNNk40Q25fUjdNSmNXTnNGMnlCYWpGdUhDZ29tY2Z0X01XNm9GLVowV2RRNk5GcmRrbFh4TzlKSVBRZWFjUkRCWDN1VUk0ZmFmVG9oZzBMbkhkVGY1X0tnSzZ0WW8zaUFWNFNid1k?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "제주대 학생총회 밤샘 진통속 대법원장 탄핵소추 규탄 결의안 채택",
+          "title": "제주대 학생총회 성사...'조희대 대법원장 탄핵소추 규탄안' 상정",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbDNHR1J5WGtEcjM4OG5FY1ZIUFJhWXQ0Ukh2TVZ3d2tKUXYwTmlqaHAtMU9ndmhhelZaaFhvMnYyUHBfLTZJWEhNeWg5aFVoM09nNllJNzJsNG83TjQzd1VNeDRVM1QzbUFYSDJYYnFsV0ZXZkNETUpVcmpVeW9KMDlpWXl2Zw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5lT2VIdVRNNk40Q25fUjdNSmNXTnNGMnlCYWpGdUhDZ29tY2Z0X01XNm9GLVowV2RRNk5GcmRrbFh4TzlKSVBRZWFjUkRCWDN1VUk0ZmFmVG9oZzBMbkhkVGY1X0tnSzZ0WW8zaUFWNFNid1k?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "[속보] 대법 \"최태원, ",
+      "keyword": "[속보]윤석열 ‘명태균 여",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTHBaak1ITXNkT3ZfcWRPel9wR1llcXBuX0NRTWNaeDFVTEwzQV9ERFlTSVVReDVHd1R1OVR2bm8yNV9BWnJZT2QyU1JiQ1dpdHBwVC1Dd2s1MXQ4c1dDSzFaZ21GbThub0RfZmVXZGVTdFJjSWNTRXVnNkZhNWdMdGU4TXk4SUE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ac2Judl92UF9UX2pBYzRmY2Z2M05UR1VXQTJ2a2d5WWZXZnM5c3FNOWEwazY0QWNtenpyWVlNUjNBNHlBZzFyVFRrQUxLdV9CQkJ4amFPUjl0UVJXU05oZFJZWEczbHE2ZUFXbW9obEF4dw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "[속보] 대법 \"최태원, 노소영에 9440억 줘야\" 재산분할 확정",
+          "title": "[속보]윤석열 ‘명태균 여론조사 무상 수수’ 혐의 무죄 확정",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTHBaak1ITXNkT3ZfcWRPel9wR1llcXBuX0NRTWNaeDFVTEwzQV9ERFlTSVVReDVHd1R1OVR2bm8yNV9BWnJZT2QyU1JiQ1dpdHBwVC1Dd2s1MXQ4c1dDSzFaZ21GbThub0RfZmVXZGVTdFJjSWNTRXVnNkZhNWdMdGU4TXk4SUE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ac2Judl92UF9UX2pBYzRmY2Z2M05UR1VXQTJ2a2d5WWZXZnM5c3FNOWEwazY0QWNtenpyWVlNUjNBNHlBZzFyVFRrQUxLdV9CQkJ4amFPUjl0UVJXU05oZFJZWEczbHE2ZUFXbW9obEF4dw?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "[속보] 김건희 이어 윤석",
+      "keyword": "대법 “최태원, 노소영에 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5OOWY5T2pmR1N3Tm1rLTV0dHlLcVNSb1hoa1Z0WG9kem04MlVDZlFIcmR5SjZwZzJZN3VkR1VXTXFsWXVITHY2SXhvU3hIeEt1SkRJclBKa2VrTTZDY0hKY3Z3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBROU5sRkNaMVZELTJoVnBMQ1R6VWt0MjVJcVdwZzFWaThwOHk4TE9EeHZtaEVJTjJXRThuWG42TDYxak5qYXU5YzJOQnVQakhQUWdHU2dGbVR0LVhSNHA3YjhGNU13bkZieG5iUDZlNHJIZw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "[속보] 김건희 이어 윤석열도 '명태균 여론조사 수수' 무죄 확정",
+          "title": "대법 “최태원, 노소영에 9440억 줘야”…9년 공방 마무리",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5OOWY5T2pmR1N3Tm1rLTV0dHlLcVNSb1hoa1Z0WG9kem04MlVDZlFIcmR5SjZwZzJZN3VkR1VXTXFsWXVITHY2SXhvU3hIeEt1SkRJclBKa2VrTTZDY0hKY3Z3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBROU5sRkNaMVZELTJoVnBMQ1R6VWt0MjVJcVdwZzFWaThwOHk4TE9EeHZtaEVJTjJXRThuWG42TDYxak5qYXU5YzJOQnVQakhQUWdHU2dGbVR0LVhSNHA3YjhGNU13bkZieG5iUDZlNHJIZw?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "베선트 “중국과 무역휴전 ",
+      "keyword": "[속보] 조희대 측 \"재판",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNEVPQmV6TklBQ0l5d0xyN3hMSUl4MmlzUjFibGw0UGpLdEJrS2V5a0lQUlg5WHAtYk9fQ3BZTjFSR1ZFemFfSXZnUEZ1TVFCQkQ4bm9ycDVoODlYM3JkV2RiNEJzWm81RjlnLVVFWVIyQmhDSmpVU1pKckpJdnNaU1R3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTWVxV1dsQ29CSTdqLVo5cVNTSHU1eE1qZTNHbTQ1OE5rdFoxTVRpbmJTOVI0RnJGTG5PUUNNd1dNdFRaLWg3eXUwQ3o4LUx3c0dycG10SzcxQkEtdWNGMUg1eXpmWHA2UDNTbzJ4TWdsazZobEU1UVVFRW9TWDV2MWxwWkpnak0?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "베선트 “중국과 무역휴전 6개월 연장 합의…내년 7월 10일까지”",
+          "title": "[속보] 조희대 측 \"재판관 기피 신청 보류, 직무정지 가처분은 추후 결론\"",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNEVPQmV6TklBQ0l5d0xyN3hMSUl4MmlzUjFibGw0UGpLdEJrS2V5a0lQUlg5WHAtYk9fQ3BZTjFSR1ZFemFfSXZnUEZ1TVFCQkQ4bm9ycDVoODlYM3JkV2RiNEJzWm81RjlnLVVFWVIyQmhDSmpVU1pKckpJdnNaU1R3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTWVxV1dsQ29CSTdqLVo5cVNTSHU1eE1qZTNHbTQ1OE5rdFoxTVRpbmJTOVI0RnJGTG5PUUNNd1dNdFRaLWg3eXUwQ3o4LUx3c0dycG10SzcxQkEtdWNGMUg1eXpmWHA2UDNTbzJ4TWdsazZobEU1UVVFRW9TWDV2MWxwWkpnak0?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "국회, 조희대 탄핵심판에 ",
+      "keyword": "미국과 중국, 무역 휴전 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE52M2NQOFgzR05Rcy1CX3c5emM2YlgxRnFSNTZjZUJMS0ZhdlRrVEdmRTZVNHRickpFbkxNRWRDUXZ2QU9QVndUTnlXeTJ6RXVFaEVuLVVVQnZuOENKYnk5czVIUmVWSGpuOTB5ZkRoM3VpQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE56c2VTUUNNb1laUXVkbFJQOU5hUVpKaXBfUUhKdmV3QlQ1dElQMzZkSVQtQ0RmVV9YN0ZQTC1YTmVUV0JYXzNZNU82aEZiRml00gFTQVVfeXFMTjJOdkViREFUbWFYMDZyelUtSUFuek9aSTdVdTVfSHJ4bGxHUVdrZTd6UVNKdjVuR0pFNEpUTF9aeVZWY3U5cldibmc2QlVfZWFuV2c?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "국회, 조희대 탄핵심판에 한덕수 증인 신청…민주당 ‘대선 출마 준비’ 의혹 제기",
+          "title": "미국과 중국, 무역 휴전 6개월 추가 연장 합의",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE52M2NQOFgzR05Rcy1CX3c5emM2YlgxRnFSNTZjZUJMS0ZhdlRrVEdmRTZVNHRickpFbkxNRWRDUXZ2QU9QVndUTnlXeTJ6RXVFaEVuLVVVQnZuOENKYnk5czVIUmVWSGpuOTB5ZkRoM3VpQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE56c2VTUUNNb1laUXVkbFJQOU5hUVpKaXBfUUhKdmV3QlQ1dElQMzZkSVQtQ0RmVV9YN0ZQTC1YTmVUV0JYXzNZNU82aEZiRml00gFTQVVfeXFMTjJOdkViREFUbWFYMDZyelUtSUFuek9aSTdVdTVfSHJ4bGxHUVdrZTd6UVNKdjVuR0pFNEpUTF9aeVZWY3U5cldibmc2QlVfZWFuV2c?oc=5"
         }
       ]
     }
