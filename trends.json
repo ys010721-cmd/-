@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 20:44:05",
+  "updated_at": "2026-12-24 21:18:43",
   "trends": [
     {
       "id": 1,
@@ -28,7 +28,7 @@
     },
     {
       "id": 2,
-      "keyword": "fc온라인",
+      "keyword": "피파온라인4",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=fc%EC%98%A8%EB%9D%BC%EC%9D%B8"
+          "url": "https://www.google.com/search?q=%ED%94%BC%ED%8C%8C%EC%98%A8%EB%9D%BC%EC%9D%B84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "fc온라인",
+          "title": "피파온라인4",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=fc%EC%98%A8%EB%9D%BC%EC%9D%B8"
+          "url": "https://www.google.com/search?q=%ED%94%BC%ED%8C%8C%EC%98%A8%EB%9D%BC%EC%9D%B84"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "천천히 강렬하게 파트3",
+      "keyword": "엘레나 리바키나",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%B2%9C%EC%B2%9C%ED%9E%88%20%EA%B0%95%EB%A0%AC%ED%95%98%EA%B2%8C%20%ED%8C%8C%ED%8A%B83"
+          "url": "https://www.google.com/search?q=%EC%97%98%EB%A0%88%EB%82%98%20%EB%A6%AC%EB%B0%94%ED%82%A4%EB%82%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "천천히 강렬하게 파트3",
+          "title": "엘레나 리바키나",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%B2%9C%EC%B2%9C%ED%9E%88%20%EA%B0%95%EB%A0%AC%ED%95%98%EA%B2%8C%20%ED%8C%8C%ED%8A%B83"
+          "url": "https://www.google.com/search?q=%EC%97%98%EB%A0%88%EB%82%98%20%EB%A6%AC%EB%B0%94%ED%82%A4%EB%82%98"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "성시경 사랑이 눈에 보이는",
+      "keyword": "천천히 강렬하게 파트3",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%84%B1%EC%8B%9C%EA%B2%BD%20%EC%82%AC%EB%9E%91%EC%9D%B4%20%EB%88%88%EC%97%90%20%EB%B3%B4%EC%9D%B4%EB%8A%94%20%EA%B2%83%EB%B3%B4%EB%8B%A4%20%EA%B0%80%EA%B9%8C%EC%9D%B4%20%EC%9E%88%EC%9D%8C"
+          "url": "https://www.google.com/search?q=%EC%B2%9C%EC%B2%9C%ED%9E%88%20%EA%B0%95%EB%A0%AC%ED%95%98%EA%B2%8C%20%ED%8C%8C%ED%8A%B83"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "성시경 사랑이 눈에 보이는 것보다 가까이 있음",
+          "title": "천천히 강렬하게 파트3",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%84%B1%EC%8B%9C%EA%B2%BD%20%EC%82%AC%EB%9E%91%EC%9D%B4%20%EB%88%88%EC%97%90%20%EB%B3%B4%EC%9D%B4%EB%8A%94%20%EA%B2%83%EB%B3%B4%EB%8B%A4%20%EA%B0%80%EA%B9%8C%EC%9D%B4%20%EC%9E%88%EC%9D%8C"
+          "url": "https://www.google.com/search?q=%EC%B2%9C%EC%B2%9C%ED%9E%88%20%EA%B0%95%EB%A0%AC%ED%95%98%EA%B2%8C%20%ED%8C%8C%ED%8A%B83"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "에어버스 a321neo",
+      "keyword": "성시경 사랑이 눈에 보이는",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%97%90%EC%96%B4%EB%B2%84%EC%8A%A4%20a321neo"
+          "url": "https://www.google.com/search?q=%EC%84%B1%EC%8B%9C%EA%B2%BD%20%EC%82%AC%EB%9E%91%EC%9D%B4%20%EB%88%88%EC%97%90%20%EB%B3%B4%EC%9D%B4%EB%8A%94%20%EA%B2%83%EB%B3%B4%EB%8B%A4%20%EA%B0%80%EA%B9%8C%EC%9D%B4%20%EC%9E%88%EC%9D%8C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "에어버스 a321neo",
+          "title": "성시경 사랑이 눈에 보이는 것보다 가까이 있음",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%97%90%EC%96%B4%EB%B2%84%EC%8A%A4%20a321neo"
+          "url": "https://www.google.com/search?q=%EC%84%B1%EC%8B%9C%EA%B2%BD%20%EC%82%AC%EB%9E%91%EC%9D%B4%20%EB%88%88%EC%97%90%20%EB%B3%B4%EC%9D%B4%EB%8A%94%20%EA%B2%83%EB%B3%B4%EB%8B%A4%20%EA%B0%80%EA%B9%8C%EC%9D%B4%20%EC%9E%88%EC%9D%8C"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "소방",
+      "keyword": "에어버스 a321neo",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%86%8C%EB%B0%A9"
+          "url": "https://www.google.com/search?q=%EC%97%90%EC%96%B4%EB%B2%84%EC%8A%A4%20a321neo"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "소방",
+          "title": "에어버스 a321neo",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%86%8C%EB%B0%A9"
+          "url": "https://www.google.com/search?q=%EC%97%90%EC%96%B4%EB%B2%84%EC%8A%A4%20a321neo"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "서장훈",
+      "keyword": "소방",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%84%9C%EC%9E%A5%ED%9B%88"
+          "url": "https://www.google.com/search?q=%EC%86%8C%EB%B0%A9"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "서장훈",
+          "title": "소방",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%84%9C%EC%9E%A5%ED%9B%88"
+          "url": "https://www.google.com/search?q=%EC%86%8C%EB%B0%A9"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "유럽 중앙은행",
+      "keyword": "서장훈",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%9C%A0%EB%9F%BD%20%EC%A4%91%EC%95%99%EC%9D%80%ED%96%89"
+          "url": "https://www.google.com/search?q=%EC%84%9C%EC%9E%A5%ED%9B%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "유럽 중앙은행",
+          "title": "서장훈",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%9C%A0%EB%9F%BD%20%EC%A4%91%EC%95%99%EC%9D%80%ED%96%89"
+          "url": "https://www.google.com/search?q=%EC%84%9C%EC%9E%A5%ED%9B%88"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "중소벤처기업진흥공단",
+      "keyword": "유럽 중앙은행",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%A4%91%EC%86%8C%EB%B2%A4%EC%B2%98%EA%B8%B0%EC%97%85%EC%A7%84%ED%9D%A5%EA%B3%B5%EB%8B%A8"
+          "url": "https://www.google.com/search?q=%EC%9C%A0%EB%9F%BD%20%EC%A4%91%EC%95%99%EC%9D%80%ED%96%89"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "중소벤처기업진흥공단",
+          "title": "유럽 중앙은행",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%A4%91%EC%86%8C%EB%B2%A4%EC%B2%98%EA%B8%B0%EC%97%85%EC%A7%84%ED%9D%A5%EA%B3%B5%EB%8B%A8"
+          "url": "https://www.google.com/search?q=%EC%9C%A0%EB%9F%BD%20%EC%A4%91%EC%95%99%EC%9D%80%ED%96%89"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "이상민",
+      "keyword": "중소벤처기업진흥공단",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%83%81%EB%AF%BC"
+          "url": "https://www.google.com/search?q=%EC%A4%91%EC%86%8C%EB%B2%A4%EC%B2%98%EA%B8%B0%EC%97%85%EC%A7%84%ED%9D%A5%EA%B3%B5%EB%8B%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "이상민",
+          "title": "중소벤처기업진흥공단",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%83%81%EB%AF%BC"
+          "url": "https://www.google.com/search?q=%EC%A4%91%EC%86%8C%EB%B2%A4%EC%B2%98%EA%B8%B0%EC%97%85%EC%A7%84%ED%9D%A5%EA%B3%B5%EB%8B%A8"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "‘탄핵 찬성’ 대학생들, ",
+      "keyword": "시들어가던 학내 여론, 탄",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NUXlRaHZZaVB4QU9VZzRzdWFMaXdSN0xST3FiVkI4eXMzZTFPTkxwLXB6cGtqenpfN3g3UWJnRVY2Y1ZsNVlPNmZ6OW1pZ0I1ZGNRTVB1QU9tUElQaXRVU3ViQkhBM2FyY0ZhdmdSdTRjdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE01eWZ2TzZpRDBlbHltTVpJZ3ptMFpNUUlHc3hRNHV1dkFQYmt2bGhpZkFQbkZ2U3R3OFNTSEhWbERndzJNc295QklzQ1hITVdVdmRKS0pjVFpwZ9IBX0FVX3lxTFB3UE1jU2NHYU5sRlk1RVE4czBFME0wVjZ3OTEtRHVtcUhveGp1dkZkZXdSZ2NzNU1CeVRvZF9wSFhlT0xVWFZVS1I2b2VsaFFnY2dOOXJFWnMxR1BlcTNZ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "‘탄핵 찬성’ 대학생들, 국회서 “조희대 대법원장 파면” 촉구",
+          "title": "시들어가던 학내 여론, 탄핵 정국 계기로 ‘꿈틀’···총학생회도 ‘부활’ 날개",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NUXlRaHZZaVB4QU9VZzRzdWFMaXdSN0xST3FiVkI4eXMzZTFPTkxwLXB6cGtqenpfN3g3UWJnRVY2Y1ZsNVlPNmZ6OW1pZ0I1ZGNRTVB1QU9tUElQaXRVU3ViQkhBM2FyY0ZhdmdSdTRjdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE01eWZ2TzZpRDBlbHltTVpJZ3ptMFpNUUlHc3hRNHV1dkFQYmt2bGhpZkFQbkZ2U3R3OFNTSEhWbERndzJNc295QklzQ1hITVdVdmRKS0pjVFpwZ9IBX0FVX3lxTFB3UE1jU2NHYU5sRlk1RVE4czBFME0wVjZ3OTEtRHVtcUhveGp1dkZkZXdSZ2NzNU1CeVRvZF9wSFhlT0xVWFZVS1I2b2VsaFFnY2dOOXJFWnMxR1BlcTNZ?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "조희대 측, 헌법재판관 기",
+      "keyword": "공공기관 이전 '제주 홀대",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,16 +288,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DQ3Vfc0FNOEpJS2VPYV9SNFFmRzhLVzdDVExxTjhvdll0VWp1OGk2WTZTbU5TOFZhU3d5YWdVNzVhcEVpUkNvNUdpU1pjZFhKc1RLb1FuUlQ1UdIBX0FVX3lxTE80a0hHTkt1d3FLNFNhaHNmRGR3SjBDUnVwVHdqUVBkLVZ1ZmtkcUtSTE0wX0NSSkJFU19iT01URHR0Njk3cXZtT3UwSWlqV1JscG05YXZJckllMHh3aFJZ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5RZk1GY3Z0bzBhV0VCN2NDYnFBUjdURTh3cHRQbHpPV3pUR3FvbC01UTNpbnA3SFg2M0thUGFxdHN3dFA3XzJPVWxMbS1GSEMxNTh3TzVvd2VjZFpsODQxWUVGTHhQOF80Zm54VVgtWVhHQ0JrMWhLdk9R0gF6QVVfeXFMTURaOVdkdnRydjd4dGtxRmtGZHo5RExweXQ0WkVxNkc2U25ieVlUTjhuTHZzbWRWX3A5d1gzYUdNS05hdGo3MndhMFJvMXpFNVI5QWlNUU51bVRRa1lkeVFneWRCQksyOUVRZ0NUeDllUXdNXzZXcHdVZ1E?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "조희대 측, 헌법재판관 기피신청 보류…“변론 전 각하해야” 주장",
+          "title": "공공기관 이전 '제주 홀대' 논란 속 '제주 발전 TF' 출범",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DQ3Vfc0FNOEpJS2VPYV9SNFFmRzhLVzdDVExxTjhvdll0VWp1OGk2WTZTbU5TOFZhU3d5YWdVNzVhcEVpUkNvNUdpU1pjZFhKc1RLb1FuUlQ1UdIBX0FVX3lxTE80a0hHTkt1d3FLNFNhaHNmRGR3SjBDUnVwVHdqUVBkLVZ1ZmtkcUtSTE0wX0NSSkJFU19iT01URHR0Njk3cXZtT3UwSWlqV1JscG05YXZJckllMHh3aFJZ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5RZk1GY3Z0bzBhV0VCN2NDYnFBUjdURTh3cHRQbHpPV3pUR3FvbC01UTNpbnA3SFg2M0thUGFxdHN3dFA3XzJPVWxMbS1GSEMxNTh3TzVvd2VjZFpsODQxWUVGTHhQOF80Zm54VVgtWVhHQ0JrMWhLdk9R0gF6QVVfeXFMTURaOVdkdnRydjd4dGtxRmtGZHo5RExweXQ0WkVxNkc2U25ieVlUTjhuTHZzbWRWX3A5d1gzYUdNS05hdGo3MndhMFJvMXpFNVI5QWlNUU51bVRRa1lkeVFneWRCQksyOUVRZ0NUeDllUXdNXzZXcHdVZ1E?oc=5"
         }
       ]
     },
@@ -353,7 +353,7 @@
     },
     {
       "id": 15,
-      "keyword": "이 대통령 \"공공기관 이전",
+      "keyword": "여당·헌법전문가 “탄핵 남",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVX2ZNejR1X3ROU2VzVzFibW1OQjRLOVZZZGNsTkhoVGwwVzBRWGx1N2R0bGVLTjVqd3dnS1NNRkhVTVdSNGl3UjlRcTIyOFFKSm1idzRHNjdFTmlRaXc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1dXFmbnlMTTY1azdrTmZkbTRpVERTVzRFMVdlNzdrODdDd3k2dktzLWhlR1NtQnZvLUdtVlItMHRFMk51eHExNTh0YXJrVF9QZk5WZnVSTjFEbExKaWx3MklrOEw4R2V5WmtCU0prU2ZvalZk?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "이 대통령 \"공공기관 이전, 시대적 과제...기득권 저항 주저 말아야\"",
+          "title": "여당·헌법전문가 “탄핵 남용? 현 정부 들어 첫번째”",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVX2ZNejR1X3ROU2VzVzFibW1OQjRLOVZZZGNsTkhoVGwwVzBRWGx1N2R0bGVLTjVqd3dnS1NNRkhVTVdSNGl3UjlRcTIyOFFKSm1idzRHNjdFTmlRaXc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA1dXFmbnlMTTY1azdrTmZkbTRpVERTVzRFMVdlNzdrODdDd3k2dktzLWhlR1NtQnZvLUdtVlItMHRFMk51eHExNTh0YXJrVF9QZk5WZnVSTjFEbExKaWx3MklrOEw4R2V5WmtCU0prU2ZvalZk?oc=5"
         }
       ]
     }
