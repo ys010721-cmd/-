@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-24 23:07:27",
+  "updated_at": "2026-12-24 23:41:49",
   "trends": [
     {
       "id": 1,
-      "keyword": "박주호",
+      "keyword": "양민혁",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%B0%95%EC%A3%BC%ED%98%B8"
+          "url": "https://www.google.com/search?q=%EC%96%91%EB%AF%BC%ED%98%81"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "박주호",
+          "title": "양민혁",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%B0%95%EC%A3%BC%ED%98%B8"
+          "url": "https://www.google.com/search?q=%EC%96%91%EB%AF%BC%ED%98%81"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "배재정",
+      "keyword": "음주 운전",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%B0%B0%EC%9E%AC%EC%A0%95"
+          "url": "https://www.google.com/search?q=%EC%9D%8C%EC%A3%BC%20%EC%9A%B4%EC%A0%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "배재정",
+          "title": "음주 운전",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%B0%B0%EC%9E%AC%EC%A0%95"
+          "url": "https://www.google.com/search?q=%EC%9D%8C%EC%A3%BC%20%EC%9A%B4%EC%A0%84"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "관광버스",
+      "keyword": "天气",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EA%B4%80%EA%B4%91%EB%B2%84%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%E5%A4%A9%E6%B0%94"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "관광버스",
+          "title": "天气",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EA%B4%80%EA%B4%91%EB%B2%84%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%E5%A4%A9%E6%B0%94"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "집",
+      "keyword": "박주호",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%A7%91"
+          "url": "https://www.google.com/search?q=%EB%B0%95%EC%A3%BC%ED%98%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "집",
+          "title": "박주호",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%A7%91"
+          "url": "https://www.google.com/search?q=%EB%B0%95%EC%A3%BC%ED%98%B8"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "날씨",
+      "keyword": "배재정",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%82%A0%EC%94%A8"
+          "url": "https://www.google.com/search?q=%EB%B0%B0%EC%9E%AC%EC%A0%95"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "날씨",
+          "title": "배재정",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%82%A0%EC%94%A8"
+          "url": "https://www.google.com/search?q=%EB%B0%B0%EC%9E%AC%EC%A0%95"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "weather",
+      "keyword": "관광버스",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=weather"
+          "url": "https://www.google.com/search?q=%EA%B4%80%EA%B4%91%EB%B2%84%EC%8A%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "weather",
+          "title": "관광버스",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=weather"
+          "url": "https://www.google.com/search?q=%EA%B4%80%EA%B4%91%EB%B2%84%EC%8A%A4"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "schd",
+      "keyword": "집",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=schd"
+          "url": "https://www.google.com/search?q=%EC%A7%91"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "schd",
+          "title": "집",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=schd"
+          "url": "https://www.google.com/search?q=%EC%A7%91"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "天氣",
+      "keyword": "날씨",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%E5%A4%A9%E6%B0%A3"
+          "url": "https://www.google.com/search?q=%EB%82%A0%EC%94%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "天氣",
+          "title": "날씨",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%E5%A4%A9%E6%B0%A3"
+          "url": "https://www.google.com/search?q=%EB%82%A0%EC%94%A8"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "s&p 500",
+      "keyword": "weather",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=s%26p%20500"
+          "url": "https://www.google.com/search?q=weather"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "s&p 500",
+          "title": "weather",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=s%26p%20500"
+          "url": "https://www.google.com/search?q=weather"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "skhy",
+      "keyword": "schd",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=skhy"
+          "url": "https://www.google.com/search?q=schd"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "skhy",
+          "title": "schd",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=skhy"
+          "url": "https://www.google.com/search?q=schd"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "‘탄핵 찬성’ 대학생들, ",
+      "keyword": "민주당내 “대학생 의견 경",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NUXlRaHZZaVB4QU9VZzRzdWFMaXdSN0xST3FiVkI4eXMzZTFPTkxwLXB6cGtqenpfN3g3UWJnRVY2Y1ZsNVlPNmZ6OW1pZ0I1ZGNRTVB1QU9tUElQaXRVU3ViQkhBM2FyY0ZhdmdSdTRjdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aclJCRFVacnlfZzkySU92Q0Fad0xxVXY0QzdZU05uSVlOUU5PNjJVamdZc2dEdFJiMHlGRFFBMW80SExpaVJWdDg2NHZyVjRtY1gxTENCQ24tbUlsX3RLUkZ2Q2hON3BHN1VhSmZ0Y2dUdTZ0?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "‘탄핵 찬성’ 대학생들, 국회서 “조희대 대법원장 파면” 촉구",
+          "title": "민주당내 “대학생 의견 경청” 목소리…김민석 “국면 바뀔 것”",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NUXlRaHZZaVB4QU9VZzRzdWFMaXdSN0xST3FiVkI4eXMzZTFPTkxwLXB6cGtqenpfN3g3UWJnRVY2Y1ZsNVlPNmZ6OW1pZ0I1ZGNRTVB1QU9tUElQaXRVU3ViQkhBM2FyY0ZhdmdSdTRjdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aclJCRFVacnlfZzkySU92Q0Fad0xxVXY0QzdZU05uSVlOUU5PNjJVamdZc2dEdFJiMHlGRFFBMW80SExpaVJWdDg2NHZyVjRtY1gxTENCQ24tbUlsX3RLUkZ2Q2hON3BHN1VhSmZ0Y2dUdTZ0?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "민주당내 “대학생 의견 경",
+      "keyword": "‘탄핵 찬성’ 대학생들, ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,16 +288,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aclJCRFVacnlfZzkySU92Q0Fad0xxVXY0QzdZU05uSVlOUU5PNjJVamdZc2dEdFJiMHlGRFFBMW80SExpaVJWdDg2NHZyVjRtY1gxTENCQ24tbUlsX3RLUkZ2Q2hON3BHN1VhSmZ0Y2dUdTZ0?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NUXlRaHZZaVB4QU9VZzRzdWFMaXdSN0xST3FiVkI4eXMzZTFPTkxwLXB6cGtqenpfN3g3UWJnRVY2Y1ZsNVlPNmZ6OW1pZ0I1ZGNRTVB1QU9tUElQaXRVU3ViQkhBM2FyY0ZhdmdSdTRjdw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "민주당내 “대학생 의견 경청” 목소리…김민석 “국면 바뀔 것”",
+          "title": "‘탄핵 찬성’ 대학생들, 국회서 “조희대 대법원장 파면” 촉구",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aclJCRFVacnlfZzkySU92Q0Fad0xxVXY0QzdZU05uSVlOUU5PNjJVamdZc2dEdFJiMHlGRFFBMW80SExpaVJWdDg2NHZyVjRtY1gxTENCQ24tbUlsX3RLUkZ2Q2hON3BHN1VhSmZ0Y2dUdTZ0?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NUXlRaHZZaVB4QU9VZzRzdWFMaXdSN0xST3FiVkI4eXMzZTFPTkxwLXB6cGtqenpfN3g3UWJnRVY2Y1ZsNVlPNmZ6OW1pZ0I1ZGNRTVB1QU9tUElQaXRVU3ViQkhBM2FyY0ZhdmdSdTRjdw?oc=5"
         }
       ]
     },
@@ -328,7 +328,7 @@
     },
     {
       "id": 14,
-      "keyword": "이 대통령 \"공공기관 이전",
+      "keyword": "배현진 ‘당원권 정지’ 무",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVX2ZNejR1X3ROU2VzVzFibW1OQjRLOVZZZGNsTkhoVGwwVzBRWGx1N2R0bGVLTjVqd3dnS1NNRkhVTVdSNGl3UjlRcTIyOFFKSm1idzRHNjdFTmlRaXc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTVJyd2FxZ2gwRUZHa3R3a2s0czJubThkRENGb0hobmRsYW1XRm9pSjU1Uzd5ZGNIelZhZnQ5WTd2NHFrQ2NDanpxaURJdTVleE1keHVPMlBFUldSLUdBaDNjSklYUHdNQ1pzUXlKc3FhVUwtdjBaZUs4aXNMREhSR0FJa2dNZw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "이 대통령 \"공공기관 이전, 시대적 과제...기득권 저항 주저 말아야\"",
+          "title": "배현진 ‘당원권 정지’ 무효 판결… 장동혁의 징계 정치, 법원서 스톱",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVX2ZNejR1X3ROU2VzVzFibW1OQjRLOVZZZGNsTkhoVGwwVzBRWGx1N2R0bGVLTjVqd3dnS1NNRkhVTVdSNGl3UjlRcTIyOFFKSm1idzRHNjdFTmlRaXc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTVJyd2FxZ2gwRUZHa3R3a2s0czJubThkRENGb0hobmRsYW1XRm9pSjU1Uzd5ZGNIelZhZnQ5WTd2NHFrQ2NDanpxaURJdTVleE1keHVPMlBFUldSLUdBaDNjSklYUHdNQ1pzUXlKc3FhVUwtdjBaZUs4aXNMREhSR0FJa2dNZw?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "충청,전라,제주 많은 눈…",
+      "keyword": "민주 이개호 “조희대 따위",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZY3dQcGRQQ3F5d1ZwRjFhSEllX2RiaXMySVhXbmZ3SUdjSnU0N0U2T2FmMlpqcEtGWkNlVnZFTEktRE1rYnk2a0xWYWMyaFJMX3Fpb0szMGJPcmM?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5aanROUnJNdDlDc3FVZlNFYzVfZ2kyMndrUll4V1BnTzIxdjBVMll6Q256N0M1ZUpmUjZtb0ZZOTc3ekRjT0dnOE9fVmJVblNUZlU3VG5VWC1ZOUEzOGRraDFMWExXT2RNVWh1Rjk0cVBsMFVX?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "충청,전라,제주 많은 눈…내일 최강 한파",
+          "title": "민주 이개호 “조희대 따위 지키기는 전남대 학생답지 못해”",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZY3dQcGRQQ3F5d1ZwRjFhSEllX2RiaXMySVhXbmZ3SUdjSnU0N0U2T2FmMlpqcEtGWkNlVnZFTEktRE1rYnk2a0xWYWMyaFJMX3Fpb0szMGJPcmM?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5aanROUnJNdDlDc3FVZlNFYzVfZ2kyMndrUll4V1BnTzIxdjBVMll6Q256N0M1ZUpmUjZtb0ZZOTc3ekRjT0dnOE9fVmJVblNUZlU3VG5VWC1ZOUEzOGRraDFMWExXT2RNVWh1Rjk0cVBsMFVX?oc=5"
         }
       ]
     }
