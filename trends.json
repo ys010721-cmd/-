@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-23 23:56:57",
+  "updated_at": "2026-12-24 00:35:43",
   "trends": [
     {
       "id": 1,
-      "keyword": "산타",
+      "keyword": "고현정",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%82%B0%ED%83%80"
+          "url": "https://www.google.com/search?q=%EA%B3%A0%ED%98%84%EC%A0%95"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "산타",
+          "title": "고현정",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%82%B0%ED%83%80"
+          "url": "https://www.google.com/search?q=%EA%B3%A0%ED%98%84%EC%A0%95"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "이재근",
+      "keyword": "주주",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%9E%AC%EA%B7%BC"
+          "url": "https://www.google.com/search?q=%EC%A3%BC%EC%A3%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "이재근",
+          "title": "주주",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%9E%AC%EA%B7%BC"
+          "url": "https://www.google.com/search?q=%EC%A3%BC%EC%A3%BC"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "포스코",
+      "keyword": "용인시",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%ED%8F%AC%EC%8A%A4%EC%BD%94"
+          "url": "https://www.google.com/search?q=%EC%9A%A9%EC%9D%B8%EC%8B%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "포스코",
+          "title": "용인시",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%ED%8F%AC%EC%8A%A4%EC%BD%94"
+          "url": "https://www.google.com/search?q=%EC%9A%A9%EC%9D%B8%EC%8B%9C"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "홍윤화",
+      "keyword": "원자력 잠수함",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%ED%99%8D%EC%9C%A4%ED%99%94"
+          "url": "https://www.google.com/search?q=%EC%9B%90%EC%9E%90%EB%A0%A5%20%EC%9E%A0%EC%88%98%ED%95%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "홍윤화",
+          "title": "원자력 잠수함",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%ED%99%8D%EC%9C%A4%ED%99%94"
+          "url": "https://www.google.com/search?q=%EC%9B%90%EC%9E%90%EB%A0%A5%20%EC%9E%A0%EC%88%98%ED%95%A8"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "s&p 500",
+      "keyword": "이현중",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=s%26p%20500"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%ED%98%84%EC%A4%91"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "s&p 500",
+          "title": "이현중",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=s%26p%20500"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%ED%98%84%EC%A4%91"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "암호화폐",
+      "keyword": "이더리움",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%95%94%ED%98%B8%ED%99%94%ED%8F%90"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EB%8D%94%EB%A6%AC%EC%9B%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "암호화폐",
+          "title": "이더리움",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%95%94%ED%98%B8%ED%99%94%ED%8F%90"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EB%8D%94%EB%A6%AC%EC%9B%80"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "대한민국의 교육부 장관",
+      "keyword": "미세먼지",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%9D%98%20%EA%B5%90%EC%9C%A1%EB%B6%80%20%EC%9E%A5%EA%B4%80"
+          "url": "https://www.google.com/search?q=%EB%AF%B8%EC%84%B8%EB%A8%BC%EC%A7%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "대한민국의 교육부 장관",
+          "title": "미세먼지",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%9D%98%20%EA%B5%90%EC%9C%A1%EB%B6%80%20%EC%9E%A5%EA%B4%80"
+          "url": "https://www.google.com/search?q=%EB%AF%B8%EC%84%B8%EB%A8%BC%EC%A7%80"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "vix",
+      "keyword": "결혼식",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=vix"
+          "url": "https://www.google.com/search?q=%EA%B2%B0%ED%98%BC%EC%8B%9D"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "vix",
+          "title": "결혼식",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=vix"
+          "url": "https://www.google.com/search?q=%EA%B2%B0%ED%98%BC%EC%8B%9D"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "나스닥 100",
+      "keyword": "항공사",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%82%98%EC%8A%A4%EB%8B%A5%20100"
+          "url": "https://www.google.com/search?q=%ED%95%AD%EA%B3%B5%EC%82%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "나스닥 100",
+          "title": "항공사",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%82%98%EC%8A%A4%EB%8B%A5%20100"
+          "url": "https://www.google.com/search?q=%ED%95%AD%EA%B3%B5%EC%82%AC"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "nvda",
+      "keyword": "산타",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=nvda"
+          "url": "https://www.google.com/search?q=%EC%82%B0%ED%83%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "nvda",
+          "title": "산타",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=nvda"
+          "url": "https://www.google.com/search?q=%EC%82%B0%ED%83%80"
         }
       ]
     },
@@ -353,7 +353,7 @@
     },
     {
       "id": 15,
-      "keyword": "강남세브란스·이대목동 등 ",
+      "keyword": "추위 대신 미세먼지… 크리",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQklpM0wtcUlKWXNjOWZ6RFRBck0zczlHMmJZNVhXTWIzMXhfM3N0WmtaYW5jSWVSVncxN1BFUWNSV0xUWTVsenhoaGluc0pXQjBHM3o4RE5jdzFSQk1aSlVWVmQ2MG5RUENVLURHMVlvcTBqTmJKdU1SRWdydDVhMjh1Ukw0dkc4dU4zX0p6WQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB0RkVpTlhhNVJfdk1lNW1xNE5xMU54eWhmTTFIQ3NzdzEwU09la3U1NjZXNjRVbVc3cWpUUVllNHhVUFh3OG5jS3BkSVZWaHk2V29NT1lCeEJnN0NYNEJwR0I3X2ZGdUhjTUxuTnZqSUFPdw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "강남세브란스·이대목동 등 5곳 상급종합병원 탈락… 제주·경기 북부엔 첫 지정",
+          "title": "추위 대신 미세먼지… 크리스마스 이브 낮 최고 13도 ‘포근’",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQklpM0wtcUlKWXNjOWZ6RFRBck0zczlHMmJZNVhXTWIzMXhfM3N0WmtaYW5jSWVSVncxN1BFUWNSV0xUWTVsenhoaGluc0pXQjBHM3o4RE5jdzFSQk1aSlVWVmQ2MG5RUENVLURHMVlvcTBqTmJKdU1SRWdydDVhMjh1Ukw0dkc4dU4zX0p6WQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB0RkVpTlhhNVJfdk1lNW1xNE5xMU54eWhmTTFIQ3NzdzEwU09la3U1NjZXNjRVbVc3cWpUUVllNHhVUFh3OG5jS3BkSVZWaHk2V29NT1lCeEJnN0NYNEJwR0I3X2ZGdUhjTUxuTnZqSUFPdw?oc=5"
         }
       ]
     }
