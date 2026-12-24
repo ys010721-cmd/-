@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-24 22:27:08",
+  "updated_at": "2026-12-24 23:07:27",
   "trends": [
     {
       "id": 1,
-      "keyword": "погода",
+      "keyword": "박주호",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%D0%BF%D0%BE%D0%B3%D0%BE%D0%B4%D0%B0"
+          "url": "https://www.google.com/search?q=%EB%B0%95%EC%A3%BC%ED%98%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "погода",
+          "title": "박주호",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%D0%BF%D0%BE%D0%B3%D0%BE%D0%B4%D0%B0"
+          "url": "https://www.google.com/search?q=%EB%B0%95%EC%A3%BC%ED%98%B8"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "이마트",
+      "keyword": "배재정",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EB%A7%88%ED%8A%B8"
+          "url": "https://www.google.com/search?q=%EB%B0%B0%EC%9E%AC%EC%A0%95"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "이마트",
+          "title": "배재정",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EB%A7%88%ED%8A%B8"
+          "url": "https://www.google.com/search?q=%EB%B0%B0%EC%9E%AC%EC%A0%95"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "표승주",
+      "keyword": "관광버스",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%ED%91%9C%EC%8A%B9%EC%A3%BC"
+          "url": "https://www.google.com/search?q=%EA%B4%80%EA%B4%91%EB%B2%84%EC%8A%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "표승주",
+          "title": "관광버스",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%ED%91%9C%EC%8A%B9%EC%A3%BC"
+          "url": "https://www.google.com/search?q=%EA%B4%80%EA%B4%91%EB%B2%84%EC%8A%A4"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "대구날씨",
+      "keyword": "집",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B5%AC%EB%82%A0%EC%94%A8"
+          "url": "https://www.google.com/search?q=%EC%A7%91"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "대구날씨",
+          "title": "집",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B5%AC%EB%82%A0%EC%94%A8"
+          "url": "https://www.google.com/search?q=%EC%A7%91"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "roblox",
+      "keyword": "날씨",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=roblox"
+          "url": "https://www.google.com/search?q=%EB%82%A0%EC%94%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "roblox",
+          "title": "날씨",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=roblox"
+          "url": "https://www.google.com/search?q=%EB%82%A0%EC%94%A8"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "엘레나 리바키나",
+      "keyword": "weather",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%97%98%EB%A0%88%EB%82%98%20%EB%A6%AC%EB%B0%94%ED%82%A4%EB%82%98"
+          "url": "https://www.google.com/search?q=weather"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "엘레나 리바키나",
+          "title": "weather",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%97%98%EB%A0%88%EB%82%98%20%EB%A6%AC%EB%B0%94%ED%82%A4%EB%82%98"
+          "url": "https://www.google.com/search?q=weather"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "피파",
+      "keyword": "schd",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%ED%94%BC%ED%8C%8C"
+          "url": "https://www.google.com/search?q=schd"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "피파",
+          "title": "schd",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%ED%94%BC%ED%8C%8C"
+          "url": "https://www.google.com/search?q=schd"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "네이버 시계",
+      "keyword": "天氣",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%84%A4%EC%9D%B4%EB%B2%84%20%EC%8B%9C%EA%B3%84"
+          "url": "https://www.google.com/search?q=%E5%A4%A9%E6%B0%A3"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "네이버 시계",
+          "title": "天氣",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%84%A4%EC%9D%B4%EB%B2%84%20%EC%8B%9C%EA%B3%84"
+          "url": "https://www.google.com/search?q=%E5%A4%A9%E6%B0%A3"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "성시경 사랑이 눈에 보이는",
+      "keyword": "s&p 500",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%84%B1%EC%8B%9C%EA%B2%BD%20%EC%82%AC%EB%9E%91%EC%9D%B4%20%EB%88%88%EC%97%90%20%EB%B3%B4%EC%9D%B4%EB%8A%94%20%EA%B2%83%EB%B3%B4%EB%8B%A4%20%EA%B0%80%EA%B9%8C%EC%9D%B4%20%EC%9E%88%EC%9D%8C"
+          "url": "https://www.google.com/search?q=s%26p%20500"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "성시경 사랑이 눈에 보이는 것보다 가까이 있음",
+          "title": "s&p 500",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%84%B1%EC%8B%9C%EA%B2%BD%20%EC%82%AC%EB%9E%91%EC%9D%B4%20%EB%88%88%EC%97%90%20%EB%B3%B4%EC%9D%B4%EB%8A%94%20%EA%B2%83%EB%B3%B4%EB%8B%A4%20%EA%B0%80%EA%B9%8C%EC%9D%B4%20%EC%9E%88%EC%9D%8C"
+          "url": "https://www.google.com/search?q=s%26p%20500"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "에어버스 a321neo",
+      "keyword": "skhy",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%97%90%EC%96%B4%EB%B2%84%EC%8A%A4%20a321neo"
+          "url": "https://www.google.com/search?q=skhy"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "에어버스 a321neo",
+          "title": "skhy",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%97%90%EC%96%B4%EB%B2%84%EC%8A%A4%20a321neo"
+          "url": "https://www.google.com/search?q=skhy"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "민주당내 “대학생 의견 경",
+      "keyword": "‘탄핵 찬성’ 대학생들, ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aclJCRFVacnlfZzkySU92Q0Fad0xxVXY0QzdZU05uSVlOUU5PNjJVamdZc2dEdFJiMHlGRFFBMW80SExpaVJWdDg2NHZyVjRtY1gxTENCQ24tbUlsX3RLUkZ2Q2hON3BHN1VhSmZ0Y2dUdTZ0?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NUXlRaHZZaVB4QU9VZzRzdWFMaXdSN0xST3FiVkI4eXMzZTFPTkxwLXB6cGtqenpfN3g3UWJnRVY2Y1ZsNVlPNmZ6OW1pZ0I1ZGNRTVB1QU9tUElQaXRVU3ViQkhBM2FyY0ZhdmdSdTRjdw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "민주당내 “대학생 의견 경청” 목소리…김민석 “국면 바뀔 것”",
+          "title": "‘탄핵 찬성’ 대학생들, 국회서 “조희대 대법원장 파면” 촉구",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aclJCRFVacnlfZzkySU92Q0Fad0xxVXY0QzdZU05uSVlOUU5PNjJVamdZc2dEdFJiMHlGRFFBMW80SExpaVJWdDg2NHZyVjRtY1gxTENCQ24tbUlsX3RLUkZ2Q2hON3BHN1VhSmZ0Y2dUdTZ0?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NUXlRaHZZaVB4QU9VZzRzdWFMaXdSN0xST3FiVkI4eXMzZTFPTkxwLXB6cGtqenpfN3g3UWJnRVY2Y1ZsNVlPNmZ6OW1pZ0I1ZGNRTVB1QU9tUElQaXRVU3ViQkhBM2FyY0ZhdmdSdTRjdw?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "[뉴스분석]‘진영 문법’ ",
+      "keyword": "민주당내 “대학생 의견 경",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11dVVaMV9oSmdWYWFZZHJQbXlFRDFwUnNJX0plb3FVZC10U1V3LXFFTS00RFVjMkN2QjFaTlhiT3FxWTZjZ2o1WHRtRjNJN2t2N1N1NGFpQkU0d9IBX0FVX3lxTE9CMWxpMlFVTnp3cFBEZVpzRkJpSFBoalAzT0Zac1lZa3d4NUROc1lkZmdDYjNBeHlOREc2N2ktTmk1aGFhcGJLVUdNWmdad0x0cm1vM1FlSWdzdkRIT1I0?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aclJCRFVacnlfZzkySU92Q0Fad0xxVXY0QzdZU05uSVlOUU5PNjJVamdZc2dEdFJiMHlGRFFBMW80SExpaVJWdDg2NHZyVjRtY1gxTENCQ24tbUlsX3RLUkZ2Q2hON3BHN1VhSmZ0Y2dUdTZ0?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "[뉴스분석]‘진영 문법’ 빗겨선 대학생들, 민주화 외친 86세대에 민주주의 되물은 이유",
+          "title": "민주당내 “대학생 의견 경청” 목소리…김민석 “국면 바뀔 것”",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11dVVaMV9oSmdWYWFZZHJQbXlFRDFwUnNJX0plb3FVZC10U1V3LXFFTS00RFVjMkN2QjFaTlhiT3FxWTZjZ2o1WHRtRjNJN2t2N1N1NGFpQkU0d9IBX0FVX3lxTE9CMWxpMlFVTnp3cFBEZVpzRkJpSFBoalAzT0Zac1lZa3d4NUROc1lkZmdDYjNBeHlOREc2N2ktTmk1aGFhcGJLVUdNWmdad0x0cm1vM1FlSWdzdkRIT1I0?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1aclJCRFVacnlfZzkySU92Q0Fad0xxVXY0QzdZU05uSVlOUU5PNjJVamdZc2dEdFJiMHlGRFFBMW80SExpaVJWdDg2NHZyVjRtY1gxTENCQ24tbUlsX3RLUkZ2Q2hON3BHN1VhSmZ0Y2dUdTZ0?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "공공기관 이전 '제주 홀대",
+      "keyword": "여당서도 “공공기관 이전,",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5RZk1GY3Z0bzBhV0VCN2NDYnFBUjdURTh3cHRQbHpPV3pUR3FvbC01UTNpbnA3SFg2M0thUGFxdHN3dFA3XzJPVWxMbS1GSEMxNTh3TzVvd2VjZFpsODQxWUVGTHhQOF80Zm54VVgtWVhHQ0JrMWhLdk9R0gF6QVVfeXFMTURaOVdkdnRydjd4dGtxRmtGZHo5RExweXQ0WkVxNkc2U25ieVlUTjhuTHZzbWRWX3A5d1gzYUdNS05hdGo3MndhMFJvMXpFNVI5QWlNUU51bVRRa1lkeVFneWRCQksyOUVRZ0NUeDllUXdNXzZXcHdVZ1E?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kWTJDRlRqVGkySk15V29XanR2TlZhUUdZY0NZcURWaEx4SHR3cnBHblVUc2JwMi14VGN1amFFS3BYWFBTX1FMUmF6UnZ6V3MzNWpURGt2REJoZ9IBX0FVX3lxTE5PZkV1WVRXcFVjcDV0QkdTUHYyLTI5NW9IMEQ2Z1I0cmludFMtUi14LXIzY093cEcxVEpQT3NOYXdta05kNUlNZlRKenZBR3BoMkNPM1NVX0hnYi1YVnZJ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "공공기관 이전 '제주 홀대' 논란 속 '제주 발전 TF' 출범",
+          "title": "여당서도 “공공기관 이전, 군사작전하듯 밀어붙여선 안 돼”",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5RZk1GY3Z0bzBhV0VCN2NDYnFBUjdURTh3cHRQbHpPV3pUR3FvbC01UTNpbnA3SFg2M0thUGFxdHN3dFA3XzJPVWxMbS1GSEMxNTh3TzVvd2VjZFpsODQxWUVGTHhQOF80Zm54VVgtWVhHQ0JrMWhLdk9R0gF6QVVfeXFMTURaOVdkdnRydjd4dGtxRmtGZHo5RExweXQ0WkVxNkc2U25ieVlUTjhuTHZzbWRWX3A5d1gzYUdNS05hdGo3MndhMFJvMXpFNVI5QWlNUU51bVRRa1lkeVFneWRCQksyOUVRZ0NUeDllUXdNXzZXcHdVZ1E?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kWTJDRlRqVGkySk15V29XanR2TlZhUUdZY0NZcURWaEx4SHR3cnBHblVUc2JwMi14VGN1amFFS3BYWFBTX1FMUmF6UnZ6V3MzNWpURGt2REJoZ9IBX0FVX3lxTE5PZkV1WVRXcFVjcDV0QkdTUHYyLTI5NW9IMEQ2Z1I0cmludFMtUi14LXIzY093cEcxVEpQT3NOYXdta05kNUlNZlRKenZBR3BoMkNPM1NVX0hnYi1YVnZJ?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "멀어지는 민심…대통령의 ‘",
+      "keyword": "이 대통령 \"공공기관 이전",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2ZHNCakU0dkhPaHNUWUlCQ3lmUGZHdFJRbUdCWER2WjVrT1owYi0yZ01QcXVsVmlSRUJYdm5rYXl0MmFrbVo0bC1DVmNoQlZxY1NKU0thTFVsTDNEN0VQSmVXMEY5UXJ3Ym1Z?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVX2ZNejR1X3ROU2VzVzFibW1OQjRLOVZZZGNsTkhoVGwwVzBRWGx1N2R0bGVLTjVqd3dnS1NNRkhVTVdSNGl3UjlRcTIyOFFKSm1idzRHNjdFTmlRaXc?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "멀어지는 민심…대통령의 ‘위태로운 침묵’",
+          "title": "이 대통령 \"공공기관 이전, 시대적 과제...기득권 저항 주저 말아야\"",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2ZHNCakU0dkhPaHNUWUlCQ3lmUGZHdFJRbUdCWER2WjVrT1owYi0yZ01QcXVsVmlSRUJYdm5rYXl0MmFrbVo0bC1DVmNoQlZxY1NKU0thTFVsTDNEN0VQSmVXMEY5UXJ3Ym1Z?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVX2ZNejR1X3ROU2VzVzFibW1OQjRLOVZZZGNsTkhoVGwwVzBRWGx1N2R0bGVLTjVqd3dnS1NNRkhVTVdSNGl3UjlRcTIyOFFKSm1idzRHNjdFTmlRaXc?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "이 대통령 \"공공기관 이전",
+      "keyword": "충청,전라,제주 많은 눈…",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVX2ZNejR1X3ROU2VzVzFibW1OQjRLOVZZZGNsTkhoVGwwVzBRWGx1N2R0bGVLTjVqd3dnS1NNRkhVTVdSNGl3UjlRcTIyOFFKSm1idzRHNjdFTmlRaXc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZY3dQcGRQQ3F5d1ZwRjFhSEllX2RiaXMySVhXbmZ3SUdjSnU0N0U2T2FmMlpqcEtGWkNlVnZFTEktRE1rYnk2a0xWYWMyaFJMX3Fpb0szMGJPcmM?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "이 대통령 \"공공기관 이전, 시대적 과제...기득권 저항 주저 말아야\"",
+          "title": "충청,전라,제주 많은 눈…내일 최강 한파",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVX2ZNejR1X3ROU2VzVzFibW1OQjRLOVZZZGNsTkhoVGwwVzBRWGx1N2R0bGVLTjVqd3dnS1NNRkhVTVdSNGl3UjlRcTIyOFFKSm1idzRHNjdFTmlRaXc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZY3dQcGRQQ3F5d1ZwRjFhSEllX2RiaXMySVhXbmZ3SUdjSnU0N0U2T2FmMlpqcEtGWkNlVnZFTEktRE1rYnk2a0xWYWMyaFJMX3Fpb0szMGJPcmM?oc=5"
         }
       ]
     }
