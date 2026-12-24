@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-24 14:30:17",
+  "updated_at": "2026-12-24 15:19:06",
   "trends": [
     {
       "id": 1,
-      "keyword": "이상민",
+      "keyword": "서장훈",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%83%81%EB%AF%BC"
+          "url": "https://www.google.com/search?q=%EC%84%9C%EC%9E%A5%ED%9B%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "이상민",
+          "title": "서장훈",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%83%81%EB%AF%BC"
+          "url": "https://www.google.com/search?q=%EC%84%9C%EC%9E%A5%ED%9B%88"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "india national",
+      "keyword": "중소벤처기업진흥공단",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=india%20national%20cricket%20team%20vs%20sri%20lanka%20national%20cricket%20team%20match%20scorecard"
+          "url": "https://www.google.com/search?q=%EC%A4%91%EC%86%8C%EB%B2%A4%EC%B2%98%EA%B8%B0%EC%97%85%EC%A7%84%ED%9D%A5%EA%B3%B5%EB%8B%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "india national cricket team vs sri lanka national cricket team match scorecard",
+          "title": "중소벤처기업진흥공단",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=india%20national%20cricket%20team%20vs%20sri%20lanka%20national%20cricket%20team%20match%20scorecard"
+          "url": "https://www.google.com/search?q=%EC%A4%91%EC%86%8C%EB%B2%A4%EC%B2%98%EA%B8%B0%EC%97%85%EC%A7%84%ED%9D%A5%EA%B3%B5%EB%8B%A8"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "나홀로집에2",
+      "keyword": "이상민",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%82%98%ED%99%80%EB%A1%9C%EC%A7%91%EC%97%902"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%83%81%EB%AF%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "나홀로집에2",
+          "title": "이상민",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%82%98%ED%99%80%EB%A1%9C%EC%A7%91%EC%97%902"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%83%81%EB%AF%BC"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "india vs sri l",
+      "keyword": "나홀로집에2",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=india%20vs%20sri%20lanka"
+          "url": "https://www.google.com/search?q=%EB%82%98%ED%99%80%EB%A1%9C%EC%A7%91%EC%97%902"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "india vs sri lanka",
+          "title": "나홀로집에2",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=india%20vs%20sri%20lanka"
+          "url": "https://www.google.com/search?q=%EB%82%98%ED%99%80%EB%A1%9C%EC%A7%91%EC%97%902"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "단발",
+      "keyword": "india national",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%8B%A8%EB%B0%9C"
+          "url": "https://www.google.com/search?q=india%20national%20cricket%20team%20vs%20sri%20lanka%20national%20cricket%20team%20match%20scorecard"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "단발",
+          "title": "india national cricket team vs sri lanka national cricket team match scorecard",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%8B%A8%EB%B0%9C"
+          "url": "https://www.google.com/search?q=india%20national%20cricket%20team%20vs%20sri%20lanka%20national%20cricket%20team%20match%20scorecard"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "치매",
+      "keyword": "단발",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%B9%98%EB%A7%A4"
+          "url": "https://www.google.com/search?q=%EB%8B%A8%EB%B0%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "치매",
+          "title": "단발",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%B9%98%EB%A7%A4"
+          "url": "https://www.google.com/search?q=%EB%8B%A8%EB%B0%9C"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "물류",
+      "keyword": "치매",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%AC%BC%EB%A5%98"
+          "url": "https://www.google.com/search?q=%EC%B9%98%EB%A7%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "물류",
+          "title": "치매",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%AC%BC%EB%A5%98"
+          "url": "https://www.google.com/search?q=%EC%B9%98%EB%A7%A4"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "서태지",
+      "keyword": "india vs sri l",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%84%9C%ED%83%9C%EC%A7%80"
+          "url": "https://www.google.com/search?q=india%20vs%20sri%20lanka"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "서태지",
+          "title": "india vs sri lanka",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%84%9C%ED%83%9C%EC%A7%80"
+          "url": "https://www.google.com/search?q=india%20vs%20sri%20lanka"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "원희",
+      "keyword": "물류",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%9B%90%ED%9D%AC"
+          "url": "https://www.google.com/search?q=%EB%AC%BC%EB%A5%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "원희",
+          "title": "물류",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%9B%90%ED%9D%AC"
+          "url": "https://www.google.com/search?q=%EB%AC%BC%EB%A5%98"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "이지영",
+      "keyword": "서태지",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%A7%80%EC%98%81"
+          "url": "https://www.google.com/search?q=%EC%84%9C%ED%83%9C%EC%A7%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "이지영",
+          "title": "서태지",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%A7%80%EC%98%81"
+          "url": "https://www.google.com/search?q=%EC%84%9C%ED%83%9C%EC%A7%80"
         }
       ]
     },
@@ -303,7 +303,7 @@
     },
     {
       "id": 13,
-      "keyword": "‘임을 위한 행진곡’에 좌",
+      "keyword": "“찬성도 반대도 미워 말자",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZDMwTnlDN1dPeHpDYm1uSi1lZUpncTBfYnZhcGZGM2p5TUF4X1ItNU5wdXAyblNFdVFhWDRnQUJlQlZCNklQUVZTUlZzSGdyYmc2cmxIMFhzbzlJai01MDZaODBza0JhWENOUUE5WlFJNEJQdUg1Y18xemlIVWdzWnFNSDV1LTdvcGRSdkpFMF8?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5id3FDNThyekxmakdkUkdMTnZfSTZKM1UwbzF6a0Z2SlNDb2t6T3hxTzRrcFJkZlRsWl91ZGtXa0ZQZ3VmejRtR0JrMGN6cGkxTDNFLUc1N1A3bVU?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "‘임을 위한 행진곡’에 좌우 모두 ‘깜놀’... 86세대 전유물서 청년 상징으로",
+          "title": "“찬성도 반대도 미워 말자”…‘성숙한 광장’ 외신도 주목",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZDMwTnlDN1dPeHpDYm1uSi1lZUpncTBfYnZhcGZGM2p5TUF4X1ItNU5wdXAyblNFdVFhWDRnQUJlQlZCNklQUVZTUlZzSGdyYmc2cmxIMFhzbzlJai01MDZaODBza0JhWENOUUE5WlFJNEJQdUg1Y18xemlIVWdzWnFNSDV1LTdvcGRSdkpFMF8?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5id3FDNThyekxmakdkUkdMTnZfSTZKM1UwbzF6a0Z2SlNDb2t6T3hxTzRrcFJkZlRsWl91ZGtXa0ZQZ3VmejRtR0JrMGN6cGkxTDNFLUc1N1A3bVU?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "한국은행 이전 논란, 국가",
+      "keyword": "여당서도 “공공기관 이전,",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9rR3g0R3l3NjJ0eWEtRXNQbUxIQ2hiN29NcHY5SmFMM2dXOUU2WEJ1cmNSdFBZYkxqaDNVTWR3RlFWcmV5NWpqeFRUaE9CMEdubEFCa1V6SG5YOXAwWi1faGVvMnhtQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kWTJDRlRqVGkySk15V29XanR2TlZhUUdZY0NZcURWaEx4SHR3cnBHblVUc2JwMi14VGN1amFFS3BYWFBTX1FMUmF6UnZ6V3MzNWpURGt2REJoZ9IBX0FVX3lxTE5PZkV1WVRXcFVjcDV0QkdTUHYyLTI5NW9IMEQ2Z1I0cmludFMtUi14LXIzY093cEcxVEpQT3NOYXdta05kNUlNZlRKenZBR3BoMkNPM1NVX0hnYi1YVnZJ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "한국은행 이전 논란, 국가적 ‘대의’와 독립성 [세상읽기]",
+          "title": "여당서도 “공공기관 이전, 군사작전하듯 밀어붙여선 안 돼”",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9rR3g0R3l3NjJ0eWEtRXNQbUxIQ2hiN29NcHY5SmFMM2dXOUU2WEJ1cmNSdFBZYkxqaDNVTWR3RlFWcmV5NWpqeFRUaE9CMEdubEFCa1V6SG5YOXAwWi1faGVvMnhtQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kWTJDRlRqVGkySk15V29XanR2TlZhUUdZY0NZcURWaEx4SHR3cnBHblVUc2JwMi14VGN1amFFS3BYWFBTX1FMUmF6UnZ6V3MzNWpURGt2REJoZ9IBX0FVX3lxTE5PZkV1WVRXcFVjcDV0QkdTUHYyLTI5NW9IMEQ2Z1I0cmludFMtUi14LXIzY093cEcxVEpQT3NOYXdta05kNUlNZlRKenZBR3BoMkNPM1NVX0hnYi1YVnZJ?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "[종합] 제주 홀대에 뿔난",
+      "keyword": "멀어지는 민심…대통령의 ‘",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB4LXZZQ2tmYUNxSFhocnN0Vm8tZVVHbXFMOHZUR3oyWGh2RlRxR1lVN2VxSXVuX2NBOUoyZWowbEFvWDdzeHU1UmxVWjV5ODc4RWdxOFZBZEJ4QzkyaHZMbU5WUi1Xa0lCSXZ0ZzU4OUZMTWM?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2ZHNCakU0dkhPaHNUWUlCQ3lmUGZHdFJRbUdCWER2WjVrT1owYi0yZ01QcXVsVmlSRUJYdm5rYXl0MmFrbVo0bC1DVmNoQlZxY1NKU0thTFVsTDNEN0VQSmVXMEY5UXJ3Ym1Z?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "[종합] 제주 홀대에 뿔난 제주사회...위성곤 지사, 청와대 찾아 항의",
+          "title": "멀어지는 민심…대통령의 ‘위태로운 침묵’",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB4LXZZQ2tmYUNxSFhocnN0Vm8tZVVHbXFMOHZUR3oyWGh2RlRxR1lVN2VxSXVuX2NBOUoyZWowbEFvWDdzeHU1UmxVWjV5ODc4RWdxOFZBZEJ4QzkyaHZMbU5WUi1Xa0lCSXZ0ZzU4OUZMTWM?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA2ZHNCakU0dkhPaHNUWUlCQ3lmUGZHdFJRbUdCWER2WjVrT1owYi0yZ01QcXVsVmlSRUJYdm5rYXl0MmFrbVo0bC1DVmNoQlZxY1NKU0thTFVsTDNEN0VQSmVXMEY5UXJ3Ym1Z?oc=5"
         }
       ]
     }
