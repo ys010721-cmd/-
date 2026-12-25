@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-25 03:14:10",
+  "updated_at": "2026-12-25 04:04:53",
   "trends": [
     {
       "id": 1,
-      "keyword": "주일 미군",
+      "keyword": "영화",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%A3%BC%EC%9D%BC%20%EB%AF%B8%EA%B5%B0"
+          "url": "https://www.google.com/search?q=%EC%98%81%ED%99%94"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "주일 미군",
+          "title": "영화",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%A3%BC%EC%9D%BC%20%EB%AF%B8%EA%B5%B0"
+          "url": "https://www.google.com/search?q=%EC%98%81%ED%99%94"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "차승원",
+      "keyword": "티맵",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%B0%A8%EC%8A%B9%EC%9B%90"
+          "url": "https://www.google.com/search?q=%ED%8B%B0%EB%A7%B5"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "차승원",
+          "title": "티맵",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%B0%A8%EC%8A%B9%EC%9B%90"
+          "url": "https://www.google.com/search?q=%ED%8B%B0%EB%A7%B5"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "마산해양신도시",
+      "keyword": "달성군",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%A7%88%EC%82%B0%ED%95%B4%EC%96%91%EC%8B%A0%EB%8F%84%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EB%8B%AC%EC%84%B1%EA%B5%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "마산해양신도시",
+          "title": "달성군",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%A7%88%EC%82%B0%ED%95%B4%EC%96%91%EC%8B%A0%EB%8F%84%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EB%8B%AC%EC%84%B1%EA%B5%B0"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "주거",
+      "keyword": "안동시",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%A3%BC%EA%B1%B0"
+          "url": "https://www.google.com/search?q=%EC%95%88%EB%8F%99%EC%8B%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "주거",
+          "title": "안동시",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%A3%BC%EA%B1%B0"
+          "url": "https://www.google.com/search?q=%EC%95%88%EB%8F%99%EC%8B%9C"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "세종경찰청",
+      "keyword": "교사",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%84%B8%EC%A2%85%EA%B2%BD%EC%B0%B0%EC%B2%AD"
+          "url": "https://www.google.com/search?q=%EA%B5%90%EC%82%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "세종경찰청",
+          "title": "교사",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%84%B8%EC%A2%85%EA%B2%BD%EC%B0%B0%EC%B2%AD"
+          "url": "https://www.google.com/search?q=%EA%B5%90%EC%82%AC"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "수수료",
+      "keyword": "전시 작전통제권",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%88%98%EC%88%98%EB%A3%8C"
+          "url": "https://www.google.com/search?q=%EC%A0%84%EC%8B%9C%20%EC%9E%91%EC%A0%84%ED%86%B5%EC%A0%9C%EA%B6%8C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "수수료",
+          "title": "전시 작전통제권",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%88%98%EC%88%98%EB%A3%8C"
+          "url": "https://www.google.com/search?q=%EC%A0%84%EC%8B%9C%20%EC%9E%91%EC%A0%84%ED%86%B5%EC%A0%9C%EA%B6%8C"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "탁구",
+      "keyword": "부고",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%ED%83%81%EA%B5%AC"
+          "url": "https://www.google.com/search?q=%EB%B6%80%EA%B3%A0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "탁구",
+          "title": "부고",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%ED%83%81%EA%B5%AC"
+          "url": "https://www.google.com/search?q=%EB%B6%80%EA%B3%A0"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "개",
+      "keyword": "안도 미키",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EA%B0%9C"
+          "url": "https://www.google.com/search?q=%EC%95%88%EB%8F%84%20%EB%AF%B8%ED%82%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "개",
+          "title": "안도 미키",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EA%B0%9C"
+          "url": "https://www.google.com/search?q=%EC%95%88%EB%8F%84%20%EB%AF%B8%ED%82%A4"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "해군 부사관",
+      "keyword": "주일 미군",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%ED%95%B4%EA%B5%B0%20%EB%B6%80%EC%82%AC%EA%B4%80"
+          "url": "https://www.google.com/search?q=%EC%A3%BC%EC%9D%BC%20%EB%AF%B8%EA%B5%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "해군 부사관",
+          "title": "주일 미군",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%ED%95%B4%EA%B5%B0%20%EB%B6%80%EC%82%AC%EA%B4%80"
+          "url": "https://www.google.com/search?q=%EC%A3%BC%EC%9D%BC%20%EB%AF%B8%EA%B5%B0"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "독도 방어훈련",
+      "keyword": "차승원",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%8F%85%EB%8F%84%20%EB%B0%A9%EC%96%B4%ED%9B%88%EB%A0%A8"
+          "url": "https://www.google.com/search?q=%EC%B0%A8%EC%8A%B9%EC%9B%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "독도 방어훈련",
+          "title": "차승원",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%8F%85%EB%8F%84%20%EB%B0%A9%EC%96%B4%ED%9B%88%EB%A0%A8"
+          "url": "https://www.google.com/search?q=%EC%B0%A8%EC%8A%B9%EC%9B%90"
         }
       ]
     },
@@ -278,7 +278,7 @@
     },
     {
       "id": 12,
-      "keyword": "與 이건태 \"탄핵 철회란 ",
+      "keyword": "민주 이건태 “대학생들 적",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPakhMcG5ZRDRHT2NzRkJEbzMyZllYSkIxQUdxaHRmMVdJaUJKbHhSRTM1YzZpSm1QaEVQdV9FN3RmMVRtZlFQelpVcUR0aThqX2hsWFg4U3Z4T09mSnR1Nm1RNXhNQ2NnSU5jWnhwV2w5bHRrX2M1RFluQkdkaUVHMTRjZW5ZUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1GU0IzNmRKdjZjN05IaWRrdmhWdUVaZmNTdmE5TTRyLXVpTHNLbnEwaUFjV21raDhUVk5uV1B3UzM0MjVvWXRLV3dLVU1pLUlCb0pYTFBLWTRrUFRfRHMzbnV0bUVLSjdSRldVQWxxVGtEeVNQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "與 이건태 \"탄핵 철회란 말 왜 나오는지 이해 못해… 기각 거론은 무책임\"",
+          "title": "민주 이건태 “대학생들 적극적으로 만나려 해…탄핵 철회 주장은 정치공세”",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPakhMcG5ZRDRHT2NzRkJEbzMyZllYSkIxQUdxaHRmMVdJaUJKbHhSRTM1YzZpSm1QaEVQdV9FN3RmMVRtZlFQelpVcUR0aThqX2hsWFg4U3Z4T09mSnR1Nm1RNXhNQ2NnSU5jWnhwV2w5bHRrX2M1RFluQkdkaUVHMTRjZW5ZUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1GU0IzNmRKdjZjN05IaWRrdmhWdUVaZmNTdmE5TTRyLXVpTHNLbnEwaUFjV21raDhUVk5uV1B3UzM0MjVvWXRLV3dLVU1pLUlCb0pYTFBLWTRrUFRfRHMzbnV0bUVLSjdSRldVQWxxVGtEeVNQ?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "李 성탄 메시지 \"국민 목",
+      "keyword": "[단독] 초시동차합격·압도",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUWF4WFZqLXVXSFA5amQtS2dreWRLdGMyRlpmUV96R3ViS0htcHlaUU85SUxpNHNOYXZzWEpvUVRMVVl3ZGljbkNlaVh1bmVPYkpRSlZHWW1mU3B0dXEtNHlvLXFUMS1GWGFmVW5jSnE3R1Y5S1ptN1NWQllHYXBJb0UxaVJVdVF2bDNub1FVVFg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8ydENRUXptZFNrblNKczB2ZjMxX291N0I0b2oyX2kzSUd1aF9sRFdWVDdVRXR4Z3lEVHR2Ynp5MHNGb1NXUFJleHQtNlo0WXJjTTQxSw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "李 성탄 메시지 \"국민 목소리에 귀 기울이는 것은 정치의 책임\"",
+          "title": "[단독] 초시동차합격·압도적 1등…‘국시냥이’ 8901명 검증한다",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUWF4WFZqLXVXSFA5amQtS2dreWRLdGMyRlpmUV96R3ViS0htcHlaUU85SUxpNHNOYXZzWEpvUVRMVVl3ZGljbkNlaVh1bmVPYkpRSlZHWW1mU3B0dXEtNHlvLXFUMS1GWGFmVW5jSnE3R1Y5S1ptN1NWQllHYXBJb0UxaVJVdVF2bDNub1FVVFg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8ydENRUXptZFNrblNKczB2ZjMxX291N0I0b2oyX2kzSUd1aF9sRFdWVDdVRXR4Z3lEVHR2Ynp5MHNGb1NXUFJleHQtNlo0WXJjTTQxSw?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "국가자격시험 전수조사했더니",
+      "keyword": "국회 탄핵소추단, ’계엄날",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE10SE9VOGExNXVNY0NUYUk4VWJlSVBQOGEwQnFaR1hHd2NxWElOaTlDdUk0aGw2dC1PalI4ZE5iSjdzajFPaUNta000ZUpyRGlPZ3R0eWk1U1VnanRJbVNEaUFEWVhoWWM?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA3LVhRRjFmajB1VE5STVV4d2JvMExBSzNESkVkSUE2anpFUzRKWW9oVy1CR2F6X2lkUkU1ay1vWTFhU3hYMmZvdFRJbnRCMXZCNmc5SjRWSVJvbE9aM1VydFp5aUZpZlE?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "국가자격시험 전수조사했더니…AI 부정행위 검증 대상 8,901명",
+          "title": "국회 탄핵소추단, ’계엄날 성명서’ 법원행정처장 발언 증거 제출…집중 심리 요청",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE10SE9VOGExNXVNY0NUYUk4VWJlSVBQOGEwQnFaR1hHd2NxWElOaTlDdUk0aGw2dC1PalI4ZE5iSjdzajFPaUNta000ZUpyRGlPZ3R0eWk1U1VnanRJbVNEaUFEWVhoWWM?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA3LVhRRjFmajB1VE5STVV4d2JvMExBSzNESkVkSUE2anpFUzRKWW9oVy1CR2F6X2lkUkU1ay1vWTFhU3hYMmZvdFRJbnRCMXZCNmc5SjRWSVJvbE9aM1VydFp5aUZpZlE?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "민주 이개호 “조희대 따위",
+      "keyword": "청년 앞에 민낯 드러낸 8",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5aanROUnJNdDlDc3FVZlNFYzVfZ2kyMndrUll4V1BnTzIxdjBVMll6Q256N0M1ZUpmUjZtb0ZZOTc3ekRjT0dnOE9fVmJVblNUZlU3VG5VWC1ZOUEzOGRraDFMWExXT2RNVWh1Rjk0cVBsMFVX?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcTdBSkpKZmgwOFNlNXFkbk9lUUtjbTV3d3dDOWRzNkJiZGxDa19uTU1PVVdCT3ZQVU52cWxHdFZ1V2ZLTFFvRHBoZEItcHpHZHYwNVdIWTJFa0lUUmpJV2FkbWNCX05sd1RHUWFuLUpmVXNRclJ6RHFYT2FiajBia1RLYUtlQQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "민주 이개호 “조희대 따위 지키려 나서는 건 전남대 학생답지 못해”",
+          "title": "청년 앞에 민낯 드러낸 86세대",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5aanROUnJNdDlDc3FVZlNFYzVfZ2kyMndrUll4V1BnTzIxdjBVMll6Q256N0M1ZUpmUjZtb0ZZOTc3ekRjT0dnOE9fVmJVblNUZlU3VG5VWC1ZOUEzOGRraDFMWExXT2RNVWh1Rjk0cVBsMFVX?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcTdBSkpKZmgwOFNlNXFkbk9lUUtjbTV3d3dDOWRzNkJiZGxDa19uTU1PVVdCT3ZQVU52cWxHdFZ1V2ZLTFFvRHBoZEItcHpHZHYwNVdIWTJFa0lUUmpJV2FkbWNCX05sd1RHUWFuLUpmVXNRclJ6RHFYT2FiajBia1RLYUtlQQ?oc=5"
         }
       ]
     }
