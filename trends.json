@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-25 10:11:05",
+  "updated_at": "2026-12-25 10:56:40",
   "trends": [
     {
       "id": 1,
-      "keyword": "제이크 폴",
+      "keyword": "민생회복 소비쿠폰",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%A0%9C%EC%9D%B4%ED%81%AC%20%ED%8F%B4"
+          "url": "https://www.google.com/search?q=%EB%AF%BC%EC%83%9D%ED%9A%8C%EB%B3%B5%20%EC%86%8C%EB%B9%84%EC%BF%A0%ED%8F%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "제이크 폴",
+          "title": "민생회복 소비쿠폰",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%A0%9C%EC%9D%B4%ED%81%AC%20%ED%8F%B4"
+          "url": "https://www.google.com/search?q=%EB%AF%BC%EC%83%9D%ED%9A%8C%EB%B3%B5%20%EC%86%8C%EB%B9%84%EC%BF%A0%ED%8F%B0"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "가요대전 라인업",
+      "keyword": "삼전동 화재",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EA%B0%80%EC%9A%94%EB%8C%80%EC%A0%84%20%EB%9D%BC%EC%9D%B8%EC%97%85"
+          "url": "https://www.google.com/search?q=%EC%82%BC%EC%A0%84%EB%8F%99%20%ED%99%94%EC%9E%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "가요대전 라인업",
+          "title": "삼전동 화재",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EA%B0%80%EC%9A%94%EB%8C%80%EC%A0%84%20%EB%9D%BC%EC%9D%B8%EC%97%85"
+          "url": "https://www.google.com/search?q=%EC%82%BC%EC%A0%84%EB%8F%99%20%ED%99%94%EC%9E%AC"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "불",
+      "keyword": "harry potter",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%B6%88"
+          "url": "https://www.google.com/search?q=harry%20potter"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "불",
+          "title": "harry potter",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%B6%88"
+          "url": "https://www.google.com/search?q=harry%20potter"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "sbs",
+      "keyword": "크로스2",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=sbs"
+          "url": "https://www.google.com/search?q=%ED%81%AC%EB%A1%9C%EC%8A%A42"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "sbs",
+          "title": "크로스2",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=sbs"
+          "url": "https://www.google.com/search?q=%ED%81%AC%EB%A1%9C%EC%8A%A42"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "넷플릭스",
+      "keyword": "채소",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%84%B7%ED%94%8C%EB%A6%AD%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EC%B1%84%EC%86%8C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "넷플릭스",
+          "title": "채소",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%84%B7%ED%94%8C%EB%A6%AD%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EC%B1%84%EC%86%8C"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "달",
+      "keyword": "더불어민주당",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%8B%AC"
+          "url": "https://www.google.com/search?q=%EB%8D%94%EB%B6%88%EC%96%B4%EB%AF%BC%EC%A3%BC%EB%8B%B9"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "달",
+          "title": "더불어민주당",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%8B%AC"
+          "url": "https://www.google.com/search?q=%EB%8D%94%EB%B6%88%EC%96%B4%EB%AF%BC%EC%A3%BC%EB%8B%B9"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "닛케이 평균주가",
+      "keyword": "제이크 폴",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%8B%9B%EC%BC%80%EC%9D%B4%20%ED%8F%89%EA%B7%A0%EC%A3%BC%EA%B0%80"
+          "url": "https://www.google.com/search?q=%EC%A0%9C%EC%9D%B4%ED%81%AC%20%ED%8F%B4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "닛케이 평균주가",
+          "title": "제이크 폴",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%8B%9B%EC%BC%80%EC%9D%B4%20%ED%8F%89%EA%B7%A0%EC%A3%BC%EA%B0%80"
+          "url": "https://www.google.com/search?q=%EC%A0%9C%EC%9D%B4%ED%81%AC%20%ED%8F%B4"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "관세청",
+      "keyword": "가요대전 라인업",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EA%B4%80%EC%84%B8%EC%B2%AD"
+          "url": "https://www.google.com/search?q=%EA%B0%80%EC%9A%94%EB%8C%80%EC%A0%84%20%EB%9D%BC%EC%9D%B8%EC%97%85"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "관세청",
+          "title": "가요대전 라인업",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EA%B4%80%EC%84%B8%EC%B2%AD"
+          "url": "https://www.google.com/search?q=%EA%B0%80%EC%9A%94%EB%8C%80%EC%A0%84%20%EB%9D%BC%EC%9D%B8%EC%97%85"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "세종역",
+      "keyword": "sbs",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%84%B8%EC%A2%85%EC%97%AD"
+          "url": "https://www.google.com/search?q=sbs"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "세종역",
+          "title": "sbs",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%84%B8%EC%A2%85%EC%97%AD"
+          "url": "https://www.google.com/search?q=sbs"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "노화",
+      "keyword": "넷플릭스",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%85%B8%ED%99%94"
+          "url": "https://www.google.com/search?q=%EB%84%B7%ED%94%8C%EB%A6%AD%EC%8A%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "노화",
+          "title": "넷플릭스",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%85%B8%ED%99%94"
+          "url": "https://www.google.com/search?q=%EB%84%B7%ED%94%8C%EB%A6%AD%EC%8A%A4"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "한준호 행안장관, 송파구 ",
+      "keyword": "청소년들도 27일 교복 입",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9sQzN1VXd2X29EQXZFVVc1dXZteTd6bTVQNjg3YnBJX2FmNEtfempKVkprQkI2b2dQcTJHbndTREx3QndZSzBoQjlVZklPcUFsRW5mNW5IbElSakVVZVRqS3g0eG5wMkJ4akxxeC1DTkl1Y2pzSjF4SNIBeEFVX3lxTE5LdER6dDFYZzdwN2VHV2hKSFZrQkVUSHQzX2k5d3hfbEZGaHVtbk8wZWRrTDdwTGlFNnpkVlJ0X2dvN2ZhdDR2UkJoa2IzOVRtajh2SF9veUFYYi1UYnYwUzh6UFlWeVJMVDRiRWxpUGlhMjFrbmtTRw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBmM0p3dDA1anNPUWZQSngtRk5mQUctSzZDLXlaWnRza0hnVUVaRXNnVk51SVVPM1lmeGY2Z3ByNDMyV3EtV2VyYWFJMzczTmRQSWl3NXUyOVE4Sk13NklUWVpsSUkyQjYwbWcyM3pOLXR2UQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "한준호 행안장관, 송파구 다세대주택 화재에 총력 대응 주문",
+          "title": "청소년들도 27일 교복 입고 국회로…“정치인은 사양”",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9sQzN1VXd2X29EQXZFVVc1dXZteTd6bTVQNjg3YnBJX2FmNEtfempKVkprQkI2b2dQcTJHbndTREx3QndZSzBoQjlVZklPcUFsRW5mNW5IbElSakVVZVRqS3g0eG5wMkJ4akxxeC1DTkl1Y2pzSjF4SNIBeEFVX3lxTE5LdER6dDFYZzdwN2VHV2hKSFZrQkVUSHQzX2k5d3hfbEZGaHVtbk8wZWRrTDdwTGlFNnpkVlJ0X2dvN2ZhdDR2UkJoa2IzOVRtajh2SF9veUFYYi1UYnYwUzh6UFlWeVJMVDRiRWxpUGlhMjFrbmtTRw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBmM0p3dDA1anNPUWZQSngtRk5mQUctSzZDLXlaWnRza0hnVUVaRXNnVk51SVVPM1lmeGY2Z3ByNDMyV3EtV2VyYWFJMzczTmRQSWl3NXUyOVE4Sk13NklUWVpsSUkyQjYwbWcyM3pOLXR2UQ?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "크리스마스에 찾아온 ‘한파",
+      "keyword": "한준호 행안장관, 송파구 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRElacWtyVmdYZzI1ZnBJeUdRdmpZTTVWME5wM1R3SGZrU0lySkt6VklrWGswWmFtaExBbE5GeWFuVHhDMmtaMGpSV3o1THJ6NFplT0doWnpvXzBlZ2JQN0s2bXpweHhyZmVURmFFSzdtbFZEZmpjV3hBa1pmNGJoN1pNeTNzd2NYY3g4WHZwNVBJaGt2Wk1v?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pU2pCSGlNeXA1dlJvOGFSc1lvdFZLZW1hUlBQVl9MYVdhV1AxSjRNOUVSeWVIdVBMdGhMNU1UZ2NPSUtNUXYxUTNGdUdpNk5nWjhnNlhrbjZadVk?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "크리스마스에 찾아온 ‘한파’... 내일 서울 아침은 영하 12도",
+          "title": "한준호 행안장관, 송파구 다세대 주택 화재에 “인명구조 총력” 긴급 지시",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRElacWtyVmdYZzI1ZnBJeUdRdmpZTTVWME5wM1R3SGZrU0lySkt6VklrWGswWmFtaExBbE5GeWFuVHhDMmtaMGpSV3o1THJ6NFplT0doWnpvXzBlZ2JQN0s2bXpweHhyZmVURmFFSzdtbFZEZmpjV3hBa1pmNGJoN1pNeTNzd2NYY3g4WHZwNVBJaGt2Wk1v?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pU2pCSGlNeXA1dlJvOGFSc1lvdFZLZW1hUlBQVl9MYVdhV1AxSjRNOUVSeWVIdVBMdGhMNU1UZ2NPSUtNUXYxUTNGdUdpNk5nWjhnNlhrbjZadVk?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "민주 이건태 “대학생들 적",
+      "keyword": "내일부터 영하 강추위‥정부",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1GU0IzNmRKdjZjN05IaWRrdmhWdUVaZmNTdmE5TTRyLXVpTHNLbnEwaUFjV21raDhUVk5uV1B3UzM0MjVvWXRLV3dLVU1pLUlCb0pYTFBLWTRrUFRfRHMzbnV0bUVLSjdSRldVQWxxVGtEeVNQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9YUG9CbnBHVDA4bmplMWV5Mm1zeFhIZFBoVGI4OEs2cjhBdW1UVmxEUVI1VlE1bFM1QkN6djIzWUZIQy02RnpqRjAwVklzbk1VRldKSlFnZFlETDZsdEtYQ3I4S0RWM0RsZ18yVl9nMmZ6TnRmU2s5LdIBeEFVX3lxTFBoQzFRSDJkWXVOQ3N3VUdGM3YyUmtsRmNrMjRpWHRxaHJGRGF1dUlXUEYyOVU2QXRqOEpXMm81NEhoUkZYNThZNk1wRmNzNHkzcFduZkJrV25qVmwzQnVBOWViRXpKQW4zVUdvbVc5VUhDdFNraFpjMg?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "민주 이건태 “대학생들 적극적으로 만나려 해…탄핵 철회 주장은 정치공세”",
+          "title": "내일부터 영하 강추위‥정부 한파재난위기경보 '주의' 격상",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1GU0IzNmRKdjZjN05IaWRrdmhWdUVaZmNTdmE5TTRyLXVpTHNLbnEwaUFjV21raDhUVk5uV1B3UzM0MjVvWXRLV3dLVU1pLUlCb0pYTFBLWTRrUFRfRHMzbnV0bUVLSjdSRldVQWxxVGtEeVNQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9YUG9CbnBHVDA4bmplMWV5Mm1zeFhIZFBoVGI4OEs2cjhBdW1UVmxEUVI1VlE1bFM1QkN6djIzWUZIQy02RnpqRjAwVklzbk1VRldKSlFnZFlETDZsdEtYQ3I4S0RWM0RsZ18yVl9nMmZ6TnRmU2s5LdIBeEFVX3lxTFBoQzFRSDJkWXVOQ3N3VUdGM3YyUmtsRmNrMjRpWHRxaHJGRGF1dUlXUEYyOVU2QXRqOEpXMm81NEhoUkZYNThZNk1wRmNzNHkzcFduZkJrV25qVmwzQnVBOWViRXpKQW4zVUdvbVc5VUhDdFNraFpjMg?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "[단독] 조석래 사망 수사",
+      "keyword": "與 탄핵소추단, 직접 청년",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5nTDJ3eTRoNDdhUXZaMGlnSEYwTVFIbVNxQjEtNHNsVXdfT21LVXpmclBzbEhtRi1XVzNZcjJJdmFfOWhnWFc1TWdrbEJtMHhjSTZTcXlvelJOY3Yzb3JTMTBrTi1PM3l4X3FiTlFjWHdHQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZlVQR05mcWwyV0FBZVh1Wkd6SktvdEJyNTlqMUtFZlVKUThpS1ZPR0J3aGEtNDAtQms1S3Z3TVJ5bmRlSTdtZXp2bm9tOGdKRlM1bjNFNzRyRkVDUnlYUEg4a05YMmNBRHlPV0ZTcnJENVdMaXRYaFRvQ3BxcFpLWnVpVTBKUQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "[단독] 조석래 사망 수사, 의료진 고의 정황에 과실치사→살인으로 혐의 전환",
+          "title": "與 탄핵소추단, 직접 청년과 만난다...\"29일 수원서 만날 것\"",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5nTDJ3eTRoNDdhUXZaMGlnSEYwTVFIbVNxQjEtNHNsVXdfT21LVXpmclBzbEhtRi1XVzNZcjJJdmFfOWhnWFc1TWdrbEJtMHhjSTZTcXlvelJOY3Yzb3JTMTBrTi1PM3l4X3FiTlFjWHdHQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZlVQR05mcWwyV0FBZVh1Wkd6SktvdEJyNTlqMUtFZlVKUThpS1ZPR0J3aGEtNDAtQms1S3Z3TVJ5bmRlSTdtZXp2bm9tOGdKRlM1bjNFNzRyRkVDUnlYUEg4a05YMmNBRHlPV0ZTcnJENVdMaXRYaFRvQ3BxcFpLWnVpVTBKUQ?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "이 대통령 부부, 성탄 미",
+      "keyword": "[단독] 조석래 사망 수사",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLcTQ5d0hKTS1jODNDak81QjIzZGtsTzBkemxBODduTmRPRFNIa2lGMzFyQk9Qa1Zkb0MtMkdCeXhmRmx4NFRyV3FwN2FjSm1YMTFBVEJBdDc2WlNjalYyVkRmT0k0eHB3bFE4?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5nTDJ3eTRoNDdhUXZaMGlnSEYwTVFIbVNxQjEtNHNsVXdfT21LVXpmclBzbEhtRi1XVzNZcjJJdmFfOWhnWFc1TWdrbEJtMHhjSTZTcXlvelJOY3Yzb3JTMTBrTi1PM3l4X3FiTlFjWHdHQQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "이 대통령 부부, 성탄 미사·예배 참석… 국민 평안과 화합 기원",
+          "title": "[단독] 조석래 사망 수사, 의료진 고의 정황에 과실치사→살인으로 혐의 전환",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLcTQ5d0hKTS1jODNDak81QjIzZGtsTzBkemxBODduTmRPRFNIa2lGMzFyQk9Qa1Zkb0MtMkdCeXhmRmx4NFRyV3FwN2FjSm1YMTFBVEJBdDc2WlNjalYyVkRmT0k0eHB3bFE4?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5nTDJ3eTRoNDdhUXZaMGlnSEYwTVFIbVNxQjEtNHNsVXdfT21LVXpmclBzbEhtRi1XVzNZcjJJdmFfOWhnWFc1TWdrbEJtMHhjSTZTcXlvelJOY3Yzb3JTMTBrTi1PM3l4X3FiTlFjWHdHQQ?oc=5"
         }
       ]
     }
