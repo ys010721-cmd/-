@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-25 06:36:43",
+  "updated_at": "2026-12-25 07:46:41",
   "trends": [
     {
       "id": 1,
-      "keyword": "두산 베어스",
+      "keyword": "세종역",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%91%90%EC%82%B0%20%EB%B2%A0%EC%96%B4%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EC%84%B8%EC%A2%85%EC%97%AD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "두산 베어스",
+          "title": "세종역",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%91%90%EC%82%B0%20%EB%B2%A0%EC%96%B4%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EC%84%B8%EC%A2%85%EC%97%AD"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "땅집고",
+      "keyword": "노화",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%95%85%EC%A7%91%EA%B3%A0"
+          "url": "https://www.google.com/search?q=%EB%85%B8%ED%99%94"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "땅집고",
+          "title": "노화",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%95%85%EC%A7%91%EA%B3%A0"
+          "url": "https://www.google.com/search?q=%EB%85%B8%ED%99%94"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "고양 소노 대 울산 현대모",
+      "keyword": "석유",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EA%B3%A0%EC%96%91%20%EC%86%8C%EB%85%B8%20%EB%8C%80%20%EC%9A%B8%EC%82%B0%20%ED%98%84%EB%8C%80%EB%AA%A8%EB%B9%84%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EC%84%9D%EC%9C%A0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "고양 소노 대 울산 현대모비스",
+          "title": "석유",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EA%B3%A0%EC%96%91%20%EC%86%8C%EB%85%B8%20%EB%8C%80%20%EC%9A%B8%EC%82%B0%20%ED%98%84%EB%8C%80%EB%AA%A8%EB%B9%84%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EC%84%9D%EC%9C%A0"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "오픈ai",
+      "keyword": "외야수",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%98%A4%ED%94%88ai"
+          "url": "https://www.google.com/search?q=%EC%99%B8%EC%95%BC%EC%88%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "오픈ai",
+          "title": "외야수",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%98%A4%ED%94%88ai"
+          "url": "https://www.google.com/search?q=%EC%99%B8%EC%95%BC%EC%88%98"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "창원 lg 대 대구 한국가",
+      "keyword": "당구",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%B0%BD%EC%9B%90%20lg%20%EB%8C%80%20%EB%8C%80%EA%B5%AC%20%ED%95%9C%EA%B5%AD%EA%B0%80%EC%8A%A4%EA%B3%B5%EC%82%AC"
+          "url": "https://www.google.com/search?q=%EB%8B%B9%EA%B5%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "창원 lg 대 대구 한국가스공사",
+          "title": "당구",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%B0%BD%EC%9B%90%20lg%20%EB%8C%80%20%EB%8C%80%EA%B5%AC%20%ED%95%9C%EA%B5%AD%EA%B0%80%EC%8A%A4%EA%B3%B5%EC%82%AC"
+          "url": "https://www.google.com/search?q=%EB%8B%B9%EA%B5%AC"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "마라톤",
+      "keyword": "xrp 레저",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%A7%88%EB%9D%BC%ED%86%A4"
+          "url": "https://www.google.com/search?q=xrp%20%EB%A0%88%EC%A0%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "마라톤",
+          "title": "xrp 레저",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%A7%88%EB%9D%BC%ED%86%A4"
+          "url": "https://www.google.com/search?q=xrp%20%EB%A0%88%EC%A0%80"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "예금보험",
+      "keyword": "이자",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%98%88%EA%B8%88%EB%B3%B4%ED%97%98"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%9E%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "예금보험",
+          "title": "이자",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%98%88%EA%B8%88%EB%B3%B4%ED%97%98"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%9E%90"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "금오산케이블카",
+      "keyword": "진중권",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EA%B8%88%EC%98%A4%EC%82%B0%EC%BC%80%EC%9D%B4%EB%B8%94%EC%B9%B4"
+          "url": "https://www.google.com/search?q=%EC%A7%84%EC%A4%91%EA%B6%8C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "금오산케이블카",
+          "title": "진중권",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EA%B8%88%EC%98%A4%EC%82%B0%EC%BC%80%EC%9D%B4%EB%B8%94%EC%B9%B4"
+          "url": "https://www.google.com/search?q=%EC%A7%84%EC%A4%91%EA%B6%8C"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "라이엇",
+      "keyword": "김제시",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%9D%BC%EC%9D%B4%EC%97%87"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%A0%9C%EC%8B%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "라이엇",
+          "title": "김제시",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%9D%BC%EC%9D%B4%EC%97%87"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%A0%9C%EC%8B%9C"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "여자 야구",
+      "keyword": "홍대",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%97%AC%EC%9E%90%20%EC%95%BC%EA%B5%AC"
+          "url": "https://www.google.com/search?q=%ED%99%8D%EB%8C%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "여자 야구",
+          "title": "홍대",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%97%AC%EC%9E%90%20%EC%95%BC%EA%B5%AC"
+          "url": "https://www.google.com/search?q=%ED%99%8D%EB%8C%80"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "눈 내리는 크리스마스…밤사",
+      "keyword": "주말 ‘영하 16도’ 올겨",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1TdEY1aTlJS0Fua0gwQTRFNHpqVjRLQkV1dkdoVFZDa0NTeHhpUmlkUkpVUzNydWxxQmRpSXNtQURwWlZuako4Y0dIYjdWRU9WZ2lLQmdXX1d5SkNpYUQwd2x3dXFGWDYyaVFudGFYX09Ldw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRElacWtyVmdYZzI1ZnBJeUdRdmpZTTVWME5wM1R3SGZrU0lySkt6VklrWGswWmFtaExBbE5GeWFuVHhDMmtaMGpSV3o1THJ6NFplT0doWnpvXzBlZ2JQN0s2bXpweHhyZmVURmFFSzdtbFZEZmpjV3hBa1pmNGJoN1pNeTNzd2NYY3g4WHZwNVBJaGt2Wk1v?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "눈 내리는 크리스마스…밤사이 올겨울 최강 한파 주의",
+          "title": "주말 ‘영하 16도’ 올겨울 최강 한파...전국에 한파특보",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1TdEY1aTlJS0Fua0gwQTRFNHpqVjRLQkV1dkdoVFZDa0NTeHhpUmlkUkpVUzNydWxxQmRpSXNtQURwWlZuako4Y0dIYjdWRU9WZ2lLQmdXX1d5SkNpYUQwd2x3dXFGWDYyaVFudGFYX09Ldw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRElacWtyVmdYZzI1ZnBJeUdRdmpZTTVWME5wM1R3SGZrU0lySkt6VklrWGswWmFtaExBbE5GeWFuVHhDMmtaMGpSV3o1THJ6NFplT0doWnpvXzBlZ2JQN0s2bXpweHhyZmVURmFFSzdtbFZEZmpjV3hBa1pmNGJoN1pNeTNzd2NYY3g4WHZwNVBJaGt2Wk1v?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "민주 이건태 \"전남대는 좀",
+      "keyword": "장동혁 “가장 우울한 크리",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1WQU4xSTJsSWZ3a1QybDJOWTZGS3plcVhUSmVocDJFSzhqVFlMWDd3RUVZRFJQTlc5dzFCaF9odkxpTHQ1SlE0aTJnamVwdV9NTTQ4TmtiS04zMUZLLWZXMnlrX1otbmRXX2FiY2xCRmc3QVJLczVzRHpR0gF6QVVfeXFMT0RWX0RTOXNudEg0ZkZDLVFVTThqeWFzQlhCSFlzMlNHcnlVQWtic1A4SGgtc2dPZmVoMlowZy1PN3I1djNycFJxMGJPWXVjLU9RdlEzUnBnQVpnT0lFYjFZdWhUWFdja2xiSm5KdUx5VFY2WlNZcWptZmc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tdmVDdFBySGtreEpsazJERm5CNmROZWpXOW93WFRuV214dDZ6MUpTMFRQZzNfV1BRWWZaMi1jbzJncFVFd0M5c2xaWUVmV2tySHZuZHp4d0xuWjhLLWtXZ09rVURSZ1hfSWc?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "민주 이건태 \"전남대는 좀 다를 줄‥만나서 얘기하고 싶어\"",
+          "title": "장동혁 “가장 우울한 크리스마스…이 대통령 더는 가망 없어”",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1WQU4xSTJsSWZ3a1QybDJOWTZGS3plcVhUSmVocDJFSzhqVFlMWDd3RUVZRFJQTlc5dzFCaF9odkxpTHQ1SlE0aTJnamVwdV9NTTQ4TmtiS04zMUZLLWZXMnlrX1otbmRXX2FiY2xCRmc3QVJLczVzRHpR0gF6QVVfeXFMT0RWX0RTOXNudEg0ZkZDLVFVTThqeWFzQlhCSFlzMlNHcnlVQWtic1A4SGgtc2dPZmVoMlowZy1PN3I1djNycFJxMGJPWXVjLU9RdlEzUnBnQVpnT0lFYjFZdWhUWFdja2xiSm5KdUx5VFY2WlNZcWptZmc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tdmVDdFBySGtreEpsazJERm5CNmROZWpXOW93WFRuV214dDZ6MUpTMFRQZzNfV1BRWWZaMi1jbzJncFVFd0M5c2xaWUVmV2tySHZuZHp4d0xuWjhLLWtXZ09rVURSZ1hfSWc?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "장동혁 “가장 우울한 크리",
+      "keyword": "이 대통령, 해외 AI 의",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tdmVDdFBySGtreEpsazJERm5CNmROZWpXOW93WFRuV214dDZ6MUpTMFRQZzNfV1BRWWZaMi1jbzJncFVFd0M5c2xaWUVmV2tySHZuZHp4d0xuWjhLLWtXZ09rVURSZ1hfSWc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9IWWxrdmNCcXJzd3lYaWYyVkxTUDVIWVd2TG5mcm5SX1NoVzhFdGF4SW1TY1ZBVGhEM3RpWjh4aDkwdnpFNzl5Tkx2T2JnSmUxRy1FY2hyOUxKX2x5ZHZBNzUtNmNIRTA?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "장동혁 “가장 우울한 크리스마스…이 대통령 더는 가망 없어”",
+          "title": "이 대통령, 해외 AI 의존 경계…\"잘 키운 모두아이, 열 클로드 안 부러워\"",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tdmVDdFBySGtreEpsazJERm5CNmROZWpXOW93WFRuV214dDZ6MUpTMFRQZzNfV1BRWWZaMi1jbzJncFVFd0M5c2xaWUVmV2tySHZuZHp4d0xuWjhLLWtXZ09rVURSZ1hfSWc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9IWWxrdmNCcXJzd3lYaWYyVkxTUDVIWVd2TG5mcm5SX1NoVzhFdGF4SW1TY1ZBVGhEM3RpWjh4aDkwdnpFNzl5Tkx2T2JnSmUxRy1FY2hyOUxKX2x5ZHZBNzUtNmNIRTA?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "[뉴스분석]‘진영 문법’ ",
+      "keyword": "전남대서도 학생총회 개회…",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11dVVaMV9oSmdWYWFZZHJQbXlFRDFwUnNJX0plb3FVZC10U1V3LXFFTS00RFVjMkN2QjFaTlhiT3FxWTZjZ2o1WHRtRjNJN2t2N1N1NGFpQkU0d9IBX0FVX3lxTE9CMWxpMlFVTnp3cFBEZVpzRkJpSFBoalAzT0Zac1lZa3d4NUROc1lkZmdDYjNBeHlOREc2N2ktTmk1aGFhcGJLVUdNWmdad0x0cm1vM1FlSWdzdkRIT1I0?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TWmNONUwzVUNfSkNhLS0wakQ0b1VKNm9OT1d4dlJKLVRlbjdWMEpwcTh6dmhnSjBEVE9yYlZRZFMwQnNLUE1BYlJMcFFnNmhzcVgzcVVMSWp2Z1kxWlZKMXcxalRaUQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "[뉴스분석]‘진영 문법’ 빗겨선 대학생들, 86세대에 민주주의 되물은 이유",
+          "title": "전남대서도 학생총회 개회…‘조희대 탄핵 규탄’ 의결",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11dVVaMV9oSmdWYWFZZHJQbXlFRDFwUnNJX0plb3FVZC10U1V3LXFFTS00RFVjMkN2QjFaTlhiT3FxWTZjZ2o1WHRtRjNJN2t2N1N1NGFpQkU0d9IBX0FVX3lxTE9CMWxpMlFVTnp3cFBEZVpzRkJpSFBoalAzT0Zac1lZa3d4NUROc1lkZmdDYjNBeHlOREc2N2ktTmk1aGFhcGJLVUdNWmdad0x0cm1vM1FlSWdzdkRIT1I0?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TWmNONUwzVUNfSkNhLS0wakQ0b1VKNm9OT1d4dlJKLVRlbjdWMEpwcTh6dmhnSjBEVE9yYlZRZFMwQnNLUE1BYlJMcFFnNmhzcVgzcVVMSWp2Z1kxWlZKMXcxalRaUQ?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "전남광주 장흥 단독주택서 ",
+      "keyword": "\"가장 우울한 크리스마스\"",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5uXzRuQmJ6Q3NnUmtxSUYxZ3FKZHY5LWQwRnFRWU4yZGE5UlN2dU5xXzVqNG96YlFMM3UxNlYyWWVpTVY0UmVtS2R0WU9mcmpxZU9JdWd1UnpvMGZoTk5Ibg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTkEteTgtVGE1YWFIWFVJVDZDNU9Td1BUUC1lV2UxMVpUVW5RZ3dwR1EycU1ZaURSNmJ3a25WQnkwV21acGQtUzhBSUZzV0RGYmhuencwcVVYcTdDRmk3OU5idzlmRlpjTm5JM05HTnpONGFPcE5QMnd2a1QwNVpuQXZEellFdw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "전남광주 장흥 단독주택서 화재…3남매 심정지",
+          "title": "\"가장 우울한 크리스마스\" 장동혁 이틀째 탄핵규탄 도보행진",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5uXzRuQmJ6Q3NnUmtxSUYxZ3FKZHY5LWQwRnFRWU4yZGE5UlN2dU5xXzVqNG96YlFMM3UxNlYyWWVpTVY0UmVtS2R0WU9mcmpxZU9JdWd1UnpvMGZoTk5Ibg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTkEteTgtVGE1YWFIWFVJVDZDNU9Td1BUUC1lV2UxMVpUVW5RZ3dwR1EycU1ZaURSNmJ3a25WQnkwV21acGQtUzhBSUZzV0RGYmhuencwcVVYcTdDRmk3OU5idzlmRlpjTm5JM05HTnpONGFPcE5QMnd2a1QwNVpuQXZEellFdw?oc=5"
         }
       ]
     }
