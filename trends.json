@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-25 19:51:49",
+  "updated_at": "2026-12-25 20:25:47",
   "trends": [
     {
       "id": 1,
-      "keyword": "nba",
+      "keyword": "재난지원금",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=nba"
+          "url": "https://www.google.com/search?q=%EC%9E%AC%EB%82%9C%EC%A7%80%EC%9B%90%EA%B8%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "nba",
+          "title": "재난지원금",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=nba"
+          "url": "https://www.google.com/search?q=%EC%9E%AC%EB%82%9C%EC%A7%80%EC%9B%90%EA%B8%88"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "뉴욕 대 샌안토니오",
+      "keyword": "nba",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%89%B4%EC%9A%95%20%EB%8C%80%20%EC%83%8C%EC%95%88%ED%86%A0%EB%8B%88%EC%98%A4"
+          "url": "https://www.google.com/search?q=nba"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "뉴욕 대 샌안토니오",
+          "title": "nba",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%89%B4%EC%9A%95%20%EB%8C%80%20%EC%83%8C%EC%95%88%ED%86%A0%EB%8B%88%EC%98%A4"
+          "url": "https://www.google.com/search?q=nba"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "삼성전기",
+      "keyword": "뉴욕 대 샌안토니오",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1%EC%A0%84%EA%B8%B0"
+          "url": "https://www.google.com/search?q=%EB%89%B4%EC%9A%95%20%EB%8C%80%20%EC%83%8C%EC%95%88%ED%86%A0%EB%8B%88%EC%98%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "삼성전기",
+          "title": "뉴욕 대 샌안토니오",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1%EC%A0%84%EA%B8%B0"
+          "url": "https://www.google.com/search?q=%EB%89%B4%EC%9A%95%20%EB%8C%80%20%EC%83%8C%EC%95%88%ED%86%A0%EB%8B%88%EC%98%A4"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "이선민",
+      "keyword": "삼성전기",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%84%A0%EB%AF%BC"
+          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1%EC%A0%84%EA%B8%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "이선민",
+          "title": "삼성전기",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%84%A0%EB%AF%BC"
+          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1%EC%A0%84%EA%B8%B0"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "대한민국",
+      "keyword": "이선민",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%84%A0%EB%AF%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "대한민국",
+          "title": "이선민",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%84%A0%EB%AF%BC"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "리사",
+      "keyword": "대한민국",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%A6%AC%EC%82%AC"
+          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "리사",
+          "title": "대한민국",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%A6%AC%EC%82%AC"
+          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "임혜인",
+      "keyword": "리사",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%9E%84%ED%98%9C%EC%9D%B8"
+          "url": "https://www.google.com/search?q=%EB%A6%AC%EC%82%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "임혜인",
+          "title": "리사",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%9E%84%ED%98%9C%EC%9D%B8"
+          "url": "https://www.google.com/search?q=%EB%A6%AC%EC%82%AC"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "배준호",
+      "keyword": "임혜인",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%B0%B0%EC%A4%80%ED%98%B8"
+          "url": "https://www.google.com/search?q=%EC%9E%84%ED%98%9C%EC%9D%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "배준호",
+          "title": "임혜인",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%B0%B0%EC%A4%80%ED%98%B8"
+          "url": "https://www.google.com/search?q=%EC%9E%84%ED%98%9C%EC%9D%B8"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "천천히 강렬 하게",
+      "keyword": "배준호",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%B2%9C%EC%B2%9C%ED%9E%88%20%EA%B0%95%EB%A0%AC%20%ED%95%98%EA%B2%8C"
+          "url": "https://www.google.com/search?q=%EB%B0%B0%EC%A4%80%ED%98%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "천천히 강렬 하게",
+          "title": "배준호",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%B2%9C%EC%B2%9C%ED%9E%88%20%EA%B0%95%EB%A0%AC%20%ED%95%98%EA%B2%8C"
+          "url": "https://www.google.com/search?q=%EB%B0%B0%EC%A4%80%ED%98%B8"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "시가총액",
+      "keyword": "천천히 강렬 하게",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%8B%9C%EA%B0%80%EC%B4%9D%EC%95%A1"
+          "url": "https://www.google.com/search?q=%EC%B2%9C%EC%B2%9C%ED%9E%88%20%EA%B0%95%EB%A0%AC%20%ED%95%98%EA%B2%8C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "시가총액",
+          "title": "천천히 강렬 하게",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%8B%9C%EA%B0%80%EC%B4%9D%EC%95%A1"
+          "url": "https://www.google.com/search?q=%EC%B2%9C%EC%B2%9C%ED%9E%88%20%EA%B0%95%EB%A0%AC%20%ED%95%98%EA%B2%8C"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "이 대통령 부부, 성탄 미",
+      "keyword": "“크게 인사하던 애들인데”",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLcTQ5d0hKTS1jODNDak81QjIzZGtsTzBkemxBODduTmRPRFNIa2lGMzFyQk9Qa1Zkb0MtMkdCeXhmRmx4NFRyV3FwN2FjSm1YMTFBVEJBdDc2WlNjalYyVkRmT0k0eHB3bFE4?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5meGVSem8xWlRxd1dxVFFQdkhNOVhEOTljZGRSQWFaQ0lhdXhKVHNwSDBZUHNncWw3M28wNjFGb1lRcnF6MHNYNlJLZV95NFpENkliQlR2WVFjWHUya3NqUw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "이 대통령 부부, 성탄 미사·예배 참석…국민 평안과 화합 기원",
+          "title": "“크게 인사하던 애들인데”…성탄절 화마에 허망하게 떠난 장흥 3남매",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLcTQ5d0hKTS1jODNDak81QjIzZGtsTzBkemxBODduTmRPRFNIa2lGMzFyQk9Qa1Zkb0MtMkdCeXhmRmx4NFRyV3FwN2FjSm1YMTFBVEJBdDc2WlNjalYyVkRmT0k0eHB3bFE4?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5meGVSem8xWlRxd1dxVFFQdkhNOVhEOTljZGRSQWFaQ0lhdXhKVHNwSDBZUHNncWw3M28wNjFGb1lRcnF6MHNYNlJLZV95NFpENkliQlR2WVFjWHUya3NqUw?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "“포기 말자” 다독이고 ‘",
+      "keyword": "이 대통령 부부, 성탄절 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,16 +288,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YbjhBamlmeUY4V2NnRXY1eGJ3MTlJN1Y3Z3M2TDU2MGx6My1FNUJESW4yQnJKWmR1UndEcVRnSjRoN1hweUxGU3B6ck8tSVl6Z1lYRERVMGFWZ9IBX0FVX3lxTFBvR3JIcUNObFNhTUJCSklUUTJGb3JIU05iX2ZGS1U1dGpmMkh2S3JGbEV4NTNPc01xUy16UHdIUU9seEFKNTNCNVdHYXFLNFNPWmF2U09EU3BSRlBpb21v?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5UdW9zbUZyeHk5bFI2MXBWYnAtd3p1eTNNeXk0SWl2RHhvZXFJWDVJam9GTmx2SVp4cmk5UXhPNU9BTVhNYWRCRlh6dmJLWW43TVh5enZsMC1iZ9IBX0FVX3lxTE56djIxZ3c3NVdJWTlCdGZ1cWZaV2dhemhzQzRfWUkxUGxTWFFaNzctRXo3clhvblNFMGE1SVNRZHB2Mm9QMUd3UUVoRTJFdGdld21vYWtsT3YxdTVJWmdN?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "“포기 말자” 다독이고 ‘부산갈매기’ ‘여수 밤바다’ 노래까지···‘탄핵 광장’ 메운 대학생들 말말말",
+          "title": "이 대통령 부부, 성탄절 맞아 명동성당·새문안교회서 미사와 예배···“국민 평안·화합 기원”",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YbjhBamlmeUY4V2NnRXY1eGJ3MTlJN1Y3Z3M2TDU2MGx6My1FNUJESW4yQnJKWmR1UndEcVRnSjRoN1hweUxGU3B6ck8tSVl6Z1lYRERVMGFWZ9IBX0FVX3lxTFBvR3JIcUNObFNhTUJCSklUUTJGb3JIU05iX2ZGS1U1dGpmMkh2S3JGbEV4NTNPc01xUy16UHdIUU9seEFKNTNCNVdHYXFLNFNPWmF2U09EU3BSRlBpb21v?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5UdW9zbUZyeHk5bFI2MXBWYnAtd3p1eTNNeXk0SWl2RHhvZXFJWDVJam9GTmx2SVp4cmk5UXhPNU9BTVhNYWRCRlh6dmJLWW43TVh5enZsMC1iZ9IBX0FVX3lxTE56djIxZ3c3NVdJWTlCdGZ1cWZaV2dhemhzQzRfWUkxUGxTWFFaNzctRXo3clhvblNFMGE1SVNRZHB2Mm9QMUd3UUVoRTJFdGdld21vYWtsT3YxdTVJWmdN?oc=5"
         }
       ]
     },
@@ -328,7 +328,7 @@
     },
     {
       "id": 14,
-      "keyword": "“크게 인사하던 애들인데”",
+      "keyword": "“조희대 비판은 왜 안하나",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5meGVSem8xWlRxd1dxVFFQdkhNOVhEOTljZGRSQWFaQ0lhdXhKVHNwSDBZUHNncWw3M28wNjFGb1lRcnF6MHNYNlJLZV95NFpENkliQlR2WVFjWHUya3NqUw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAteTIwcEdrZV9fRHFhdkZlUm1qVlBzUnBCWlZ6RWpsMDNlNTh0dmpvdERUMGVOQk9fcHBWOUJzc2xlMXNJWWhyYzlGaHpjeFVPWkFzbUlob0NSQdIBX0FVX3lxTFBBN0JaUnVWVGx3cmYzWFFZZXdXUGNaWVpaMy1DNHVaMDlzTEM2LXBKUkl6d1hFYzhUcGtNU2pvMDJHdF91MXVyNjB0eTE3ZE93dlg0NmFacnlaeWNyVGV3?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "“크게 인사하던 애들인데”…성탄절 화마에 허망하게 떠난 장흥 3남매",
+          "title": "“조희대 비판은 왜 안하나” 대학가에 슬슬 ‘불편한 심기’ 드러내는 민주당",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5meGVSem8xWlRxd1dxVFFQdkhNOVhEOTljZGRSQWFaQ0lhdXhKVHNwSDBZUHNncWw3M28wNjFGb1lRcnF6MHNYNlJLZV95NFpENkliQlR2WVFjWHUya3NqUw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAteTIwcEdrZV9fRHFhdkZlUm1qVlBzUnBCWlZ6RWpsMDNlNTh0dmpvdERUMGVOQk9fcHBWOUJzc2xlMXNJWWhyYzlGaHpjeFVPWkFzbUlob0NSQdIBX0FVX3lxTFBBN0JaUnVWVGx3cmYzWFFZZXdXUGNaWVpaMy1DNHVaMDlzTEM2LXBKUkl6d1hFYzhUcGtNU2pvMDJHdF91MXVyNjB0eTE3ZE93dlg0NmFacnlaeWNyVGV3?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "[종합] '강풍' 제주공항",
+      "keyword": "러시아·우크라이나, 각각 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE13cXNIdWFhS1lTMzkyS0tWYmJpMHo4UUtxR0c0dFFqYkdReWk4cjAtZ05FeEhONlpaREgta1JqUU56bVJrUmt2SXpBMDFkakhkc3ctZS1SV2IxS2lIRjVRNnZLRjN2YW9tUGpsczJjX3cxUUU?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE43a2pqazhpUTNZNnkwbjlyWVFCaG1ndlZ4Q0tzcTVMT0Zacl80WjBxQm43SDV4eEliSlJmZXFYRFVmUGdlRnlKOVlSa29lWFZlaXpiWl9iTXZkODdBZVBXWE1ZQVlLem1UVm1yajI0cHFWWkEzMnfSAXhBVV95cUxPWW9sWDJJU1dIN25BblpKRmFCaENUT19sTHBiNEdPZDBQaVpVMUp4WURqLV9WXzI4S05rYWg2MzdmR1hMdzB4RGxGVHN2aWQ3elRkQ25mM0lIUXc2MEtTNXlJSkRTMlQzenRzc3JCNkNpZFN1NjBHZHQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "[종합] '강풍' 제주공항 항공기 120여편 무더기 결항...회항.지연도 속출",
+          "title": "러시아·우크라이나, 각각 성탄절 휴전 위반 보고",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE13cXNIdWFhS1lTMzkyS0tWYmJpMHo4UUtxR0c0dFFqYkdReWk4cjAtZ05FeEhONlpaREgta1JqUU56bVJrUmt2SXpBMDFkakhkc3ctZS1SV2IxS2lIRjVRNnZLRjN2YW9tUGpsczJjX3cxUUU?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE43a2pqazhpUTNZNnkwbjlyWVFCaG1ndlZ4Q0tzcTVMT0Zacl80WjBxQm43SDV4eEliSlJmZXFYRFVmUGdlRnlKOVlSa29lWFZlaXpiWl9iTXZkODdBZVBXWE1ZQVlLem1UVm1yajI0cHFWWkEzMnfSAXhBVV95cUxPWW9sWDJJU1dIN25BblpKRmFCaENUT19sTHBiNEdPZDBQaVpVMUp4WURqLV9WXzI4S05rYWg2MzdmR1hMdzB4RGxGVHN2aWQ3elRkQ25mM0lIUXc2MEtTNXlJSkRTMlQzenRzc3JCNkNpZFN1NjBHZHQ?oc=5"
         }
       ]
     }
