@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-25 23:23:35",
+  "updated_at": "2026-12-25 23:55:17",
   "trends": [
     {
       "id": 1,
-      "keyword": "이혜영",
+      "keyword": "임 혜인",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%ED%98%9C%EC%98%81"
+          "url": "https://www.google.com/search?q=%EC%9E%84%20%ED%98%9C%EC%9D%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "이혜영",
+          "title": "임 혜인",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%ED%98%9C%EC%98%81"
+          "url": "https://www.google.com/search?q=%EC%9E%84%20%ED%98%9C%EC%9D%B8"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "혁신도시",
+      "keyword": "도로",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%ED%98%81%EC%8B%A0%EB%8F%84%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EB%8F%84%EB%A1%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "혁신도시",
+          "title": "도로",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%ED%98%81%EC%8B%A0%EB%8F%84%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EB%8F%84%EB%A1%9C"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "에코프로",
+      "keyword": "전북특별자치도",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%97%90%EC%BD%94%ED%94%84%EB%A1%9C"
+          "url": "https://www.google.com/search?q=%EC%A0%84%EB%B6%81%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "에코프로",
+          "title": "전북특별자치도",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%97%90%EC%BD%94%ED%94%84%EB%A1%9C"
+          "url": "https://www.google.com/search?q=%EC%A0%84%EB%B6%81%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "la 레이커스 대 필라데피",
+      "keyword": "홈플러스",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=la%20%EB%A0%88%EC%9D%B4%EC%BB%A4%EC%8A%A4%20%EB%8C%80%20%ED%95%84%EB%9D%BC%EB%8D%B0%ED%94%BC%EC%95%84"
+          "url": "https://www.google.com/search?q=%ED%99%88%ED%94%8C%EB%9F%AC%EC%8A%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "la 레이커스 대 필라데피아",
+          "title": "홈플러스",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=la%20%EB%A0%88%EC%9D%B4%EC%BB%A4%EC%8A%A4%20%EB%8C%80%20%ED%95%84%EB%9D%BC%EB%8D%B0%ED%94%BC%EC%95%84"
+          "url": "https://www.google.com/search?q=%ED%99%88%ED%94%8C%EB%9F%AC%EC%8A%A4"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "이규혁",
+      "keyword": "트럭",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EA%B7%9C%ED%98%81"
+          "url": "https://www.google.com/search?q=%ED%8A%B8%EB%9F%AD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "이규혁",
+          "title": "트럭",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EA%B7%9C%ED%98%81"
+          "url": "https://www.google.com/search?q=%ED%8A%B8%EB%9F%AD"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "한국경제tv",
+      "keyword": "이혜영",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EA%B2%BD%EC%A0%9Ctv"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%ED%98%9C%EC%98%81"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "한국경제tv",
+          "title": "이혜영",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EA%B2%BD%EC%A0%9Ctv"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%ED%98%9C%EC%98%81"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "현궁",
+      "keyword": "혁신도시",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%ED%98%84%EA%B6%81"
+          "url": "https://www.google.com/search?q=%ED%98%81%EC%8B%A0%EB%8F%84%EC%8B%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "현궁",
+          "title": "혁신도시",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%ED%98%84%EA%B6%81"
+          "url": "https://www.google.com/search?q=%ED%98%81%EC%8B%A0%EB%8F%84%EC%8B%9C"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "김혜성",
+      "keyword": "에코프로",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%ED%98%9C%EC%84%B1"
+          "url": "https://www.google.com/search?q=%EC%97%90%EC%BD%94%ED%94%84%EB%A1%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "김혜성",
+          "title": "에코프로",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%ED%98%9C%EC%84%B1"
+          "url": "https://www.google.com/search?q=%EC%97%90%EC%BD%94%ED%94%84%EB%A1%9C"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "노경필",
+      "keyword": "la 레이커스 대 필라데피",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%85%B8%EA%B2%BD%ED%95%84"
+          "url": "https://www.google.com/search?q=la%20%EB%A0%88%EC%9D%B4%EC%BB%A4%EC%8A%A4%20%EB%8C%80%20%ED%95%84%EB%9D%BC%EB%8D%B0%ED%94%BC%EC%95%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "노경필",
+          "title": "la 레이커스 대 필라데피아",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%85%B8%EA%B2%BD%ED%95%84"
+          "url": "https://www.google.com/search?q=la%20%EB%A0%88%EC%9D%B4%EC%BB%A4%EC%8A%A4%20%EB%8C%80%20%ED%95%84%EB%9D%BC%EB%8D%B0%ED%94%BC%EC%95%84"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "nfl",
+      "keyword": "weather today",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=nfl"
+          "url": "https://www.google.com/search?q=weather%20today"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "nfl",
+          "title": "weather today",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=nfl"
+          "url": "https://www.google.com/search?q=weather%20today"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "고려대 이어 연세대 졸업생",
+      "keyword": "세 남매 숨진 장흥 주택 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9DRUJrX1RiRloxRkpzaHNKLVdXaE5UQ1lZc2ZSajg4eVBkMUpmb0tjWTdiLWU4b0dfWTlKN2RibkFfOVdtS3FkZ3YxZnRUcm15VDloWjhVT2sxckpUUnB5dmMwSkZoT3FZNk5CMnplVzA5Zw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjeHIyUDR0THZlNXhWaVN0SkUtQ1dGZXRvTTBIdUZQSTgtVDQwaUt0aUVzbXVxOTRQVzlmNUZMRGZyNkpMaDU3VUF5dll2a2o2a1l5VldhamdOanNYbGJqZ3MxSFVIdEU?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "고려대 이어 연세대 졸업생도 ‘조희대 탄핵 규탄’ 성명…879명 서명",
+          "title": "세 남매 숨진 장흥 주택 합동감식…발화 지점·확산 경로 조사",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9DRUJrX1RiRloxRkpzaHNKLVdXaE5UQ1lZc2ZSajg4eVBkMUpmb0tjWTdiLWU4b0dfWTlKN2RibkFfOVdtS3FkZ3YxZnRUcm15VDloWjhVT2sxckpUUnB5dmMwSkZoT3FZNk5CMnplVzA5Zw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjeHIyUDR0THZlNXhWaVN0SkUtQ1dGZXRvTTBIdUZQSTgtVDQwaUt0aUVzbXVxOTRQVzlmNUZMRGZyNkpMaDU3VUF5dll2a2o2a1l5VldhamdOanNYbGJqZ3MxSFVIdEU?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "주말 ‘북극 한파’ 온다.",
+      "keyword": "고려대 이어 연세대 졸업생",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRElacWtyVmdYZzI1ZnBJeUdRdmpZTTVWME5wM1R3SGZrU0lySkt6VklrWGswWmFtaExBbE5GeWFuVHhDMmtaMGpSV3o1THJ6NFplT0doWnpvXzBlZ2JQN0s2bXpweHhyZmVURmFFSzdtbFZEZmpjV3hBa1pmNGJoN1pNeTNzd2NYY3g4WHZwNVBJaGt2Wk1v?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9DRUJrX1RiRloxRkpzaHNKLVdXaE5UQ1lZc2ZSajg4eVBkMUpmb0tjWTdiLWU4b0dfWTlKN2RibkFfOVdtS3FkZ3YxZnRUcm15VDloWjhVT2sxckpUUnB5dmMwSkZoT3FZNk5CMnplVzA5Zw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "주말 ‘북극 한파’ 온다... 서울 아침 영하 12도",
+          "title": "고려대 이어 연세대 졸업생도 ‘조희대 탄핵 규탄’ 성명…879명 서명",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRElacWtyVmdYZzI1ZnBJeUdRdmpZTTVWME5wM1R3SGZrU0lySkt6VklrWGswWmFtaExBbE5GeWFuVHhDMmtaMGpSV3o1THJ6NFplT0doWnpvXzBlZ2JQN0s2bXpweHhyZmVURmFFSzdtbFZEZmpjV3hBa1pmNGJoN1pNeTNzd2NYY3g4WHZwNVBJaGt2Wk1v?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9DRUJrX1RiRloxRkpzaHNKLVdXaE5UQ1lZc2ZSajg4eVBkMUpmb0tjWTdiLWU4b0dfWTlKN2RibkFfOVdtS3FkZ3YxZnRUcm15VDloWjhVT2sxckpUUnB5dmMwSkZoT3FZNk5CMnplVzA5Zw?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "성탄절 화재로 숨진 장흥 ",
+      "keyword": "주말 ‘북극 한파’ 온다.",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,16 +313,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Td25FbGxNT2Q3YTZhc0VubU1FZWs3Zk5CVFRLUDlUcjdoVTRBZXdSRG5lZVBqdGlHenl5TzI0U0hGVHc0UjVTanNUNEtDQnRzbF90YnNuMDhiejNud3B0Z2I3Z1AxeGVPOG00amN30gFzQVVfeXFMT0tZVkg3WGtwZnRPNTkwN2N2b1oxcVJtcVVtWjNxR0dJMkVFQV9sRkZkWFlDdlhlWlhDU1NkWmc3bEJDY0xIMTRwT09iRURLLWd6dHNzaEVLNHFkYURYNVN6NXZMR01sNEo4Q3hYamNpeFpFNA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRElacWtyVmdYZzI1ZnBJeUdRdmpZTTVWME5wM1R3SGZrU0lySkt6VklrWGswWmFtaExBbE5GeWFuVHhDMmtaMGpSV3o1THJ6NFplT0doWnpvXzBlZ2JQN0s2bXpweHhyZmVURmFFSzdtbFZEZmpjV3hBa1pmNGJoN1pNeTNzd2NYY3g4WHZwNVBJaGt2Wk1v?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "성탄절 화재로 숨진 장흥 삼남매… 부모 장 보러 간 사이 장애인 가정 참변",
+          "title": "주말 ‘북극 한파’ 온다... 서울 아침 영하 12도",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Td25FbGxNT2Q3YTZhc0VubU1FZWs3Zk5CVFRLUDlUcjdoVTRBZXdSRG5lZVBqdGlHenl5TzI0U0hGVHc0UjVTanNUNEtDQnRzbF90YnNuMDhiejNud3B0Z2I3Z1AxeGVPOG00amN30gFzQVVfeXFMT0tZVkg3WGtwZnRPNTkwN2N2b1oxcVJtcVVtWjNxR0dJMkVFQV9sRkZkWFlDdlhlWlhDU1NkWmc3bEJDY0xIMTRwT09iRURLLWd6dHNzaEVLNHFkYURYNVN6NXZMR01sNEo4Q3hYamNpeFpFNA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRElacWtyVmdYZzI1ZnBJeUdRdmpZTTVWME5wM1R3SGZrU0lySkt6VklrWGswWmFtaExBbE5GeWFuVHhDMmtaMGpSV3o1THJ6NFplT0doWnpvXzBlZ2JQN0s2bXpweHhyZmVURmFFSzdtbFZEZmpjV3hBa1pmNGJoN1pNeTNzd2NYY3g4WHZwNVBJaGt2Wk1v?oc=5"
         }
       ]
     },
