@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-25 12:06:35",
+  "updated_at": "2026-12-25 12:53:31",
   "trends": [
     {
       "id": 1,
-      "keyword": "필릭스",
+      "keyword": "weather tomorr",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%ED%95%84%EB%A6%AD%EC%8A%A4"
+          "url": "https://www.google.com/search?q=weather%20tomorrow"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "필릭스",
+          "title": "weather tomorrow",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%ED%95%84%EB%A6%AD%EC%8A%A4"
+          "url": "https://www.google.com/search?q=weather%20tomorrow"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "netflix",
+      "keyword": "thời tiết ngày",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=netflix"
+          "url": "https://www.google.com/search?q=th%E1%BB%9Di%20ti%E1%BA%BFt%20ng%C3%A0y%20mai"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "netflix",
+          "title": "thời tiết ngày mai",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=netflix"
+          "url": "https://www.google.com/search?q=th%E1%BB%9Di%20ti%E1%BA%BFt%20ng%C3%A0y%20mai"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "무안군",
+      "keyword": "cuaca besok",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%AC%B4%EC%95%88%EA%B5%B0"
+          "url": "https://www.google.com/search?q=cuaca%20besok"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "무안군",
+          "title": "cuaca besok",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%AC%B4%EC%95%88%EA%B5%B0"
+          "url": "https://www.google.com/search?q=cuaca%20besok"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "민생회복 소비쿠폰",
+      "keyword": "cl",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%AF%BC%EC%83%9D%ED%9A%8C%EB%B3%B5%20%EC%86%8C%EB%B9%84%EC%BF%A0%ED%8F%B0"
+          "url": "https://www.google.com/search?q=cl"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "민생회복 소비쿠폰",
+          "title": "cl",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%AF%BC%EC%83%9D%ED%9A%8C%EB%B3%B5%20%EC%86%8C%EB%B9%84%EC%BF%A0%ED%8F%B0"
+          "url": "https://www.google.com/search?q=cl"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "harry potter",
+      "keyword": "해커",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=harry%20potter"
+          "url": "https://www.google.com/search?q=%ED%95%B4%EC%BB%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "harry potter",
+          "title": "해커",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=harry%20potter"
+          "url": "https://www.google.com/search?q=%ED%95%B4%EC%BB%A4"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "크로스2",
+      "keyword": "거점국립대학교",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%ED%81%AC%EB%A1%9C%EC%8A%A42"
+          "url": "https://www.google.com/search?q=%EA%B1%B0%EC%A0%90%EA%B5%AD%EB%A6%BD%EB%8C%80%ED%95%99%EA%B5%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "크로스2",
+          "title": "거점국립대학교",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%ED%81%AC%EB%A1%9C%EC%8A%A42"
+          "url": "https://www.google.com/search?q=%EA%B1%B0%EC%A0%90%EA%B5%AD%EB%A6%BD%EB%8C%80%ED%95%99%EA%B5%90"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "채소",
+      "keyword": "필릭스",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%B1%84%EC%86%8C"
+          "url": "https://www.google.com/search?q=%ED%95%84%EB%A6%AD%EC%8A%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "채소",
+          "title": "필릭스",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%B1%84%EC%86%8C"
+          "url": "https://www.google.com/search?q=%ED%95%84%EB%A6%AD%EC%8A%A4"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "나홀로집에3",
+      "keyword": "netflix",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%82%98%ED%99%80%EB%A1%9C%EC%A7%91%EC%97%903"
+          "url": "https://www.google.com/search?q=netflix"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "나홀로집에3",
+          "title": "netflix",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%82%98%ED%99%80%EB%A1%9C%EC%A7%91%EC%97%903"
+          "url": "https://www.google.com/search?q=netflix"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "더불어민주당",
+      "keyword": "무안군",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%8D%94%EB%B6%88%EC%96%B4%EB%AF%BC%EC%A3%BC%EB%8B%B9"
+          "url": "https://www.google.com/search?q=%EB%AC%B4%EC%95%88%EA%B5%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "더불어민주당",
+          "title": "무안군",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%8D%94%EB%B6%88%EC%96%B4%EB%AF%BC%EC%A3%BC%EB%8B%B9"
+          "url": "https://www.google.com/search?q=%EB%AC%B4%EC%95%88%EA%B5%B0"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "제이크 폴",
+      "keyword": "야구선수",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%A0%9C%EC%9D%B4%ED%81%AC%20%ED%8F%B4"
+          "url": "https://www.google.com/search?q=%EC%95%BC%EA%B5%AC%EC%84%A0%EC%88%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "제이크 폴",
+          "title": "야구선수",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%A0%9C%EC%9D%B4%ED%81%AC%20%ED%8F%B4"
+          "url": "https://www.google.com/search?q=%EC%95%BC%EA%B5%AC%EC%84%A0%EC%88%98"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "“서로 포기하지 말자”, ",
+      "keyword": "“크게 인사하던 애들인데”",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YbjhBamlmeUY4V2NnRXY1eGJ3MTlJN1Y3Z3M2TDU2MGx6My1FNUJESW4yQnJKWmR1UndEcVRnSjRoN1hweUxGU3B6ck8tSVl6Z1lYRERVMGFWZ9IBX0FVX3lxTFBvR3JIcUNObFNhTUJCSklUUTJGb3JIU05iX2ZGS1U1dGpmMkh2S3JGbEV4NTNPc01xUy16UHdIUU9seEFKNTNCNVdHYXFLNFNPWmF2U09EU3BSRlBpb21v?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5meGVSem8xWlRxd1dxVFFQdkhNOVhEOTljZGRSQWFaQ0lhdXhKVHNwSDBZUHNncWw3M28wNjFGb1lRcnF6MHNYNlJLZV95NFpENkliQlR2WVFjWHUya3NqUw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "“서로 포기하지 말자”, ‘부산갈매기’부터 ‘여수 밤바다’까지···‘탄핵 광장’ 가득 메운 대학생들 말말말",
+          "title": "“크게 인사하던 애들인데”…성탄절 화마에 허망하게 떠난 장흥 3남매",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YbjhBamlmeUY4V2NnRXY1eGJ3MTlJN1Y3Z3M2TDU2MGx6My1FNUJESW4yQnJKWmR1UndEcVRnSjRoN1hweUxGU3B6ck8tSVl6Z1lYRERVMGFWZ9IBX0FVX3lxTFBvR3JIcUNObFNhTUJCSklUUTJGb3JIU05iX2ZGS1U1dGpmMkh2S3JGbEV4NTNPc01xUy16UHdIUU9seEFKNTNCNVdHYXFLNFNPWmF2U09EU3BSRlBpb21v?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5meGVSem8xWlRxd1dxVFFQdkhNOVhEOTljZGRSQWFaQ0lhdXhKVHNwSDBZUHNncWw3M28wNjFGb1lRcnF6MHNYNlJLZV95NFpENkliQlR2WVFjWHUya3NqUw?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "서울 송파 삼전동 빌라서 ",
+      "keyword": "“서로 포기하지 말자”, ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbzhzY3RiMVZXcm81RjhVaEMxOE1JZzhETzVhMUVSUUJHWERPemFrcjhTbmdaVHg0T25ETVctZDdoOVRFbGs1Q1hsOTA4cElRdkFpd2d2NldjVDlNcnVielQyNTBnNUllaTgzdnJ6bDN4aHRLTnlhRTNnckNYel9HN0E4a3VWYTJRZnY3TlFHTDI?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YbjhBamlmeUY4V2NnRXY1eGJ3MTlJN1Y3Z3M2TDU2MGx6My1FNUJESW4yQnJKWmR1UndEcVRnSjRoN1hweUxGU3B6ck8tSVl6Z1lYRERVMGFWZ9IBX0FVX3lxTFBvR3JIcUNObFNhTUJCSklUUTJGb3JIU05iX2ZGS1U1dGpmMkh2S3JGbEV4NTNPc01xUy16UHdIUU9seEFKNTNCNVdHYXFLNFNPWmF2U09EU3BSRlBpb21v?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "서울 송파 삼전동 빌라서 불… 21명 구조, 7명 부상",
+          "title": "“서로 포기하지 말자”, ‘부산갈매기’부터 ‘여수 밤바다’까지···‘탄핵 광장’ 가득 메운 대학생들 말말말",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbzhzY3RiMVZXcm81RjhVaEMxOE1JZzhETzVhMUVSUUJHWERPemFrcjhTbmdaVHg0T25ETVctZDdoOVRFbGs1Q1hsOTA4cElRdkFpd2d2NldjVDlNcnVielQyNTBnNUllaTgzdnJ6bDN4aHRLTnlhRTNnckNYel9HN0E4a3VWYTJRZnY3TlFHTDI?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YbjhBamlmeUY4V2NnRXY1eGJ3MTlJN1Y3Z3M2TDU2MGx6My1FNUJESW4yQnJKWmR1UndEcVRnSjRoN1hweUxGU3B6ck8tSVl6Z1lYRERVMGFWZ9IBX0FVX3lxTFBvR3JIcUNObFNhTUJCSklUUTJGb3JIU05iX2ZGS1U1dGpmMkh2S3JGbEV4NTNPc01xUy16UHdIUU9seEFKNTNCNVdHYXFLNFNPWmF2U09EU3BSRlBpb21v?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "이 대통령 부부, 성탄 미",
+      "keyword": "與 탄핵소추단, 직접 청년",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLcTQ5d0hKTS1jODNDak81QjIzZGtsTzBkemxBODduTmRPRFNIa2lGMzFyQk9Qa1Zkb0MtMkdCeXhmRmx4NFRyV3FwN2FjSm1YMTFBVEJBdDc2WlNjalYyVkRmT0k0eHB3bFE4?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZlVQR05mcWwyV0FBZVh1Wkd6SktvdEJyNTlqMUtFZlVKUThpS1ZPR0J3aGEtNDAtQms1S3Z3TVJ5bmRlSTdtZXp2bm9tOGdKRlM1bjNFNzRyRkVDUnlYUEg4a05YMmNBRHlPV0ZTcnJENVdMaXRYaFRvQ3BxcFpLWnVpVTBKUQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "이 대통령 부부, 성탄 미사·예배 참석…국민 평안과 화합 기원",
+          "title": "與 탄핵소추단, 직접 청년과 만난다...\"29일 수원서 만날 것\"",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLcTQ5d0hKTS1jODNDak81QjIzZGtsTzBkemxBODduTmRPRFNIa2lGMzFyQk9Qa1Zkb0MtMkdCeXhmRmx4NFRyV3FwN2FjSm1YMTFBVEJBdDc2WlNjalYyVkRmT0k0eHB3bFE4?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZlVQR05mcWwyV0FBZVh1Wkd6SktvdEJyNTlqMUtFZlVKUThpS1ZPR0J3aGEtNDAtQms1S3Z3TVJ5bmRlSTdtZXp2bm9tOGdKRlM1bjNFNzRyRkVDUnlYUEg4a05YMmNBRHlPV0ZTcnJENVdMaXRYaFRvQ3BxcFpLWnVpVTBKUQ?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "“크게 인사하던 애들인데”",
+      "keyword": "서울 송파구 빌라 화재, ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5meGVSem8xWlRxd1dxVFFQdkhNOVhEOTljZGRSQWFaQ0lhdXhKVHNwSDBZUHNncWw3M28wNjFGb1lRcnF6MHNYNlJLZV95NFpENkliQlR2WVFjWHUya3NqUw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE41N3lEQ0JTMU9OSXp6cGtZLWtuS0N6VTlZdXMxSFN4T200WV9oOEx0WEhDQ2Zna29zRDJaYzBTV1doc0h1RDhBVzJpbHpwd0hreUdzSWI2U1pNTmhmYjZjTWFhcFVZRl9Ta0loOEh5dG1ZUQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "“크게 인사하던 애들인데”…성탄절 화마에 허망하게 떠난 장흥 3남매",
+          "title": "서울 송파구 빌라 화재, 부상자 5명 병원 이송…50대 남성 1명 중상",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5meGVSem8xWlRxd1dxVFFQdkhNOVhEOTljZGRSQWFaQ0lhdXhKVHNwSDBZUHNncWw3M28wNjFGb1lRcnF6MHNYNlJLZV95NFpENkliQlR2WVFjWHUya3NqUw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE41N3lEQ0JTMU9OSXp6cGtZLWtuS0N6VTlZdXMxSFN4T200WV9oOEx0WEhDQ2Zna29zRDJaYzBTV1doc0h1RDhBVzJpbHpwd0hreUdzSWI2U1pNTmhmYjZjTWFhcFVZRl9Ta0loOEh5dG1ZUQ?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "민주 이건태 \"전남대는 좀",
+      "keyword": "이 대통령 부부, 성탄 미",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1WQU4xSTJsSWZ3a1QybDJOWTZGS3plcVhUSmVocDJFSzhqVFlMWDd3RUVZRFJQTlc5dzFCaF9odkxpTHQ1SlE0aTJnamVwdV9NTTQ4TmtiS04zMUZLLWZXMnlrX1otbmRXX2FiY2xCRmc3QVJLczVzRHpR0gF6QVVfeXFMT0RWX0RTOXNudEg0ZkZDLVFVTThqeWFzQlhCSFlzMlNHcnlVQWtic1A4SGgtc2dPZmVoMlowZy1PN3I1djNycFJxMGJPWXVjLU9RdlEzUnBnQVpnT0lFYjFZdWhUWFdja2xiSm5KdUx5VFY2WlNZcWptZmc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLcTQ5d0hKTS1jODNDak81QjIzZGtsTzBkemxBODduTmRPRFNIa2lGMzFyQk9Qa1Zkb0MtMkdCeXhmRmx4NFRyV3FwN2FjSm1YMTFBVEJBdDc2WlNjalYyVkRmT0k0eHB3bFE4?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "민주 이건태 \"전남대는 좀 다를 줄‥만나서 얘기하고 싶어\"",
+          "title": "이 대통령 부부, 성탄 미사·예배 참석…국민 평안과 화합 기원",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1WQU4xSTJsSWZ3a1QybDJOWTZGS3plcVhUSmVocDJFSzhqVFlMWDd3RUVZRFJQTlc5dzFCaF9odkxpTHQ1SlE0aTJnamVwdV9NTTQ4TmtiS04zMUZLLWZXMnlrX1otbmRXX2FiY2xCRmc3QVJLczVzRHpR0gF6QVVfeXFMT0RWX0RTOXNudEg0ZkZDLVFVTThqeWFzQlhCSFlzMlNHcnlVQWtic1A4SGgtc2dPZmVoMlowZy1PN3I1djNycFJxMGJPWXVjLU9RdlEzUnBnQVpnT0lFYjFZdWhUWFdja2xiSm5KdUx5VFY2WlNZcWptZmc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLcTQ5d0hKTS1jODNDak81QjIzZGtsTzBkemxBODduTmRPRFNIa2lGMzFyQk9Qa1Zkb0MtMkdCeXhmRmx4NFRyV3FwN2FjSm1YMTFBVEJBdDc2WlNjalYyVkRmT0k0eHB3bFE4?oc=5"
         }
       ]
     }
