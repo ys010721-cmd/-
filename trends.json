@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-26 10:36:53",
+  "updated_at": "2026-12-26 11:07:24",
   "trends": [
     {
       "id": 1,
-      "keyword": "행운버거",
+      "keyword": "우선주",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%ED%96%89%EC%9A%B4%EB%B2%84%EA%B1%B0"
+          "url": "https://www.google.com/search?q=%EC%9A%B0%EC%84%A0%EC%A3%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "행운버거",
+          "title": "우선주",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%ED%96%89%EC%9A%B4%EB%B2%84%EA%B1%B0"
+          "url": "https://www.google.com/search?q=%EC%9A%B0%EC%84%A0%EC%A3%BC"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "주제 무리뉴",
+      "keyword": "오유진",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%A3%BC%EC%A0%9C%20%EB%AC%B4%EB%A6%AC%EB%89%B4"
+          "url": "https://www.google.com/search?q=%EC%98%A4%EC%9C%A0%EC%A7%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "주제 무리뉴",
+          "title": "오유진",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%A3%BC%EC%A0%9C%20%EB%AC%B4%EB%A6%AC%EB%89%B4"
+          "url": "https://www.google.com/search?q=%EC%98%A4%EC%9C%A0%EC%A7%84"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "sll 결승",
+      "keyword": "행운버거",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=sll%20%EA%B2%B0%EC%8A%B9"
+          "url": "https://www.google.com/search?q=%ED%96%89%EC%9A%B4%EB%B2%84%EA%B1%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "sll 결승",
+          "title": "행운버거",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=sll%20%EA%B2%B0%EC%8A%B9"
+          "url": "https://www.google.com/search?q=%ED%96%89%EC%9A%B4%EB%B2%84%EA%B1%B0"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "south africa v",
+      "keyword": "주제 무리뉴",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=south%20africa%20vs%20england"
+          "url": "https://www.google.com/search?q=%EC%A3%BC%EC%A0%9C%20%EB%AC%B4%EB%A6%AC%EB%89%B4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "south africa vs england",
+          "title": "주제 무리뉴",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=south%20africa%20vs%20england"
+          "url": "https://www.google.com/search?q=%EC%A3%BC%EC%A0%9C%20%EB%AC%B4%EB%A6%AC%EB%89%B4"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "손영권",
+      "keyword": "sll 결승",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%86%90%EC%98%81%EA%B6%8C"
+          "url": "https://www.google.com/search?q=sll%20%EA%B2%B0%EC%8A%B9"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "손영권",
+          "title": "sll 결승",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%86%90%EC%98%81%EA%B6%8C"
+          "url": "https://www.google.com/search?q=sll%20%EA%B2%B0%EC%8A%B9"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "강풍",
+      "keyword": "south africa v",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EA%B0%95%ED%92%8D"
+          "url": "https://www.google.com/search?q=south%20africa%20vs%20england"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "강풍",
+          "title": "south africa vs england",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EA%B0%95%ED%92%8D"
+          "url": "https://www.google.com/search?q=south%20africa%20vs%20england"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "김성주",
+      "keyword": "손영권",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%84%B1%EC%A3%BC"
+          "url": "https://www.google.com/search?q=%EC%86%90%EC%98%81%EA%B6%8C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "김성주",
+          "title": "손영권",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%84%B1%EC%A3%BC"
+          "url": "https://www.google.com/search?q=%EC%86%90%EC%98%81%EA%B6%8C"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "김신영",
+      "keyword": "강풍",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%8B%A0%EC%98%81"
+          "url": "https://www.google.com/search?q=%EA%B0%95%ED%92%8D"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "김신영",
+          "title": "강풍",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%8B%A0%EC%98%81"
+          "url": "https://www.google.com/search?q=%EA%B0%95%ED%92%8D"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "범죄",
+      "keyword": "김성주",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%B2%94%EC%A3%84"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%84%B1%EC%A3%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "범죄",
+          "title": "김성주",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%B2%94%EC%A3%84"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%84%B1%EC%A3%BC"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "정지소",
+      "keyword": "김신영",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%A0%95%EC%A7%80%EC%86%8C"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%8B%A0%EC%98%81"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "정지소",
+          "title": "김신영",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%A0%95%EC%A7%80%EC%86%8C"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%8B%A0%EC%98%81"
         }
       ]
     },
@@ -328,7 +328,7 @@
     },
     {
       "id": 14,
-      "keyword": "류근 “전남대생들, 선배·",
+      "keyword": "이 대통령 ‘필리버스터 철",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rcUZIQjFmSjVpRDlTR3VWNktFQm5rQVhIQnZvUkhPMk1aTTQ2RGFmUEh4QUJyUzk3UElCRGNkNERsc0JwM2tMd3pySE5rTFpNdDd4MWVTUFJEUdIBX0FVX3lxTE1SbW1XbHJ4UTFEQmdLTU56WXFDTkktbUVOTUtpT2NMVGZlaTNIZnR4NUlEV2JHTEEwNV94dGFfTmhSYm5sNmY3bENPbzZVNEhpVXNBTFhjV0hlSWZFaWpj?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xcEtHcnlvbktoYVIyN3lfVHU3WWNPczdrZ2R4c0JFeHM2LXVxcE9CVDZhaUpDX3B6Yzl1bzdCTW9sMGF1eEhLWFViMDktdXhOeVlLbXNhYUJCd9IBX0FVX3lxTE5hNzkyNElZQW9HX3ZHRDhFTjZPbWNBMGhKU2dRd0JGWm1KRHlTX3Npd0xDZUJ5a2JHZFpzMkM3SXFaUGNEazNFRFk4YnVHSENRSm94TmpWME00UF9kbG5Z?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "류근 “전남대생들, 선배·부모·형제 배신”…한동훈 “당신들이야말로 배신자”",
+          "title": "이 대통령 ‘필리버스터 철회’ 요청에 국민의힘 “대법원장 탄핵 입장부터 밝혀라”",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rcUZIQjFmSjVpRDlTR3VWNktFQm5rQVhIQnZvUkhPMk1aTTQ2RGFmUEh4QUJyUzk3UElCRGNkNERsc0JwM2tMd3pySE5rTFpNdDd4MWVTUFJEUdIBX0FVX3lxTE1SbW1XbHJ4UTFEQmdLTU56WXFDTkktbUVOTUtpT2NMVGZlaTNIZnR4NUlEV2JHTEEwNV94dGFfTmhSYm5sNmY3bENPbzZVNEhpVXNBTFhjV0hlSWZFaWpj?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xcEtHcnlvbktoYVIyN3lfVHU3WWNPczdrZ2R4c0JFeHM2LXVxcE9CVDZhaUpDX3B6Yzl1bzdCTW9sMGF1eEhLWFViMDktdXhOeVlLbXNhYUJCd9IBX0FVX3lxTE5hNzkyNElZQW9HX3ZHRDhFTjZPbWNBMGhKU2dRd0JGWm1KRHlTX3Npd0xDZUJ5a2JHZFpzMkM3SXFaUGNEazNFRFk4YnVHSENRSm94TmpWME00UF9kbG5Z?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "러시아, 크리스마스 휴전 ",
+      "keyword": "류근 “전남대생들, 선배·",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1lRnVvM1J6WkQwamdwYWRHM2Fhb2lPeThpajRFM3F0MTlCcWJ1Rnk5QU9lcjNIQkQ1aXZGZmxlQkI1M3hhekNGcS1OS3ZwaTdub3pWc3NRRVZFN0JkTEHSAWNBVV95cUxPdmFJNmFJSVdMS0VfdmdFMzNmOHVaa1ppRzgzSmt6c3JKUXZDV0JxZWtvZ2F0RDhSRlJnaWlqbU5rU2NuS3pCdVN3MlY1Um9wQ3Y2VnV5U1UxODB4c0RqN2Q2OHM?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rcUZIQjFmSjVpRDlTR3VWNktFQm5rQVhIQnZvUkhPMk1aTTQ2RGFmUEh4QUJyUzk3UElCRGNkNERsc0JwM2tMd3pySE5rTFpNdDd4MWVTUFJEUdIBX0FVX3lxTE1SbW1XbHJ4UTFEQmdLTU56WXFDTkktbUVOTUtpT2NMVGZlaTNIZnR4NUlEV2JHTEEwNV94dGFfTmhSYm5sNmY3bENPbzZVNEhpVXNBTFhjV0hlSWZFaWpj?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "러시아, 크리스마스 휴전 종료 후 우크라이나 키이우에 미사일 공격",
+          "title": "류근 “전남대생들, 선배·부모·형제 배신”…한동훈 “당신들이야말로 배신자”",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1lRnVvM1J6WkQwamdwYWRHM2Fhb2lPeThpajRFM3F0MTlCcWJ1Rnk5QU9lcjNIQkQ1aXZGZmxlQkI1M3hhekNGcS1OS3ZwaTdub3pWc3NRRVZFN0JkTEHSAWNBVV95cUxPdmFJNmFJSVdMS0VfdmdFMzNmOHVaa1ppRzgzSmt6c3JKUXZDV0JxZWtvZ2F0RDhSRlJnaWlqbU5rU2NuS3pCdVN3MlY1Um9wQ3Y2VnV5U1UxODB4c0RqN2Q2OHM?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rcUZIQjFmSjVpRDlTR3VWNktFQm5rQVhIQnZvUkhPMk1aTTQ2RGFmUEh4QUJyUzk3UElCRGNkNERsc0JwM2tMd3pySE5rTFpNdDd4MWVTUFJEUdIBX0FVX3lxTE1SbW1XbHJ4UTFEQmdLTU56WXFDTkktbUVOTUtpT2NMVGZlaTNIZnR4NUlEV2JHTEEwNV94dGFfTmhSYm5sNmY3bENPbzZVNEhpVXNBTFhjV0hlSWZFaWpj?oc=5"
         }
       ]
     }
