@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-26 12:08:08",
+  "updated_at": "2026-12-26 12:50:45",
   "trends": [
     {
       "id": 1,
-      "keyword": "미미미누",
+      "keyword": "애스턴 빌라 대 리즈 유나",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%AF%B8%EB%AF%B8%EB%AF%B8%EB%88%84"
+          "url": "https://www.google.com/search?q=%EC%95%A0%EC%8A%A4%ED%84%B4%20%EB%B9%8C%EB%9D%BC%20%EB%8C%80%20%EB%A6%AC%EC%A6%88%20%EC%9C%A0%EB%82%98%EC%9D%B4%ED%8B%B0%EB%93%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "미미미누",
+          "title": "애스턴 빌라 대 리즈 유나이티드",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%AF%B8%EB%AF%B8%EB%AF%B8%EB%88%84"
+          "url": "https://www.google.com/search?q=%EC%95%A0%EC%8A%A4%ED%84%B4%20%EB%B9%8C%EB%9D%BC%20%EB%8C%80%20%EB%A6%AC%EC%A6%88%20%EC%9C%A0%EB%82%98%EC%9D%B4%ED%8B%B0%EB%93%9C"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "김주애",
+      "keyword": "weather tomorr",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%A3%BC%EC%95%A0"
+          "url": "https://www.google.com/search?q=weather%20tomorrow"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "김주애",
+          "title": "weather tomorrow",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%A3%BC%EC%95%A0"
+          "url": "https://www.google.com/search?q=weather%20tomorrow"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "레버리지",
+      "keyword": "천궁",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%A0%88%EB%B2%84%EB%A6%AC%EC%A7%80"
+          "url": "https://www.google.com/search?q=%EC%B2%9C%EA%B6%81"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "레버리지",
+          "title": "천궁",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%A0%88%EB%B2%84%EB%A6%AC%EC%A7%80"
+          "url": "https://www.google.com/search?q=%EC%B2%9C%EA%B6%81"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "스피드",
+      "keyword": "김원효",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%8A%A4%ED%94%BC%EB%93%9C"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%9B%90%ED%9A%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "스피드",
+          "title": "김원효",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%8A%A4%ED%94%BC%EB%93%9C"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%9B%90%ED%9A%A8"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "로이킴",
+      "keyword": "cuaca besok",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%A1%9C%EC%9D%B4%ED%82%B4"
+          "url": "https://www.google.com/search?q=cuaca%20besok"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "로이킴",
+          "title": "cuaca besok",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%A1%9C%EC%9D%B4%ED%82%B4"
+          "url": "https://www.google.com/search?q=cuaca%20besok"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "우선주",
+      "keyword": "디씨",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%9A%B0%EC%84%A0%EC%A3%BC"
+          "url": "https://www.google.com/search?q=%EB%94%94%EC%94%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "우선주",
+          "title": "디씨",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%9A%B0%EC%84%A0%EC%A3%BC"
+          "url": "https://www.google.com/search?q=%EB%94%94%EC%94%A8"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "오유진",
+      "keyword": "자녀",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%98%A4%EC%9C%A0%EC%A7%84"
+          "url": "https://www.google.com/search?q=%EC%9E%90%EB%85%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "오유진",
+          "title": "자녀",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%98%A4%EC%9C%A0%EC%A7%84"
+          "url": "https://www.google.com/search?q=%EC%9E%90%EB%85%80"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "행운버거",
+      "keyword": "아이폰",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%ED%96%89%EC%9A%B4%EB%B2%84%EA%B1%B0"
+          "url": "https://www.google.com/search?q=%EC%95%84%EC%9D%B4%ED%8F%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "행운버거",
+          "title": "아이폰",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%ED%96%89%EC%9A%B4%EB%B2%84%EA%B1%B0"
+          "url": "https://www.google.com/search?q=%EC%95%84%EC%9D%B4%ED%8F%B0"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "주제 무리뉴",
+      "keyword": "미미미누",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%A3%BC%EC%A0%9C%20%EB%AC%B4%EB%A6%AC%EB%89%B4"
+          "url": "https://www.google.com/search?q=%EB%AF%B8%EB%AF%B8%EB%AF%B8%EB%88%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "주제 무리뉴",
+          "title": "미미미누",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%A3%BC%EC%A0%9C%20%EB%AC%B4%EB%A6%AC%EB%89%B4"
+          "url": "https://www.google.com/search?q=%EB%AF%B8%EB%AF%B8%EB%AF%B8%EB%88%84"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "sll 결승",
+      "keyword": "김주애",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=sll%20%EA%B2%B0%EC%8A%B9"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%A3%BC%EC%95%A0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "sll 결승",
+          "title": "김주애",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=sll%20%EA%B2%B0%EC%8A%B9"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%A3%BC%EC%95%A0"
         }
       ]
     },
@@ -278,7 +278,7 @@
     },
     {
       "id": 12,
-      "keyword": "말 한마디에도 밤잠 설치더",
+      "keyword": "시국선언 참여 대학생 \"曺",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oLTNpX2VNQzZBV202VG9CVi1fMjh4elRUdlZFVFJVWUh5enBoYUtVeUxaMXItV20zQ2UyTHhWRHpQS3pLY0NEVlc3THpLeFo1NzFZTWRFbXp3Zw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQjNta1hrTmpfdVUtWkxtSVBVRjNVby1TU2t0X2V5ZTRJMTJtSkpkTXJWaEdLam5FNzNJR1VfclN6LTJwSU03WWRJbkJiOG1vMlV2VEJYWXJLSmlBS2tHNDBKTHNHUjVnNmJXemZmUlZYbXRQMnRfRzZxdEZEenpOQnBTMnpVUQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "말 한마디에도 밤잠 설치더니…삭발한 '한은맨' 국회 뒤집나 [여의도는 지금]",
+          "title": "시국선언 참여 대학생 \"曺 탄핵, 비상계엄만큼 헌정질서 위협\"",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oLTNpX2VNQzZBV202VG9CVi1fMjh4elRUdlZFVFJVWUh5enBoYUtVeUxaMXItV20zQ2UyTHhWRHpQS3pLY0NEVlc3THpLeFo1NzFZTWRFbXp3Zw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQjNta1hrTmpfdVUtWkxtSVBVRjNVby1TU2t0X2V5ZTRJMTJtSkpkTXJWaEdLam5FNzNJR1VfclN6LTJwSU03WWRJbkJiOG1vMlV2VEJYWXJLSmlBS2tHNDBKTHNHUjVnNmJXemZmUlZYbXRQMnRfRzZxdEZEenpOQnBTMnpVUQ?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "시국선언 참여 대학생 \"曺",
+      "keyword": "말 한마디에도 밤잠 설치더",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,16 +313,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQjNta1hrTmpfdVUtWkxtSVBVRjNVby1TU2t0X2V5ZTRJMTJtSkpkTXJWaEdLam5FNzNJR1VfclN6LTJwSU03WWRJbkJiOG1vMlV2VEJYWXJLSmlBS2tHNDBKTHNHUjVnNmJXemZmUlZYbXRQMnRfRzZxdEZEenpOQnBTMnpVUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oLTNpX2VNQzZBV202VG9CVi1fMjh4elRUdlZFVFJVWUh5enBoYUtVeUxaMXItV20zQ2UyTHhWRHpQS3pLY0NEVlc3THpLeFo1NzFZTWRFbXp3Zw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "시국선언 참여 대학생 \"曺 탄핵, 비상계엄만큼 헌정질서 위협\"",
+          "title": "말 한마디에도 밤잠 설치더니…삭발한 '한은맨' 국회 뒤집나 [여의도는 지금]",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQjNta1hrTmpfdVUtWkxtSVBVRjNVby1TU2t0X2V5ZTRJMTJtSkpkTXJWaEdLam5FNzNJR1VfclN6LTJwSU03WWRJbkJiOG1vMlV2VEJYWXJLSmlBS2tHNDBKTHNHUjVnNmJXemZmUlZYbXRQMnRfRzZxdEZEenpOQnBTMnpVUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oLTNpX2VNQzZBV202VG9CVi1fMjh4elRUdlZFVFJVWUh5enBoYUtVeUxaMXItV20zQ2UyTHhWRHpQS3pLY0NEVlc3THpLeFo1NzFZTWRFbXp3Zw?oc=5"
         }
       ]
     },
@@ -353,7 +353,7 @@
     },
     {
       "id": 15,
-      "keyword": "한동훈 “이 대통령 이렇게",
+      "keyword": "정점식, 이재명 대통령 ’",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUlBwUC1SRjd2Ry16TTJqVGZRYUxuMzB1LWg2NmJOOTZvVUVDTUhMMXd4a1diRmxzUmJBVmdxNUotcW85b1QzN3NjdjlKN0dmWEdDck9nVmt4cFZVdTBCc19tWkZ6YVg2aFpmbV8yb3AtQWtGOUVYLWlpTmo1bEEzNzN3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TZW5QOW1rcFlwaC00N3laejVLR0pJVVFzOG4wQlQ3ME9BckF5dTFFcGYzZlp3WDJqT2V1NV9VbWp1Q2tvTzRsYjdmaG1tc2k2Szhxbm02Q2dJN1JBV2I4S0Z0VXlCckU?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "한동훈 “이 대통령 이렇게는 끌려내려 와…본인이 탄핵 취소 말해야”",
+          "title": "정점식, 이재명 대통령 ’필버 철회 요청’에 “’조희대 탄핵’ 입장 표명부터“",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUlBwUC1SRjd2Ry16TTJqVGZRYUxuMzB1LWg2NmJOOTZvVUVDTUhMMXd4a1diRmxzUmJBVmdxNUotcW85b1QzN3NjdjlKN0dmWEdDck9nVmt4cFZVdTBCc19tWkZ6YVg2aFpmbV8yb3AtQWtGOUVYLWlpTmo1bEEzNzN3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TZW5QOW1rcFlwaC00N3laejVLR0pJVVFzOG4wQlQ3ME9BckF5dTFFcGYzZlp3WDJqT2V1NV9VbWp1Q2tvTzRsYjdmaG1tc2k2Szhxbm02Q2dJN1JBV2I4S0Z0VXlCckU?oc=5"
         }
       ]
     }
