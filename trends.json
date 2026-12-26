@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-26 07:31:27",
+  "updated_at": "2026-12-26 08:17:37",
   "trends": [
     {
       "id": 1,
-      "keyword": "박충권",
+      "keyword": "수원 kt 대 부산 kcc",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%B0%95%EC%B6%A9%EA%B6%8C"
+          "url": "https://www.google.com/search?q=%EC%88%98%EC%9B%90%20kt%20%EB%8C%80%20%EB%B6%80%EC%82%B0%20kcc"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "박충권",
+          "title": "수원 kt 대 부산 kcc",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%B0%95%EC%B6%A9%EA%B6%8C"
+          "url": "https://www.google.com/search?q=%EC%88%98%EC%9B%90%20kt%20%EB%8C%80%20%EB%B6%80%EC%82%B0%20kcc"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "양지원",
+      "keyword": "성리",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%96%91%EC%A7%80%EC%9B%90"
+          "url": "https://www.google.com/search?q=%EC%84%B1%EB%A6%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "양지원",
+          "title": "성리",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%96%91%EC%A7%80%EC%9B%90"
+          "url": "https://www.google.com/search?q=%EC%84%B1%EB%A6%AC"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "kbl",
+      "keyword": "미확인비행체",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=kbl"
+          "url": "https://www.google.com/search?q=%EB%AF%B8%ED%99%95%EC%9D%B8%EB%B9%84%ED%96%89%EC%B2%B4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "kbl",
+          "title": "미확인비행체",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=kbl"
+          "url": "https://www.google.com/search?q=%EB%AF%B8%ED%99%95%EC%9D%B8%EB%B9%84%ED%96%89%EC%B2%B4"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "영공",
+      "keyword": "필리버스터",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%98%81%EA%B3%B5"
+          "url": "https://www.google.com/search?q=%ED%95%84%EB%A6%AC%EB%B2%84%EC%8A%A4%ED%84%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "영공",
+          "title": "필리버스터",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%98%81%EA%B3%B5"
+          "url": "https://www.google.com/search?q=%ED%95%84%EB%A6%AC%EB%B2%84%EC%8A%A4%ED%84%B0"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "한화시스템",
+      "keyword": "스테픈 커리",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%ED%99%94%EC%8B%9C%EC%8A%A4%ED%85%9C"
+          "url": "https://www.google.com/search?q=%EC%8A%A4%ED%85%8C%ED%94%88%20%EC%BB%A4%EB%A6%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "한화시스템",
+          "title": "스테픈 커리",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%ED%99%94%EC%8B%9C%EC%8A%A4%ED%85%9C"
+          "url": "https://www.google.com/search?q=%EC%8A%A4%ED%85%8C%ED%94%88%20%EC%BB%A4%EB%A6%AC"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "한반도",
+      "keyword": "소비",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EB%B0%98%EB%8F%84"
+          "url": "https://www.google.com/search?q=%EC%86%8C%EB%B9%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "한반도",
+          "title": "소비",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EB%B0%98%EB%8F%84"
+          "url": "https://www.google.com/search?q=%EC%86%8C%EB%B9%84"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "warriors vs nu",
+      "keyword": "박충권",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=warriors%20vs%20nuggets"
+          "url": "https://www.google.com/search?q=%EB%B0%95%EC%B6%A9%EA%B6%8C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "warriors vs nuggets",
+          "title": "박충권",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=warriors%20vs%20nuggets"
+          "url": "https://www.google.com/search?q=%EB%B0%95%EC%B6%A9%EA%B6%8C"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "육상 경기",
+      "keyword": "양지원",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%9C%A1%EC%83%81%20%EA%B2%BD%EA%B8%B0"
+          "url": "https://www.google.com/search?q=%EC%96%91%EC%A7%80%EC%9B%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "육상 경기",
+          "title": "양지원",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%9C%A1%EC%83%81%20%EA%B2%BD%EA%B8%B0"
+          "url": "https://www.google.com/search?q=%EC%96%91%EC%A7%80%EC%9B%90"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "원주 db 대 안양 정관장",
+      "keyword": "영공",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%9B%90%EC%A3%BC%20db%20%EB%8C%80%20%EC%95%88%EC%96%91%20%EC%A0%95%EA%B4%80%EC%9E%A5"
+          "url": "https://www.google.com/search?q=%EC%98%81%EA%B3%B5"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "원주 db 대 안양 정관장",
+          "title": "영공",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%9B%90%EC%A3%BC%20db%20%EB%8C%80%20%EC%95%88%EC%96%91%20%EC%A0%95%EA%B4%80%EC%9E%A5"
+          "url": "https://www.google.com/search?q=%EC%98%81%EA%B3%B5"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "항소",
+      "keyword": "한화시스템",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%ED%95%AD%EC%86%8C"
+          "url": "https://www.google.com/search?q=%ED%95%9C%ED%99%94%EC%8B%9C%EC%8A%A4%ED%85%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "항소",
+          "title": "한화시스템",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%ED%95%AD%EC%86%8C"
+          "url": "https://www.google.com/search?q=%ED%95%9C%ED%99%94%EC%8B%9C%EC%8A%A4%ED%85%9C"
         }
       ]
     },
@@ -328,7 +328,7 @@
     },
     {
       "id": 14,
-      "keyword": "류근 \"전남대생들, 부모·",
+      "keyword": "이 대통령 “핵잠 건조 절",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeWU1VE5DUWNheTFMWGZYamItY1ZmeWl2d0daSTdpSExvN1FIQWhrSmlGTG9LNkw0aTVxeXRhcWh6Ulh4VWhvRWFWYjVHQnZpRF92UHdYVDlTU3pnSmpkaXUyQURSR19mYUY4ZTZaTFFGQzdOdDRXTDdhUGxKSEc3WVdmaWRxNHBTZUY2VDZZX3M4dmta?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95VXh4TjVsbV9GVTBJZzVjRTdjV2xfZDRHZ2toYWgwaVF1eTRTQ0tSWktFbGg5U0MwdXV5MHRiYTE1X3VsdXRzbzE3ZXJJdURveTFfNGp0Z0F3UTZld0FYZ3d2QTd4Tk1Zck04?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "류근 \"전남대생들, 부모·형제 배신\"…조희대 탄핵 규탄 결의 비판",
+          "title": "이 대통령 “핵잠 건조 절차 이미 시작…미국서 핵연료 도입 절차 협의 중”",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeWU1VE5DUWNheTFMWGZYamItY1ZmeWl2d0daSTdpSExvN1FIQWhrSmlGTG9LNkw0aTVxeXRhcWh6Ulh4VWhvRWFWYjVHQnZpRF92UHdYVDlTU3pnSmpkaXUyQURSR19mYUY4ZTZaTFFGQzdOdDRXTDdhUGxKSEc3WVdmaWRxNHBTZUY2VDZZX3M4dmta?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE95VXh4TjVsbV9GVTBJZzVjRTdjV2xfZDRHZ2toYWgwaVF1eTRTQ0tSWktFbGg5U0MwdXV5MHRiYTE1X3VsdXRzbzE3ZXJJdURveTFfNGp0Z0F3UTZld0FYZ3d2QTd4Tk1Zck04?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "이 대통령 \"핵잠 건조절차",
+      "keyword": "이 대통령 \"춘천은 되고 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5tQ0dlendfMWItazJicEEyVkhFQThfakNRZm40MXFaRWFzYVRzNmRDTW1TenRqWDJkSU9mZ0FfN3dfSUI0Q0stMzdJY3NaeWlTVWlLOEZiYWlSUi1HRmQ2bUxjUkF5bnQ0aEZHM3lNX0R5anRVVUdQeUFR0gF6QVVfeXFMT0FHNnlfSXY1d0R3aFdzRDM3MmJQR0I3Mkw4TGp2eVhmQnlCczVUdTN6d1BXVFVQLTJHVlZMNGpnajJPTldMbWI5UVBDMzZmcFhZUF9SaklKZFhKeC1EejRQZzVpYUhQWXE3dzFMNnV3QUFsZEFiQ1lDbHc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBybmJCTXFaZ0RqbDNpMnNvdkxTRXdkaGhES2tjMGxiaHVMbldVbnJqVTE3X1I3aWQ5SUotdEFYN25GNnBzRWFFT0s4WlhZTUxlMXNiYm8xYUpQTEJZNmI1Q0gzcWtOd2M?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "이 대통령 \"핵잠 건조절차 이미 시작‥핵연료 도입 협의 중\"",
+          "title": "이 대통령 \"춘천은 되고 세종은 안 되나\"…국힘에 공개질의",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5tQ0dlendfMWItazJicEEyVkhFQThfakNRZm40MXFaRWFzYVRzNmRDTW1TenRqWDJkSU9mZ0FfN3dfSUI0Q0stMzdJY3NaeWlTVWlLOEZiYWlSUi1HRmQ2bUxjUkF5bnQ0aEZHM3lNX0R5anRVVUdQeUFR0gF6QVVfeXFMT0FHNnlfSXY1d0R3aFdzRDM3MmJQR0I3Mkw4TGp2eVhmQnlCczVUdTN6d1BXVFVQLTJHVlZMNGpnajJPTldMbWI5UVBDMzZmcFhZUF9SaklKZFhKeC1EejRQZzVpYUhQWXE3dzFMNnV3QUFsZEFiQ1lDbHc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBybmJCTXFaZ0RqbDNpMnNvdkxTRXdkaGhES2tjMGxiaHVMbldVbnJqVTE3X1I3aWQ5SUotdEFYN25GNnBzRWFFT0s4WlhZTUxlMXNiYm8xYUpQTEJZNmI1Q0gzcWtOd2M?oc=5"
         }
       ]
     }
