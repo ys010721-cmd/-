@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-26 08:57:13",
+  "updated_at": "2026-12-26 09:27:32",
   "trends": [
     {
       "id": 1,
-      "keyword": "오산시장",
+      "keyword": "김신영",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%98%A4%EC%82%B0%EC%8B%9C%EC%9E%A5"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%8B%A0%EC%98%81"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "오산시장",
+          "title": "김신영",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%98%A4%EC%82%B0%EC%8B%9C%EC%9E%A5"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%8B%A0%EC%98%81"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "고우림",
+      "keyword": "범죄",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EA%B3%A0%EC%9A%B0%EB%A6%BC"
+          "url": "https://www.google.com/search?q=%EB%B2%94%EC%A3%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "고우림",
+          "title": "범죄",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EA%B3%A0%EC%9A%B0%EB%A6%BC"
+          "url": "https://www.google.com/search?q=%EB%B2%94%EC%A3%84"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "jyp 엔터테인먼트",
+      "keyword": "정지소",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=jyp%20%EC%97%94%ED%84%B0%ED%85%8C%EC%9D%B8%EB%A8%BC%ED%8A%B8"
+          "url": "https://www.google.com/search?q=%EC%A0%95%EC%A7%80%EC%86%8C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "jyp 엔터테인먼트",
+          "title": "정지소",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=jyp%20%EC%97%94%ED%84%B0%ED%85%8C%EC%9D%B8%EB%A8%BC%ED%8A%B8"
+          "url": "https://www.google.com/search?q=%EC%A0%95%EC%A7%80%EC%86%8C"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "김성원",
+      "keyword": "오산시장",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%84%B1%EC%9B%90"
+          "url": "https://www.google.com/search?q=%EC%98%A4%EC%82%B0%EC%8B%9C%EC%9E%A5"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "김성원",
+          "title": "오산시장",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%84%B1%EC%9B%90"
+          "url": "https://www.google.com/search?q=%EC%98%A4%EC%82%B0%EC%8B%9C%EC%9E%A5"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "수원 kt 대 부산 kcc",
+      "keyword": "jyp 엔터테인먼트",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%88%98%EC%9B%90%20kt%20%EB%8C%80%20%EB%B6%80%EC%82%B0%20kcc"
+          "url": "https://www.google.com/search?q=jyp%20%EC%97%94%ED%84%B0%ED%85%8C%EC%9D%B8%EB%A8%BC%ED%8A%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "수원 kt 대 부산 kcc",
+          "title": "jyp 엔터테인먼트",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%88%98%EC%9B%90%20kt%20%EB%8C%80%20%EB%B6%80%EC%82%B0%20kcc"
+          "url": "https://www.google.com/search?q=jyp%20%EC%97%94%ED%84%B0%ED%85%8C%EC%9D%B8%EB%A8%BC%ED%8A%B8"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "성리",
+      "keyword": "고우림",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%84%B1%EB%A6%AC"
+          "url": "https://www.google.com/search?q=%EA%B3%A0%EC%9A%B0%EB%A6%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "성리",
+          "title": "고우림",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%84%B1%EB%A6%AC"
+          "url": "https://www.google.com/search?q=%EA%B3%A0%EC%9A%B0%EB%A6%BC"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "미확인비행체",
+      "keyword": "김성원",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%AF%B8%ED%99%95%EC%9D%B8%EB%B9%84%ED%96%89%EC%B2%B4"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%84%B1%EC%9B%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "미확인비행체",
+          "title": "김성원",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%AF%B8%ED%99%95%EC%9D%B8%EB%B9%84%ED%96%89%EC%B2%B4"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%84%B1%EC%9B%90"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "필리버스터",
+      "keyword": "캠퍼밴",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%ED%95%84%EB%A6%AC%EB%B2%84%EC%8A%A4%ED%84%B0"
+          "url": "https://www.google.com/search?q=%EC%BA%A0%ED%8D%BC%EB%B0%B4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "필리버스터",
+          "title": "캠퍼밴",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%ED%95%84%EB%A6%AC%EB%B2%84%EC%8A%A4%ED%84%B0"
+          "url": "https://www.google.com/search?q=%EC%BA%A0%ED%8D%BC%EB%B0%B4"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "스테픈 커리",
+      "keyword": "수원 kt 대 부산 kcc",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%8A%A4%ED%85%8C%ED%94%88%20%EC%BB%A4%EB%A6%AC"
+          "url": "https://www.google.com/search?q=%EC%88%98%EC%9B%90%20kt%20%EB%8C%80%20%EB%B6%80%EC%82%B0%20kcc"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "스테픈 커리",
+          "title": "수원 kt 대 부산 kcc",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%8A%A4%ED%85%8C%ED%94%88%20%EC%BB%A4%EB%A6%AC"
+          "url": "https://www.google.com/search?q=%EC%88%98%EC%9B%90%20kt%20%EB%8C%80%20%EB%B6%80%EC%82%B0%20kcc"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "소비",
+      "keyword": "성리",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%86%8C%EB%B9%84"
+          "url": "https://www.google.com/search?q=%EC%84%B1%EB%A6%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "소비",
+          "title": "성리",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%86%8C%EB%B9%84"
+          "url": "https://www.google.com/search?q=%EC%84%B1%EB%A6%AC"
         }
       ]
     },
@@ -278,7 +278,7 @@
     },
     {
       "id": 12,
-      "keyword": "이 대통령, 국힘에 “청년",
+      "keyword": "이 대통령 ‘필리버스터 철",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBFYkVXTEs1bElTVGxOV2RPOUlVUGg3UVpubU5oRXAxdGplNi1GVEZ3U1dXVmZNOEx3Q2VsZzlzMU56Y0hHWnNrY0tIRXpmWmEwcWRGbllycVdIU2xCZnp5MEc2ZDVVLWJjT0dr?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xcEtHcnlvbktoYVIyN3lfVHU3WWNPczdrZ2R4c0JFeHM2LXVxcE9CVDZhaUpDX3B6Yzl1bzdCTW9sMGF1eEhLWFViMDktdXhOeVlLbXNhYUJCd9IBX0FVX3lxTE5hNzkyNElZQW9HX3ZHRDhFTjZPbWNBMGhKU2dRd0JGWm1KRHlTX3Npd0xDZUJ5a2JHZFpzMkM3SXFaUGNEazNFRFk4YnVHSENRSm94TmpWME00UF9kbG5Z?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "이 대통령, 국힘에 “청년고용촉진법안 필리버스터 철회해달라”",
+          "title": "이 대통령 ‘필리버스터 철회’ 요청에 국민의힘 “대법원장 탄핵 입장부터 밝혀라”",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBFYkVXTEs1bElTVGxOV2RPOUlVUGg3UVpubU5oRXAxdGplNi1GVEZ3U1dXVmZNOEx3Q2VsZzlzMU56Y0hHWnNrY0tIRXpmWmEwcWRGbllycVdIU2xCZnp5MEc2ZDVVLWJjT0dr?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xcEtHcnlvbktoYVIyN3lfVHU3WWNPczdrZ2R4c0JFeHM2LXVxcE9CVDZhaUpDX3B6Yzl1bzdCTW9sMGF1eEhLWFViMDktdXhOeVlLbXNhYUJCd9IBX0FVX3lxTE5hNzkyNElZQW9HX3ZHRDhFTjZPbWNBMGhKU2dRd0JGWm1KRHlTX3Npd0xDZUJ5a2JHZFpzMkM3SXFaUGNEazNFRFk4YnVHSENRSm94TmpWME00UF9kbG5Z?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "이 대통령 \"춘천은 되고 ",
+      "keyword": "이 대통령 “국힘, 한은 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,16 +313,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBybmJCTXFaZ0RqbDNpMnNvdkxTRXdkaGhES2tjMGxiaHVMbldVbnJqVTE3X1I3aWQ5SUotdEFYN25GNnBzRWFFT0s4WlhZTUxlMXNiYm8xYUpQTEJZNmI1Q0gzcWtOd2M?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1WWXlMOXVVY1V0WFFRZllCQnZ3RjdqR3RvY1VkUWdmeERNbk5jT1FwWnE2UGRVSGdFWXVoMTdBbnhqSXJGM2RnZUY2Ync5Sk8zdnNRU1Uzd1NUd244YjNkeFBGc2JLNmFDYjlB?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "이 대통령 \"춘천은 되고 세종은 안 되나\"…국힘에 공개질의",
+          "title": "이 대통령 “국힘, 한은 ‘춘천 이전’ 공약…세종은 왜 반대?” 공개질의",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBybmJCTXFaZ0RqbDNpMnNvdkxTRXdkaGhES2tjMGxiaHVMbldVbnJqVTE3X1I3aWQ5SUotdEFYN25GNnBzRWFFT0s4WlhZTUxlMXNiYm8xYUpQTEJZNmI1Q0gzcWtOd2M?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1WWXlMOXVVY1V0WFFRZllCQnZ3RjdqR3RvY1VkUWdmeERNbk5jT1FwWnE2UGRVSGdFWXVoMTdBbnhqSXJGM2RnZUY2Ync5Sk8zdnNRU1Uzd1NUd244YjNkeFBGc2JLNmFDYjlB?oc=5"
         }
       ]
     },
@@ -353,7 +353,7 @@
     },
     {
       "id": 15,
-      "keyword": "말 한마디에도 밤잠 설치더",
+      "keyword": "러시아, 크리스마스 휴전 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oLTNpX2VNQzZBV202VG9CVi1fMjh4elRUdlZFVFJVWUh5enBoYUtVeUxaMXItV20zQ2UyTHhWRHpQS3pLY0NEVlc3THpLeFo1NzFZTWRFbXp3Zw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1lRnVvM1J6WkQwamdwYWRHM2Fhb2lPeThpajRFM3F0MTlCcWJ1Rnk5QU9lcjNIQkQ1aXZGZmxlQkI1M3hhekNGcS1OS3ZwaTdub3pWc3NRRVZFN0JkTEHSAWNBVV95cUxPdmFJNmFJSVdMS0VfdmdFMzNmOHVaa1ppRzgzSmt6c3JKUXZDV0JxZWtvZ2F0RDhSRlJnaWlqbU5rU2NuS3pCdVN3MlY1Um9wQ3Y2VnV5U1UxODB4c0RqN2Q2OHM?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "말 한마디에도 밤잠 설치더니…삭발한 '한은맨' 국회 뒤집나 [여의도는 지금]",
+          "title": "러시아, 크리스마스 휴전 종료 후 우크라이나 키이우에 미사일 공격",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oLTNpX2VNQzZBV202VG9CVi1fMjh4elRUdlZFVFJVWUh5enBoYUtVeUxaMXItV20zQ2UyTHhWRHpQS3pLY0NEVlc3THpLeFo1NzFZTWRFbXp3Zw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1lRnVvM1J6WkQwamdwYWRHM2Fhb2lPeThpajRFM3F0MTlCcWJ1Rnk5QU9lcjNIQkQ1aXZGZmxlQkI1M3hhekNGcS1OS3ZwaTdub3pWc3NRRVZFN0JkTEHSAWNBVV95cUxPdmFJNmFJSVdMS0VfdmdFMzNmOHVaa1ppRzgzSmt6c3JKUXZDV0JxZWtvZ2F0RDhSRlJnaWlqbU5rU2NuS3pCdVN3MlY1Um9wQ3Y2VnV5U1UxODB4c0RqN2Q2OHM?oc=5"
         }
       ]
     }
