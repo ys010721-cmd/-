@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-26 02:19:48",
+  "updated_at": "2026-12-26 03:03:40",
   "trends": [
     {
       "id": 1,
-      "keyword": "이투스교육",
+      "keyword": "충북혁신도시",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%ED%88%AC%EC%8A%A4%EA%B5%90%EC%9C%A1"
+          "url": "https://www.google.com/search?q=%EC%B6%A9%EB%B6%81%ED%98%81%EC%8B%A0%EB%8F%84%EC%8B%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "이투스교육",
+          "title": "충북혁신도시",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%ED%88%AC%EC%8A%A4%EA%B5%90%EC%9C%A1"
+          "url": "https://www.google.com/search?q=%EC%B6%A9%EB%B6%81%ED%98%81%EC%8B%A0%EB%8F%84%EC%8B%9C"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "금융감독원",
+      "keyword": "김송",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EA%B8%88%EC%9C%B5%EA%B0%90%EB%8F%85%EC%9B%90"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%86%A1"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "금융감독원",
+          "title": "김송",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EA%B8%88%EC%9C%B5%EA%B0%90%EB%8F%85%EC%9B%90"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%86%A1"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "대한민국 기후에너지환경부 ",
+      "keyword": "강남세브란스병원",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20%EA%B8%B0%ED%9B%84%EC%97%90%EB%84%88%EC%A7%80%ED%99%98%EA%B2%BD%EB%B6%80%20%EC%9E%A5%EA%B4%80"
+          "url": "https://www.google.com/search?q=%EA%B0%95%EB%82%A8%EC%84%B8%EB%B8%8C%EB%9E%80%EC%8A%A4%EB%B3%91%EC%9B%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "대한민국 기후에너지환경부 장관",
+          "title": "강남세브란스병원",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20%EA%B8%B0%ED%9B%84%EC%97%90%EB%84%88%EC%A7%80%ED%99%98%EA%B2%BD%EB%B6%80%20%EC%9E%A5%EA%B4%80"
+          "url": "https://www.google.com/search?q=%EA%B0%95%EB%82%A8%EC%84%B8%EB%B8%8C%EB%9E%80%EC%8A%A4%EB%B3%91%EC%9B%90"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "세종특별자치시",
+      "keyword": "부대",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EB%B6%80%EB%8C%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "세종특별자치시",
+          "title": "부대",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%84%B8%EC%A2%85%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EB%B6%80%EB%8C%80"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "용인서울고속도로",
+      "keyword": "인천대학교 송도캠퍼스",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%9A%A9%EC%9D%B8%EC%84%9C%EC%9A%B8%EA%B3%A0%EC%86%8D%EB%8F%84%EB%A1%9C"
+          "url": "https://www.google.com/search?q=%EC%9D%B8%EC%B2%9C%EB%8C%80%ED%95%99%EA%B5%90%20%EC%86%A1%EB%8F%84%EC%BA%A0%ED%8D%BC%EC%8A%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "용인서울고속도로",
+          "title": "인천대학교 송도캠퍼스",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%9A%A9%EC%9D%B8%EC%84%9C%EC%9A%B8%EA%B3%A0%EC%86%8D%EB%8F%84%EB%A1%9C"
+          "url": "https://www.google.com/search?q=%EC%9D%B8%EC%B2%9C%EB%8C%80%ED%95%99%EA%B5%90%20%EC%86%A1%EB%8F%84%EC%BA%A0%ED%8D%BC%EC%8A%A4"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "정철원",
+      "keyword": "경비",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%A0%95%EC%B2%A0%EC%9B%90"
+          "url": "https://www.google.com/search?q=%EA%B2%BD%EB%B9%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "정철원",
+          "title": "경비",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%A0%95%EC%B2%A0%EC%9B%90"
+          "url": "https://www.google.com/search?q=%EA%B2%BD%EB%B9%84"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "김포시",
+      "keyword": "관광객",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%ED%8F%AC%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EA%B4%80%EA%B4%91%EA%B0%9D"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "김포시",
+          "title": "관광객",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%ED%8F%AC%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EA%B4%80%EA%B4%91%EA%B0%9D"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "음악회",
+      "keyword": "노홍철",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%9D%8C%EC%95%85%ED%9A%8C"
+          "url": "https://www.google.com/search?q=%EB%85%B8%ED%99%8D%EC%B2%A0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "음악회",
+          "title": "노홍철",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%9D%8C%EC%95%85%ED%9A%8C"
+          "url": "https://www.google.com/search?q=%EB%85%B8%ED%99%8D%EC%B2%A0"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "야구",
+      "keyword": "방시혁",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%95%BC%EA%B5%AC"
+          "url": "https://www.google.com/search?q=%EB%B0%A9%EC%8B%9C%ED%98%81"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "야구",
+          "title": "방시혁",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%95%BC%EA%B5%AC"
+          "url": "https://www.google.com/search?q=%EB%B0%A9%EC%8B%9C%ED%98%81"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "대전광역시",
+      "keyword": "이투스교육",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%ED%88%AC%EC%8A%A4%EA%B5%90%EC%9C%A1"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "대전광역시",
+          "title": "이투스교육",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%ED%88%AC%EC%8A%A4%EA%B5%90%EC%9C%A1"
         }
       ]
     },
@@ -303,7 +303,7 @@
     },
     {
       "id": 13,
-      "keyword": "말 한마디에도 밤잠 설치더",
+      "keyword": "이 대통령, 거리 나선 대",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oLTNpX2VNQzZBV202VG9CVi1fMjh4elRUdlZFVFJVWUh5enBoYUtVeUxaMXItV20zQ2UyTHhWRHpQS3pLY0NEVlc3THpLeFo1NzFZTWRFbXp3Zw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xbEZTUmxXSm5ab2xIbUN5dHhLbFBhS0JLV2lseE9ZaHFtZjIxMmtYdTBpS1NaUVZsNi1CelNieFl3ZUxRMXRMTnZfNlVHMmNwcjFlbXFDTWVOZ9IBX0FVX3lxTFBYejZCUDFsclQzV1pzajNUNU5JcV82UnF2ODgwU25YOFRqY1hOTmRQUnJzVmFEMnVYT0h1NUlFUG5Jc2cwZ1A2bEVlOXBDczhPVFJIWmxwa3EtWno5dHJB?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "말 한마디에도 밤잠 설치더니…삭발한 '한은맨' 국회 뒤집나 [여의도는 지금]",
+          "title": "이 대통령, 거리 나선 대학생들엔 침묵…SNS에선 AI 정책 두고 “의견 주시라”",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oLTNpX2VNQzZBV202VG9CVi1fMjh4elRUdlZFVFJVWUh5enBoYUtVeUxaMXItV20zQ2UyTHhWRHpQS3pLY0NEVlc3THpLeFo1NzFZTWRFbXp3Zw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xbEZTUmxXSm5ab2xIbUN5dHhLbFBhS0JLV2lseE9ZaHFtZjIxMmtYdTBpS1NaUVZsNi1CelNieFl3ZUxRMXRMTnZfNlVHMmNwcjFlbXFDTWVOZ9IBX0FVX3lxTFBYejZCUDFsclQzV1pzajNUNU5JcV82UnF2ODgwU25YOFRqY1hOTmRQUnJzVmFEMnVYT0h1NUlFUG5Jc2cwZ1A2bEVlOXBDczhPVFJIWmxwa3EtWno5dHJB?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "이 대통령, 거리 나선 대",
+      "keyword": "曺탄핵 역풍에… ‘헌재의 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,16 +338,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xbEZTUmxXSm5ab2xIbUN5dHhLbFBhS0JLV2lseE9ZaHFtZjIxMmtYdTBpS1NaUVZsNi1CelNieFl3ZUxRMXRMTnZfNlVHMmNwcjFlbXFDTWVOZ9IBX0FVX3lxTFBYejZCUDFsclQzV1pzajNUNU5JcV82UnF2ODgwU25YOFRqY1hOTmRQUnJzVmFEMnVYT0h1NUlFUG5Jc2cwZ1A2bEVlOXBDczhPVFJIWmxwa3EtWno5dHJB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAyeUY1c0xLOEJzOGN6NEEwZ0U2Y0puc2k3cjBsNWtmT1lRNnRENVpWaFlnWGVwcHV4YVVuU1hVUWVGdXJGb3lzaXpsQl9mdzZ0UjEtR1pFQVJpNWhuMmRpX2ljcFhJU0hmaFViejhBTEhGTDlfMDBN0gFmQVVfeXFMTWdKcFFqcksyTDdaY2xIQUQybmU3V1ZRUXYyay1pajdJckJQNHBJdVJRUzQ2OU5UMEZNU1BEQ1FZc0c0RGw5QWVHT05NWkpTY1dGbDhTOHZDYTdVS1pfYWdsemRvSTN3?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "이 대통령, 거리 나선 대학생들엔 침묵…SNS에선 AI 정책 두고 “의견 주시라”",
+          "title": "曺탄핵 역풍에… ‘헌재의 시간’ 서두르는 與",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xbEZTUmxXSm5ab2xIbUN5dHhLbFBhS0JLV2lseE9ZaHFtZjIxMmtYdTBpS1NaUVZsNi1CelNieFl3ZUxRMXRMTnZfNlVHMmNwcjFlbXFDTWVOZ9IBX0FVX3lxTFBYejZCUDFsclQzV1pzajNUNU5JcV82UnF2ODgwU25YOFRqY1hOTmRQUnJzVmFEMnVYT0h1NUlFUG5Jc2cwZ1A2bEVlOXBDczhPVFJIWmxwa3EtWno5dHJB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAyeUY1c0xLOEJzOGN6NEEwZ0U2Y0puc2k3cjBsNWtmT1lRNnRENVpWaFlnWGVwcHV4YVVuU1hVUWVGdXJGb3lzaXpsQl9mdzZ0UjEtR1pFQVJpNWhuMmRpX2ljcFhJU0hmaFViejhBTEhGTDlfMDBN0gFmQVVfeXFMTWdKcFFqcksyTDdaY2xIQUQybmU3V1ZRUXYyay1pajdJckJQNHBJdVJRUzQ2OU5UMEZNU1BEQ1FZc0c0RGw5QWVHT05NWkpTY1dGbDhTOHZDYTdVS1pfYWdsemRvSTN3?oc=5"
         }
       ]
     },
