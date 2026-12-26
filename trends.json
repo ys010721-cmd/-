@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-26 16:50:04",
+  "updated_at": "2026-12-26 17:16:21",
   "trends": [
     {
       "id": 1,
-      "keyword": "군함",
+      "keyword": "기사",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EA%B5%B0%ED%95%A8"
+          "url": "https://www.google.com/search?q=%EA%B8%B0%EC%82%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "군함",
+          "title": "기사",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EA%B5%B0%ED%95%A8"
+          "url": "https://www.google.com/search?q=%EA%B8%B0%EC%82%AC"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "임종훈",
+      "keyword": "웨스트 햄 대 노리치 시티",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%9E%84%EC%A2%85%ED%9B%88"
+          "url": "https://www.google.com/search?q=%EC%9B%A8%EC%8A%A4%ED%8A%B8%20%ED%96%84%20%EB%8C%80%20%EB%85%B8%EB%A6%AC%EC%B9%98%20%EC%8B%9C%ED%8B%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "임종훈",
+          "title": "웨스트 햄 대 노리치 시티",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%9E%84%EC%A2%85%ED%9B%88"
+          "url": "https://www.google.com/search?q=%EC%9B%A8%EC%8A%A4%ED%8A%B8%20%ED%96%84%20%EB%8C%80%20%EB%85%B8%EB%A6%AC%EC%B9%98%20%EC%8B%9C%ED%8B%B0"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "spurs vs bourn",
+      "keyword": "군함",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=spurs%20vs%20bournemouth"
+          "url": "https://www.google.com/search?q=%EA%B5%B0%ED%95%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "spurs vs bournemouth",
+          "title": "군함",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=spurs%20vs%20bournemouth"
+          "url": "https://www.google.com/search?q=%EA%B5%B0%ED%95%A8"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "셀틱 대 머더웰",
+      "keyword": "임종훈",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%85%80%ED%8B%B1%20%EB%8C%80%20%EB%A8%B8%EB%8D%94%EC%9B%B0"
+          "url": "https://www.google.com/search?q=%EC%9E%84%EC%A2%85%ED%9B%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "셀틱 대 머더웰",
+          "title": "임종훈",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%85%80%ED%8B%B1%20%EB%8C%80%20%EB%A8%B8%EB%8D%94%EC%9B%B0"
+          "url": "https://www.google.com/search?q=%EC%9E%84%EC%A2%85%ED%9B%88"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "입스위치 대 브렌트퍼드",
+      "keyword": "셀틱 대 머더웰",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%9E%85%EC%8A%A4%EC%9C%84%EC%B9%98%20%EB%8C%80%20%EB%B8%8C%EB%A0%8C%ED%8A%B8%ED%8D%BC%EB%93%9C"
+          "url": "https://www.google.com/search?q=%EC%85%80%ED%8B%B1%20%EB%8C%80%20%EB%A8%B8%EB%8D%94%EC%9B%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "입스위치 대 브렌트퍼드",
+          "title": "셀틱 대 머더웰",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%9E%85%EC%8A%A4%EC%9C%84%EC%B9%98%20%EB%8C%80%20%EB%B8%8C%EB%A0%8C%ED%8A%B8%ED%8D%BC%EB%93%9C"
+          "url": "https://www.google.com/search?q=%EC%85%80%ED%8B%B1%20%EB%8C%80%20%EB%A8%B8%EB%8D%94%EC%9B%B0"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "울브스 대 스완지 시티",
+      "keyword": "spurs vs bourn",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%9A%B8%EB%B8%8C%EC%8A%A4%20%EB%8C%80%20%EC%8A%A4%EC%99%84%EC%A7%80%20%EC%8B%9C%ED%8B%B0"
+          "url": "https://www.google.com/search?q=spurs%20vs%20bournemouth"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "울브스 대 스완지 시티",
+          "title": "spurs vs bournemouth",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%9A%B8%EB%B8%8C%EC%8A%A4%20%EB%8C%80%20%EC%8A%A4%EC%99%84%EC%A7%80%20%EC%8B%9C%ED%8B%B0"
+          "url": "https://www.google.com/search?q=spurs%20vs%20bournemouth"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "박주민",
+      "keyword": "입스위치 대 브렌트퍼드",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%B0%95%EC%A3%BC%EB%AF%BC"
+          "url": "https://www.google.com/search?q=%EC%9E%85%EC%8A%A4%EC%9C%84%EC%B9%98%20%EB%8C%80%20%EB%B8%8C%EB%A0%8C%ED%8A%B8%ED%8D%BC%EB%93%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "박주민",
+          "title": "입스위치 대 브렌트퍼드",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%B0%95%EC%A3%BC%EB%AF%BC"
+          "url": "https://www.google.com/search?q=%EC%9E%85%EC%8A%A4%EC%9C%84%EC%B9%98%20%EB%8C%80%20%EB%B8%8C%EB%A0%8C%ED%8A%B8%ED%8D%BC%EB%93%9C"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "xrp",
+      "keyword": "울브스 대 스완지 시티",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=xrp"
+          "url": "https://www.google.com/search?q=%EC%9A%B8%EB%B8%8C%EC%8A%A4%20%EB%8C%80%20%EC%8A%A4%EC%99%84%EC%A7%80%20%EC%8B%9C%ED%8B%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "xrp",
+          "title": "울브스 대 스완지 시티",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=xrp"
+          "url": "https://www.google.com/search?q=%EC%9A%B8%EB%B8%8C%EC%8A%A4%20%EB%8C%80%20%EC%8A%A4%EC%99%84%EC%A7%80%20%EC%8B%9C%ED%8B%B0"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "토트넘 대 본머스",
+      "keyword": "박주민",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%ED%86%A0%ED%8A%B8%EB%84%98%20%EB%8C%80%20%EB%B3%B8%EB%A8%B8%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EB%B0%95%EC%A3%BC%EB%AF%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "토트넘 대 본머스",
+          "title": "박주민",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%ED%86%A0%ED%8A%B8%EB%84%98%20%EB%8C%80%20%EB%B3%B8%EB%A8%B8%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EB%B0%95%EC%A3%BC%EB%AF%BC"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "죽음",
+      "keyword": "xrp",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%A3%BD%EC%9D%8C"
+          "url": "https://www.google.com/search?q=xrp"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "죽음",
+          "title": "xrp",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%A3%BD%EC%9D%8C"
+          "url": "https://www.google.com/search?q=xrp"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "李대통령, 국힘에 '필버 ",
+      "keyword": "이 대통령, 한은 이전 반",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzZTlKTXRQU3d0UFplQWZ2Y0wyQUFYZ0FrYkxvNlE4RmxHeU1vbEx5Nm9YWml6eENYUk5CU1hBbkRyX2FCWWZ4cy1fTnVzX0JuNUpfeE9wNGFQbmPSAWBBVV95cUxPUHZWRlRVSDJLc3M4V0VmSkdVM2lxSTF1Sk9wSlBoX0hlQU10eEFHSWo5SFlGYkdSSWFfZVVDb0kteXZHalN3eXRPMmdMT3ZiemF6YmhzdFlwWXRiTkdTZTE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Gb1UyUzJDLURYU25xSTRvWGozaS1Lb04wY2ZTRHVQZXUybDQ3dHhaZlpWaDFmVTl6eGY5aUJUMTltRTd0U3lTTWpWQ1ZJb2diSzUxbV9IUTdvcjN4Rk5Db1A5aDVRUHFRRVhv?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "李대통령, 국힘에 '필버 철회' 요청…'한은 이전 반대' 비판도(종합2보)",
+          "title": "이 대통령, 한은 이전 반발 속 “비난하고 반발해도 해야 할 일 꼭 해내야”",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzZTlKTXRQU3d0UFplQWZ2Y0wyQUFYZ0FrYkxvNlE4RmxHeU1vbEx5Nm9YWml6eENYUk5CU1hBbkRyX2FCWWZ4cy1fTnVzX0JuNUpfeE9wNGFQbmPSAWBBVV95cUxPUHZWRlRVSDJLc3M4V0VmSkdVM2lxSTF1Sk9wSlBoX0hlQU10eEFHSWo5SFlGYkdSSWFfZVVDb0kteXZHalN3eXRPMmdMT3ZiemF6YmhzdFlwWXRiTkdTZTE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Gb1UyUzJDLURYU25xSTRvWGozaS1Lb04wY2ZTRHVQZXUybDQ3dHhaZlpWaDFmVTl6eGY5aUJUMTltRTd0U3lTTWpWQ1ZJb2diSzUxbV9IUTdvcjN4Rk5Db1A5aDVRUHFRRVhv?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "동국대, 영하 10도 속 ",
+      "keyword": "영하 10도 한파 속...",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1iY2pnRDl6dXZEVnI4eXBTRHFZU09MajNZdUMwb2lfM3ZYTWdRVkE3c0o1MERsaWhqMGViNDlHY0dGdUFBU3QzUTcybGctZ1dYNnZwWHRmYjJ4WGg1R3U3NlFabDFtUmprYzNZTzhwdW5QcDNZYlRlWtIBeEFVX3lxTE4tRU1BRmxWVjZjOXhwWkNTcGRMeFBOQ2FzLWx2cVJTbkhTODVvaURWTzM1aGxkdHNjS2lsemFiQ1R0ZFNmUnJiR2lYMU92M0U0UXlEa2NOMWpaUzRSdDl4QkRISjFXVEpfbFFCdk56bTg3VFpuS2h3dg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWUNFU3ktNFhNRnhzZXBnMmtQRVNJUHBRVlV1d1oydkR0Y3g0ZEdXbWRVUUJ4cjc2QTF1OEU0TDRYT1VMQ2NGdEc5N3Rib1k2OFdoaWlleE9mVnlkb3VXTk45U0VWUl9WeDdHdl9hYWdleUM4LXlibmlYV0xqZnppbjRfdFJvRmR4U0ZxVXUyVXk?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "동국대, 영하 10도 속 '조희대 탄핵소추 규탄' 결의‥중·고교생도 행진 예정",
+          "title": "영하 10도 한파 속... 동국대 학생총회, ‘대법원장 탄핵 규탄 결의’ 채택",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1iY2pnRDl6dXZEVnI4eXBTRHFZU09MajNZdUMwb2lfM3ZYTWdRVkE3c0o1MERsaWhqMGViNDlHY0dGdUFBU3QzUTcybGctZ1dYNnZwWHRmYjJ4WGg1R3U3NlFabDFtUmprYzNZTzhwdW5QcDNZYlRlWtIBeEFVX3lxTE4tRU1BRmxWVjZjOXhwWkNTcGRMeFBOQ2FzLWx2cVJTbkhTODVvaURWTzM1aGxkdHNjS2lsemFiQ1R0ZFNmUnJiR2lYMU92M0U0UXlEa2NOMWpaUzRSdDl4QkRISjFXVEpfbFFCdk56bTg3VFpuS2h3dg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWUNFU3ktNFhNRnhzZXBnMmtQRVNJUHBRVlV1d1oydkR0Y3g0ZEdXbWRVUUJ4cjc2QTF1OEU0TDRYT1VMQ2NGdEc5N3Rib1k2OFdoaWlleE9mVnlkb3VXTk45U0VWUl9WeDdHdl9hYWdleUM4LXlibmlYV0xqZnppbjRfdFJvRmR4U0ZxVXUyVXk?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "조희대 탄핵 소추단 “비싼",
+      "keyword": "장흥군, 성탄절 화재로 삼",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1icWFvZWg4N2xEc3JPOUJjZkhSTm10U1U3NlJZdk5OQTFORXZsaERJRkEwSHJ0Y3VlTmFKWjljVHgzalkxdDM3Mmkxb2NPNmNDTlJoakVNTmF1VGFrRFFwR2lLUXBLMUpTSXc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3NXd2UnFlRW1SUm9OazBKR0M3MGdZbzJ2WUFJcFBfUy1ZMkVJOFBudlptM2tlbGRXcnhWcTIwY2lkSVR0eEVGUWVvOFlqcnFtZEtXeGotNi1zZ9IBX0FVX3lxTE1KcTBYZ1dubmx1VjJ5YjlWYldBS1BYeUp4SjRGWTFSdGNtVTlWNFJWTmM0OTFSSmlLczRtQUVKdFJ1U01TQWthX2xOY25qeDdJV1lWSXJQWUJKVkNraDYw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "조희대 탄핵 소추단 “비싼 음식값 감추려 참석자 부풀려…업추비 30배↑”",
+          "title": "장흥군, 성탄절 화재로 삼남매 잃은 부모에 생계비·주거 지원",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1icWFvZWg4N2xEc3JPOUJjZkhSTm10U1U3NlJZdk5OQTFORXZsaERJRkEwSHJ0Y3VlTmFKWjljVHgzalkxdDM3Mmkxb2NPNmNDTlJoakVNTmF1VGFrRFFwR2lLUXBLMUpTSXc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3NXd2UnFlRW1SUm9OazBKR0M3MGdZbzJ2WUFJcFBfUy1ZMkVJOFBudlptM2tlbGRXcnhWcTIwY2lkSVR0eEVGUWVvOFlqcnFtZEtXeGotNi1zZ9IBX0FVX3lxTE1KcTBYZ1dubmx1VjJ5YjlWYldBS1BYeUp4SjRGWTFSdGNtVTlWNFJWTmM0OTFSSmlLczRtQUVKdFJ1U01TQWthX2xOY25qeDdJV1lWSXJQWUJKVkNraDYw?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "장흥군, 성탄절 화재로 삼",
+      "keyword": "조희대 탄핵 소추단 “비싼",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,16 +338,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3NXd2UnFlRW1SUm9OazBKR0M3MGdZbzJ2WUFJcFBfUy1ZMkVJOFBudlptM2tlbGRXcnhWcTIwY2lkSVR0eEVGUWVvOFlqcnFtZEtXeGotNi1zZ9IBX0FVX3lxTE1KcTBYZ1dubmx1VjJ5YjlWYldBS1BYeUp4SjRGWTFSdGNtVTlWNFJWTmM0OTFSSmlLczRtQUVKdFJ1U01TQWthX2xOY25qeDdJV1lWSXJQWUJKVkNraDYw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1icWFvZWg4N2xEc3JPOUJjZkhSTm10U1U3NlJZdk5OQTFORXZsaERJRkEwSHJ0Y3VlTmFKWjljVHgzalkxdDM3Mmkxb2NPNmNDTlJoakVNTmF1VGFrRFFwR2lLUXBLMUpTSXc?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "장흥군, 성탄절 화재로 삼남매 잃은 부모에 생계비·주거 지원",
+          "title": "조희대 탄핵 소추단 “비싼 음식값 감추려 참석자 부풀려…업추비 30배↑”",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3NXd2UnFlRW1SUm9OazBKR0M3MGdZbzJ2WUFJcFBfUy1ZMkVJOFBudlptM2tlbGRXcnhWcTIwY2lkSVR0eEVGUWVvOFlqcnFtZEtXeGotNi1zZ9IBX0FVX3lxTE1KcTBYZ1dubmx1VjJ5YjlWYldBS1BYeUp4SjRGWTFSdGNtVTlWNFJWTmM0OTFSSmlLczRtQUVKdFJ1U01TQWthX2xOY25qeDdJV1lWSXJQWUJKVkNraDYw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1icWFvZWg4N2xEc3JPOUJjZkhSTm10U1U3NlJZdk5OQTFORXZsaERJRkEwSHJ0Y3VlTmFKWjljVHgzalkxdDM3Mmkxb2NPNmNDTlJoakVNTmF1VGFrRFFwR2lLUXBLMUpTSXc?oc=5"
         }
       ]
     },
