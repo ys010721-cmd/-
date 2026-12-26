@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 20:23:45",
+  "updated_at": "2026-12-26 20:57:40",
   "trends": [
     {
       "id": 1,
@@ -28,7 +28,7 @@
     },
     {
       "id": 2,
-      "keyword": "hull vs liverp",
+      "keyword": "미오탱",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=hull%20vs%20liverpool"
+          "url": "https://www.google.com/search?q=%EB%AF%B8%EC%98%A4%ED%83%B1"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "hull vs liverpool",
+          "title": "미오탱",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=hull%20vs%20liverpool"
+          "url": "https://www.google.com/search?q=%EB%AF%B8%EC%98%A4%ED%83%B1"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "미오탱",
+      "keyword": "hull vs liverp",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,16 +63,16 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%AF%B8%EC%98%A4%ED%83%B1"
+          "url": "https://www.google.com/search?q=hull%20vs%20liverpool"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "미오탱",
+          "title": "hull vs liverpool",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%AF%B8%EC%98%A4%ED%83%B1"
+          "url": "https://www.google.com/search?q=hull%20vs%20liverpool"
         }
       ]
     },
@@ -278,7 +278,7 @@
     },
     {
       "id": 12,
-      "keyword": "최강 한파도 못 막은 청춘",
+      "keyword": "曺탄핵소추단, \"격려금·업",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWUNFU3ktNFhNRnhzZXBnMmtQRVNJUHBRVlV1d1oydkR0Y3g0ZEdXbWRVUUJ4cjc2QTF1OEU0TDRYT1VMQ2NGdEc5N3Rib1k2OFdoaWlleE9mVnlkb3VXTk45U0VWUl9WeDdHdl9hYWdleUM4LXlibmlYV0xqZnppbjRfdFJvRmR4U0ZxVXUyVXk?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOVVpZnQzblU1N3NySGtzMlR6dUR3eFVDV3dwWVZBWEU5ci1kSzV0ZDl1dzc5VHQyWnJJTC1VR0NjRDRzSktTWnFaTUtPOUJOV2d5c0lsYzY4QWZRTlF1MVJ3SDZvV0JST3M0TXg2X0NFdHFKdmRBMFBCeGNDRkdDaDduU2s4QQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "최강 한파도 못 막은 청춘의 분노... 동국대생들 ‘曺탄핵 규탄’ 결의",
+          "title": "曺탄핵소추단, \"격려금·업추비 위법\" 사실조회 등 24건 헌재에 신청",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWUNFU3ktNFhNRnhzZXBnMmtQRVNJUHBRVlV1d1oydkR0Y3g0ZEdXbWRVUUJ4cjc2QTF1OEU0TDRYT1VMQ2NGdEc5N3Rib1k2OFdoaWlleE9mVnlkb3VXTk45U0VWUl9WeDdHdl9hYWdleUM4LXlibmlYV0xqZnppbjRfdFJvRmR4U0ZxVXUyVXk?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOVVpZnQzblU1N3NySGtzMlR6dUR3eFVDV3dwWVZBWEU5ci1kSzV0ZDl1dzc5VHQyWnJJTC1VR0NjRDRzSktTWnFaTUtPOUJOV2d5c0lsYzY4QWZRTlF1MVJ3SDZvV0JST3M0TXg2X0NFdHFKdmRBMFBCeGNDRkdDaDduU2s4QQ?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "조희대 탄핵 소추단 “비싼",
+      "keyword": "최강 한파도 못 막은 청춘",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1icWFvZWg4N2xEc3JPOUJjZkhSTm10U1U3NlJZdk5OQTFORXZsaERJRkEwSHJ0Y3VlTmFKWjljVHgzalkxdDM3Mmkxb2NPNmNDTlJoakVNTmF1VGFrRFFwR2lLUXBLMUpTSXc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWUNFU3ktNFhNRnhzZXBnMmtQRVNJUHBRVlV1d1oydkR0Y3g0ZEdXbWRVUUJ4cjc2QTF1OEU0TDRYT1VMQ2NGdEc5N3Rib1k2OFdoaWlleE9mVnlkb3VXTk45U0VWUl9WeDdHdl9hYWdleUM4LXlibmlYV0xqZnppbjRfdFJvRmR4U0ZxVXUyVXk?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "조희대 탄핵 소추단 “비싼 음식값 감추려 참석자 부풀려…업추비 30배↑”",
+          "title": "최강 한파도 못 막은 청춘의 분노... 동국대생들 ‘曺탄핵 규탄’ 결의",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1icWFvZWg4N2xEc3JPOUJjZkhSTm10U1U3NlJZdk5OQTFORXZsaERJRkEwSHJ0Y3VlTmFKWjljVHgzalkxdDM3Mmkxb2NPNmNDTlJoakVNTmF1VGFrRFFwR2lLUXBLMUpTSXc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWUNFU3ktNFhNRnhzZXBnMmtQRVNJUHBRVlV1d1oydkR0Y3g0ZEdXbWRVUUJ4cjc2QTF1OEU0TDRYT1VMQ2NGdEc5N3Rib1k2OFdoaWlleE9mVnlkb3VXTk45U0VWUl9WeDdHdl9hYWdleUM4LXlibmlYV0xqZnppbjRfdFJvRmR4U0ZxVXUyVXk?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "러시아, 성탄절 휴전 종료",
+      "keyword": "장흥군, 성탄절 화재로 삼",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,16 +338,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE43RV85dHQ5Q3M4TkQySWFPZ0JVMUV3U0Z5YVpiYWV3cWppSl9RUDRXQ1VNSmNYcjhEME1hUVFTUzlJR2NXa01kOXVEdGVtOThk0gFTQVVfeXFMUFFjMENoczlWaVVlaVpjdDNuMnM5cW5qT1F6ZVl2S2RPRmdUYjRudlBicmEtTXBLcHpicURENnBsclVmTGlkcm5rUlBlWXlFa2pYd3c?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3NXd2UnFlRW1SUm9OazBKR0M3MGdZbzJ2WUFJcFBfUy1ZMkVJOFBudlptM2tlbGRXcnhWcTIwY2lkSVR0eEVGUWVvOFlqcnFtZEtXeGotNi1zZ9IBX0FVX3lxTE1KcTBYZ1dubmx1VjJ5YjlWYldBS1BYeUp4SjRGWTFSdGNtVTlWNFJWTmM0OTFSSmlLczRtQUVKdFJ1U01TQWthX2xOY25qeDdJV1lWSXJQWUJKVkNraDYw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "러시아, 성탄절 휴전 종료 직후 우크라이나 공습 재개",
+          "title": "장흥군, 성탄절 화재로 삼남매 잃은 부모에 생계비·주거 지원",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE43RV85dHQ5Q3M4TkQySWFPZ0JVMUV3U0Z5YVpiYWV3cWppSl9RUDRXQ1VNSmNYcjhEME1hUVFTUzlJR2NXa01kOXVEdGVtOThk0gFTQVVfeXFMUFFjMENoczlWaVVlaVpjdDNuMnM5cW5qT1F6ZVl2S2RPRmdUYjRudlBicmEtTXBLcHpicURENnBsclVmTGlkcm5rUlBlWXlFa2pYd3c?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3NXd2UnFlRW1SUm9OazBKR0M3MGdZbzJ2WUFJcFBfUy1ZMkVJOFBudlptM2tlbGRXcnhWcTIwY2lkSVR0eEVGUWVvOFlqcnFtZEtXeGotNi1zZ9IBX0FVX3lxTE1KcTBYZ1dubmx1VjJ5YjlWYldBS1BYeUp4SjRGWTFSdGNtVTlWNFJWTmM0OTFSSmlLczRtQUVKdFJ1U01TQWthX2xOY25qeDdJV1lWSXJQWUJKVkNraDYw?oc=5"
         }
       ]
     },
