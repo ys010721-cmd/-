@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-26 23:20:01",
+  "updated_at": "2026-12-26 23:50:04",
   "trends": [
     {
       "id": 1,
-      "keyword": "天気",
+      "keyword": "xrp 레저",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%E5%A4%A9%E6%B0%97"
+          "url": "https://www.google.com/search?q=xrp%20%EB%A0%88%EC%A0%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "天気",
+          "title": "xrp 레저",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%E5%A4%A9%E6%B0%97"
+          "url": "https://www.google.com/search?q=xrp%20%EB%A0%88%EC%A0%80"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "예금",
+      "keyword": "증여",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%98%88%EA%B8%88"
+          "url": "https://www.google.com/search?q=%EC%A6%9D%EC%97%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "예금",
+          "title": "증여",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%98%88%EA%B8%88"
+          "url": "https://www.google.com/search?q=%EC%A6%9D%EC%97%AC"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "김영철",
+      "keyword": "天气",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%98%81%EC%B2%A0"
+          "url": "https://www.google.com/search?q=%E5%A4%A9%E6%B0%94"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "김영철",
+          "title": "天气",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%98%81%EC%B2%A0"
+          "url": "https://www.google.com/search?q=%E5%A4%A9%E6%B0%94"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "นิวคาสเซิล พบ ",
+      "keyword": "天気",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%E0%B8%99%E0%B8%B4%E0%B8%A7%E0%B8%84%E0%B8%B2%E0%B8%AA%E0%B9%80%E0%B8%8B%E0%B8%B4%E0%B8%A5%20%E0%B8%9E%E0%B8%9A%20%E0%B9%81%E0%B8%A1%E0%B8%99%E0%B8%8B%E0%B8%B4%E0%B8%95%E0%B8%B5"
+          "url": "https://www.google.com/search?q=%E5%A4%A9%E6%B0%97"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "นิวคาสเซิล พบ แมนซิตี",
+          "title": "天気",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%E0%B8%99%E0%B8%B4%E0%B8%A7%E0%B8%84%E0%B8%B2%E0%B8%AA%E0%B9%80%E0%B8%8B%E0%B8%B4%E0%B8%A5%20%E0%B8%9E%E0%B8%9A%20%E0%B9%81%E0%B8%A1%E0%B8%99%E0%B8%8B%E0%B8%B4%E0%B8%95%E0%B8%B5"
+          "url": "https://www.google.com/search?q=%E5%A4%A9%E6%B0%97"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "newcastle đấu ",
+      "keyword": "예금",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=newcastle%20%C4%91%E1%BA%A5u%20v%E1%BB%9Bi%20man%20city"
+          "url": "https://www.google.com/search?q=%EC%98%88%EA%B8%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "newcastle đấu với man city",
+          "title": "예금",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=newcastle%20%C4%91%E1%BA%A5u%20v%E1%BB%9Bi%20man%20city"
+          "url": "https://www.google.com/search?q=%EC%98%88%EA%B8%88"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "인도",
+      "keyword": "김영철",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%9D%B8%EB%8F%84"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%98%81%EC%B2%A0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "인도",
+          "title": "김영철",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%9D%B8%EB%8F%84"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%98%81%EC%B2%A0"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "배우",
+      "keyword": "นิวคาสเซิล พบ ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%B0%B0%EC%9A%B0"
+          "url": "https://www.google.com/search?q=%E0%B8%99%E0%B8%B4%E0%B8%A7%E0%B8%84%E0%B8%B2%E0%B8%AA%E0%B9%80%E0%B8%8B%E0%B8%B4%E0%B8%A5%20%E0%B8%9E%E0%B8%9A%20%E0%B9%81%E0%B8%A1%E0%B8%99%E0%B8%8B%E0%B8%B4%E0%B8%95%E0%B8%B5"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "배우",
+          "title": "นิวคาสเซิล พบ แมนซิตี",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%B0%B0%EC%9A%B0"
+          "url": "https://www.google.com/search?q=%E0%B8%99%E0%B8%B4%E0%B8%A7%E0%B8%84%E0%B8%B2%E0%B8%AA%E0%B9%80%E0%B8%8B%E0%B8%B4%E0%B8%A5%20%E0%B8%9E%E0%B8%9A%20%E0%B9%81%E0%B8%A1%E0%B8%99%E0%B8%8B%E0%B8%B4%E0%B8%95%E0%B8%B5"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "대구신문",
+      "keyword": "newcastle đấu ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B5%AC%EC%8B%A0%EB%AC%B8"
+          "url": "https://www.google.com/search?q=newcastle%20%C4%91%E1%BA%A5u%20v%E1%BB%9Bi%20man%20city"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "대구신문",
+          "title": "newcastle đấu với man city",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B5%AC%EC%8B%A0%EB%AC%B8"
+          "url": "https://www.google.com/search?q=newcastle%20%C4%91%E1%BA%A5u%20v%E1%BB%9Bi%20man%20city"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "맨체스터 유나이티드 fc",
+      "keyword": "인도",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%A7%A8%EC%B2%B4%EC%8A%A4%ED%84%B0%20%EC%9C%A0%EB%82%98%EC%9D%B4%ED%8B%B0%EB%93%9C%20fc"
+          "url": "https://www.google.com/search?q=%EC%9D%B8%EB%8F%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "맨체스터 유나이티드 fc",
+          "title": "인도",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%A7%A8%EC%B2%B4%EC%8A%A4%ED%84%B0%20%EC%9C%A0%EB%82%98%EC%9D%B4%ED%8B%B0%EB%93%9C%20fc"
+          "url": "https://www.google.com/search?q=%EC%9D%B8%EB%8F%84"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "김종국",
+      "keyword": "배우",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%A2%85%EA%B5%AD"
+          "url": "https://www.google.com/search?q=%EB%B0%B0%EC%9A%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "김종국",
+          "title": "배우",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%A2%85%EA%B5%AD"
+          "url": "https://www.google.com/search?q=%EB%B0%B0%EC%9A%B0"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "이 대통령, 한은 이전 반",
+      "keyword": "영하 16도 한파에 곳곳 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Gb1UyUzJDLURYU25xSTRvWGozaS1Lb04wY2ZTRHVQZXUybDQ3dHhaZlpWaDFmVTl6eGY5aUJUMTltRTd0U3lTTWpWQ1ZJb2diSzUxbV9IUTdvcjN4Rk5Db1A5aDVRUHFRRVhv?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zZFJvS3JzV0ZTM0NSU2JzX3pTQUdZUDdtYjJlT3hFb29ZQW9aU3plRUhjYzN1MVp5dkJYcnpoUE5BZUh0V3NQN2I1MlpuLTE3VXZ6UVp6czZoa1N2Z1dHRDBZS1JiOGRvLTZwVnB1Y0hLUQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "이 대통령, 한은 이전 반발 속 “비난하고 반발해도 해야 할 일 꼭 해내야”",
+          "title": "영하 16도 한파에 곳곳 눈·비… 오후부터 수도권 최대 7㎝ 눈",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Gb1UyUzJDLURYU25xSTRvWGozaS1Lb04wY2ZTRHVQZXUybDQ3dHhaZlpWaDFmVTl6eGY5aUJUMTltRTd0U3lTTWpWQ1ZJb2diSzUxbV9IUTdvcjN4Rk5Db1A5aDVRUHFRRVhv?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zZFJvS3JzV0ZTM0NSU2JzX3pTQUdZUDdtYjJlT3hFb29ZQW9aU3plRUhjYzN1MVp5dkJYcnpoUE5BZUh0V3NQN2I1MlpuLTE3VXZ6UVp6czZoa1N2Z1dHRDBZS1JiOGRvLTZwVnB1Y0hLUQ?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "올해 마지막 일요일 오후,",
+      "keyword": "이 대통령, 한은 이전 반",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,16 +288,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNHRGaXFUOFJSaWZoWllSckRyTzI1clZqcmVzUFBqcXJOdjN6b3pPUzZGUnIwZDJFVkJnWlFSa3EyMHJpUlJCeWRtUWt0Mnk0M2Y0MENrNmN1akI0bHVlVm9DZkJKWGgtYlFGQlZBZUtKV0lUMVNTUjUyVE5HTDB2eGNB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Gb1UyUzJDLURYU25xSTRvWGozaS1Lb04wY2ZTRHVQZXUybDQ3dHhaZlpWaDFmVTl6eGY5aUJUMTltRTd0U3lTTWpWQ1ZJb2diSzUxbV9IUTdvcjN4Rk5Db1A5aDVRUHFRRVhv?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "올해 마지막 일요일 오후, 눈 내려요…아침 최저 영하 16도",
+          "title": "이 대통령, 한은 이전 반발 속 “비난하고 반발해도 해야 할 일 꼭 해내야”",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNHRGaXFUOFJSaWZoWllSckRyTzI1clZqcmVzUFBqcXJOdjN6b3pPUzZGUnIwZDJFVkJnWlFSa3EyMHJpUlJCeWRtUWt0Mnk0M2Y0MENrNmN1akI0bHVlVm9DZkJKWGgtYlFGQlZBZUtKV0lUMVNTUjUyVE5HTDB2eGNB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Gb1UyUzJDLURYU25xSTRvWGozaS1Lb04wY2ZTRHVQZXUybDQ3dHhaZlpWaDFmVTl6eGY5aUJUMTltRTd0U3lTTWpWQ1ZJb2diSzUxbV9IUTdvcjN4Rk5Db1A5aDVRUHFRRVhv?oc=5"
         }
       ]
     },
@@ -328,7 +328,7 @@
     },
     {
       "id": 14,
-      "keyword": "장흥군, 성탄절 화재로 삼",
+      "keyword": "성탄절 연휴 전남광주 최대",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3NXd2UnFlRW1SUm9OazBKR0M3MGdZbzJ2WUFJcFBfUy1ZMkVJOFBudlptM2tlbGRXcnhWcTIwY2lkSVR0eEVGUWVvOFlqcnFtZEtXeGotNi1zZ9IBX0FVX3lxTE1KcTBYZ1dubmx1VjJ5YjlWYldBS1BYeUp4SjRGWTFSdGNtVTlWNFJWTmM0OTFSSmlLczRtQUVKdFJ1U01TQWthX2xOY25qeDdJV1lWSXJQWUJKVkNraDYw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9IXzZ3Mi10RmlfYWZ6SjlRUzU4TTJ4ek9MaVpqSkJITjBlQ05WMzVKMXNUQkJhMi02U3UxdjlSTW9WbUVuNmo1d09UVXA4OG1jS0k3ZHJHd2RjVHBWdURfb184RmQ3Z0E?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "장흥군, 성탄절 화재로 삼남매 잃은 부모에 생계비·주거 지원",
+          "title": "성탄절 연휴 전남광주 최대 31㎝ 폭설…곳곳서 눈길 사고",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3NXd2UnFlRW1SUm9OazBKR0M3MGdZbzJ2WUFJcFBfUy1ZMkVJOFBudlptM2tlbGRXcnhWcTIwY2lkSVR0eEVGUWVvOFlqcnFtZEtXeGotNi1zZ9IBX0FVX3lxTE1KcTBYZ1dubmx1VjJ5YjlWYldBS1BYeUp4SjRGWTFSdGNtVTlWNFJWTmM0OTFSSmlLczRtQUVKdFJ1U01TQWthX2xOY25qeDdJV1lWSXJQWUJKVkNraDYw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9IXzZ3Mi10RmlfYWZ6SjlRUzU4TTJ4ek9MaVpqSkJITjBlQ05WMzVKMXNUQkJhMi02U3UxdjlSTW9WbUVuNmo1d09UVXA4OG1jS0k3ZHJHd2RjVHBWdURfb184RmQ3Z0E?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "주유엔 미 대사 \"쿠바 정",
+      "keyword": "조희대 탄핵 소추단 “비싼",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5xT0xFQXVONXZPcWJldElwclk2SHFkcWxFci1hSHk4NVRZb2RSS002TWUwV1VFRVlSdUZMcmE2UnhPVllCZVZiNDlmOTJTenNRZUwtOGJCTUd1WVlJM1RGcjdjT1REOFhuazlYWEtTZ3ROWWJwemfSAXZBVV95cUxPTFFOamx5ZzY3aFNzQXV4cnJpX1BwQXV3ZnVTWWZTWmlFT3V4cDdFaTViQWVXblRQaGJBRzV1SmhMMUZGcHFUYjJkNXJWaVMtZ2Y1TmlSamFacWhHMllqZzRmRXhlSWRtdkxleFZKT2RXRlZNd3d3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1icWFvZWg4N2xEc3JPOUJjZkhSTm10U1U3NlJZdk5OQTFORXZsaERJRkEwSHJ0Y3VlTmFKWjljVHgzalkxdDM3Mmkxb2NPNmNDTlJoakVNTmF1VGFrRFFwR2lLUXBLMUpTSXc?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "주유엔 미 대사 \"쿠바 정권 고립돼‥존립 기반 붕괴\"",
+          "title": "조희대 탄핵 소추단 “비싼 음식값 감추려 참석자 부풀려…업추비 30배↑”",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5xT0xFQXVONXZPcWJldElwclk2SHFkcWxFci1hSHk4NVRZb2RSS002TWUwV1VFRVlSdUZMcmE2UnhPVllCZVZiNDlmOTJTenNRZUwtOGJCTUd1WVlJM1RGcjdjT1REOFhuazlYWEtTZ3ROWWJwemfSAXZBVV95cUxPTFFOamx5ZzY3aFNzQXV4cnJpX1BwQXV3ZnVTWWZTWmlFT3V4cDdFaTViQWVXblRQaGJBRzV1SmhMMUZGcHFUYjJkNXJWaVMtZ2Y1TmlSamFacWhHMllqZzRmRXhlSWRtdkxleFZKT2RXRlZNd3d3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1icWFvZWg4N2xEc3JPOUJjZkhSTm10U1U3NlJZdk5OQTFORXZsaERJRkEwSHJ0Y3VlTmFKWjljVHgzalkxdDM3Mmkxb2NPNmNDTlJoakVNTmF1VGFrRFFwR2lLUXBLMUpTSXc?oc=5"
         }
       ]
     }
