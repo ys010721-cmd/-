@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-26 04:28:35",
+  "updated_at": "2026-12-26 05:11:48",
   "trends": [
     {
       "id": 1,
-      "keyword": "류근",
+      "keyword": "박재현",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%A5%98%EA%B7%BC"
+          "url": "https://www.google.com/search?q=%EB%B0%95%EC%9E%AC%ED%98%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "류근",
+          "title": "박재현",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%A5%98%EA%B7%BC"
+          "url": "https://www.google.com/search?q=%EB%B0%95%EC%9E%AC%ED%98%84"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "протест",
+      "keyword": "브래드 피트",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%D0%BF%D1%80%D0%BE%D1%82%D0%B5%D1%81%D1%82"
+          "url": "https://www.google.com/search?q=%EB%B8%8C%EB%9E%98%EB%93%9C%20%ED%94%BC%ED%8A%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "протест",
+          "title": "브래드 피트",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%D0%BF%D1%80%D0%BE%D1%82%D0%B5%D1%81%D1%82"
+          "url": "https://www.google.com/search?q=%EB%B8%8C%EB%9E%98%EB%93%9C%20%ED%94%BC%ED%8A%B8"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "재건축",
+      "keyword": "페드로 파스칼",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%9E%AC%EA%B1%B4%EC%B6%95"
+          "url": "https://www.google.com/search?q=%ED%8E%98%EB%93%9C%EB%A1%9C%20%ED%8C%8C%EC%8A%A4%EC%B9%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "재건축",
+          "title": "페드로 파스칼",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%9E%AC%EA%B1%B4%EC%B6%95"
+          "url": "https://www.google.com/search?q=%ED%8E%98%EB%93%9C%EB%A1%9C%20%ED%8C%8C%EC%8A%A4%EC%B9%BC"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "하정우",
+      "keyword": "류근",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%ED%95%98%EC%A0%95%EC%9A%B0"
+          "url": "https://www.google.com/search?q=%EB%A5%98%EA%B7%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "하정우",
+          "title": "류근",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%ED%95%98%EC%A0%95%EC%9A%B0"
+          "url": "https://www.google.com/search?q=%EB%A5%98%EA%B7%BC"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "총학생회",
+      "keyword": "протест",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%B4%9D%ED%95%99%EC%83%9D%ED%9A%8C"
+          "url": "https://www.google.com/search?q=%D0%BF%D1%80%D0%BE%D1%82%D0%B5%D1%81%D1%82"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "총학생회",
+          "title": "протест",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%B4%9D%ED%95%99%EC%83%9D%ED%9A%8C"
+          "url": "https://www.google.com/search?q=%D0%BF%D1%80%D0%BE%D1%82%D0%B5%D1%81%D1%82"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "유승민",
+      "keyword": "재건축",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%9C%A0%EC%8A%B9%EB%AF%BC"
+          "url": "https://www.google.com/search?q=%EC%9E%AC%EA%B1%B4%EC%B6%95"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "유승민",
+          "title": "재건축",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%9C%A0%EC%8A%B9%EB%AF%BC"
+          "url": "https://www.google.com/search?q=%EC%9E%AC%EA%B1%B4%EC%B6%95"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "미국 이민세관단속국",
+      "keyword": "하정우",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%AF%B8%EA%B5%AD%20%EC%9D%B4%EB%AF%BC%EC%84%B8%EA%B4%80%EB%8B%A8%EC%86%8D%EA%B5%AD"
+          "url": "https://www.google.com/search?q=%ED%95%98%EC%A0%95%EC%9A%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "미국 이민세관단속국",
+          "title": "하정우",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%AF%B8%EA%B5%AD%20%EC%9D%B4%EB%AF%BC%EC%84%B8%EA%B4%80%EB%8B%A8%EC%86%8D%EA%B5%AD"
+          "url": "https://www.google.com/search?q=%ED%95%98%EC%A0%95%EC%9A%B0"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "충북혁신도시",
+      "keyword": "총학생회",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%B6%A9%EB%B6%81%ED%98%81%EC%8B%A0%EB%8F%84%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EC%B4%9D%ED%95%99%EC%83%9D%ED%9A%8C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "충북혁신도시",
+          "title": "총학생회",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%B6%A9%EB%B6%81%ED%98%81%EC%8B%A0%EB%8F%84%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EC%B4%9D%ED%95%99%EC%83%9D%ED%9A%8C"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "aus vs nz",
+      "keyword": "australia vs n",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=aus%20vs%20nz"
+          "url": "https://www.google.com/search?q=australia%20vs%20new%20zealand"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "aus vs nz",
+          "title": "australia vs new zealand",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=aus%20vs%20nz"
+          "url": "https://www.google.com/search?q=australia%20vs%20new%20zealand"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "김송",
+      "keyword": "유승민",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%86%A1"
+          "url": "https://www.google.com/search?q=%EC%9C%A0%EC%8A%B9%EB%AF%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "김송",
+          "title": "유승민",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%86%A1"
+          "url": "https://www.google.com/search?q=%EC%9C%A0%EC%8A%B9%EB%AF%BC"
         }
       ]
     },
@@ -278,7 +278,7 @@
     },
     {
       "id": 12,
-      "keyword": "“아이들 웃음소리 들리는 ",
+      "keyword": "이 대통령 \"핵잠 건조절차",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,16 +288,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE04U3hIS1ZzLTZOS0hjekVMaDd1VUhOUWwxMGJoVFN0Z2llbUFTTEc4RWFQQlh6aEdSQTVhdlZHM1RRM1ZhMDI4YVU3aGpvTVpjVnJ4d0tNV1VfQdIBX0FVX3lxTE0xY21iOXU4OGdIblV1Tmw1Nnh4Wk5YZVI5czFnVUJ2MEphOWdiNTJtWFdhNjluZHBHa2VrS0tUUlF2X0l6QXFrcERQVmhQV1pySXpscmVHSFB1RzBhZ0Uw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5tQ0dlendfMWItazJicEEyVkhFQThfakNRZm40MXFaRWFzYVRzNmRDTW1TenRqWDJkSU9mZ0FfN3dfSUI0Q0stMzdJY3NaeWlTVWlLOEZiYWlSUi1HRmQ2bUxjUkF5bnQ0aEZHM3lNX0R5anRVVUdQeUFR0gF6QVVfeXFMT0FHNnlfSXY1d0R3aFdzRDM3MmJQR0I3Mkw4TGp2eVhmQnlCczVUdTN6d1BXVFVQLTJHVlZMNGpnajJPTldMbWI5UVBDMzZmcFhZUF9SaklKZFhKeC1EejRQZzVpYUhQWXE3dzFMNnV3QUFsZEFiQ1lDbHc?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "“아이들 웃음소리 들리는 건 저 집뿐이었는데”…장흥 세 남매 화재 합동감식",
+          "title": "이 대통령 \"핵잠 건조절차 이미 시작‥핵연료 도입 협의 중\"",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE04U3hIS1ZzLTZOS0hjekVMaDd1VUhOUWwxMGJoVFN0Z2llbUFTTEc4RWFQQlh6aEdSQTVhdlZHM1RRM1ZhMDI4YVU3aGpvTVpjVnJ4d0tNV1VfQdIBX0FVX3lxTE0xY21iOXU4OGdIblV1Tmw1Nnh4Wk5YZVI5czFnVUJ2MEphOWdiNTJtWFdhNjluZHBHa2VrS0tUUlF2X0l6QXFrcERQVmhQV1pySXpscmVHSFB1RzBhZ0Uw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5tQ0dlendfMWItazJicEEyVkhFQThfakNRZm40MXFaRWFzYVRzNmRDTW1TenRqWDJkSU9mZ0FfN3dfSUI0Q0stMzdJY3NaeWlTVWlLOEZiYWlSUi1HRmQ2bUxjUkF5bnQ0aEZHM3lNX0R5anRVVUdQeUFR0gF6QVVfeXFMT0FHNnlfSXY1d0R3aFdzRDM3MmJQR0I3Mkw4TGp2eVhmQnlCczVUdTN6d1BXVFVQLTJHVlZMNGpnajJPTldMbWI5UVBDMzZmcFhZUF9SaklKZFhKeC1EejRQZzVpYUhQWXE3dzFMNnV3QUFsZEFiQ1lDbHc?oc=5"
         }
       ]
     },
@@ -328,7 +328,7 @@
     },
     {
       "id": 14,
-      "keyword": "이 대통령 \"핵잠 건조절차",
+      "keyword": "말 한마디에도 밤잠 설치더",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5tQ0dlendfMWItazJicEEyVkhFQThfakNRZm40MXFaRWFzYVRzNmRDTW1TenRqWDJkSU9mZ0FfN3dfSUI0Q0stMzdJY3NaeWlTVWlLOEZiYWlSUi1HRmQ2bUxjUkF5bnQ0aEZHM3lNX0R5anRVVUdQeUFR0gF6QVVfeXFMT0FHNnlfSXY1d0R3aFdzRDM3MmJQR0I3Mkw4TGp2eVhmQnlCczVUdTN6d1BXVFVQLTJHVlZMNGpnajJPTldMbWI5UVBDMzZmcFhZUF9SaklKZFhKeC1EejRQZzVpYUhQWXE3dzFMNnV3QUFsZEFiQ1lDbHc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oLTNpX2VNQzZBV202VG9CVi1fMjh4elRUdlZFVFJVWUh5enBoYUtVeUxaMXItV20zQ2UyTHhWRHpQS3pLY0NEVlc3THpLeFo1NzFZTWRFbXp3Zw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "이 대통령 \"핵잠 건조절차 이미 시작‥핵연료 도입 협의 중\"",
+          "title": "말 한마디에도 밤잠 설치더니…삭발한 '한은맨' 국회 뒤집나 [여의도는 지금]",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5tQ0dlendfMWItazJicEEyVkhFQThfakNRZm40MXFaRWFzYVRzNmRDTW1TenRqWDJkSU9mZ0FfN3dfSUI0Q0stMzdJY3NaeWlTVWlLOEZiYWlSUi1HRmQ2bUxjUkF5bnQ0aEZHM3lNX0R5anRVVUdQeUFR0gF6QVVfeXFMT0FHNnlfSXY1d0R3aFdzRDM3MmJQR0I3Mkw4TGp2eVhmQnlCczVUdTN6d1BXVFVQLTJHVlZMNGpnajJPTldMbWI5UVBDMzZmcFhZUF9SaklKZFhKeC1EejRQZzVpYUhQWXE3dzFMNnV3QUFsZEFiQ1lDbHc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oLTNpX2VNQzZBV202VG9CVi1fMjh4elRUdlZFVFJVWUh5enBoYUtVeUxaMXItV20zQ2UyTHhWRHpQS3pLY0NEVlc3THpLeFo1NzFZTWRFbXp3Zw?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "말 한마디에도 밤잠 설치더",
+      "keyword": "러시아, 크리스마스 휴전 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oLTNpX2VNQzZBV202VG9CVi1fMjh4elRUdlZFVFJVWUh5enBoYUtVeUxaMXItV20zQ2UyTHhWRHpQS3pLY0NEVlc3THpLeFo1NzFZTWRFbXp3Zw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1lRnVvM1J6WkQwamdwYWRHM2Fhb2lPeThpajRFM3F0MTlCcWJ1Rnk5QU9lcjNIQkQ1aXZGZmxlQkI1M3hhekNGcS1OS3ZwaTdub3pWc3NRRVZFN0JkTEHSAWNBVV95cUxPdmFJNmFJSVdMS0VfdmdFMzNmOHVaa1ppRzgzSmt6c3JKUXZDV0JxZWtvZ2F0RDhSRlJnaWlqbU5rU2NuS3pCdVN3MlY1Um9wQ3Y2VnV5U1UxODB4c0RqN2Q2OHM?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "말 한마디에도 밤잠 설치더니…삭발한 '한은맨' 국회 뒤집나 [여의도는 지금]",
+          "title": "러시아, 크리스마스 휴전 종료 후 우크라이나 키이우에 미사일 공격",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oLTNpX2VNQzZBV202VG9CVi1fMjh4elRUdlZFVFJVWUh5enBoYUtVeUxaMXItV20zQ2UyTHhWRHpQS3pLY0NEVlc3THpLeFo1NzFZTWRFbXp3Zw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1lRnVvM1J6WkQwamdwYWRHM2Fhb2lPeThpajRFM3F0MTlCcWJ1Rnk5QU9lcjNIQkQ1aXZGZmxlQkI1M3hhekNGcS1OS3ZwaTdub3pWc3NRRVZFN0JkTEHSAWNBVV95cUxPdmFJNmFJSVdMS0VfdmdFMzNmOHVaa1ppRzgzSmt6c3JKUXZDV0JxZWtvZ2F0RDhSRlJnaWlqbU5rU2NuS3pCdVN3MlY1Um9wQ3Y2VnV5U1UxODB4c0RqN2Q2OHM?oc=5"
         }
       ]
     }
