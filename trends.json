@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-26 13:34:42",
+  "updated_at": "2026-12-26 14:10:35",
   "trends": [
     {
       "id": 1,
-      "keyword": "明天的天氣",
+      "keyword": "แอสตันวิลลา พบ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%E6%98%8E%E5%A4%A9%E7%9A%84%E5%A4%A9%E6%B0%A3"
+          "url": "https://www.google.com/search?q=%E0%B9%81%E0%B8%AD%E0%B8%AA%E0%B8%95%E0%B8%B1%E0%B8%99%E0%B8%A7%E0%B8%B4%E0%B8%A5%E0%B8%A5%E0%B8%B2%20%E0%B8%9E%E0%B8%9A%20%E0%B8%A5%E0%B8%B5%E0%B8%94%E0%B8%AA%E0%B9%8C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "明天的天氣",
+          "title": "แอสตันวิลลา พบ ลีดส์",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%E6%98%8E%E5%A4%A9%E7%9A%84%E5%A4%A9%E6%B0%A3"
+          "url": "https://www.google.com/search?q=%E0%B9%81%E0%B8%AD%E0%B8%AA%E0%B8%95%E0%B8%B1%E0%B8%99%E0%B8%A7%E0%B8%B4%E0%B8%A5%E0%B8%A5%E0%B8%B2%20%E0%B8%9E%E0%B8%9A%20%E0%B8%A5%E0%B8%B5%E0%B8%94%E0%B8%AA%E0%B9%8C"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "로또1256",
+      "keyword": "승무원",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%A1%9C%EB%98%901256"
+          "url": "https://www.google.com/search?q=%EC%8A%B9%EB%AC%B4%EC%9B%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "로또1256",
+          "title": "승무원",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%A1%9C%EB%98%901256"
+          "url": "https://www.google.com/search?q=%EC%8A%B9%EB%AC%B4%EC%9B%90"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "면세점",
+      "keyword": "明天的天氣",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%A9%B4%EC%84%B8%EC%A0%90"
+          "url": "https://www.google.com/search?q=%E6%98%8E%E5%A4%A9%E7%9A%84%E5%A4%A9%E6%B0%A3"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "면세점",
+          "title": "明天的天氣",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%A9%B4%EC%84%B8%EC%A0%90"
+          "url": "https://www.google.com/search?q=%E6%98%8E%E5%A4%A9%E7%9A%84%E5%A4%A9%E6%B0%A3"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "aston villa vs",
+      "keyword": "로또1256",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=aston%20villa%20vs%20leeds"
+          "url": "https://www.google.com/search?q=%EB%A1%9C%EB%98%901256"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "aston villa vs leeds",
+          "title": "로또1256",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=aston%20villa%20vs%20leeds"
+          "url": "https://www.google.com/search?q=%EB%A1%9C%EB%98%901256"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "사고",
+      "keyword": "면세점",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%82%AC%EA%B3%A0"
+          "url": "https://www.google.com/search?q=%EB%A9%B4%EC%84%B8%EC%A0%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "사고",
+          "title": "면세점",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%82%AC%EA%B3%A0"
+          "url": "https://www.google.com/search?q=%EB%A9%B4%EC%84%B8%EC%A0%90"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "한갱",
+      "keyword": "aston villa vs",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B0%B1"
+          "url": "https://www.google.com/search?q=aston%20villa%20vs%20leeds"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "한갱",
+          "title": "aston villa vs leeds",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B0%B1"
+          "url": "https://www.google.com/search?q=aston%20villa%20vs%20leeds"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "애스턴 빌라 대 리즈 유나",
+      "keyword": "사고",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%95%A0%EC%8A%A4%ED%84%B4%20%EB%B9%8C%EB%9D%BC%20%EB%8C%80%20%EB%A6%AC%EC%A6%88%20%EC%9C%A0%EB%82%98%EC%9D%B4%ED%8B%B0%EB%93%9C"
+          "url": "https://www.google.com/search?q=%EC%82%AC%EA%B3%A0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "애스턴 빌라 대 리즈 유나이티드",
+          "title": "사고",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%95%A0%EC%8A%A4%ED%84%B4%20%EB%B9%8C%EB%9D%BC%20%EB%8C%80%20%EB%A6%AC%EC%A6%88%20%EC%9C%A0%EB%82%98%EC%9D%B4%ED%8B%B0%EB%93%9C"
+          "url": "https://www.google.com/search?q=%EC%82%AC%EA%B3%A0"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "천궁",
+      "keyword": "한갱",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%B2%9C%EA%B6%81"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B0%B1"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "천궁",
+          "title": "한갱",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%B2%9C%EA%B6%81"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B0%B1"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "weather tomorr",
+      "keyword": "애스턴 빌라 대 리즈 유나",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=weather%20tomorrow"
+          "url": "https://www.google.com/search?q=%EC%95%A0%EC%8A%A4%ED%84%B4%20%EB%B9%8C%EB%9D%BC%20%EB%8C%80%20%EB%A6%AC%EC%A6%88%20%EC%9C%A0%EB%82%98%EC%9D%B4%ED%8B%B0%EB%93%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "weather tomorrow",
+          "title": "애스턴 빌라 대 리즈 유나이티드",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=weather%20tomorrow"
+          "url": "https://www.google.com/search?q=%EC%95%A0%EC%8A%A4%ED%84%B4%20%EB%B9%8C%EB%9D%BC%20%EB%8C%80%20%EB%A6%AC%EC%A6%88%20%EC%9C%A0%EB%82%98%EC%9D%B4%ED%8B%B0%EB%93%9C"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "김원효",
+      "keyword": "천궁",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%9B%90%ED%9A%A8"
+          "url": "https://www.google.com/search?q=%EC%B2%9C%EA%B6%81"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "김원효",
+          "title": "천궁",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%9B%90%ED%9A%A8"
+          "url": "https://www.google.com/search?q=%EC%B2%9C%EA%B6%81"
         }
       ]
     },
@@ -278,7 +278,7 @@
     },
     {
       "id": 12,
-      "keyword": "연휴에도 동국대·DGIST",
+      "keyword": "장흥군, 성탄절 화재로 삼",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,16 +288,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBEUlBPZm5tLTFfSTBHdWJKXzRydnlXMWk5UmJ6N0Y5amVnUUtCbU00WFRjYXRfT214NTdUZUhnUVN6NW9nNk5tNmNfYk9JTUdhUHZpVWZUWnhYYWc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3NXd2UnFlRW1SUm9OazBKR0M3MGdZbzJ2WUFJcFBfUy1ZMkVJOFBudlptM2tlbGRXcnhWcTIwY2lkSVR0eEVGUWVvOFlqcnFtZEtXeGotNi1zZw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "연휴에도 동국대·DGIST서 ‘탄핵 규탄’ 학생총회…내일은 청소년 행진",
+          "title": "장흥군, 성탄절 화재로 삼남매 잃은 부모에 생계비·주거 지원",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBEUlBPZm5tLTFfSTBHdWJKXzRydnlXMWk5UmJ6N0Y5amVnUUtCbU00WFRjYXRfT214NTdUZUhnUVN6NW9nNk5tNmNfYk9JTUdhUHZpVWZUWnhYYWc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3NXd2UnFlRW1SUm9OazBKR0M3MGdZbzJ2WUFJcFBfUy1ZMkVJOFBudlptM2tlbGRXcnhWcTIwY2lkSVR0eEVGUWVvOFlqcnFtZEtXeGotNi1zZw?oc=5"
         }
       ]
     },
@@ -328,7 +328,7 @@
     },
     {
       "id": 14,
-      "keyword": "류근 “전남대생들, 선배·",
+      "keyword": "친여 시인 류근, 전남대생",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rcUZIQjFmSjVpRDlTR3VWNktFQm5rQVhIQnZvUkhPMk1aTTQ2RGFmUEh4QUJyUzk3UElCRGNkNERsc0JwM2tMd3pySE5rTFpNdDd4MWVTUFJEUdIBX0FVX3lxTE1SbW1XbHJ4UTFEQmdLTU56WXFDTkktbUVOTUtpT2NMVGZlaTNIZnR4NUlEV2JHTEEwNV94dGFfTmhSYm5sNmY3bENPbzZVNEhpVXNBTFhjV0hlSWZFaWpj?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeWU1VE5DUWNheTFMWGZYamItY1ZmeWl2d0daSTdpSExvN1FIQWhrSmlGTG9LNkw0aTVxeXRhcWh6Ulh4VWhvRWFWYjVHQnZpRF92UHdYVDlTU3pnSmpkaXUyQURSR19mYUY4ZTZaTFFGQzdOdDRXTDdhUGxKSEc3WVdmaWRxNHBTZUY2VDZZX3M4dmta?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "류근 “전남대생들, 선배·부모·형제 배신”…한동훈 “당신들이야말로 배신자”",
+          "title": "친여 시인 류근, 전남대생 비판... \"부모·형제 배신하고 잡범 조희대 지켜\"",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rcUZIQjFmSjVpRDlTR3VWNktFQm5rQVhIQnZvUkhPMk1aTTQ2RGFmUEh4QUJyUzk3UElCRGNkNERsc0JwM2tMd3pySE5rTFpNdDd4MWVTUFJEUdIBX0FVX3lxTE1SbW1XbHJ4UTFEQmdLTU56WXFDTkktbUVOTUtpT2NMVGZlaTNIZnR4NUlEV2JHTEEwNV94dGFfTmhSYm5sNmY3bENPbzZVNEhpVXNBTFhjV0hlSWZFaWpj?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeWU1VE5DUWNheTFMWGZYamItY1ZmeWl2d0daSTdpSExvN1FIQWhrSmlGTG9LNkw0aTVxeXRhcWh6Ulh4VWhvRWFWYjVHQnZpRF92UHdYVDlTU3pnSmpkaXUyQURSR19mYUY4ZTZaTFFGQzdOdDRXTDdhUGxKSEc3WVdmaWRxNHBTZUY2VDZZX3M4dmta?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "한동훈 \"李대통령이 탄핵 ",
+      "keyword": "이 대통령 ‘필리버스터 철",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeTlfMEFPdDNYWWNIQlloOWVJaWhWZ1otNkltMUxBRXp0cURUZ1I1Yy1Lc3hYUFZiUzlTS05EN1FSQzhBQllwZzZlYktLTl9POUwxVWgwMkRjY2Yzc0pTeGFncjR3THVIYnpLa2xiZjBBb0YwRDltN2FRZW1SLTI4THVTUGhOUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xcEtHcnlvbktoYVIyN3lfVHU3WWNPczdrZ2R4c0JFeHM2LXVxcE9CVDZhaUpDX3B6Yzl1bzdCTW9sMGF1eEhLWFViMDktdXhOeVlLbXNhYUJCd9IBX0FVX3lxTE5hNzkyNElZQW9HX3ZHRDhFTjZPbWNBMGhKU2dRd0JGWm1KRHlTX3Npd0xDZUJ5a2JHZFpzMkM3SXFaUGNEazNFRFk4YnVHSENRSm94TmpWME00UF9kbG5Z?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "한동훈 \"李대통령이 탄핵 취소 말해야… 이리 가면 끌려내려 올 것\"",
+          "title": "이 대통령 ‘필리버스터 철회’ 요청에 국민의힘 “대법원장 탄핵 입장부터 밝혀라”",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeTlfMEFPdDNYWWNIQlloOWVJaWhWZ1otNkltMUxBRXp0cURUZ1I1Yy1Lc3hYUFZiUzlTS05EN1FSQzhBQllwZzZlYktLTl9POUwxVWgwMkRjY2Yzc0pTeGFncjR3THVIYnpLa2xiZjBBb0YwRDltN2FRZW1SLTI4THVTUGhOUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xcEtHcnlvbktoYVIyN3lfVHU3WWNPczdrZ2R4c0JFeHM2LXVxcE9CVDZhaUpDX3B6Yzl1bzdCTW9sMGF1eEhLWFViMDktdXhOeVlLbXNhYUJCd9IBX0FVX3lxTE5hNzkyNElZQW9HX3ZHRDhFTjZPbWNBMGhKU2dRd0JGWm1KRHlTX3Npd0xDZUJ5a2JHZFpzMkM3SXFaUGNEazNFRFk4YnVHSENRSm94TmpWME00UF9kbG5Z?oc=5"
         }
       ]
     }
