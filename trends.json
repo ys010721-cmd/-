@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-26 00:28:53",
+  "updated_at": "2026-12-26 01:33:19",
   "trends": [
     {
       "id": 1,
-      "keyword": "오은영",
+      "keyword": "용인서울고속도로",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%98%A4%EC%9D%80%EC%98%81"
+          "url": "https://www.google.com/search?q=%EC%9A%A9%EC%9D%B8%EC%84%9C%EC%9A%B8%EA%B3%A0%EC%86%8D%EB%8F%84%EB%A1%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "오은영",
+          "title": "용인서울고속도로",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%98%A4%EC%9D%80%EC%98%81"
+          "url": "https://www.google.com/search?q=%EC%9A%A9%EC%9D%B8%EC%84%9C%EC%9A%B8%EA%B3%A0%EC%86%8D%EB%8F%84%EB%A1%9C"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "드라마",
+      "keyword": "정철원",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%93%9C%EB%9D%BC%EB%A7%88"
+          "url": "https://www.google.com/search?q=%EC%A0%95%EC%B2%A0%EC%9B%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "드라마",
+          "title": "정철원",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%93%9C%EB%9D%BC%EB%A7%88"
+          "url": "https://www.google.com/search?q=%EC%A0%95%EC%B2%A0%EC%9B%90"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "헌법",
+      "keyword": "김포시",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%ED%97%8C%EB%B2%95"
+          "url": "https://www.google.com/search?q=%EA%B9%80%ED%8F%AC%EC%8B%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "헌법",
+          "title": "김포시",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%ED%97%8C%EB%B2%95"
+          "url": "https://www.google.com/search?q=%EA%B9%80%ED%8F%AC%EC%8B%9C"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "루이바오",
+      "keyword": "음악회",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%A3%A8%EC%9D%B4%EB%B0%94%EC%98%A4"
+          "url": "https://www.google.com/search?q=%EC%9D%8C%EC%95%85%ED%9A%8C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "루이바오",
+          "title": "음악회",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%A3%A8%EC%9D%B4%EB%B0%94%EC%98%A4"
+          "url": "https://www.google.com/search?q=%EC%9D%8C%EC%95%85%ED%9A%8C"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "도널드 j. 트럼프",
+      "keyword": "야구",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%8F%84%EB%84%90%EB%93%9C%20j.%20%ED%8A%B8%EB%9F%BC%ED%94%84"
+          "url": "https://www.google.com/search?q=%EC%95%BC%EA%B5%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "도널드 j. 트럼프",
+          "title": "야구",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%8F%84%EB%84%90%EB%93%9C%20j.%20%ED%8A%B8%EB%9F%BC%ED%94%84"
+          "url": "https://www.google.com/search?q=%EC%95%BC%EA%B5%AC"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "안유진",
+      "keyword": "대한민국 축구 국가대표팀",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%95%88%EC%9C%A0%EC%A7%84"
+          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20%EC%B6%95%EA%B5%AC%20%EA%B5%AD%EA%B0%80%EB%8C%80%ED%91%9C%ED%8C%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "안유진",
+          "title": "대한민국 축구 국가대표팀",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%95%88%EC%9C%A0%EC%A7%84"
+          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20%EC%B6%95%EA%B5%AC%20%EA%B5%AD%EA%B0%80%EB%8C%80%ED%91%9C%ED%8C%80"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "매일경제신문",
+      "keyword": "대전광역시",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%A7%A4%EC%9D%BC%EA%B2%BD%EC%A0%9C%EC%8B%A0%EB%AC%B8"
+          "url": "https://www.google.com/search?q=%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "매일경제신문",
+          "title": "대전광역시",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%A7%A4%EC%9D%BC%EA%B2%BD%EC%A0%9C%EC%8B%A0%EB%AC%B8"
+          "url": "https://www.google.com/search?q=%EB%8C%80%EC%A0%84%EA%B4%91%EC%97%AD%EC%8B%9C"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "적금",
+      "keyword": "인공지능",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%A0%81%EA%B8%88"
+          "url": "https://www.google.com/search?q=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "적금",
+          "title": "인공지능",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%A0%81%EA%B8%88"
+          "url": "https://www.google.com/search?q=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "sk하이닉스",
+      "keyword": "신동엽",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=sk%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EC%8B%A0%EB%8F%99%EC%97%BD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "sk하이닉스",
+          "title": "신동엽",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=sk%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EC%8B%A0%EB%8F%99%EC%97%BD"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "육군",
+      "keyword": "오은영",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%9C%A1%EA%B5%B0"
+          "url": "https://www.google.com/search?q=%EC%98%A4%EC%9D%80%EC%98%81"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "육군",
+          "title": "오은영",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%9C%A1%EA%B5%B0"
+          "url": "https://www.google.com/search?q=%EC%98%A4%EC%9D%80%EC%98%81"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "고려대 이어 연세대 졸업생",
+      "keyword": "오늘 최저 기온 영하 15",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9DRUJrX1RiRloxRkpzaHNKLVdXaE5UQ1lZc2ZSajg4eVBkMUpmb0tjWTdiLWU4b0dfWTlKN2RibkFfOVdtS3FkZ3YxZnRUcm15VDloWjhVT2sxckpUUnB5dmMwSkZoT3FZNk5CMnplVzA5Zw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBnd2IwQXBmZ2JhY1FaUHI4NWYzMzB0M0JsT3dqdWM2ZGh0d0gxWkQ1azJ1bXNKbVUyRkxmYjlEV3Q4d0FQUGQ0YjlJSEdES3liTllTOWItUk5WYjJHUWRGOXNMeVRSZ3hnTHktcQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "고려대 이어 연세대 졸업생도 ‘조희대 탄핵 규탄’ 성명…879명 서명",
+          "title": "오늘 최저 기온 영하 15도… 충남·호남·제주엔 큰눈",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9DRUJrX1RiRloxRkpzaHNKLVdXaE5UQ1lZc2ZSajg4eVBkMUpmb0tjWTdiLWU4b0dfWTlKN2RibkFfOVdtS3FkZ3YxZnRUcm15VDloWjhVT2sxckpUUnB5dmMwSkZoT3FZNk5CMnplVzA5Zw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBnd2IwQXBmZ2JhY1FaUHI4NWYzMzB0M0JsT3dqdWM2ZGh0d0gxWkQ1azJ1bXNKbVUyRkxmYjlEV3Q4d0FQUGQ0YjlJSEdES3liTllTOWItUk5WYjJHUWRGOXNMeVRSZ3hnTHktcQ?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "주말 ‘북극 한파’ 온다.",
+      "keyword": "\"진리가 너희를 자유케 하",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,16 +288,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRElacWtyVmdYZzI1ZnBJeUdRdmpZTTVWME5wM1R3SGZrU0lySkt6VklrWGswWmFtaExBbE5GeWFuVHhDMmtaMGpSV3o1THJ6NFplT0doWnpvXzBlZ2JQN0s2bXpweHhyZmVURmFFSzdtbFZEZmpjV3hBa1pmNGJoN1pNeTNzd2NYY3g4WHZwNVBJaGt2Wk1v?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPa3VsRDhUX3lmc0QxX0RrNXJDVW8tNXZwUUJuMHBJWjJvLV9DcklNMVZMNHBPZVNBUGRfelY2cHRTZmFrX09pZFk3TEhxVHFZTTRCcDdSNEszSWg0WVJrTHd3QTkzbl8xeWVURzVPeDBmSjE4aHVMXzRDNWNFSTJmRnFiZkV5LXdxbS01alktQWY?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "주말 ‘북극 한파’ 온다... 서울 아침 영하 12도",
+          "title": "\"진리가 너희를 자유케 하리라\" 연세대 졸업생들, 대법원장 탄핵 규탄 성명",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRElacWtyVmdYZzI1ZnBJeUdRdmpZTTVWME5wM1R3SGZrU0lySkt6VklrWGswWmFtaExBbE5GeWFuVHhDMmtaMGpSV3o1THJ6NFplT0doWnpvXzBlZ2JQN0s2bXpweHhyZmVURmFFSzdtbFZEZmpjV3hBa1pmNGJoN1pNeTNzd2NYY3g4WHZwNVBJaGt2Wk1v?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPa3VsRDhUX3lmc0QxX0RrNXJDVW8tNXZwUUJuMHBJWjJvLV9DcklNMVZMNHBPZVNBUGRfelY2cHRTZmFrX09pZFk3TEhxVHFZTTRCcDdSNEszSWg0WVJrTHd3QTkzbl8xeWVURzVPeDBmSjE4aHVMXzRDNWNFSTJmRnFiZkV5LXdxbS01alktQWY?oc=5"
         }
       ]
     },
@@ -328,7 +328,7 @@
     },
     {
       "id": 14,
-      "keyword": "성탄절 화재로 숨진 장흥 ",
+      "keyword": "유엔, 올해 신규 대북 인",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Td25FbGxNT2Q3YTZhc0VubU1FZWs3Zk5CVFRLUDlUcjdoVTRBZXdSRG5lZVBqdGlHenl5TzI0U0hGVHc0UjVTanNUNEtDQnRzbF90YnNuMDhiejNud3B0Z2I3Z1AxeGVPOG00amN30gFzQVVfeXFMT0tZVkg3WGtwZnRPNTkwN2N2b1oxcVJtcVVtWjNxR0dJMkVFQV9sRkZkWFlDdlhlWlhDU1NkWmc3bEJDY0xIMTRwT09iRURLLWd6dHNzaEVLNHFkYURYNVN6NXZMR01sNEo4Q3hYamNpeFpFNA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTVpKcTRWRGoxd2cyb19VeHpYSHhVdXVTQ3dCYWlpaEo2dGpTREJQUjlCbklZWkZfZDl5b3Z2eW5pN0txdElKRng2MDdPV21GckI5eDJieFFEUFhhV0w1cDdpTmhLWUN2Z2N2Rm1XSzd2MVA4T3VaWnBBNEZadEhBQtIBgwFBVV95cUxQeW5LeV9YSWotV0szT3pTSlkzR0NWVS1xSUdKOTlreWQ3LXJ3bTV1cUxtMklFbEF2ZkRJdlJnTTVSb0g2cEpYUFlvcTFHYzZiMlJ6ZFJQeEhCRWtpT1pXaHRTd0o1ZzZnNHIydU51RGJfTFBWUlVHbnpfczJJNEJqcnB3RQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "성탄절 화재로 숨진 장흥 삼남매… 부모 장 보러 간 사이 장애인 가정 참변",
+          "title": "유엔, 올해 신규 대북 인도지원 제재 면제 10건 승인…작년의 '10배'",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Td25FbGxNT2Q3YTZhc0VubU1FZWs3Zk5CVFRLUDlUcjdoVTRBZXdSRG5lZVBqdGlHenl5TzI0U0hGVHc0UjVTanNUNEtDQnRzbF90YnNuMDhiejNud3B0Z2I3Z1AxeGVPOG00amN30gFzQVVfeXFMT0tZVkg3WGtwZnRPNTkwN2N2b1oxcVJtcVVtWjNxR0dJMkVFQV9sRkZkWFlDdlhlWlhDU1NkWmc3bEJDY0xIMTRwT09iRURLLWd6dHNzaEVLNHFkYURYNVN6NXZMR01sNEo4Q3hYamNpeFpFNA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTVpKcTRWRGoxd2cyb19VeHpYSHhVdXVTQ3dCYWlpaEo2dGpTREJQUjlCbklZWkZfZDl5b3Z2eW5pN0txdElKRng2MDdPV21GckI5eDJieFFEUFhhV0w1cDdpTmhLWUN2Z2N2Rm1XSzd2MVA4T3VaWnBBNEZadEhBQtIBgwFBVV95cUxQeW5LeV9YSWotV0szT3pTSlkzR0NWVS1xSUdKOTlreWQ3LXJ3bTV1cUxtMklFbEF2ZkRJdlJnTTVSb0g2cEpYUFlvcTFHYzZiMlJ6ZFJQeEhCRWtpT1pXaHRTd0o1ZzZnNHIydU51RGJfTFBWUlVHbnpfczJJNEJqcnB3RQ?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "이 대통령 부부, 성탄절 ",
+      "keyword": "성탄절 화재로 숨진 장흥 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5UdW9zbUZyeHk5bFI2MXBWYnAtd3p1eTNNeXk0SWl2RHhvZXFJWDVJam9GTmx2SVp4cmk5UXhPNU9BTVhNYWRCRlh6dmJLWW43TVh5enZsMC1iZ9IBX0FVX3lxTE56djIxZ3c3NVdJWTlCdGZ1cWZaV2dhemhzQzRfWUkxUGxTWFFaNzctRXo3clhvblNFMGE1SVNRZHB2Mm9QMUd3UUVoRTJFdGdld21vYWtsT3YxdTVJWmdN?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Td25FbGxNT2Q3YTZhc0VubU1FZWs3Zk5CVFRLUDlUcjdoVTRBZXdSRG5lZVBqdGlHenl5TzI0U0hGVHc0UjVTanNUNEtDQnRzbF90YnNuMDhiejNud3B0Z2I3Z1AxeGVPOG00amN30gFzQVVfeXFMT0tZVkg3WGtwZnRPNTkwN2N2b1oxcVJtcVVtWjNxR0dJMkVFQV9sRkZkWFlDdlhlWlhDU1NkWmc3bEJDY0xIMTRwT09iRURLLWd6dHNzaEVLNHFkYURYNVN6NXZMR01sNEo4Q3hYamNpeFpFNA?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "이 대통령 부부, 성탄절 맞아 명동성당·새문안교회서 미사와 예배···“국민 평안·화합 기원”",
+          "title": "성탄절 화재로 숨진 장흥 삼남매… 부모 장 보러 간 사이 장애인 가정 참변",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5UdW9zbUZyeHk5bFI2MXBWYnAtd3p1eTNNeXk0SWl2RHhvZXFJWDVJam9GTmx2SVp4cmk5UXhPNU9BTVhNYWRCRlh6dmJLWW43TVh5enZsMC1iZ9IBX0FVX3lxTE56djIxZ3c3NVdJWTlCdGZ1cWZaV2dhemhzQzRfWUkxUGxTWFFaNzctRXo3clhvblNFMGE1SVNRZHB2Mm9QMUd3UUVoRTJFdGdld21vYWtsT3YxdTVJWmdN?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Td25FbGxNT2Q3YTZhc0VubU1FZWs3Zk5CVFRLUDlUcjdoVTRBZXdSRG5lZVBqdGlHenl5TzI0U0hGVHc0UjVTanNUNEtDQnRzbF90YnNuMDhiejNud3B0Z2I3Z1AxeGVPOG00amN30gFzQVVfeXFMT0tZVkg3WGtwZnRPNTkwN2N2b1oxcVJtcVVtWjNxR0dJMkVFQV9sRkZkWFlDdlhlWlhDU1NkWmc3bEJDY0xIMTRwT09iRURLLWd6dHNzaEVLNHFkYURYNVN6NXZMR01sNEo4Q3hYamNpeFpFNA?oc=5"
         }
       ]
     }
