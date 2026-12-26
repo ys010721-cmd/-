@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-26 15:45:34",
+  "updated_at": "2026-12-26 16:15:58",
   "trends": [
     {
       "id": 1,
-      "keyword": "spurs vs bourn",
+      "keyword": "임종훈",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=spurs%20vs%20bournemouth"
+          "url": "https://www.google.com/search?q=%EC%9E%84%EC%A2%85%ED%9B%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "spurs vs bournemouth",
+          "title": "임종훈",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=spurs%20vs%20bournemouth"
+          "url": "https://www.google.com/search?q=%EC%9E%84%EC%A2%85%ED%9B%88"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "셀틱 대 머더웰",
+      "keyword": "spurs vs bourn",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%85%80%ED%8B%B1%20%EB%8C%80%20%EB%A8%B8%EB%8D%94%EC%9B%B0"
+          "url": "https://www.google.com/search?q=spurs%20vs%20bournemouth"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "셀틱 대 머더웰",
+          "title": "spurs vs bournemouth",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%85%80%ED%8B%B1%20%EB%8C%80%20%EB%A8%B8%EB%8D%94%EC%9B%B0"
+          "url": "https://www.google.com/search?q=spurs%20vs%20bournemouth"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "입스위치 대 브렌트퍼드",
+      "keyword": "셀틱 대 머더웰",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%9E%85%EC%8A%A4%EC%9C%84%EC%B9%98%20%EB%8C%80%20%EB%B8%8C%EB%A0%8C%ED%8A%B8%ED%8D%BC%EB%93%9C"
+          "url": "https://www.google.com/search?q=%EC%85%80%ED%8B%B1%20%EB%8C%80%20%EB%A8%B8%EB%8D%94%EC%9B%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "입스위치 대 브렌트퍼드",
+          "title": "셀틱 대 머더웰",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%9E%85%EC%8A%A4%EC%9C%84%EC%B9%98%20%EB%8C%80%20%EB%B8%8C%EB%A0%8C%ED%8A%B8%ED%8D%BC%EB%93%9C"
+          "url": "https://www.google.com/search?q=%EC%85%80%ED%8B%B1%20%EB%8C%80%20%EB%A8%B8%EB%8D%94%EC%9B%B0"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "울브스 대 스완지 시티",
+      "keyword": "입스위치 대 브렌트퍼드",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%9A%B8%EB%B8%8C%EC%8A%A4%20%EB%8C%80%20%EC%8A%A4%EC%99%84%EC%A7%80%20%EC%8B%9C%ED%8B%B0"
+          "url": "https://www.google.com/search?q=%EC%9E%85%EC%8A%A4%EC%9C%84%EC%B9%98%20%EB%8C%80%20%EB%B8%8C%EB%A0%8C%ED%8A%B8%ED%8D%BC%EB%93%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "울브스 대 스완지 시티",
+          "title": "입스위치 대 브렌트퍼드",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%9A%B8%EB%B8%8C%EC%8A%A4%20%EB%8C%80%20%EC%8A%A4%EC%99%84%EC%A7%80%20%EC%8B%9C%ED%8B%B0"
+          "url": "https://www.google.com/search?q=%EC%9E%85%EC%8A%A4%EC%9C%84%EC%B9%98%20%EB%8C%80%20%EB%B8%8C%EB%A0%8C%ED%8A%B8%ED%8D%BC%EB%93%9C"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "박주민",
+      "keyword": "울브스 대 스완지 시티",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%B0%95%EC%A3%BC%EB%AF%BC"
+          "url": "https://www.google.com/search?q=%EC%9A%B8%EB%B8%8C%EC%8A%A4%20%EB%8C%80%20%EC%8A%A4%EC%99%84%EC%A7%80%20%EC%8B%9C%ED%8B%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "박주민",
+          "title": "울브스 대 스완지 시티",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%B0%95%EC%A3%BC%EB%AF%BC"
+          "url": "https://www.google.com/search?q=%EC%9A%B8%EB%B8%8C%EC%8A%A4%20%EB%8C%80%20%EC%8A%A4%EC%99%84%EC%A7%80%20%EC%8B%9C%ED%8B%B0"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "xrp",
+      "keyword": "박주민",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=xrp"
+          "url": "https://www.google.com/search?q=%EB%B0%95%EC%A3%BC%EB%AF%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "xrp",
+          "title": "박주민",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=xrp"
+          "url": "https://www.google.com/search?q=%EB%B0%95%EC%A3%BC%EB%AF%BC"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "토트넘 대 본머스",
+      "keyword": "xrp",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%ED%86%A0%ED%8A%B8%EB%84%98%20%EB%8C%80%20%EB%B3%B8%EB%A8%B8%EC%8A%A4"
+          "url": "https://www.google.com/search?q=xrp"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "토트넘 대 본머스",
+          "title": "xrp",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%ED%86%A0%ED%8A%B8%EB%84%98%20%EB%8C%80%20%EB%B3%B8%EB%A8%B8%EC%8A%A4"
+          "url": "https://www.google.com/search?q=xrp"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "죽음",
+      "keyword": "토트넘 대 본머스",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%A3%BD%EC%9D%8C"
+          "url": "https://www.google.com/search?q=%ED%86%A0%ED%8A%B8%EB%84%98%20%EB%8C%80%20%EB%B3%B8%EB%A8%B8%EC%8A%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "죽음",
+          "title": "토트넘 대 본머스",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%A3%BD%EC%9D%8C"
+          "url": "https://www.google.com/search?q=%ED%86%A0%ED%8A%B8%EB%84%98%20%EB%8C%80%20%EB%B3%B8%EB%A8%B8%EC%8A%A4"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "pss vs persija",
+      "keyword": "죽음",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=pss%20vs%20persija%20jakarta"
+          "url": "https://www.google.com/search?q=%EC%A3%BD%EC%9D%8C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "pss vs persija jakarta",
+          "title": "죽음",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=pss%20vs%20persija%20jakarta"
+          "url": "https://www.google.com/search?q=%EC%A3%BD%EC%9D%8C"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "승무원",
+      "keyword": "pss vs persija",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,141 +238,141 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%8A%B9%EB%AC%B4%EC%9B%90"
+          "url": "https://www.google.com/search?q=pss%20vs%20persija%20jakarta"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "승무원",
+          "title": "pss vs persija jakarta",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%8A%B9%EB%AC%B4%EC%9B%90"
+          "url": "https://www.google.com/search?q=pss%20vs%20persija%20jakarta"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "李대통령, 국힘에 '필버 ",
+      "keyword": "ê¼¬ë¤ 1821",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "naver": 67
+        "x": 67
       },
       "badges": [
         {
-          "site": "naver",
-          "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzZTlKTXRQU3d0UFplQWZ2Y0wyQUFYZ0FrYkxvNlE4RmxHeU1vbEx5Nm9YWml6eENYUk5CU1hBbkRyX2FCWWZ4cy1fTnVzX0JuNUpfeE9wNGFQbmPSAWBBVV95cUxPUHZWRlRVSDJLc3M4V0VmSkdVM2lxSTF1Sk9wSlBoX0hlQU10eEFHSWo5SFlGYkdSSWFfZVVDb0kteXZHalN3eXRPMmdMT3ZiemF6YmhzdFlwWXRiTkdTZTE?oc=5"
+          "site": "x",
+          "label": "X 트렌드 1위",
+          "url": "https://x.com/search?q=%C3%AA%C2%BC%C2%AC%C3%AB%C2%93%C2%A4%201821"
         }
       ],
       "posts": [
         {
-          "site": "naver",
-          "board": "네이버·뉴스 1위",
-          "title": "李대통령, 국힘에 '필버 철회' 요청…'한은 이전 반대' 비판도(종합2보)",
-          "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzZTlKTXRQU3d0UFplQWZ2Y0wyQUFYZ0FrYkxvNlE4RmxHeU1vbEx5Nm9YWml6eENYUk5CU1hBbkRyX2FCWWZ4cy1fTnVzX0JuNUpfeE9wNGFQbmPSAWBBVV95cUxPUHZWRlRVSDJLc3M4V0VmSkdVM2lxSTF1Sk9wSlBoX0hlQU10eEFHSWo5SFlGYkdSSWFfZVVDb0kteXZHalN3eXRPMmdMT3ZiemF6YmhzdFlwWXRiTkdTZTE?oc=5"
+          "site": "x",
+          "board": "X 트렌드 1위",
+          "title": "ê¼¬ë¤ 1821",
+          "meta": "X 트렌드 1위",
+          "url": "https://x.com/search?q=%C3%AA%C2%BC%C2%AC%C3%AB%C2%93%C2%A4%201821"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "영하 9도 한파 뚫고...",
+      "keyword": "íë¬¸ ëì¬",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "naver": 64
+        "x": 64
       },
       "badges": [
         {
-          "site": "naver",
-          "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWUNFU3ktNFhNRnhzZXBnMmtQRVNJUHBRVlV1d1oydkR0Y3g0ZEdXbWRVUUJ4cjc2QTF1OEU0TDRYT1VMQ2NGdEc5N3Rib1k2OFdoaWlleE9mVnlkb3VXTk45U0VWUl9WeDdHdl9hYWdleUM4LXlibmlYV0xqZnppbjRfdFJvRmR4U0ZxVXUyVXk?oc=5"
+          "site": "x",
+          "label": "X 트렌드 2위",
+          "url": "https://x.com/search?q=%C3%AD%C2%94%C2%84%C3%AB%C2%AC%C2%B8%20%C3%AB%C2%8C%C2%80%C3%AC%C2%82%C2%AC"
         }
       ],
       "posts": [
         {
-          "site": "naver",
-          "board": "네이버·뉴스 2위",
-          "title": "영하 9도 한파 뚫고... 동국대, ‘대법원장 탄핵 규탄’ 학생총회 소집",
-          "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWUNFU3ktNFhNRnhzZXBnMmtQRVNJUHBRVlV1d1oydkR0Y3g0ZEdXbWRVUUJ4cjc2QTF1OEU0TDRYT1VMQ2NGdEc5N3Rib1k2OFdoaWlleE9mVnlkb3VXTk45U0VWUl9WeDdHdl9hYWdleUM4LXlibmlYV0xqZnppbjRfdFJvRmR4U0ZxVXUyVXk?oc=5"
+          "site": "x",
+          "board": "X 트렌드 2위",
+          "title": "íë¬¸ ëì¬",
+          "meta": "X 트렌드 2위",
+          "url": "https://x.com/search?q=%C3%AD%C2%94%C2%84%C3%AB%C2%AC%C2%B8%20%C3%AB%C2%8C%C2%80%C3%AC%C2%82%C2%AC"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "조희대 탄핵 소추단 “비싼",
+      "keyword": "#ì¡°ì´ìí°_",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "naver": 61
+        "x": 61
       },
       "badges": [
         {
-          "site": "naver",
-          "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1icWFvZWg4N2xEc3JPOUJjZkhSTm10U1U3NlJZdk5OQTFORXZsaERJRkEwSHJ0Y3VlTmFKWjljVHgzalkxdDM3Mmkxb2NPNmNDTlJoakVNTmF1VGFrRFFwR2lLUXBLMUpTSXc?oc=5"
+          "site": "x",
+          "label": "X 트렌드 3위",
+          "url": "https://x.com/search?q=%23%C3%AC%C2%A1%C2%B0%C3%AC%C2%9D%C2%B4%C3%AC%C2%8B%C2%9C%C3%AD%C2%8B%C2%B0_%C3%AC%C2%9E%C2%90%C3%AB%C2%B6%C2%80%C3%AC%C2%8B%C2%AC_%C3%AB%C2%B0%C2%95%C3%AA%C2%B0%C2%95%C3%AD%C2%98%C2%84"
         }
       ],
       "posts": [
         {
-          "site": "naver",
-          "board": "네이버·뉴스 3위",
-          "title": "조희대 탄핵 소추단 “비싼 음식값 감추려 참석자 부풀려…업추비 30배↑”",
-          "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1icWFvZWg4N2xEc3JPOUJjZkhSTm10U1U3NlJZdk5OQTFORXZsaERJRkEwSHJ0Y3VlTmFKWjljVHgzalkxdDM3Mmkxb2NPNmNDTlJoakVNTmF1VGFrRFFwR2lLUXBLMUpTSXc?oc=5"
+          "site": "x",
+          "board": "X 트렌드 3위",
+          "title": "#ì¡°ì´ìí°_ìë¶ì¬_ë°ê°í",
+          "meta": "X 트렌드 3위",
+          "url": "https://x.com/search?q=%23%C3%AC%C2%A1%C2%B0%C3%AC%C2%9D%C2%B4%C3%AC%C2%8B%C2%9C%C3%AD%C2%8B%C2%B0_%C3%AC%C2%9E%C2%90%C3%AB%C2%B6%C2%80%C3%AC%C2%8B%C2%AC_%C3%AB%C2%B0%C2%95%C3%AA%C2%B0%C2%95%C3%AD%C2%98%C2%84"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "“꼼수 정부와 전면전, 경",
+      "keyword": "#ê°í_ê±´ê°",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "naver": 58
+        "x": 58
       },
       "badges": [
         {
-          "site": "naver",
-          "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9iUnNfM0dONzhpZW5IbWJkaUNwM0NBZDI1VzdVai1HbV9YSUw4N3V5bFl3RjhCZ1BSV09aTUNMaXdQb0RYY2t6c3pBNnNqaHlmMWZ5MA?oc=5"
+          "site": "x",
+          "label": "X 트렌드 4위",
+          "url": "https://x.com/search?q=%23%C3%AA%C2%B0%C2%95%C3%AD%C2%98%C2%84_%C3%AA%C2%B1%C2%B4%C3%AA%C2%B0%C2%95_%C3%AC%C2%82%C2%AC%C3%AB%C2%9E%C2%91_%C3%AD%C2%96%C2%89%C3%AB%C2%B3%C2%B5"
         }
       ],
       "posts": [
         {
-          "site": "naver",
-          "board": "네이버·뉴스 4위",
-          "title": "“꼼수 정부와 전면전, 경제독재에서 국민 지키겠다”…투사로 변신한 한국은행 박사님들 [이번주인공]",
-          "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9iUnNfM0dONzhpZW5IbWJkaUNwM0NBZDI1VzdVai1HbV9YSUw4N3V5bFl3RjhCZ1BSV09aTUNMaXdQb0RYY2t6c3pBNnNqaHlmMWZ5MA?oc=5"
+          "site": "x",
+          "board": "X 트렌드 4위",
+          "title": "#ê°í_ê±´ê°_ì¬ë_íë³µ",
+          "meta": "X 트렌드 4위",
+          "url": "https://x.com/search?q=%23%C3%AA%C2%B0%C2%95%C3%AD%C2%98%C2%84_%C3%AA%C2%B1%C2%B4%C3%AA%C2%B0%C2%95_%C3%AC%C2%82%C2%AC%C3%AB%C2%9E%C2%91_%C3%AD%C2%96%C2%89%C3%AB%C2%B3%C2%B5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "전북 고창에 35㎝ 폭설…",
+      "keyword": "#ë³í¸ë¨ì¹í",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "naver": 55
+        "x": 55
       },
       "badges": [
         {
-          "site": "naver",
-          "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12alJhUGZmWlA4N05LNGtnUzRJazNoc1J3aHFlWFVwaDJubUoxeTNnNjJWcGRCR0xEUnZmbkRkenYyakdka1U3NFJwblFDTmlXeDZQeXlhcVczZ9IBX0FVX3lxTE5WM3ZEbWtTem1CNjIzUUZBaGgyYWxtcEtNUUJzOGFYc1lNUjU0T0kwZkFLd19xWDZ2RXFONWRWRjBVdFJabTd5aFo3VGFzUWFFRkkya3NzYUltVjJjdDNF?oc=5"
+          "site": "x",
+          "label": "X 트렌드 5위",
+          "url": "https://x.com/search?q=%23%C3%AB%C2%B3%C2%80%C3%AD%C2%98%C2%B8%C3%AB%C2%90%C2%A8%C3%AC%C2%9B%C2%B9%C3%AD%C2%88%C2%B0%C3%AB%C2%90%C2%A8"
         }
       ],
       "posts": [
         {
-          "site": "naver",
-          "board": "네이버·뉴스 5위",
-          "title": "전북 고창에 35㎝ 폭설…주민 대피하고 하늘길·뱃길 끊겨",
-          "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12alJhUGZmWlA4N05LNGtnUzRJazNoc1J3aHFlWFVwaDJubUoxeTNnNjJWcGRCR0xEUnZmbkRkenYyakdka1U3NFJwblFDTmlXeDZQeXlhcVczZ9IBX0FVX3lxTE5WM3ZEbWtTem1CNjIzUUZBaGgyYWxtcEtNUUJzOGFYc1lNUjU0T0kwZkFLd19xWDZ2RXFONWRWRjBVdFJabTd5aFo3VGFzUWFFRkkya3NzYUltVjJjdDNF?oc=5"
+          "site": "x",
+          "board": "X 트렌드 5위",
+          "title": "#ë³í¸ë¨ì¹í°ë¨",
+          "meta": "X 트렌드 5위",
+          "url": "https://x.com/search?q=%23%C3%AB%C2%B3%C2%80%C3%AD%C2%98%C2%B8%C3%AB%C2%90%C2%A8%C3%AC%C2%9B%C2%B9%C3%AD%C2%88%C2%B0%C3%AB%C2%90%C2%A8"
         }
       ]
     }
