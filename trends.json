@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-26 17:44:55",
+  "updated_at": "2026-12-26 18:12:54",
   "trends": [
     {
       "id": 1,
-      "keyword": "헐 시티 대 리버풀",
+      "keyword": "에버튼 대 선덜랜드 순위",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%ED%97%90%20%EC%8B%9C%ED%8B%B0%20%EB%8C%80%20%EB%A6%AC%EB%B2%84%ED%92%80"
+          "url": "https://www.google.com/search?q=%EC%97%90%EB%B2%84%ED%8A%BC%20%EB%8C%80%20%EC%84%A0%EB%8D%9C%EB%9E%9C%EB%93%9C%20%EC%88%9C%EC%9C%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "헐 시티 대 리버풀",
+          "title": "에버튼 대 선덜랜드 순위",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%ED%97%90%20%EC%8B%9C%ED%8B%B0%20%EB%8C%80%20%EB%A6%AC%EB%B2%84%ED%92%80"
+          "url": "https://www.google.com/search?q=%EC%97%90%EB%B2%84%ED%8A%BC%20%EB%8C%80%20%EC%84%A0%EB%8D%9C%EB%9E%9C%EB%93%9C%20%EC%88%9C%EC%9C%84"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "레스터 시티 대 afc 윔",
+      "keyword": "엄지성",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%A0%88%EC%8A%A4%ED%84%B0%20%EC%8B%9C%ED%8B%B0%20%EB%8C%80%20afc%20%EC%9C%94%EB%B8%94%EB%8D%98"
+          "url": "https://www.google.com/search?q=%EC%97%84%EC%A7%80%EC%84%B1"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "레스터 시티 대 afc 윔블던",
+          "title": "엄지성",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%A0%88%EC%8A%A4%ED%84%B0%20%EC%8B%9C%ED%8B%B0%20%EB%8C%80%20afc%20%EC%9C%94%EB%B8%94%EB%8D%98"
+          "url": "https://www.google.com/search?q=%EC%97%84%EC%A7%80%EC%84%B1"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "기사",
+      "keyword": "헐 시티 대 리버풀",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EA%B8%B0%EC%82%AC"
+          "url": "https://www.google.com/search?q=%ED%97%90%20%EC%8B%9C%ED%8B%B0%20%EB%8C%80%20%EB%A6%AC%EB%B2%84%ED%92%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "기사",
+          "title": "헐 시티 대 리버풀",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EA%B8%B0%EC%82%AC"
+          "url": "https://www.google.com/search?q=%ED%97%90%20%EC%8B%9C%ED%8B%B0%20%EB%8C%80%20%EB%A6%AC%EB%B2%84%ED%92%80"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "웨스트 햄 대 노리치 시티",
+      "keyword": "레스터 시티 대 afc 윔",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%9B%A8%EC%8A%A4%ED%8A%B8%20%ED%96%84%20%EB%8C%80%20%EB%85%B8%EB%A6%AC%EC%B9%98%20%EC%8B%9C%ED%8B%B0"
+          "url": "https://www.google.com/search?q=%EB%A0%88%EC%8A%A4%ED%84%B0%20%EC%8B%9C%ED%8B%B0%20%EB%8C%80%20afc%20%EC%9C%94%EB%B8%94%EB%8D%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "웨스트 햄 대 노리치 시티",
+          "title": "레스터 시티 대 afc 윔블던",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%9B%A8%EC%8A%A4%ED%8A%B8%20%ED%96%84%20%EB%8C%80%20%EB%85%B8%EB%A6%AC%EC%B9%98%20%EC%8B%9C%ED%8B%B0"
+          "url": "https://www.google.com/search?q=%EB%A0%88%EC%8A%A4%ED%84%B0%20%EC%8B%9C%ED%8B%B0%20%EB%8C%80%20afc%20%EC%9C%94%EB%B8%94%EB%8D%98"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "군함",
+      "keyword": "기사",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B5%B0%ED%95%A8"
+          "url": "https://www.google.com/search?q=%EA%B8%B0%EC%82%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "군함",
+          "title": "기사",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B5%B0%ED%95%A8"
+          "url": "https://www.google.com/search?q=%EA%B8%B0%EC%82%AC"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "임종훈",
+      "keyword": "웨스트 햄 대 노리치 시티",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%9E%84%EC%A2%85%ED%9B%88"
+          "url": "https://www.google.com/search?q=%EC%9B%A8%EC%8A%A4%ED%8A%B8%20%ED%96%84%20%EB%8C%80%20%EB%85%B8%EB%A6%AC%EC%B9%98%20%EC%8B%9C%ED%8B%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "임종훈",
+          "title": "웨스트 햄 대 노리치 시티",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%9E%84%EC%A2%85%ED%9B%88"
+          "url": "https://www.google.com/search?q=%EC%9B%A8%EC%8A%A4%ED%8A%B8%20%ED%96%84%20%EB%8C%80%20%EB%85%B8%EB%A6%AC%EC%B9%98%20%EC%8B%9C%ED%8B%B0"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "셀틱 대 머더웰",
+      "keyword": "군함",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%85%80%ED%8B%B1%20%EB%8C%80%20%EB%A8%B8%EB%8D%94%EC%9B%B0"
+          "url": "https://www.google.com/search?q=%EA%B5%B0%ED%95%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "셀틱 대 머더웰",
+          "title": "군함",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%85%80%ED%8B%B1%20%EB%8C%80%20%EB%A8%B8%EB%8D%94%EC%9B%B0"
+          "url": "https://www.google.com/search?q=%EA%B5%B0%ED%95%A8"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "spurs vs bourn",
+      "keyword": "임종훈",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=spurs%20vs%20bournemouth"
+          "url": "https://www.google.com/search?q=%EC%9E%84%EC%A2%85%ED%9B%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "spurs vs bournemouth",
+          "title": "임종훈",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=spurs%20vs%20bournemouth"
+          "url": "https://www.google.com/search?q=%EC%9E%84%EC%A2%85%ED%9B%88"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "입스위치 대 브렌트퍼드",
+      "keyword": "셀틱 대 머더웰",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%9E%85%EC%8A%A4%EC%9C%84%EC%B9%98%20%EB%8C%80%20%EB%B8%8C%EB%A0%8C%ED%8A%B8%ED%8D%BC%EB%93%9C"
+          "url": "https://www.google.com/search?q=%EC%85%80%ED%8B%B1%20%EB%8C%80%20%EB%A8%B8%EB%8D%94%EC%9B%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "입스위치 대 브렌트퍼드",
+          "title": "셀틱 대 머더웰",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%9E%85%EC%8A%A4%EC%9C%84%EC%B9%98%20%EB%8C%80%20%EB%B8%8C%EB%A0%8C%ED%8A%B8%ED%8D%BC%EB%93%9C"
+          "url": "https://www.google.com/search?q=%EC%85%80%ED%8B%B1%20%EB%8C%80%20%EB%A8%B8%EB%8D%94%EC%9B%B0"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "울브스 대 스완지 시티",
+      "keyword": "spurs vs bourn",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%9A%B8%EB%B8%8C%EC%8A%A4%20%EB%8C%80%20%EC%8A%A4%EC%99%84%EC%A7%80%20%EC%8B%9C%ED%8B%B0"
+          "url": "https://www.google.com/search?q=spurs%20vs%20bournemouth"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "울브스 대 스완지 시티",
+          "title": "spurs vs bournemouth",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%9A%B8%EB%B8%8C%EC%8A%A4%20%EB%8C%80%20%EC%8A%A4%EC%99%84%EC%A7%80%20%EC%8B%9C%ED%8B%B0"
+          "url": "https://www.google.com/search?q=spurs%20vs%20bournemouth"
         }
       ]
     },
