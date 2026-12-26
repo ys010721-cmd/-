@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-26 06:29:07",
+  "updated_at": "2026-12-26 07:31:27",
   "trends": [
     {
       "id": 1,
-      "keyword": "한반도",
+      "keyword": "박충권",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EB%B0%98%EB%8F%84"
+          "url": "https://www.google.com/search?q=%EB%B0%95%EC%B6%A9%EA%B6%8C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "한반도",
+          "title": "박충권",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EB%B0%98%EB%8F%84"
+          "url": "https://www.google.com/search?q=%EB%B0%95%EC%B6%A9%EA%B6%8C"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "한화시스템",
+      "keyword": "양지원",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%ED%99%94%EC%8B%9C%EC%8A%A4%ED%85%9C"
+          "url": "https://www.google.com/search?q=%EC%96%91%EC%A7%80%EC%9B%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "한화시스템",
+          "title": "양지원",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%ED%99%94%EC%8B%9C%EC%8A%A4%ED%85%9C"
+          "url": "https://www.google.com/search?q=%EC%96%91%EC%A7%80%EC%9B%90"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "warriors vs nu",
+      "keyword": "kbl",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=warriors%20vs%20nuggets"
+          "url": "https://www.google.com/search?q=kbl"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "warriors vs nuggets",
+          "title": "kbl",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=warriors%20vs%20nuggets"
+          "url": "https://www.google.com/search?q=kbl"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "육상 경기",
+      "keyword": "영공",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%9C%A1%EC%83%81%20%EA%B2%BD%EA%B8%B0"
+          "url": "https://www.google.com/search?q=%EC%98%81%EA%B3%B5"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "육상 경기",
+          "title": "영공",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%9C%A1%EC%83%81%20%EA%B2%BD%EA%B8%B0"
+          "url": "https://www.google.com/search?q=%EC%98%81%EA%B3%B5"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "원주 db 대 안양 정관장",
+      "keyword": "한화시스템",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%9B%90%EC%A3%BC%20db%20%EB%8C%80%20%EC%95%88%EC%96%91%20%EC%A0%95%EA%B4%80%EC%9E%A5"
+          "url": "https://www.google.com/search?q=%ED%95%9C%ED%99%94%EC%8B%9C%EC%8A%A4%ED%85%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "원주 db 대 안양 정관장",
+          "title": "한화시스템",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%9B%90%EC%A3%BC%20db%20%EB%8C%80%20%EC%95%88%EC%96%91%20%EC%A0%95%EA%B4%80%EC%9E%A5"
+          "url": "https://www.google.com/search?q=%ED%95%9C%ED%99%94%EC%8B%9C%EC%8A%A4%ED%85%9C"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "항소",
+      "keyword": "한반도",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%ED%95%AD%EC%86%8C"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EB%B0%98%EB%8F%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "항소",
+          "title": "한반도",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%ED%95%AD%EC%86%8C"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EB%B0%98%EB%8F%84"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "클리프 부스의 더 뻔뻔한 ",
+      "keyword": "warriors vs nu",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%ED%81%B4%EB%A6%AC%ED%94%84%20%EB%B6%80%EC%8A%A4%EC%9D%98%20%EB%8D%94%20%EB%BB%94%EB%BB%94%ED%95%9C%20%EB%AA%A8%ED%97%98"
+          "url": "https://www.google.com/search?q=warriors%20vs%20nuggets"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "클리프 부스의 더 뻔뻔한 모험",
+          "title": "warriors vs nuggets",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%ED%81%B4%EB%A6%AC%ED%94%84%20%EB%B6%80%EC%8A%A4%EC%9D%98%20%EB%8D%94%20%EB%BB%94%EB%BB%94%ED%95%9C%20%EB%AA%A8%ED%97%98"
+          "url": "https://www.google.com/search?q=warriors%20vs%20nuggets"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "운임",
+      "keyword": "육상 경기",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%9A%B4%EC%9E%84"
+          "url": "https://www.google.com/search?q=%EC%9C%A1%EC%83%81%20%EA%B2%BD%EA%B8%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "운임",
+          "title": "육상 경기",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%9A%B4%EC%9E%84"
+          "url": "https://www.google.com/search?q=%EC%9C%A1%EC%83%81%20%EA%B2%BD%EA%B8%B0"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "카드론",
+      "keyword": "원주 db 대 안양 정관장",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%B9%B4%EB%93%9C%EB%A1%A0"
+          "url": "https://www.google.com/search?q=%EC%9B%90%EC%A3%BC%20db%20%EB%8C%80%20%EC%95%88%EC%96%91%20%EC%A0%95%EA%B4%80%EC%9E%A5"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "카드론",
+          "title": "원주 db 대 안양 정관장",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%B9%B4%EB%93%9C%EB%A1%A0"
+          "url": "https://www.google.com/search?q=%EC%9B%90%EC%A3%BC%20db%20%EB%8C%80%20%EC%95%88%EC%96%91%20%EC%A0%95%EA%B4%80%EC%9E%A5"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "주주",
+      "keyword": "항소",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%A3%BC%EC%A3%BC"
+          "url": "https://www.google.com/search?q=%ED%95%AD%EC%86%8C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "주주",
+          "title": "항소",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%A3%BC%EC%A3%BC"
+          "url": "https://www.google.com/search?q=%ED%95%AD%EC%86%8C"
         }
       ]
     },
@@ -278,7 +278,7 @@
     },
     {
       "id": 12,
-      "keyword": "이 대통령 \"핵잠 건조절차",
+      "keyword": "시국선언 참여 대학생 \"曺",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5tQ0dlendfMWItazJicEEyVkhFQThfakNRZm40MXFaRWFzYVRzNmRDTW1TenRqWDJkSU9mZ0FfN3dfSUI0Q0stMzdJY3NaeWlTVWlLOEZiYWlSUi1HRmQ2bUxjUkF5bnQ0aEZHM3lNX0R5anRVVUdQeUFR0gF6QVVfeXFMT0FHNnlfSXY1d0R3aFdzRDM3MmJQR0I3Mkw4TGp2eVhmQnlCczVUdTN6d1BXVFVQLTJHVlZMNGpnajJPTldMbWI5UVBDMzZmcFhZUF9SaklKZFhKeC1EejRQZzVpYUhQWXE3dzFMNnV3QUFsZEFiQ1lDbHc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQjNta1hrTmpfdVUtWkxtSVBVRjNVby1TU2t0X2V5ZTRJMTJtSkpkTXJWaEdLam5FNzNJR1VfclN6LTJwSU03WWRJbkJiOG1vMlV2VEJYWXJLSmlBS2tHNDBKTHNHUjVnNmJXemZmUlZYbXRQMnRfRzZxdEZEenpOQnBTMnpVUQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "이 대통령 \"핵잠 건조절차 이미 시작‥핵연료 도입 협의 중\"",
+          "title": "시국선언 참여 대학생 \"曺 탄핵, 비상계엄만큼 헌정질서 위협\"",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5tQ0dlendfMWItazJicEEyVkhFQThfakNRZm40MXFaRWFzYVRzNmRDTW1TenRqWDJkSU9mZ0FfN3dfSUI0Q0stMzdJY3NaeWlTVWlLOEZiYWlSUi1HRmQ2bUxjUkF5bnQ0aEZHM3lNX0R5anRVVUdQeUFR0gF6QVVfeXFMT0FHNnlfSXY1d0R3aFdzRDM3MmJQR0I3Mkw4TGp2eVhmQnlCczVUdTN6d1BXVFVQLTJHVlZMNGpnajJPTldMbWI5UVBDMzZmcFhZUF9SaklKZFhKeC1EejRQZzVpYUhQWXE3dzFMNnV3QUFsZEFiQ1lDbHc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQjNta1hrTmpfdVUtWkxtSVBVRjNVby1TU2t0X2V5ZTRJMTJtSkpkTXJWaEdLam5FNzNJR1VfclN6LTJwSU03WWRJbkJiOG1vMlV2VEJYWXJLSmlBS2tHNDBKTHNHUjVnNmJXemZmUlZYbXRQMnRfRzZxdEZEenpOQnBTMnpVUQ?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "중·고교생도 내일 국회 앞",
+      "keyword": "이 대통령 ‘필리버스터 철",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcVMzZWRRTlQwMzdZMjgtaHl4UFE4bF96UmFrMk5qbGRZLV9hNHVzQ0xuS1hXTzltaFIycDdUamVtbVJaTzk4WUtmNUVzSWVRN3h6SkZQMXlnZXFRTHBxMmRWWUZ3WnRuMC1DYS1VMXlFc1R4R3ZKR09mLUh3T20zZ05QMzJuMWJJaVdBUFVXYy0?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xcEtHcnlvbktoYVIyN3lfVHU3WWNPczdrZ2R4c0JFeHM2LXVxcE9CVDZhaUpDX3B6Yzl1bzdCTW9sMGF1eEhLWFViMDktdXhOeVlLbXNhYUJCd9IBX0FVX3lxTE5hNzkyNElZQW9HX3ZHRDhFTjZPbWNBMGhKU2dRd0JGWm1KRHlTX3Npd0xDZUJ5a2JHZFpzMkM3SXFaUGNEazNFRFk4YnVHSENRSm94TmpWME00UF9kbG5Z?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "중·고교생도 내일 국회 앞 집회... 대학가 학생총회는 계속된다",
+          "title": "이 대통령 ‘필리버스터 철회’ 요청에 국민의힘 “대법원장 탄핵 입장부터 밝혀라”",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcVMzZWRRTlQwMzdZMjgtaHl4UFE4bF96UmFrMk5qbGRZLV9hNHVzQ0xuS1hXTzltaFIycDdUamVtbVJaTzk4WUtmNUVzSWVRN3h6SkZQMXlnZXFRTHBxMmRWWUZ3WnRuMC1DYS1VMXlFc1R4R3ZKR09mLUh3T20zZ05QMzJuMWJJaVdBUFVXYy0?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8xcEtHcnlvbktoYVIyN3lfVHU3WWNPczdrZ2R4c0JFeHM2LXVxcE9CVDZhaUpDX3B6Yzl1bzdCTW9sMGF1eEhLWFViMDktdXhOeVlLbXNhYUJCd9IBX0FVX3lxTE5hNzkyNElZQW9HX3ZHRDhFTjZPbWNBMGhKU2dRd0JGWm1KRHlTX3Npd0xDZUJ5a2JHZFpzMkM3SXFaUGNEazNFRFk4YnVHSENRSm94TmpWME00UF9kbG5Z?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "말 한마디에도 밤잠 설치더",
+      "keyword": "류근 \"전남대생들, 부모·",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oLTNpX2VNQzZBV202VG9CVi1fMjh4elRUdlZFVFJVWUh5enBoYUtVeUxaMXItV20zQ2UyTHhWRHpQS3pLY0NEVlc3THpLeFo1NzFZTWRFbXp3Zw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeWU1VE5DUWNheTFMWGZYamItY1ZmeWl2d0daSTdpSExvN1FIQWhrSmlGTG9LNkw0aTVxeXRhcWh6Ulh4VWhvRWFWYjVHQnZpRF92UHdYVDlTU3pnSmpkaXUyQURSR19mYUY4ZTZaTFFGQzdOdDRXTDdhUGxKSEc3WVdmaWRxNHBTZUY2VDZZX3M4dmta?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "말 한마디에도 밤잠 설치더니…삭발한 '한은맨' 국회 뒤집나 [여의도는 지금]",
+          "title": "류근 \"전남대생들, 부모·형제 배신\"…조희대 탄핵 규탄 결의 비판",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oLTNpX2VNQzZBV202VG9CVi1fMjh4elRUdlZFVFJVWUh5enBoYUtVeUxaMXItV20zQ2UyTHhWRHpQS3pLY0NEVlc3THpLeFo1NzFZTWRFbXp3Zw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeWU1VE5DUWNheTFMWGZYamItY1ZmeWl2d0daSTdpSExvN1FIQWhrSmlGTG9LNkw0aTVxeXRhcWh6Ulh4VWhvRWFWYjVHQnZpRF92UHdYVDlTU3pnSmpkaXUyQURSR19mYUY4ZTZaTFFGQzdOdDRXTDdhUGxKSEc3WVdmaWRxNHBTZUY2VDZZX3M4dmta?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "이 대통령, 거리 나선 대",
+      "keyword": "이 대통령 \"핵잠 건조절차",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xbEZTUmxXSm5ab2xIbUN5dHhLbFBhS0JLV2lseE9ZaHFtZjIxMmtYdTBpS1NaUVZsNi1CelNieFl3ZUxRMXRMTnZfNlVHMmNwcjFlbXFDTWVOZ9IBX0FVX3lxTFBYejZCUDFsclQzV1pzajNUNU5JcV82UnF2ODgwU25YOFRqY1hOTmRQUnJzVmFEMnVYT0h1NUlFUG5Jc2cwZ1A2bEVlOXBDczhPVFJIWmxwa3EtWno5dHJB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5tQ0dlendfMWItazJicEEyVkhFQThfakNRZm40MXFaRWFzYVRzNmRDTW1TenRqWDJkSU9mZ0FfN3dfSUI0Q0stMzdJY3NaeWlTVWlLOEZiYWlSUi1HRmQ2bUxjUkF5bnQ0aEZHM3lNX0R5anRVVUdQeUFR0gF6QVVfeXFMT0FHNnlfSXY1d0R3aFdzRDM3MmJQR0I3Mkw4TGp2eVhmQnlCczVUdTN6d1BXVFVQLTJHVlZMNGpnajJPTldMbWI5UVBDMzZmcFhZUF9SaklKZFhKeC1EejRQZzVpYUhQWXE3dzFMNnV3QUFsZEFiQ1lDbHc?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "이 대통령, 거리 나선 대학생들엔 침묵…SNS에선 AI 정책 두고 “의견 주시라”",
+          "title": "이 대통령 \"핵잠 건조절차 이미 시작‥핵연료 도입 협의 중\"",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xbEZTUmxXSm5ab2xIbUN5dHhLbFBhS0JLV2lseE9ZaHFtZjIxMmtYdTBpS1NaUVZsNi1CelNieFl3ZUxRMXRMTnZfNlVHMmNwcjFlbXFDTWVOZ9IBX0FVX3lxTFBYejZCUDFsclQzV1pzajNUNU5JcV82UnF2ODgwU25YOFRqY1hOTmRQUnJzVmFEMnVYT0h1NUlFUG5Jc2cwZ1A2bEVlOXBDczhPVFJIWmxwa3EtWno5dHJB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5tQ0dlendfMWItazJicEEyVkhFQThfakNRZm40MXFaRWFzYVRzNmRDTW1TenRqWDJkSU9mZ0FfN3dfSUI0Q0stMzdJY3NaeWlTVWlLOEZiYWlSUi1HRmQ2bUxjUkF5bnQ0aEZHM3lNX0R5anRVVUdQeUFR0gF6QVVfeXFMT0FHNnlfSXY1d0R3aFdzRDM3MmJQR0I3Mkw4TGp2eVhmQnlCczVUdTN6d1BXVFVQLTJHVlZMNGpnajJPTldMbWI5UVBDMzZmcFhZUF9SaklKZFhKeC1EejRQZzVpYUhQWXE3dzFMNnV3QUFsZEFiQ1lDbHc?oc=5"
         }
       ]
     }
