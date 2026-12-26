@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-26 19:27:47",
+  "updated_at": "2026-12-26 19:57:45",
   "trends": [
     {
       "id": 1,
-      "keyword": "hull vs liverp",
+      "keyword": "풀럼 대 브라이턴 & 호브",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=hull%20vs%20liverpool"
+          "url": "https://www.google.com/search?q=%ED%92%80%EB%9F%BC%20%EB%8C%80%20%EB%B8%8C%EB%9D%BC%EC%9D%B4%ED%84%B4%20%26%20%ED%98%B8%EB%B8%8C%20%EC%95%A8%EB%B9%84%EC%96%B8%20fc"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "hull vs liverpool",
+          "title": "풀럼 대 브라이턴 & 호브 앨비언 fc",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=hull%20vs%20liverpool"
+          "url": "https://www.google.com/search?q=%ED%92%80%EB%9F%BC%20%EB%8C%80%20%EB%B8%8C%EB%9D%BC%EC%9D%B4%ED%84%B4%20%26%20%ED%98%B8%EB%B8%8C%20%EC%95%A8%EB%B9%84%EC%96%B8%20fc"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "에버튼 대 선덜랜드 순위",
+      "keyword": "hull vs liverp",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%97%90%EB%B2%84%ED%8A%BC%20%EB%8C%80%20%EC%84%A0%EB%8D%9C%EB%9E%9C%EB%93%9C%20%EC%88%9C%EC%9C%84"
+          "url": "https://www.google.com/search?q=hull%20vs%20liverpool"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "에버튼 대 선덜랜드 순위",
+          "title": "hull vs liverpool",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%97%90%EB%B2%84%ED%8A%BC%20%EB%8C%80%20%EC%84%A0%EB%8D%9C%EB%9E%9C%EB%93%9C%20%EC%88%9C%EC%9C%84"
+          "url": "https://www.google.com/search?q=hull%20vs%20liverpool"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "엄지성",
+      "keyword": "미오탱",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%97%84%EC%A7%80%EC%84%B1"
+          "url": "https://www.google.com/search?q=%EB%AF%B8%EC%98%A4%ED%83%B1"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "엄지성",
+          "title": "미오탱",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%97%84%EC%A7%80%EC%84%B1"
+          "url": "https://www.google.com/search?q=%EB%AF%B8%EC%98%A4%ED%83%B1"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "헐 시티 대 리버풀",
+      "keyword": "에버튼 대 선덜랜드 순위",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%ED%97%90%20%EC%8B%9C%ED%8B%B0%20%EB%8C%80%20%EB%A6%AC%EB%B2%84%ED%92%80"
+          "url": "https://www.google.com/search?q=%EC%97%90%EB%B2%84%ED%8A%BC%20%EB%8C%80%20%EC%84%A0%EB%8D%9C%EB%9E%9C%EB%93%9C%20%EC%88%9C%EC%9C%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "헐 시티 대 리버풀",
+          "title": "에버튼 대 선덜랜드 순위",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%ED%97%90%20%EC%8B%9C%ED%8B%B0%20%EB%8C%80%20%EB%A6%AC%EB%B2%84%ED%92%80"
+          "url": "https://www.google.com/search?q=%EC%97%90%EB%B2%84%ED%8A%BC%20%EB%8C%80%20%EC%84%A0%EB%8D%9C%EB%9E%9C%EB%93%9C%20%EC%88%9C%EC%9C%84"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "레스터 시티 대 afc 윔",
+      "keyword": "엄지성",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%A0%88%EC%8A%A4%ED%84%B0%20%EC%8B%9C%ED%8B%B0%20%EB%8C%80%20afc%20%EC%9C%94%EB%B8%94%EB%8D%98"
+          "url": "https://www.google.com/search?q=%EC%97%84%EC%A7%80%EC%84%B1"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "레스터 시티 대 afc 윔블던",
+          "title": "엄지성",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%A0%88%EC%8A%A4%ED%84%B0%20%EC%8B%9C%ED%8B%B0%20%EB%8C%80%20afc%20%EC%9C%94%EB%B8%94%EB%8D%98"
+          "url": "https://www.google.com/search?q=%EC%97%84%EC%A7%80%EC%84%B1"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "기사",
+      "keyword": "헐 시티 대 리버풀",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EA%B8%B0%EC%82%AC"
+          "url": "https://www.google.com/search?q=%ED%97%90%20%EC%8B%9C%ED%8B%B0%20%EB%8C%80%20%EB%A6%AC%EB%B2%84%ED%92%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "기사",
+          "title": "헐 시티 대 리버풀",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EA%B8%B0%EC%82%AC"
+          "url": "https://www.google.com/search?q=%ED%97%90%20%EC%8B%9C%ED%8B%B0%20%EB%8C%80%20%EB%A6%AC%EB%B2%84%ED%92%80"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "웨스트 햄 대 노리치 시티",
+      "keyword": "레스터 시티 대 afc 윔",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%9B%A8%EC%8A%A4%ED%8A%B8%20%ED%96%84%20%EB%8C%80%20%EB%85%B8%EB%A6%AC%EC%B9%98%20%EC%8B%9C%ED%8B%B0"
+          "url": "https://www.google.com/search?q=%EB%A0%88%EC%8A%A4%ED%84%B0%20%EC%8B%9C%ED%8B%B0%20%EB%8C%80%20afc%20%EC%9C%94%EB%B8%94%EB%8D%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "웨스트 햄 대 노리치 시티",
+          "title": "레스터 시티 대 afc 윔블던",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%9B%A8%EC%8A%A4%ED%8A%B8%20%ED%96%84%20%EB%8C%80%20%EB%85%B8%EB%A6%AC%EC%B9%98%20%EC%8B%9C%ED%8B%B0"
+          "url": "https://www.google.com/search?q=%EB%A0%88%EC%8A%A4%ED%84%B0%20%EC%8B%9C%ED%8B%B0%20%EB%8C%80%20afc%20%EC%9C%94%EB%B8%94%EB%8D%98"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "군함",
+      "keyword": "기사",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EA%B5%B0%ED%95%A8"
+          "url": "https://www.google.com/search?q=%EA%B8%B0%EC%82%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "군함",
+          "title": "기사",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EA%B5%B0%ED%95%A8"
+          "url": "https://www.google.com/search?q=%EA%B8%B0%EC%82%AC"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "임종훈",
+      "keyword": "웨스트 햄 대 노리치 시티",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%9E%84%EC%A2%85%ED%9B%88"
+          "url": "https://www.google.com/search?q=%EC%9B%A8%EC%8A%A4%ED%8A%B8%20%ED%96%84%20%EB%8C%80%20%EB%85%B8%EB%A6%AC%EC%B9%98%20%EC%8B%9C%ED%8B%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "임종훈",
+          "title": "웨스트 햄 대 노리치 시티",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%9E%84%EC%A2%85%ED%9B%88"
+          "url": "https://www.google.com/search?q=%EC%9B%A8%EC%8A%A4%ED%8A%B8%20%ED%96%84%20%EB%8C%80%20%EB%85%B8%EB%A6%AC%EC%B9%98%20%EC%8B%9C%ED%8B%B0"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "셀틱 대 머더웰",
+      "keyword": "군함",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%85%80%ED%8B%B1%20%EB%8C%80%20%EB%A8%B8%EB%8D%94%EC%9B%B0"
+          "url": "https://www.google.com/search?q=%EA%B5%B0%ED%95%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "셀틱 대 머더웰",
+          "title": "군함",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%85%80%ED%8B%B1%20%EB%8C%80%20%EB%A8%B8%EB%8D%94%EC%9B%B0"
+          "url": "https://www.google.com/search?q=%EA%B5%B0%ED%95%A8"
         }
       ]
     },
@@ -353,7 +353,7 @@
     },
     {
       "id": 15,
-      "keyword": "이 대통령, 국힘에 “청년",
+      "keyword": "“꼼수 정부와 전면전, 경",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBFYkVXTEs1bElTVGxOV2RPOUlVUGg3UVpubU5oRXAxdGplNi1GVEZ3U1dXVmZNOEx3Q2VsZzlzMU56Y0hHWnNrY0tIRXpmWmEwcWRGbllycVdIU2xCZnp5MEc2ZDVVLWJjT0dr?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9iUnNfM0dONzhpZW5IbWJkaUNwM0NBZDI1VzdVai1HbV9YSUw4N3V5bFl3RjhCZ1BSV09aTUNMaXdQb0RYY2t6c3pBNnNqaHlmMWZ5MA?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "이 대통령, 국힘에 “청년고용촉진법안 필리버스터 철회해달라”",
+          "title": "“꼼수 정부와 전면전, 경제독재에서 국민 지키겠다”…투사로 변신한 한국은행 박사님들 [이번주인공]",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBFYkVXTEs1bElTVGxOV2RPOUlVUGg3UVpubU5oRXAxdGplNi1GVEZ3U1dXVmZNOEx3Q2VsZzlzMU56Y0hHWnNrY0tIRXpmWmEwcWRGbllycVdIU2xCZnp5MEc2ZDVVLWJjT0dr?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9iUnNfM0dONzhpZW5IbWJkaUNwM0NBZDI1VzdVai1HbV9YSUw4N3V5bFl3RjhCZ1BSV09aTUNMaXdQb0RYY2t6c3pBNnNqaHlmMWZ5MA?oc=5"
         }
       ]
     }
