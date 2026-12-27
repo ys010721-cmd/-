@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-27 08:59:50",
+  "updated_at": "2026-12-27 09:31:51",
   "trends": [
     {
       "id": 1,
-      "keyword": "완주군",
+      "keyword": "종이팩",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%99%84%EC%A3%BC%EA%B5%B0"
+          "url": "https://www.google.com/search?q=%EC%A2%85%EC%9D%B4%ED%8C%A9"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "완주군",
+          "title": "종이팩",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%99%84%EC%A3%BC%EA%B5%B0"
+          "url": "https://www.google.com/search?q=%EC%A2%85%EC%9D%B4%ED%8C%A9"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "윤태화",
+      "keyword": "독재",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%9C%A4%ED%83%9C%ED%99%94"
+          "url": "https://www.google.com/search?q=%EB%8F%85%EC%9E%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "윤태화",
+          "title": "독재",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%9C%A4%ED%83%9C%ED%99%94"
+          "url": "https://www.google.com/search?q=%EB%8F%85%EC%9E%AC"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "엠마왓슨",
+      "keyword": "서울 날씨",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%97%A0%EB%A7%88%EC%99%93%EC%8A%A8"
+          "url": "https://www.google.com/search?q=%EC%84%9C%EC%9A%B8%20%EB%82%A0%EC%94%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "엠마왓슨",
+          "title": "서울 날씨",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%97%A0%EB%A7%88%EC%99%93%EC%8A%A8"
+          "url": "https://www.google.com/search?q=%EC%84%9C%EC%9A%B8%20%EB%82%A0%EC%94%A8"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "창원 lg 대 고양 소노",
+      "keyword": "노무라 증권",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%B0%BD%EC%9B%90%20lg%20%EB%8C%80%20%EA%B3%A0%EC%96%91%20%EC%86%8C%EB%85%B8"
+          "url": "https://www.google.com/search?q=%EB%85%B8%EB%AC%B4%EB%9D%BC%20%EC%A6%9D%EA%B6%8C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "창원 lg 대 고양 소노",
+          "title": "노무라 증권",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%B0%BD%EC%9B%90%20lg%20%EB%8C%80%20%EA%B3%A0%EC%96%91%20%EC%86%8C%EB%85%B8"
+          "url": "https://www.google.com/search?q=%EB%85%B8%EB%AC%B4%EB%9D%BC%20%EC%A6%9D%EA%B6%8C"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "서울 눈",
+      "keyword": "이대호",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%84%9C%EC%9A%B8%20%EB%88%88"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EB%8C%80%ED%98%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "서울 눈",
+          "title": "이대호",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%84%9C%EC%9A%B8%20%EB%88%88"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EB%8C%80%ED%98%B8"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "일기예보",
+      "keyword": "완주군",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%9D%BC%EA%B8%B0%EC%98%88%EB%B3%B4"
+          "url": "https://www.google.com/search?q=%EC%99%84%EC%A3%BC%EA%B5%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "일기예보",
+          "title": "완주군",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%9D%BC%EA%B8%B0%EC%98%88%EB%B3%B4"
+          "url": "https://www.google.com/search?q=%EC%99%84%EC%A3%BC%EA%B5%B0"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "기상청",
+      "keyword": "윤태화",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B8%B0%EC%83%81%EC%B2%AD"
+          "url": "https://www.google.com/search?q=%EC%9C%A4%ED%83%9C%ED%99%94"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "기상청",
+          "title": "윤태화",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B8%B0%EC%83%81%EC%B2%AD"
+          "url": "https://www.google.com/search?q=%EC%9C%A4%ED%83%9C%ED%99%94"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "박명수",
+      "keyword": "엠마왓슨",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%B0%95%EB%AA%85%EC%88%98"
+          "url": "https://www.google.com/search?q=%EC%97%A0%EB%A7%88%EC%99%93%EC%8A%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "박명수",
+          "title": "엠마왓슨",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%B0%95%EB%AA%85%EC%88%98"
+          "url": "https://www.google.com/search?q=%EC%97%A0%EB%A7%88%EC%99%93%EC%8A%A8"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "눈",
+      "keyword": "창원 lg 대 고양 소노",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%88%88"
+          "url": "https://www.google.com/search?q=%EC%B0%BD%EC%9B%90%20lg%20%EB%8C%80%20%EA%B3%A0%EC%96%91%20%EC%86%8C%EB%85%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "눈",
+          "title": "창원 lg 대 고양 소노",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%88%88"
+          "url": "https://www.google.com/search?q=%EC%B0%BD%EC%9B%90%20lg%20%EB%8C%80%20%EA%B3%A0%EC%96%91%20%EC%86%8C%EB%85%B8"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "有馬記念",
+      "keyword": "일기예보",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%E6%9C%89%E9%A6%AC%E8%A8%98%E5%BF%B5"
+          "url": "https://www.google.com/search?q=%EC%9D%BC%EA%B8%B0%EC%98%88%EB%B3%B4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "有馬記念",
+          "title": "일기예보",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%E6%9C%89%E9%A6%AC%E8%A8%98%E5%BF%B5"
+          "url": "https://www.google.com/search?q=%EC%9D%BC%EA%B8%B0%EC%98%88%EB%B3%B4"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "“교과서 속 삼권분립 지키",
+      "keyword": "은박담요 덮고 ‘탄핵 규탄",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9uM3l4WS01bEd3b2NVQ3RWS1g3T1JhbmtjNWYxbkxJRzF0eFJvQW9SR2o4R1czNFR5LWVHTU9IWlRHeVhXeEZqR1JLNjV0dUQ4ekFkVDlTUENwNG9rVG40b1FCQ0NYSGc2eXkyREx6d3ZYdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9zcUdYS05vcll5ZTVxUlBkNGVYSW1OZ1p1ejJZZjBYNWdqU1lSTG0ydWhhRTVlZUgwRkFFVi03TFdxejVrc2JfN01xQXFHQ1ZwZlhpZHRreHdXZTNxMWtkMDFxc0xvSGtqNXJoTDBjVGhPdw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "“교과서 속 삼권분립 지키자”…‘탄핵 규탄’ 청소년, 국회 앞 교복행진",
+          "title": "은박담요 덮고 ‘탄핵 규탄’ 대학 22곳으로…오늘 중·고생 국회 앞 집회",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9uM3l4WS01bEd3b2NVQ3RWS1g3T1JhbmtjNWYxbkxJRzF0eFJvQW9SR2o4R1czNFR5LWVHTU9IWlRHeVhXeEZqR1JLNjV0dUQ4ekFkVDlTUENwNG9rVG40b1FCQ0NYSGc2eXkyREx6d3ZYdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9zcUdYS05vcll5ZTVxUlBkNGVYSW1OZ1p1ejJZZjBYNWdqU1lSTG0ydWhhRTVlZUgwRkFFVi03TFdxejVrc2JfN01xQXFHQ1ZwZlhpZHRreHdXZTNxMWtkMDFxc0xvSGtqNXJoTDBjVGhPdw?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "민주당 곽상언 “민심 안 ",
+      "keyword": "“1시간 만에 도로 뒤덮을",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XSkY0SnpEUzNPZjhZLXYwSGxMMTRXUlVlWlhZYWJVZWZtUVpKN3RWeFNyNTBHb3o1aHpFVmlZTWxraW41RERWRWo5S1R1WU8tdFQ2dDhxenBWRUk?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4a1FGQzZoOGpCSXlmME5SUzc2azhrTHhSQjFVRzdyTFpXbmROZWxEM3JiMDFYdXR2M0RTd0tfTDFaYmNlQ2w0M0VmZlRYT0VjSmhCWHZ6Zm5FY3FZRWdvcFNnV1R4dm5NUzB4c1lneU85Zw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "민주당 곽상언 “민심 안 따르면 국민이 채찍…탄핵 취소 추진해야”",
+          "title": "“1시간 만에 도로 뒤덮을 눈”…오늘 밤부터 내일 아침까지 대설",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XSkY0SnpEUzNPZjhZLXYwSGxMMTRXUlVlWlhZYWJVZWZtUVpKN3RWeFNyNTBHb3o1aHpFVmlZTWxraW41RERWRWo5S1R1WU8tdFQ2dDhxenBWRUk?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4a1FGQzZoOGpCSXlmME5SUzc2azhrTHhSQjFVRzdyTFpXbmROZWxEM3JiMDFYdXR2M0RTd0tfTDFaYmNlQ2w0M0VmZlRYT0VjSmhCWHZ6Zm5FY3FZRWdvcFNnV1R4dm5NUzB4c1lneU85Zw?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "“1시간에 도로 싹 덮을 ",
+      "keyword": "曺 탄핵소추단 \"조희대 대",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4a1FGQzZoOGpCSXlmME5SUzc2azhrTHhSQjFVRzdyTFpXbmROZWxEM3JiMDFYdXR2M0RTd0tfTDFaYmNlQ2w0M0VmZlRYT0VjSmhCWHZ6Zm5FY3FZRWdvcFNnV1R4dm5NUzB4c1lneU85Zw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMzhoWnRfU3pKWmhmdnVranFRSHhuSnFYZlhGSHRpMndQNVNGUk1wN0RmZHZZdl9xNWw4VzRuX1IwUENKZG9ET2J1SGd3YzJhWC13MnZyaWpua3Q2N2M1S3o0WHhmRmVNV3ZoLUdQT0thYlFqNjJMYTUtU2NUUWZyODZLZUpweGM?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "“1시간에 도로 싹 덮을 눈”…오늘 밤 한번, 내일 아침 또 한번 대설",
+          "title": "曺 탄핵소추단 \"조희대 대법원장 파면 마땅...헌재 내년 3월 선고 가능\"",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4a1FGQzZoOGpCSXlmME5SUzc2azhrTHhSQjFVRzdyTFpXbmROZWxEM3JiMDFYdXR2M0RTd0tfTDFaYmNlQ2w0M0VmZlRYT0VjSmhCWHZ6Zm5FY3FZRWdvcFNnV1R4dm5NUzB4c1lneU85Zw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMzhoWnRfU3pKWmhmdnVranFRSHhuSnFYZlhGSHRpMndQNVNGUk1wN0RmZHZZdl9xNWw4VzRuX1IwUENKZG9ET2J1SGd3YzJhWC13MnZyaWpua3Q2N2M1S3o0WHhmRmVNV3ZoLUdQT0thYlFqNjJMYTUtU2NUUWZyODZLZUpweGM?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "‘폭풍 엑스’ 이 대통령 ",
+      "keyword": "장동혁·한동훈·오세훈 따로",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hNkNSdFpRbGdHMXRZTEo2ZnVfNWFKUENGcUZpWElyNmJjcVlfSUFZXzlibW1OYUYzVWU4S3VLVmNvMnNZdlJUUm95X2ZoVlJkN1hfMWJ6aVAyZ9IBX0FVX3lxTE1jOTh1V0tqdkxMSm9Rc01zU2NWbmhQdTFoelZHa2FnaGMzYkl6S2lqTjVlRF9MZ0JqZHJUakNLblgwTU90SHk0VHR5MFZxeDBaNlFNcXFQRzJscklOSktF?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8tNHM0MDQ4S2IzblRzdVdjVzhqYlFpc3lZaHo5SGtmdGNEajgzcnNaOW4xOGJ3ZGtkaElvc19HZTZzSjh6aDljUlFxeW5uZVo0WWU0YnpzQlBsZW1sOHpYbzk0Si1SZVRMT1daOU1ReUxwV1Q1?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "‘폭풍 엑스’ 이 대통령 “권한은 강제할 수 있는 힘”…온데간데 없이 사라진 소통·협치·통합",
+          "title": "장동혁·한동훈·오세훈 따로따로…‘조희대 탄핵 반대’ 주도권 다툼",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hNkNSdFpRbGdHMXRZTEo2ZnVfNWFKUENGcUZpWElyNmJjcVlfSUFZXzlibW1OYUYzVWU4S3VLVmNvMnNZdlJUUm95X2ZoVlJkN1hfMWJ6aVAyZ9IBX0FVX3lxTE1jOTh1V0tqdkxMSm9Rc01zU2NWbmhQdTFoelZHa2FnaGMzYkl6S2lqTjVlRF9MZ0JqZHJUakNLblgwTU90SHk0VHR5MFZxeDBaNlFNcXFQRzJscklOSktF?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8tNHM0MDQ4S2IzblRzdVdjVzhqYlFpc3lZaHo5SGtmdGNEajgzcnNaOW4xOGJ3ZGtkaElvc19HZTZzSjh6aDljUlFxeW5uZVo0WWU0YnpzQlBsZW1sOHpYbzk0Si1SZVRMT1daOU1ReUxwV1Q1?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "[웁스구라] 조희대 외치며",
+      "keyword": "與 곽상언 \"국민과 싸울건",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0OGtkRnpqTzVkX056ZmxRdnY1TUtwVFpreTlFQUw5NzB5dFlFN3BhOTJfb0R4aGtuckRXUVVyOEt5Sk9kYVdROHBNOVRObFdDNktFTEJfc3BZSDhZNEVtQk5CX2RqUmFkaXc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQS182MmVfUTh3UDFtbWZWdGtpZjFVZkJnSmluOWI3b1R3RThnNEZHeEFibk5vZlpyaUFaSEY2Tms2QV8yU2lqNWFnZ053bDJiZFVQS09uSko3RXJ5VUMwRnM1MTJhdHlBTXMzZ3dURWg5UlJ5WFd2djRRR2E0ZnVKOGVTcVF0VGtkd1l6MGxhNjg?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "[웁스구라] 조희대 외치며 한동훈 생각…장동혁이 걷는 이유",
+          "title": "與 곽상언 \"국민과 싸울건가… 지도부, 당장 탄핵 취소해야\"",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0OGtkRnpqTzVkX056ZmxRdnY1TUtwVFpreTlFQUw5NzB5dFlFN3BhOTJfb0R4aGtuckRXUVVyOEt5Sk9kYVdROHBNOVRObFdDNktFTEJfc3BZSDhZNEVtQk5CX2RqUmFkaXc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQS182MmVfUTh3UDFtbWZWdGtpZjFVZkJnSmluOWI3b1R3RThnNEZHeEFibk5vZlpyaUFaSEY2Tms2QV8yU2lqNWFnZ053bDJiZFVQS09uSko3RXJ5VUMwRnM1MTJhdHlBTXMzZ3dURWg5UlJ5WFd2djRRR2E0ZnVKOGVTcVF0VGtkd1l6MGxhNjg?oc=5"
         }
       ]
     }
