@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-27 15:08:57",
+  "updated_at": "2026-12-27 15:38:50",
   "trends": [
     {
       "id": 1,
-      "keyword": "원더독스",
+      "keyword": "제니",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%9B%90%EB%8D%94%EB%8F%85%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EC%A0%9C%EB%8B%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "원더독스",
+          "title": "제니",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%9B%90%EB%8D%94%EB%8F%85%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EC%A0%9C%EB%8B%88"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "천위페이",
+      "keyword": "원더독스",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%B2%9C%EC%9C%84%ED%8E%98%EC%9D%B4"
+          "url": "https://www.google.com/search?q=%EC%9B%90%EB%8D%94%EB%8F%85%EC%8A%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "천위페이",
+          "title": "원더독스",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%B2%9C%EC%9C%84%ED%8E%98%EC%9D%B4"
+          "url": "https://www.google.com/search?q=%EC%9B%90%EB%8D%94%EB%8F%85%EC%8A%A4"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "청담동",
+      "keyword": "천위페이",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%B2%AD%EB%8B%B4%EB%8F%99"
+          "url": "https://www.google.com/search?q=%EC%B2%9C%EC%9C%84%ED%8E%98%EC%9D%B4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "청담동",
+          "title": "천위페이",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%B2%AD%EB%8B%B4%EB%8F%99"
+          "url": "https://www.google.com/search?q=%EC%B2%9C%EC%9C%84%ED%8E%98%EC%9D%B4"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "한국경제신문사",
+      "keyword": "청담동",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EA%B2%BD%EC%A0%9C%EC%8B%A0%EB%AC%B8%EC%82%AC"
+          "url": "https://www.google.com/search?q=%EC%B2%AD%EB%8B%B4%EB%8F%99"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "한국경제신문사",
+          "title": "청담동",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EA%B2%BD%EC%A0%9C%EC%8B%A0%EB%AC%B8%EC%82%AC"
+          "url": "https://www.google.com/search?q=%EC%B2%AD%EB%8B%B4%EB%8F%99"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "김지영",
+      "keyword": "한국경제신문사",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%A7%80%EC%98%81"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EA%B2%BD%EC%A0%9C%EC%8B%A0%EB%AC%B8%EC%82%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "김지영",
+          "title": "한국경제신문사",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%A7%80%EC%98%81"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EA%B2%BD%EC%A0%9C%EC%8B%A0%EB%AC%B8%EC%82%AC"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "coventry vs ch",
+      "keyword": "김지영",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=coventry%20vs%20chelsea"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%A7%80%EC%98%81"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "coventry vs chelsea",
+          "title": "김지영",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=coventry%20vs%20chelsea"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%A7%80%EC%98%81"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "india vs sri l",
+      "keyword": "coventry vs ch",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=india%20vs%20sri%20lanka"
+          "url": "https://www.google.com/search?q=coventry%20vs%20chelsea"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "india vs sri lanka",
+          "title": "coventry vs chelsea",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=india%20vs%20sri%20lanka"
+          "url": "https://www.google.com/search?q=coventry%20vs%20chelsea"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "이원석",
+      "keyword": "india vs sri l",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%9B%90%EC%84%9D"
+          "url": "https://www.google.com/search?q=india%20vs%20sri%20lanka"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "이원석",
+          "title": "india vs sri lanka",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%9B%90%EC%84%9D"
+          "url": "https://www.google.com/search?q=india%20vs%20sri%20lanka"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "기프트",
+      "keyword": "이원석",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EA%B8%B0%ED%94%84%ED%8A%B8"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%9B%90%EC%84%9D"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "기프트",
+          "title": "이원석",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EA%B8%B0%ED%94%84%ED%8A%B8"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%9B%90%EC%84%9D"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "한경",
+      "keyword": "india national",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B2%BD"
+          "url": "https://www.google.com/search?q=india%20national%20cricket%20team%20vs%20sri%20lanka%20national%20cricket%20team%20match%20scorecard"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "한경",
+          "title": "india national cricket team vs sri lanka national cricket team match scorecard",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B2%BD"
+          "url": "https://www.google.com/search?q=india%20national%20cricket%20team%20vs%20sri%20lanka%20national%20cricket%20team%20match%20scorecard"
         }
       ]
     },
@@ -278,7 +278,7 @@
     },
     {
       "id": 12,
-      "keyword": "李 \"권한은 강제할 수 있",
+      "keyword": "지지율 하락에도…李 대통령",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUDh0aExUc0JVSUZvTjU2TGM1Z1l2cXZhLUkwTjNjOW8yNk95QUdVSWVrUjN2TDRHY1lqbjE3eElvdENRbVEwa1p6ZVZkWDF1WFo1NWJqRjNqN1VST0NNMEx1azZwSFdzb0d1NVNrbGdiWFd6YXZXSldETTJpenRyM2RmM2NBUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9abTV3U3NTajFXV2MxalhrMWtiZlZYVG44bjg2RkRZUTdGM3JBTURlYUo3bEpkNW1fV0hrM0RhaENjU1lzUXNyVTdRQ2JCVk1yYjdLQTAtQ1I1UQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "李 \"권한은 강제할 수 있는 힘\"... 野 \"그게 독재, 계엄이라도 할건가\"",
+          "title": "지지율 하락에도…李 대통령 \"반발 무릅쓰는게 대통령 권한\"",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUDh0aExUc0JVSUZvTjU2TGM1Z1l2cXZhLUkwTjNjOW8yNk95QUdVSWVrUjN2TDRHY1lqbjE3eElvdENRbVEwa1p6ZVZkWDF1WFo1NWJqRjNqN1VST0NNMEx1azZwSFdzb0d1NVNrbGdiWFd6YXZXSldETTJpenRyM2RmM2NBUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9abTV3U3NTajFXV2MxalhrMWtiZlZYVG44bjg2RkRZUTdGM3JBTURlYUo3bEpkNW1fV0hrM0RhaENjU1lzUXNyVTdRQ2JCVk1yYjdLQTAtQ1I1UQ?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "전북 고창에 40cm 넘는",
+      "keyword": "“1시간 만에 도로 뒤덮을",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RTmdQRUJ3Skk2QkJIa1RhMmw5cUZxZVhtS0dQcW9kM21EdjYtZzZzOGg0YURtdlprRHA1cG0wbEZ3SnBVQ2czV0dCc2pZVHVpbXQyTFo3bU9RaVU?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4a1FGQzZoOGpCSXlmME5SUzc2azhrTHhSQjFVRzdyTFpXbmROZWxEM3JiMDFYdXR2M0RTd0tfTDFaYmNlQ2w0M0VmZlRYT0VjSmhCWHZ6Zm5FY3FZRWdvcFNnV1R4dm5NUzB4c1lneU85Zw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "전북 고창에 40cm 넘는 눈…고립·사고 잇따라",
+          "title": "“1시간 만에 도로 뒤덮을 눈”…밤새 오더니 오늘 아침까지 쏟아진다",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RTmdQRUJ3Skk2QkJIa1RhMmw5cUZxZVhtS0dQcW9kM21EdjYtZzZzOGg0YURtdlprRHA1cG0wbEZ3SnBVQ2czV0dCc2pZVHVpbXQyTFo3bU9RaVU?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4a1FGQzZoOGpCSXlmME5SUzc2azhrTHhSQjFVRzdyTFpXbmROZWxEM3JiMDFYdXR2M0RTd0tfTDFaYmNlQ2w0M0VmZlRYT0VjSmhCWHZ6Zm5FY3FZRWdvcFNnV1R4dm5NUzB4c1lneU85Zw?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "영정사진 앞 나란히 놓인 ",
+      "keyword": "“못 보내” 장흥 3남매 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,16 +338,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TOGR0YlRkR3AtOEVVd3dtQXNnSXBJTFRNLUVSVGJxTzNuWW5ReE5YM1pEUkxtNWF5OVVoSkw3SWhZdkY4aUNWcHFuMTg0cVI3clVtSnIzeXUxd9IBX0FVX3lxTE1iOGZULVFRZW9Tb0NidlBTS1ptOUtqMGtBM1lDb2p1TURHR3VFbGFTR0p1Ym8zT0ctem1ac3o5VXFCRmt3VmdFQ3dDMWhyTkJpUVdYZG1vdlJHUXA1WkRj?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4wSlZJNXFUc0phMlBXSTVpc3BQSnlfX0otYW0tdFN0a3FYQ0lOS1hlWWZ6WWlDTkFDamJJVlBfMi15djd2MWVaeFo0MXBDanBNV3NNN1B1WXBuUjN5SzNMYQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "영정사진 앞 나란히 놓인 장난감 3개···성탄절에 숨진 어린 세 남매, 온 마을이 슬픔에 잠겼다",
+          "title": "“못 보내” 장흥 3남매 엄마의 절규…성탄 선물 사러 간 사이에",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TOGR0YlRkR3AtOEVVd3dtQXNnSXBJTFRNLUVSVGJxTzNuWW5ReE5YM1pEUkxtNWF5OVVoSkw3SWhZdkY4aUNWcHFuMTg0cVI3clVtSnIzeXUxd9IBX0FVX3lxTE1iOGZULVFRZW9Tb0NidlBTS1ptOUtqMGtBM1lDb2p1TURHR3VFbGFTR0p1Ym8zT0ctem1ac3o5VXFCRmt3VmdFQ3dDMWhyTkJpUVdYZG1vdlJHUXA1WkRj?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4wSlZJNXFUc0phMlBXSTVpc3BQSnlfX0otYW0tdFN0a3FYQ0lOS1hlWWZ6WWlDTkFDamJJVlBfMi15djd2MWVaeFo0MXBDanBNV3NNN1B1WXBuUjN5SzNMYQ?oc=5"
         }
       ]
     },
