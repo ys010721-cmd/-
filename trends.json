@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-27 01:18:26",
+  "updated_at": "2026-12-27 02:09:19",
   "trends": [
     {
       "id": 1,
-      "keyword": "한화오션",
+      "keyword": "하계 올림픽 탁구 혼합 복",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98"
+          "url": "https://www.google.com/search?q=%ED%95%98%EA%B3%84%20%EC%98%AC%EB%A6%BC%ED%94%BD%20%ED%83%81%EA%B5%AC%20%ED%98%BC%ED%95%A9%20%EB%B3%B5%EC%8B%9D"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "한화오션",
+          "title": "하계 올림픽 탁구 혼합 복식",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98"
+          "url": "https://www.google.com/search?q=%ED%95%98%EA%B3%84%20%EC%98%AC%EB%A6%BC%ED%94%BD%20%ED%83%81%EA%B5%AC%20%ED%98%BC%ED%95%A9%20%EB%B3%B5%EC%8B%9D"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "조상우",
+      "keyword": "폭음",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%A1%B0%EC%83%81%EC%9A%B0"
+          "url": "https://www.google.com/search?q=%ED%8F%AD%EC%9D%8C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "조상우",
+          "title": "폭음",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%A1%B0%EC%83%81%EC%9A%B0"
+          "url": "https://www.google.com/search?q=%ED%8F%AD%EC%9D%8C"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "lg이노텍",
+      "keyword": "박정우",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=lg%EC%9D%B4%EB%85%B8%ED%85%8D"
+          "url": "https://www.google.com/search?q=%EB%B0%95%EC%A0%95%EC%9A%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "lg이노텍",
+          "title": "박정우",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=lg%EC%9D%B4%EB%85%B8%ED%85%8D"
+          "url": "https://www.google.com/search?q=%EB%B0%95%EC%A0%95%EC%9A%B0"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "부동산",
+      "keyword": "서희원",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%B6%80%EB%8F%99%EC%82%B0"
+          "url": "https://www.google.com/search?q=%EC%84%9C%ED%9D%AC%EC%9B%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "부동산",
+          "title": "서희원",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%B6%80%EB%8F%99%EC%82%B0"
+          "url": "https://www.google.com/search?q=%EC%84%9C%ED%9D%AC%EC%9B%90"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "kia 타이거즈",
+      "keyword": "박승규",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=kia%20%ED%83%80%EC%9D%B4%EA%B1%B0%EC%A6%88"
+          "url": "https://www.google.com/search?q=%EB%B0%95%EC%8A%B9%EA%B7%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "kia 타이거즈",
+          "title": "박승규",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=kia%20%ED%83%80%EC%9D%B4%EA%B1%B0%EC%A6%88"
+          "url": "https://www.google.com/search?q=%EB%B0%95%EC%8A%B9%EA%B7%9C"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "이재명",
+      "keyword": "thứ hạng của n",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%9E%AC%EB%AA%85"
+          "url": "https://www.google.com/search?q=th%E1%BB%A9%20h%E1%BA%A1ng%20c%E1%BB%A7a%20newcastle%20g%E1%BA%B7p%20man%20city"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "이재명",
+          "title": "thứ hạng của newcastle gặp man city",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%9E%AC%EB%AA%85"
+          "url": "https://www.google.com/search?q=th%E1%BB%A9%20h%E1%BA%A1ng%20c%E1%BB%A7a%20newcastle%20g%E1%BA%B7p%20man%20city"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "증여",
+      "keyword": "한화오션",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%A6%9D%EC%97%AC"
+          "url": "https://www.google.com/search?q=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "증여",
+          "title": "한화오션",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%A6%9D%EC%97%AC"
+          "url": "https://www.google.com/search?q=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "xrp 레저",
+      "keyword": "조상우",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=xrp%20%EB%A0%88%EC%A0%80"
+          "url": "https://www.google.com/search?q=%EC%A1%B0%EC%83%81%EC%9A%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "xrp 레저",
+          "title": "조상우",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=xrp%20%EB%A0%88%EC%A0%80"
+          "url": "https://www.google.com/search?q=%EC%A1%B0%EC%83%81%EC%9A%B0"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "天气",
+      "keyword": "김국희",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%E5%A4%A9%E6%B0%94"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EA%B5%AD%ED%9D%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "天气",
+          "title": "김국희",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%E5%A4%A9%E6%B0%94"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EA%B5%AD%ED%9D%AC"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "天気",
+      "keyword": "lg이노텍",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%E5%A4%A9%E6%B0%97"
+          "url": "https://www.google.com/search?q=lg%EC%9D%B4%EB%85%B8%ED%85%8D"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "天気",
+          "title": "lg이노텍",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%E5%A4%A9%E6%B0%97"
+          "url": "https://www.google.com/search?q=lg%EC%9D%B4%EB%85%B8%ED%85%8D"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "이 대통령, 한은 이전 반",
+      "keyword": "은박담요 덮고 ‘탄핵 규탄",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Gb1UyUzJDLURYU25xSTRvWGozaS1Lb04wY2ZTRHVQZXUybDQ3dHhaZlpWaDFmVTl6eGY5aUJUMTltRTd0U3lTTWpWQ1ZJb2diSzUxbV9IUTdvcjN4Rk5Db1A5aDVRUHFRRVhv?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9zcUdYS05vcll5ZTVxUlBkNGVYSW1OZ1p1ejJZZjBYNWdqU1lSTG0ydWhhRTVlZUgwRkFFVi03TFdxejVrc2JfN01xQXFHQ1ZwZlhpZHRreHdXZTNxMWtkMDFxc0xvSGtqNXJoTDBjVGhPdw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "이 대통령, 한은 이전 반발 속 “비난하고 반발해도 해야 할 일 꼭 해내야”",
+          "title": "은박담요 덮고 ‘탄핵 규탄’ 대학 22곳으로…오늘 중·고생 국회 앞 집회",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Gb1UyUzJDLURYU25xSTRvWGozaS1Lb04wY2ZTRHVQZXUybDQ3dHhaZlpWaDFmVTl6eGY5aUJUMTltRTd0U3lTTWpWQ1ZJb2diSzUxbV9IUTdvcjN4Rk5Db1A5aDVRUHFRRVhv?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9zcUdYS05vcll5ZTVxUlBkNGVYSW1OZ1p1ejJZZjBYNWdqU1lSTG0ydWhhRTVlZUgwRkFFVi03TFdxejVrc2JfN01xQXFHQ1ZwZlhpZHRreHdXZTNxMWtkMDFxc0xvSGtqNXJoTDBjVGhPdw?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "최강 한파도 못 막은 청춘",
+      "keyword": "이 대통령, 한은 이전 반",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWUNFU3ktNFhNRnhzZXBnMmtQRVNJUHBRVlV1d1oydkR0Y3g0ZEdXbWRVUUJ4cjc2QTF1OEU0TDRYT1VMQ2NGdEc5N3Rib1k2OFdoaWlleE9mVnlkb3VXTk45U0VWUl9WeDdHdl9hYWdleUM4LXlibmlYV0xqZnppbjRfdFJvRmR4U0ZxVXUyVXk?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Gb1UyUzJDLURYU25xSTRvWGozaS1Lb04wY2ZTRHVQZXUybDQ3dHhaZlpWaDFmVTl6eGY5aUJUMTltRTd0U3lTTWpWQ1ZJb2diSzUxbV9IUTdvcjN4Rk5Db1A5aDVRUHFRRVhv?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "최강 한파도 못 막은 청춘의 분노... 동국대생들 ‘曺탄핵 규탄’ 결의",
+          "title": "이 대통령, 한은 이전 반발 속 “비난하고 반발해도 해야 할 일 꼭 해내야”",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNWUNFU3ktNFhNRnhzZXBnMmtQRVNJUHBRVlV1d1oydkR0Y3g0ZEdXbWRVUUJ4cjc2QTF1OEU0TDRYT1VMQ2NGdEc5N3Rib1k2OFdoaWlleE9mVnlkb3VXTk45U0VWUl9WeDdHdl9hYWdleUM4LXlibmlYV0xqZnppbjRfdFJvRmR4U0ZxVXUyVXk?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Gb1UyUzJDLURYU25xSTRvWGozaS1Lb04wY2ZTRHVQZXUybDQ3dHhaZlpWaDFmVTl6eGY5aUJUMTltRTd0U3lTTWpWQ1ZJb2diSzUxbV9IUTdvcjN4Rk5Db1A5aDVRUHFRRVhv?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "영하 16도 꽁꽁 언 일요",
+      "keyword": "최대 7㎝ 눈 예보…서울시",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zZFJvS3JzV0ZTM0NSU2JzX3pTQUdZUDdtYjJlT3hFb29ZQW9aU3plRUhjYzN1MVp5dkJYcnpoUE5BZUh0V3NQN2I1MlpuLTE3VXZ6UVp6czZoa1N2Z1dHRDBZS1JiOGRvLTZwVnB1Y0hLUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE83RmhnMW4tQkdaYVdWS29DYU9EVmkyaWhrSWh4NzQxb19JdXlidS13bkpXQkEtZ21RWVM1dUpVVzJ1R3VvcFhuZkJhdDQ1TkQ1eF9GNXE0UUdVdGY1c2FKN0FoRQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "영하 16도 꽁꽁 언 일요일…오후부터 수도권 최대 7㎝ 눈",
+          "title": "최대 7㎝ 눈 예보…서울시, 제설 비상근무 1단계 돌입",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zZFJvS3JzV0ZTM0NSU2JzX3pTQUdZUDdtYjJlT3hFb29ZQW9aU3plRUhjYzN1MVp5dkJYcnpoUE5BZUh0V3NQN2I1MlpuLTE3VXZ6UVp6czZoa1N2Z1dHRDBZS1JiOGRvLTZwVnB1Y0hLUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE83RmhnMW4tQkdaYVdWS29DYU9EVmkyaWhrSWh4NzQxb19JdXlidS13bkpXQkEtZ21RWVM1dUpVVzJ1R3VvcFhuZkJhdDQ1TkQ1eF9GNXE0UUdVdGY1c2FKN0FoRQ?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "[웁스구라] 조희대 외치며",
+      "keyword": "이젠 ‘중장기전’으로…한은",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0OGtkRnpqTzVkX056ZmxRdnY1TUtwVFpreTlFQUw5NzB5dFlFN3BhOTJfb0R4aGtuckRXUVVyOEt5Sk9kYVdROHBNOVRObFdDNktFTEJfc3BZSDhZNEVtQk5CX2RqUmFkaXc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdUkyX3FSRmNxcGhSLUNsT2VfUGN4VDBRX1FmNExxMXhWejRYR015V1Bya2FoRWRYTlZpMjJ4akVOMFF0ekpTcGhmLXV5U2pwQmU1WHNDSmRqY0FRdjdxMVhncG1oQUZDbjJGeG94anVYUkRwWTF0OGJ6cmxTb3ROajEtZmgxOFctR0RNWW1R?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "[웁스구라] 조희대 외치며 한동훈 생각…장동혁이 걷는 이유",
+          "title": "이젠 ‘중장기전’으로…한은, 부총재 단장 지방 이전 TF 구성",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0OGtkRnpqTzVkX056ZmxRdnY1TUtwVFpreTlFQUw5NzB5dFlFN3BhOTJfb0R4aGtuckRXUVVyOEt5Sk9kYVdROHBNOVRObFdDNktFTEJfc3BZSDhZNEVtQk5CX2RqUmFkaXc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdUkyX3FSRmNxcGhSLUNsT2VfUGN4VDBRX1FmNExxMXhWejRYR015V1Bya2FoRWRYTlZpMjJ4akVOMFF0ekpTcGhmLXV5U2pwQmU1WHNDSmRqY0FRdjdxMVhncG1oQUZDbjJGeG94anVYUkRwWTF0OGJ6cmxTb3ROajEtZmgxOFctR0RNWW1R?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "러시아, 성탄절 휴전 종료",
+      "keyword": "[웁스구라] 조희대 외치며",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE43RV85dHQ5Q3M4TkQySWFPZ0JVMUV3U0Z5YVpiYWV3cWppSl9RUDRXQ1VNSmNYcjhEME1hUVFTUzlJR2NXa01kOXVEdGVtOThk0gFTQVVfeXFMUFFjMENoczlWaVVlaVpjdDNuMnM5cW5qT1F6ZVl2S2RPRmdUYjRudlBicmEtTXBLcHpicURENnBsclVmTGlkcm5rUlBlWXlFa2pYd3c?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0OGtkRnpqTzVkX056ZmxRdnY1TUtwVFpreTlFQUw5NzB5dFlFN3BhOTJfb0R4aGtuckRXUVVyOEt5Sk9kYVdROHBNOVRObFdDNktFTEJfc3BZSDhZNEVtQk5CX2RqUmFkaXc?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "러시아, 성탄절 휴전 종료 직후 우크라이나 공습 재개",
+          "title": "[웁스구라] 조희대 외치며 한동훈 생각…장동혁이 걷는 이유",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE43RV85dHQ5Q3M4TkQySWFPZ0JVMUV3U0Z5YVpiYWV3cWppSl9RUDRXQ1VNSmNYcjhEME1hUVFTUzlJR2NXa01kOXVEdGVtOThk0gFTQVVfeXFMUFFjMENoczlWaVVlaVpjdDNuMnM5cW5qT1F6ZVl2S2RPRmdUYjRudlBicmEtTXBLcHpicURENnBsclVmTGlkcm5rUlBlWXlFa2pYd3c?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0OGtkRnpqTzVkX056ZmxRdnY1TUtwVFpreTlFQUw5NzB5dFlFN3BhOTJfb0R4aGtuckRXUVVyOEt5Sk9kYVdROHBNOVRObFdDNktFTEJfc3BZSDhZNEVtQk5CX2RqUmFkaXc?oc=5"
         }
       ]
     }
