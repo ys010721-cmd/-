@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-27 20:27:05",
+  "updated_at": "2026-12-27 20:59:16",
   "trends": [
     {
       "id": 1,
-      "keyword": "premier league",
+      "keyword": "재판",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=premier%20league"
+          "url": "https://www.google.com/search?q=%EC%9E%AC%ED%8C%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "premier league",
+          "title": "재판",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=premier%20league"
+          "url": "https://www.google.com/search?q=%EC%9E%AC%ED%8C%90"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "프리미어리그",
+      "keyword": "premier league",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%ED%94%84%EB%A6%AC%EB%AF%B8%EC%96%B4%EB%A6%AC%EA%B7%B8"
+          "url": "https://www.google.com/search?q=premier%20league"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "프리미어리그",
+          "title": "premier league",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%ED%94%84%EB%A6%AC%EB%AF%B8%EC%96%B4%EB%A6%AC%EA%B7%B8"
+          "url": "https://www.google.com/search?q=premier%20league"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "크리스털 팰리스 대 아스널",
+      "keyword": "프리미어리그",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%84%B8%20%ED%8C%B0%EB%A6%AC%EC%8A%A4%20%EB%8C%80%20%EC%95%84%EC%8A%A4%EB%84%90"
+          "url": "https://www.google.com/search?q=%ED%94%84%EB%A6%AC%EB%AF%B8%EC%96%B4%EB%A6%AC%EA%B7%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "크리스털 팰리스 대 아스널",
+          "title": "프리미어리그",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%84%B8%20%ED%8C%B0%EB%A6%AC%EC%8A%A4%20%EB%8C%80%20%EC%95%84%EC%8A%A4%EB%84%90"
+          "url": "https://www.google.com/search?q=%ED%94%84%EB%A6%AC%EB%AF%B8%EC%96%B4%EB%A6%AC%EA%B7%B8"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "코번트리 시티 fc 대 첼",
+      "keyword": "크리스털 팰리스 대 아스널",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%BD%94%EB%B2%88%ED%8A%B8%EB%A6%AC%20%EC%8B%9C%ED%8B%B0%20fc%20%EB%8C%80%20%EC%B2%BC%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%84%B8%20%ED%8C%B0%EB%A6%AC%EC%8A%A4%20%EB%8C%80%20%EC%95%84%EC%8A%A4%EB%84%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "코번트리 시티 fc 대 첼시",
+          "title": "크리스털 팰리스 대 아스널",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%BD%94%EB%B2%88%ED%8A%B8%EB%A6%AC%20%EC%8B%9C%ED%8B%B0%20fc%20%EB%8C%80%20%EC%B2%BC%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%84%B8%20%ED%8C%B0%EB%A6%AC%EC%8A%A4%20%EB%8C%80%20%EC%95%84%EC%8A%A4%EB%84%90"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "맨유",
+      "keyword": "코번트리 시티 fc 대 첼",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%A7%A8%EC%9C%A0"
+          "url": "https://www.google.com/search?q=%EC%BD%94%EB%B2%88%ED%8A%B8%EB%A6%AC%20%EC%8B%9C%ED%8B%B0%20fc%20%EB%8C%80%20%EC%B2%BC%EC%8B%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "맨유",
+          "title": "코번트리 시티 fc 대 첼시",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%A7%A8%EC%9C%A0"
+          "url": "https://www.google.com/search?q=%EC%BD%94%EB%B2%88%ED%8A%B8%EB%A6%AC%20%EC%8B%9C%ED%8B%B0%20fc%20%EB%8C%80%20%EC%B2%BC%EC%8B%9C"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "무료중계",
+      "keyword": "맨유",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%AC%B4%EB%A3%8C%EC%A4%91%EA%B3%84"
+          "url": "https://www.google.com/search?q=%EB%A7%A8%EC%9C%A0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "무료중계",
+          "title": "맨유",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%AC%B4%EB%A3%8C%EC%A4%91%EA%B3%84"
+          "url": "https://www.google.com/search?q=%EB%A7%A8%EC%9C%A0"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "แมนยู พบ ฟอเรส",
+      "keyword": "무료중계",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%E0%B9%81%E0%B8%A1%E0%B8%99%E0%B8%A2%E0%B8%B9%20%E0%B8%9E%E0%B8%9A%20%E0%B8%9F%E0%B8%AD%E0%B9%80%E0%B8%A3%E0%B8%AA%E0%B8%95%E0%B9%8C"
+          "url": "https://www.google.com/search?q=%EB%AC%B4%EB%A3%8C%EC%A4%91%EA%B3%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "แมนยู พบ ฟอเรสต์",
+          "title": "무료중계",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%E0%B9%81%E0%B8%A1%E0%B8%99%E0%B8%A2%E0%B8%B9%20%E0%B8%9E%E0%B8%9A%20%E0%B8%9F%E0%B8%AD%E0%B9%80%E0%B8%A3%E0%B8%AA%E0%B8%95%E0%B9%8C"
+          "url": "https://www.google.com/search?q=%EB%AC%B4%EB%A3%8C%EC%A4%91%EA%B3%84"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "맨유 경기",
+      "keyword": "แมนยู พบ ฟอเรส",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,16 +188,16 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%A7%A8%EC%9C%A0%20%EA%B2%BD%EA%B8%B0"
+          "url": "https://www.google.com/search?q=%E0%B9%81%E0%B8%A1%E0%B8%99%E0%B8%A2%E0%B8%B9%20%E0%B8%9E%E0%B8%9A%20%E0%B8%9F%E0%B8%AD%E0%B9%80%E0%B8%A3%E0%B8%AA%E0%B8%95%E0%B9%8C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "맨유 경기",
+          "title": "แมนยู พบ ฟอเรสต์",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%A7%A8%EC%9C%A0%20%EA%B2%BD%EA%B8%B0"
+          "url": "https://www.google.com/search?q=%E0%B9%81%E0%B8%A1%E0%B8%99%E0%B8%A2%E0%B8%B9%20%E0%B8%9E%E0%B8%9A%20%E0%B8%9F%E0%B8%AD%E0%B9%80%E0%B8%A3%E0%B8%AA%E0%B8%95%E0%B9%8C"
         }
       ]
     },
@@ -278,7 +278,7 @@
     },
     {
       "id": 12,
-      "keyword": "한국은행이 불붙인 기관 이",
+      "keyword": "‘시국선언’·‘대자보’ 청",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5CbmlJSE9ZdDZMa055SzFNOG5FOFp2cGo1blNmLTh2dzFsSEN6cU1rZTNzZVFxY1BMclIwVkZQMldvQmxVZWxGVXR6ZUwwZUxpa3BLZzZza2dfLXZYejZ2UHFRakxDS3drc0NHZmd3X0xfdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE94R2dlS0FIOWNldjlIVVM5N3J2ZEhDWmJtb25MRy1xYldRLVFzRHlRT0h5RGpfc3Y0Nm9VdWpIQ3ZrRlE0UjZUeXY0TVdncnJCaHNUOXZ3RjZyeGxNRkVnT2RqSFRMUTRhUkY0QUVOczYwQQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "한국은행이 불붙인 기관 이전 갈등…이제 입법 전쟁 시작 [뉴스AS]",
+          "title": "‘시국선언’·‘대자보’ 청년에게 물었다, 삼권분립과 편가르기를",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5CbmlJSE9ZdDZMa055SzFNOG5FOFp2cGo1blNmLTh2dzFsSEN6cU1rZTNzZVFxY1BMclIwVkZQMldvQmxVZWxGVXR6ZUwwZUxpa3BLZzZza2dfLXZYejZ2UHFRakxDS3drc0NHZmd3X0xfdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE94R2dlS0FIOWNldjlIVVM5N3J2ZEhDWmJtb25MRy1xYldRLVFzRHlRT0h5RGpfc3Y0Nm9VdWpIQ3ZrRlE0UjZUeXY0TVdncnJCaHNUOXZ3RjZyeGxNRkVnT2RqSFRMUTRhUkY0QUVOczYwQQ?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "“교과서 속 삼권분립 지키",
+      "keyword": "한국은행이 불붙인 기관 이",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,16 +313,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9uM3l4WS01bEd3b2NVQ3RWS1g3T1JhbmtjNWYxbkxJRzF0eFJvQW9SR2o4R1czNFR5LWVHTU9IWlRHeVhXeEZqR1JLNjV0dUQ4ekFkVDlTUENwNG9rVG40b1FCQ0NYSGc2eXkyREx6d3ZYdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5CbmlJSE9ZdDZMa055SzFNOG5FOFp2cGo1blNmLTh2dzFsSEN6cU1rZTNzZVFxY1BMclIwVkZQMldvQmxVZWxGVXR6ZUwwZUxpa3BLZzZza2dfLXZYejZ2UHFRakxDS3drc0NHZmd3X0xfdw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "“교과서 속 삼권분립 지키자”…중고생 국회 앞 교복행진",
+          "title": "한국은행이 불붙인 기관 이전 갈등…이제 입법 전쟁 시작 [뉴스AS]",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9uM3l4WS01bEd3b2NVQ3RWS1g3T1JhbmtjNWYxbkxJRzF0eFJvQW9SR2o4R1czNFR5LWVHTU9IWlRHeVhXeEZqR1JLNjV0dUQ4ekFkVDlTUENwNG9rVG40b1FCQ0NYSGc2eXkyREx6d3ZYdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5CbmlJSE9ZdDZMa055SzFNOG5FOFp2cGo1blNmLTh2dzFsSEN6cU1rZTNzZVFxY1BMclIwVkZQMldvQmxVZWxGVXR6ZUwwZUxpa3BLZzZza2dfLXZYejZ2UHFRakxDS3drc0NHZmd3X0xfdw?oc=5"
         }
       ]
     },
