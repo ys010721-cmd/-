@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-27 12:33:02",
+  "updated_at": "2026-12-27 13:26:53",
   "trends": [
     {
       "id": 1,
-      "keyword": "보안",
+      "keyword": "패트릭 위즈덤",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%B3%B4%EC%95%88"
+          "url": "https://www.google.com/search?q=%ED%8C%A8%ED%8A%B8%EB%A6%AD%20%EC%9C%84%EC%A6%88%EB%8D%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "보안",
+          "title": "패트릭 위즈덤",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%B3%B4%EC%95%88"
+          "url": "https://www.google.com/search?q=%ED%8C%A8%ED%8A%B8%EB%A6%AD%20%EC%9C%84%EC%A6%88%EB%8D%A4"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "외환위기",
+      "keyword": "회장",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%99%B8%ED%99%98%EC%9C%84%EA%B8%B0"
+          "url": "https://www.google.com/search?q=%ED%9A%8C%EC%9E%A5"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "외환위기",
+          "title": "회장",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%99%B8%ED%99%98%EC%9C%84%EA%B8%B0"
+          "url": "https://www.google.com/search?q=%ED%9A%8C%EC%9E%A5"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "서영교",
+      "keyword": "weather tomorr",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%84%9C%EC%98%81%EA%B5%90"
+          "url": "https://www.google.com/search?q=weather%20tomorrow"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "서영교",
+          "title": "weather tomorrow",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%84%9C%EC%98%81%EA%B5%90"
+          "url": "https://www.google.com/search?q=weather%20tomorrow"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "국가유공자",
+      "keyword": "전주시",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EA%B5%AD%EA%B0%80%EC%9C%A0%EA%B3%B5%EC%9E%90"
+          "url": "https://www.google.com/search?q=%EC%A0%84%EC%A3%BC%EC%8B%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "국가유공자",
+          "title": "전주시",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EA%B5%AD%EA%B0%80%EC%9C%A0%EA%B3%B5%EC%9E%90"
+          "url": "https://www.google.com/search?q=%EC%A0%84%EC%A3%BC%EC%8B%9C"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "이다현",
+      "keyword": "persib bandung",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EB%8B%A4%ED%98%84"
+          "url": "https://www.google.com/search?q=persib%20bandung%20vs%20psim"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "이다현",
+          "title": "persib bandung vs psim",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EB%8B%A4%ED%98%84"
+          "url": "https://www.google.com/search?q=persib%20bandung%20vs%20psim"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "소방관",
+      "keyword": "김설현",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%86%8C%EB%B0%A9%EA%B4%80"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%84%A4%ED%98%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "소방관",
+          "title": "김설현",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%86%8C%EB%B0%A9%EA%B4%80"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%84%A4%ED%98%84"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "김재중",
+      "keyword": "보안",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%9E%AC%EC%A4%91"
+          "url": "https://www.google.com/search?q=%EB%B3%B4%EC%95%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "김재중",
+          "title": "보안",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%9E%AC%EC%A4%91"
+          "url": "https://www.google.com/search?q=%EB%B3%B4%EC%95%88"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "1박2일",
+      "keyword": "인천경제자유구역",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=1%EB%B0%952%EC%9D%BC"
+          "url": "https://www.google.com/search?q=%EC%9D%B8%EC%B2%9C%EA%B2%BD%EC%A0%9C%EC%9E%90%EC%9C%A0%EA%B5%AC%EC%97%AD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "1박2일",
+          "title": "인천경제자유구역",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=1%EB%B0%952%EC%9D%BC"
+          "url": "https://www.google.com/search?q=%EC%9D%B8%EC%B2%9C%EA%B2%BD%EC%A0%9C%EC%9E%90%EC%9C%A0%EA%B5%AC%EC%97%AD"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "메가프로젝트",
+      "keyword": "외환위기",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%A9%94%EA%B0%80%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8"
+          "url": "https://www.google.com/search?q=%EC%99%B8%ED%99%98%EC%9C%84%EA%B8%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "메가프로젝트",
+          "title": "외환위기",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%A9%94%EA%B0%80%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8"
+          "url": "https://www.google.com/search?q=%EC%99%B8%ED%99%98%EC%9C%84%EA%B8%B0"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "영탁",
+      "keyword": "서영교",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%98%81%ED%83%81"
+          "url": "https://www.google.com/search?q=%EC%84%9C%EC%98%81%EA%B5%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "영탁",
+          "title": "서영교",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%98%81%ED%83%81"
+          "url": "https://www.google.com/search?q=%EC%84%9C%EC%98%81%EA%B5%90"
         }
       ]
     },
@@ -278,7 +278,7 @@
     },
     {
       "id": 12,
-      "keyword": "“1시간 만에 도로 뒤덮을",
+      "keyword": "전북 고창에 40cm 넘는",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,16 +288,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4a1FGQzZoOGpCSXlmME5SUzc2azhrTHhSQjFVRzdyTFpXbmROZWxEM3JiMDFYdXR2M0RTd0tfTDFaYmNlQ2w0M0VmZlRYT0VjSmhCWHZ6Zm5FY3FZRWdvcFNnV1R4dm5NUzB4c1lneU85Zw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RTmdQRUJ3Skk2QkJIa1RhMmw5cUZxZVhtS0dQcW9kM21EdjYtZzZzOGg0YURtdlprRHA1cG0wbEZ3SnBVQ2czV0dCc2pZVHVpbXQyTFo3bU9RaVU?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "“1시간 만에 도로 뒤덮을 눈”…오늘 밤부터 내일 아침까지 대설",
+          "title": "전북 고창에 40cm 넘는 눈…고립·사고 잇따라",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4a1FGQzZoOGpCSXlmME5SUzc2azhrTHhSQjFVRzdyTFpXbmROZWxEM3JiMDFYdXR2M0RTd0tfTDFaYmNlQ2w0M0VmZlRYT0VjSmhCWHZ6Zm5FY3FZRWdvcFNnV1R4dm5NUzB4c1lneU85Zw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RTmdQRUJ3Skk2QkJIa1RhMmw5cUZxZVhtS0dQcW9kM21EdjYtZzZzOGg0YURtdlprRHA1cG0wbEZ3SnBVQ2czV0dCc2pZVHVpbXQyTFo3bU9RaVU?oc=5"
         }
       ]
     },
@@ -353,7 +353,7 @@
     },
     {
       "id": 15,
-      "keyword": "근로자 데리러 캄보디아 간",
+      "keyword": "李, X에 글 9개 \"기득",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNc0VFNUlzYWZTTG9uWkpLTktXczNSNXRNOGw0c2RGT0p4NUJjTXBRb3IyZ0xwUEVvS2Yxd2tTNVlndks5OWphTjJ0YmVNaEdra2dtZE5wbWxMeThiaTZaU29XREZ0SjBjOXFDUDhOWUIxczFPYUo2cTl3a1dQTlRaUXdxOUVkZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSE1XVEZKSzhKeTh0THpmeDZjY1J4RWtFS3paSVAybDd0LWZNRGg0UzdBUHBUZFFtMXZUSEV2MGVpT1hNcXlqUlEwTVNUc3NSUDZEcmtiTmI4alpqeFByQ3BqUlFkeXpJSjA3ZnpzUVdzM0VZRUZ4N0xBQ0RSeV9OVEhOUmpTZFFHUjdES1J6bG8?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "근로자 데리러 캄보디아 간 공무원, 인신매매 혐의로 구금",
+          "title": "李, X에 글 9개 \"기득권 반발은 따르기 마련\"...대학생 집회엔 침묵",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNc0VFNUlzYWZTTG9uWkpLTktXczNSNXRNOGw0c2RGT0p4NUJjTXBRb3IyZ0xwUEVvS2Yxd2tTNVlndks5OWphTjJ0YmVNaEdra2dtZE5wbWxMeThiaTZaU29XREZ0SjBjOXFDUDhOWUIxczFPYUo2cTl3a1dQTlRaUXdxOUVkZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSE1XVEZKSzhKeTh0THpmeDZjY1J4RWtFS3paSVAybDd0LWZNRGg0UzdBUHBUZFFtMXZUSEV2MGVpT1hNcXlqUlEwTVNUc3NSUDZEcmtiTmI4alpqeFByQ3BqUlFkeXpJSjA3ZnpzUVdzM0VZRUZ4N0xBQ0RSeV9OVEhOUmpTZFFHUjdES1J6bG8?oc=5"
         }
       ]
     }
