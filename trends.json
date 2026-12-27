@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-27 11:57:24",
+  "updated_at": "2026-12-27 12:33:02",
   "trends": [
     {
       "id": 1,
-      "keyword": "이다현",
+      "keyword": "보안",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EB%8B%A4%ED%98%84"
+          "url": "https://www.google.com/search?q=%EB%B3%B4%EC%95%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "이다현",
+          "title": "보안",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EB%8B%A4%ED%98%84"
+          "url": "https://www.google.com/search?q=%EB%B3%B4%EC%95%88"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "소방관",
+      "keyword": "외환위기",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%86%8C%EB%B0%A9%EA%B4%80"
+          "url": "https://www.google.com/search?q=%EC%99%B8%ED%99%98%EC%9C%84%EA%B8%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "소방관",
+          "title": "외환위기",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%86%8C%EB%B0%A9%EA%B4%80"
+          "url": "https://www.google.com/search?q=%EC%99%B8%ED%99%98%EC%9C%84%EA%B8%B0"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "김재중",
+      "keyword": "서영교",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%9E%AC%EC%A4%91"
+          "url": "https://www.google.com/search?q=%EC%84%9C%EC%98%81%EA%B5%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "김재중",
+          "title": "서영교",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%9E%AC%EC%A4%91"
+          "url": "https://www.google.com/search?q=%EC%84%9C%EC%98%81%EA%B5%90"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "메가프로젝트",
+      "keyword": "국가유공자",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%A9%94%EA%B0%80%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8"
+          "url": "https://www.google.com/search?q=%EA%B5%AD%EA%B0%80%EC%9C%A0%EA%B3%B5%EC%9E%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "메가프로젝트",
+          "title": "국가유공자",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%A9%94%EA%B0%80%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8"
+          "url": "https://www.google.com/search?q=%EA%B5%AD%EA%B0%80%EC%9C%A0%EA%B3%B5%EC%9E%90"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "영탁",
+      "keyword": "이다현",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%98%81%ED%83%81"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EB%8B%A4%ED%98%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "영탁",
+          "title": "이다현",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%98%81%ED%83%81"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EB%8B%A4%ED%98%84"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "아프리카",
+      "keyword": "소방관",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%95%84%ED%94%84%EB%A6%AC%EC%B9%B4"
+          "url": "https://www.google.com/search?q=%EC%86%8C%EB%B0%A9%EA%B4%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "아프리카",
+          "title": "소방관",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%95%84%ED%94%84%EB%A6%AC%EC%B9%B4"
+          "url": "https://www.google.com/search?q=%EC%86%8C%EB%B0%A9%EA%B4%80"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "달력",
+      "keyword": "김재중",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%8B%AC%EB%A0%A5"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%9E%AC%EC%A4%91"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "달력",
+          "title": "김재중",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%8B%AC%EB%A0%A5"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%9E%AC%EC%A4%91"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "허찬미",
+      "keyword": "1박2일",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%ED%97%88%EC%B0%AC%EB%AF%B8"
+          "url": "https://www.google.com/search?q=1%EB%B0%952%EC%9D%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "허찬미",
+          "title": "1박2일",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%ED%97%88%EC%B0%AC%EB%AF%B8"
+          "url": "https://www.google.com/search?q=1%EB%B0%952%EC%9D%BC"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "숲",
+      "keyword": "메가프로젝트",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%88%B2"
+          "url": "https://www.google.com/search?q=%EB%A9%94%EA%B0%80%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "숲",
+          "title": "메가프로젝트",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%88%B2"
+          "url": "https://www.google.com/search?q=%EB%A9%94%EA%B0%80%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "sll",
+      "keyword": "영탁",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=sll"
+          "url": "https://www.google.com/search?q=%EC%98%81%ED%83%81"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "sll",
+          "title": "영탁",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=sll"
+          "url": "https://www.google.com/search?q=%EC%98%81%ED%83%81"
         }
       ]
     },
@@ -278,7 +278,7 @@
     },
     {
       "id": 12,
-      "keyword": "與 곽상언 \"탄핵 취소 안",
+      "keyword": "“1시간 만에 도로 뒤덮을",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQS182MmVfUTh3UDFtbWZWdGtpZjFVZkJnSmluOWI3b1R3RThnNEZHeEFibk5vZlpyaUFaSEY2Tms2QV8yU2lqNWFnZ053bDJiZFVQS09uSko3RXJ5VUMwRnM1MTJhdHlBTXMzZ3dURWg5UlJ5WFd2djRRR2E0ZnVKOGVTcVF0VGtkd1l6MGxhNjg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4a1FGQzZoOGpCSXlmME5SUzc2azhrTHhSQjFVRzdyTFpXbmROZWxEM3JiMDFYdXR2M0RTd0tfTDFaYmNlQ2w0M0VmZlRYT0VjSmhCWHZ6Zm5FY3FZRWdvcFNnV1R4dm5NUzB4c1lneU85Zw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "與 곽상언 \"탄핵 취소 안하면 민심의 칼에 한번에 베일 것\"",
+          "title": "“1시간 만에 도로 뒤덮을 눈”…오늘 밤부터 내일 아침까지 대설",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQS182MmVfUTh3UDFtbWZWdGtpZjFVZkJnSmluOWI3b1R3RThnNEZHeEFibk5vZlpyaUFaSEY2Tms2QV8yU2lqNWFnZ053bDJiZFVQS09uSko3RXJ5VUMwRnM1MTJhdHlBTXMzZ3dURWg5UlJ5WFd2djRRR2E0ZnVKOGVTcVF0VGtkd1l6MGxhNjg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4a1FGQzZoOGpCSXlmME5SUzc2azhrTHhSQjFVRzdyTFpXbmROZWxEM3JiMDFYdXR2M0RTd0tfTDFaYmNlQ2w0M0VmZlRYT0VjSmhCWHZ6Zm5FY3FZRWdvcFNnV1R4dm5NUzB4c1lneU85Zw?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "29일 조희대 탄핵심판 첫",
+      "keyword": "영정사진 앞 나란히 놓인 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBhVndJYUEzMXJnTFhDWWhVcUdTZ1lfci1fTG1zUGotSVFNNlZUdzlUNlNPczZxSERuem1nQjUyYnE3Q2tod1JkQ200ZzJJOGQ2dmpidEtUUjE5d9IBX0FVX3lxTE1Yb1VuUTRrWXZ2ZUtHMXg0YmpvMkFWalVUUUJxbHlyVzhWLUhXWjdtS2JGaXBfREJwMUZya2cxLUV4aFJQa0lyemVTaC1NTkhudnRNNkhRWmgtWW1tanNF?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TOGR0YlRkR3AtOEVVd3dtQXNnSXBJTFRNLUVSVGJxTzNuWW5ReE5YM1pEUkxtNWF5OVVoSkw3SWhZdkY4aUNWcHFuMTg0cVI3clVtSnIzeXUxd9IBX0FVX3lxTE1iOGZULVFRZW9Tb0NidlBTS1ptOUtqMGtBM1lDb2p1TURHR3VFbGFTR0p1Ym8zT0ctem1ac3o5VXFCRmt3VmdFQ3dDMWhyTkJpUVdYZG1vdlJHUXA1WkRj?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "29일 조희대 탄핵심판 첫 준비기일…증인 채택, 조사 범위 등 놓고 ‘격돌’ 전망",
+          "title": "영정사진 앞 나란히 놓인 장난감 3개···성탄절에 숨진 어린 세 남매, 온 마을이 슬픔에 잠겼다",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBhVndJYUEzMXJnTFhDWWhVcUdTZ1lfci1fTG1zUGotSVFNNlZUdzlUNlNPczZxSERuem1nQjUyYnE3Q2tod1JkQ200ZzJJOGQ2dmpidEtUUjE5d9IBX0FVX3lxTE1Yb1VuUTRrWXZ2ZUtHMXg0YmpvMkFWalVUUUJxbHlyVzhWLUhXWjdtS2JGaXBfREJwMUZya2cxLUV4aFJQa0lyemVTaC1NTkhudnRNNkhRWmgtWW1tanNF?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TOGR0YlRkR3AtOEVVd3dtQXNnSXBJTFRNLUVSVGJxTzNuWW5ReE5YM1pEUkxtNWF5OVVoSkw3SWhZdkY4aUNWcHFuMTg0cVI3clVtSnIzeXUxd9IBX0FVX3lxTE1iOGZULVFRZW9Tb0NidlBTS1ptOUtqMGtBM1lDb2p1TURHR3VFbGFTR0p1Ym8zT0ctem1ac3o5VXFCRmt3VmdFQ3dDMWhyTkJpUVdYZG1vdlJHUXA1WkRj?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "“못 보내” 장흥 3남매 ",
+      "keyword": "李대통령 \"집값 경착륙해도",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4wSlZJNXFUc0phMlBXSTVpc3BQSnlfX0otYW0tdFN0a3FYQ0lOS1hlWWZ6WWlDTkFDamJJVlBfMi15djd2MWVaeFo0MXBDanBNV3NNN1B1WXBuUjN5SzNMYQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1c3hDSTgwTUlzMjdLQWZQbU5JQVdxMnppUjA3WjlqU1FaV2FLdnhIakNjZlZYY1BRNGpkNXM3TGY1MklPQVBBaVgxQ1BuOEFXaUZVQTFORXVtdw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "“못 보내” 장흥 3남매 엄마의 절규…성탄 선물 사러 간 사이에",
+          "title": "李대통령 \"집값 경착륙해도 시장개입 않을 것…'망국적 투기' 잡는다\"",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4wSlZJNXFUc0phMlBXSTVpc3BQSnlfX0otYW0tdFN0a3FYQ0lOS1hlWWZ6WWlDTkFDamJJVlBfMi15djd2MWVaeFo0MXBDanBNV3NNN1B1WXBuUjN5SzNMYQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1c3hDSTgwTUlzMjdLQWZQbU5JQVdxMnppUjA3WjlqU1FaV2FLdnhIakNjZlZYY1BRNGpkNXM3TGY1MklPQVBBaVgxQ1BuOEFXaUZVQTFORXVtdw?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "李, X에 글 9개 \"기득",
+      "keyword": "근로자 데리러 캄보디아 간",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSE1XVEZKSzhKeTh0THpmeDZjY1J4RWtFS3paSVAybDd0LWZNRGg0UzdBUHBUZFFtMXZUSEV2MGVpT1hNcXlqUlEwTVNUc3NSUDZEcmtiTmI4alpqeFByQ3BqUlFkeXpJSjA3ZnpzUVdzM0VZRUZ4N0xBQ0RSeV9OVEhOUmpTZFFHUjdES1J6bG8?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNc0VFNUlzYWZTTG9uWkpLTktXczNSNXRNOGw0c2RGT0p4NUJjTXBRb3IyZ0xwUEVvS2Yxd2tTNVlndks5OWphTjJ0YmVNaEdra2dtZE5wbWxMeThiaTZaU29XREZ0SjBjOXFDUDhOWUIxczFPYUo2cTl3a1dQTlRaUXdxOUVkZw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "李, X에 글 9개 \"기득권 반발은 따르기 마련\"...대학생 집회엔 침묵",
+          "title": "근로자 데리러 캄보디아 간 공무원, 인신매매 혐의로 구금",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSE1XVEZKSzhKeTh0THpmeDZjY1J4RWtFS3paSVAybDd0LWZNRGg0UzdBUHBUZFFtMXZUSEV2MGVpT1hNcXlqUlEwTVNUc3NSUDZEcmtiTmI4alpqeFByQ3BqUlFkeXpJSjA3ZnpzUVdzM0VZRUZ4N0xBQ0RSeV9OVEhOUmpTZFFHUjdES1J6bG8?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNc0VFNUlzYWZTTG9uWkpLTktXczNSNXRNOGw0c2RGT0p4NUJjTXBRb3IyZ0xwUEVvS2Yxd2tTNVlndks5OWphTjJ0YmVNaEdra2dtZE5wbWxMeThiaTZaU29XREZ0SjBjOXFDUDhOWUIxczFPYUo2cTl3a1dQTlRaUXdxOUVkZw?oc=5"
         }
       ]
     }
