@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-27 05:16:07",
+  "updated_at": "2026-12-27 05:55:34",
   "trends": [
     {
       "id": 1,
-      "keyword": "퇴직",
+      "keyword": "장흥군",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%ED%87%B4%EC%A7%81"
+          "url": "https://www.google.com/search?q=%EC%9E%A5%ED%9D%A5%EA%B5%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "퇴직",
+          "title": "장흥군",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%ED%87%B4%EC%A7%81"
+          "url": "https://www.google.com/search?q=%EC%9E%A5%ED%9D%A5%EA%B5%B0"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "강원랜드",
+      "keyword": "도루",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EA%B0%95%EC%9B%90%EB%9E%9C%EB%93%9C"
+          "url": "https://www.google.com/search?q=%EB%8F%84%EB%A3%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "강원랜드",
+          "title": "도루",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EA%B0%95%EC%9B%90%EB%9E%9C%EB%93%9C"
+          "url": "https://www.google.com/search?q=%EB%8F%84%EB%A3%A8"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "lng선",
+      "keyword": "철도",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=lng%EC%84%A0"
+          "url": "https://www.google.com/search?q=%EC%B2%A0%EB%8F%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "lng선",
+          "title": "철도",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=lng%EC%84%A0"
+          "url": "https://www.google.com/search?q=%EC%B2%A0%EB%8F%84"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "조세",
+      "keyword": "고속철도",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%A1%B0%EC%84%B8"
+          "url": "https://www.google.com/search?q=%EA%B3%A0%EC%86%8D%EC%B2%A0%EB%8F%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "조세",
+          "title": "고속철도",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%A1%B0%EC%84%B8"
+          "url": "https://www.google.com/search?q=%EA%B3%A0%EC%86%8D%EC%B2%A0%EB%8F%84"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "음주 운전",
+      "keyword": "자녀",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%9D%8C%EC%A3%BC%20%EC%9A%B4%EC%A0%84"
+          "url": "https://www.google.com/search?q=%EC%9E%90%EB%85%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "음주 운전",
+          "title": "자녀",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%9D%8C%EC%A3%BC%20%EC%9A%B4%EC%A0%84"
+          "url": "https://www.google.com/search?q=%EC%9E%90%EB%85%80"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "보험 사기",
+      "keyword": "주식시장",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%B3%B4%ED%97%98%20%EC%82%AC%EA%B8%B0"
+          "url": "https://www.google.com/search?q=%EC%A3%BC%EC%8B%9D%EC%8B%9C%EC%9E%A5"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "보험 사기",
+          "title": "주식시장",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%B3%B4%ED%97%98%20%EC%82%AC%EA%B8%B0"
+          "url": "https://www.google.com/search?q=%EC%A3%BC%EC%8B%9D%EC%8B%9C%EC%9E%A5"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "계엄",
+      "keyword": "퇴직",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B3%84%EC%97%84"
+          "url": "https://www.google.com/search?q=%ED%87%B4%EC%A7%81"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "계엄",
+          "title": "퇴직",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B3%84%EC%97%84"
+          "url": "https://www.google.com/search?q=%ED%87%B4%EC%A7%81"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "12월 27일",
+      "keyword": "강원랜드",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=12%EC%9B%94%2027%EC%9D%BC"
+          "url": "https://www.google.com/search?q=%EA%B0%95%EC%9B%90%EB%9E%9C%EB%93%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "12월 27일",
+          "title": "강원랜드",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=12%EC%9B%94%2027%EC%9D%BC"
+          "url": "https://www.google.com/search?q=%EA%B0%95%EC%9B%90%EB%9E%9C%EB%93%9C"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "한국경제",
+      "keyword": "lng선",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EA%B2%BD%EC%A0%9C"
+          "url": "https://www.google.com/search?q=lng%EC%84%A0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "한국경제",
+          "title": "lng선",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EA%B2%BD%EC%A0%9C"
+          "url": "https://www.google.com/search?q=lng%EC%84%A0"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "서인영",
+      "keyword": "조세",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%84%9C%EC%9D%B8%EC%98%81"
+          "url": "https://www.google.com/search?q=%EC%A1%B0%EC%84%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "서인영",
+          "title": "조세",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%84%9C%EC%9D%B8%EC%98%81"
+          "url": "https://www.google.com/search?q=%EC%A1%B0%EC%84%B8"
         }
       ]
     },
@@ -278,7 +278,7 @@
     },
     {
       "id": 12,
-      "keyword": "李, X에 글 9개 \"기득",
+      "keyword": "국힘 강원도당, 이 대통령",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSE1XVEZKSzhKeTh0THpmeDZjY1J4RWtFS3paSVAybDd0LWZNRGg0UzdBUHBUZFFtMXZUSEV2MGVpT1hNcXlqUlEwTVNUc3NSUDZEcmtiTmI4alpqeFByQ3BqUlFkeXpJSjA3ZnpzUVdzM0VZRUZ4N0xBQ0RSeV9OVEhOUmpTZFFHUjdES1J6bG8?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBXT0ZEMDZ3a3NjQmZIcmlMeG5qNmdLcmxBUWJOQ3BEZFNnbEE1cDZoV191M0VHemRxLUtzcUVPMWVTdW1ONFlTalR5SHp3Tzd4YllVN2htMFFsZWJkSFE?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "李, X에 글 9개 \"기득권 반발은 따르기 마련\"...대학생 집회엔 침묵",
+          "title": "국힘 강원도당, 이 대통령에 \"한국은행 춘천 이전은 당 공식 공약 아냐\"",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSE1XVEZKSzhKeTh0THpmeDZjY1J4RWtFS3paSVAybDd0LWZNRGg0UzdBUHBUZFFtMXZUSEV2MGVpT1hNcXlqUlEwTVNUc3NSUDZEcmtiTmI4alpqeFByQ3BqUlFkeXpJSjA3ZnpzUVdzM0VZRUZ4N0xBQ0RSeV9OVEhOUmpTZFFHUjdES1J6bG8?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBXT0ZEMDZ3a3NjQmZIcmlMeG5qNmdLcmxBUWJOQ3BEZFNnbEE1cDZoV191M0VHemRxLUtzcUVPMWVTdW1ONFlTalR5SHp3Tzd4YllVN2htMFFsZWJkSFE?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "김민석 “조희대 탄핵소추,",
+      "keyword": "남성 5명 중 2명, 여성",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnYVZWTU5jWU5GOHhkZW1KaHl3ZzloeXF1aVpnU2JGREFJM1VvU19RTWhWTHlFaVo2dklGZ2lVbHFPaUlVNjY1VkdIdkNWZ0V6dkt5YUZfZGttd9IBX0FVX3lxTE02VzlrdzAzRzZDN0pRVExSSFNHcTNHRl9DQ0F1bk1XYnlBbXdQbTlzUEhiajJjM2xSSHRkZkw5T2JWMzM2OUpmdXlTekpfcjlCdWsxNlNkbGp3elNXTW1N?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5IaEFnU29pY01NcGRyV05GMW1HS091c1BLaXVLdmtVYW5yQ1dhMWFpMEp5ZW1QZTFBeExkbUV2MUVVcVJVSzVPZi1FRHc3M3ZhZUZ2LVdyYUVVUdIBX0FVX3lxTFB4Q2FJcGFST1lab1R3Uk1jTzBpZ0k4dUYtVnhSdkYwZmtsYnVxRF9pVUJKRnl5MmpxN3BpdllJcDF5SmpPOE5TQlA4TWVmOGJ1bS1sbzdUTG9xWXpwX2dN?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "김민석 “조희대 탄핵소추, 시대적 책무…무거운 책임감으로 내린 결단”",
+          "title": "남성 5명 중 2명, 여성 3명 중 1명 평생 암 걸릴 확률···한국 암 사망률 선진국 최저",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnYVZWTU5jWU5GOHhkZW1KaHl3ZzloeXF1aVpnU2JGREFJM1VvU19RTWhWTHlFaVo2dklGZ2lVbHFPaUlVNjY1VkdIdkNWZ0V6dkt5YUZfZGttd9IBX0FVX3lxTE02VzlrdzAzRzZDN0pRVExSSFNHcTNHRl9DQ0F1bk1XYnlBbXdQbTlzUEhiajJjM2xSSHRkZkw5T2JWMzM2OUpmdXlTekpfcjlCdWsxNlNkbGp3elNXTW1N?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5IaEFnU29pY01NcGRyV05GMW1HS091c1BLaXVLdmtVYW5yQ1dhMWFpMEp5ZW1QZTFBeExkbUV2MUVVcVJVSzVPZi1FRHc3M3ZhZUZ2LVdyYUVVUdIBX0FVX3lxTFB4Q2FJcGFST1lab1R3Uk1jTzBpZ0k4dUYtVnhSdkYwZmtsYnVxRF9pVUJKRnl5MmpxN3BpdllJcDF5SmpPOE5TQlA4TWVmOGJ1bS1sbzdUTG9xWXpwX2dN?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "공공기관 이전 '제주 홀대",
+      "keyword": "연휴 귀경길·월요일 출근길",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5RcnNCSXMyQWhnbXVDN2RzeFRtSXpsOVExNlR1dmdwNDBuM0pnSDhORWp6WEJQaDVjZzV3UHcyYmIweHUxQVNKUjNYdzhnbTJ6dTBQU3pfMjNyZnJpSFhzR2FsaEhvcUlvOS1wNUZubWZMNEU?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4a1FGQzZoOGpCSXlmME5SUzc2azhrTHhSQjFVRzdyTFpXbmROZWxEM3JiMDFYdXR2M0RTd0tfTDFaYmNlQ2w0M0VmZlRYT0VjSmhCWHZ6Zm5FY3FZRWdvcFNnV1R4dm5NUzB4c1lneU85Zw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "공공기관 이전 '제주 홀대' 성난 도의회, 청와대 앞 릴레이 시위 돌입",
+          "title": "연휴 귀경길·월요일 출근길 두 차례 강한 눈…수도권·강원 최대 7㎝",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5RcnNCSXMyQWhnbXVDN2RzeFRtSXpsOVExNlR1dmdwNDBuM0pnSDhORWp6WEJQaDVjZzV3UHcyYmIweHUxQVNKUjNYdzhnbTJ6dTBQU3pfMjNyZnJpSFhzR2FsaEhvcUlvOS1wNUZubWZMNEU?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4a1FGQzZoOGpCSXlmME5SUzc2azhrTHhSQjFVRzdyTFpXbmROZWxEM3JiMDFYdXR2M0RTd0tfTDFaYmNlQ2w0M0VmZlRYT0VjSmhCWHZ6Zm5FY3FZRWdvcFNnV1R4dm5NUzB4c1lneU85Zw?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "성탄 연휴 나토 상공에 러",
+      "keyword": "김민석 \"曺 탄핵은 내란 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE45bTU3LTFLMTRwOTkzQTJjZERiQnpXRFEzZEJKVGNacktySGxUZVkybV9aU1BoODBuX3JlVFNrVmdZTmhMRVNadnRQbGU4OGhuTmZqTnVzellGVGE1eEJZd0R2R0Q4eG8?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTXp3X0pCd1FBOHJmYnJaTGt0Ni1fY2lvUV9Wd09vRm9KU2pFRkZub3FLM2lxY0JHb2RCRjdZTDUxeXFIMjZOS2tFc2YwM3VCWTRsM1hIbmJLU0hCMzZnUmg2R1paTTl3T1ZKYW9JeTgxWkt5SHVTNzhsRExOeTZBOHBDUGlLLTBFRWRtRXRocHE?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "성탄 연휴 나토 상공에 러 드론·미사일 잇단 출몰",
+          "title": "김민석 \"曺 탄핵은 내란 청산 위한 시대적 책무...흔들림없이 나아가겠다\"",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE45bTU3LTFLMTRwOTkzQTJjZERiQnpXRFEzZEJKVGNacktySGxUZVkybV9aU1BoODBuX3JlVFNrVmdZTmhMRVNadnRQbGU4OGhuTmZqTnVzellGVGE1eEJZd0R2R0Q4eG8?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTXp3X0pCd1FBOHJmYnJaTGt0Ni1fY2lvUV9Wd09vRm9KU2pFRkZub3FLM2lxY0JHb2RCRjdZTDUxeXFIMjZOS2tFc2YwM3VCWTRsM1hIbmJLU0hCMzZnUmg2R1paTTl3T1ZKYW9JeTgxWkt5SHVTNzhsRExOeTZBOHBDUGlLLTBFRWRtRXRocHE?oc=5"
         }
       ]
     }
