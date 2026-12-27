@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-27 13:26:53",
+  "updated_at": "2026-12-27 14:05:01",
   "trends": [
     {
       "id": 1,
-      "keyword": "패트릭 위즈덤",
+      "keyword": "한경",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%ED%8C%A8%ED%8A%B8%EB%A6%AD%20%EC%9C%84%EC%A6%88%EB%8D%A4"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B2%BD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "패트릭 위즈덤",
+          "title": "한경",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%ED%8C%A8%ED%8A%B8%EB%A6%AD%20%EC%9C%84%EC%A6%88%EB%8D%A4"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B2%BD"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "회장",
+      "keyword": "허경환 나이",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%ED%9A%8C%EC%9E%A5"
+          "url": "https://www.google.com/search?q=%ED%97%88%EA%B2%BD%ED%99%98%20%EB%82%98%EC%9D%B4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "회장",
+          "title": "허경환 나이",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%ED%9A%8C%EC%9E%A5"
+          "url": "https://www.google.com/search?q=%ED%97%88%EA%B2%BD%ED%99%98%20%EB%82%98%EC%9D%B4"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "weather tomorr",
+      "keyword": "한국남부발전",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=weather%20tomorrow"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EB%82%A8%EB%B6%80%EB%B0%9C%EC%A0%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "weather tomorrow",
+          "title": "한국남부발전",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=weather%20tomorrow"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EB%82%A8%EB%B6%80%EB%B0%9C%EC%A0%84"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "전주시",
+      "keyword": "신유빈",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%A0%84%EC%A3%BC%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EC%8B%A0%EC%9C%A0%EB%B9%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "전주시",
+          "title": "신유빈",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%A0%84%EC%A3%BC%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EC%8B%A0%EC%9C%A0%EB%B9%88"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "persib bandung",
+      "keyword": "새마을금고",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=persib%20bandung%20vs%20psim"
+          "url": "https://www.google.com/search?q=%EC%83%88%EB%A7%88%EC%9D%84%EA%B8%88%EA%B3%A0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "persib bandung vs psim",
+          "title": "새마을금고",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=persib%20bandung%20vs%20psim"
+          "url": "https://www.google.com/search?q=%EC%83%88%EB%A7%88%EC%9D%84%EA%B8%88%EA%B3%A0"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "김설현",
+      "keyword": "ind vs sl",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%84%A4%ED%98%84"
+          "url": "https://www.google.com/search?q=ind%20vs%20sl"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "김설현",
+          "title": "ind vs sl",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%84%A4%ED%98%84"
+          "url": "https://www.google.com/search?q=ind%20vs%20sl"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "보안",
+      "keyword": "제조업",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%B3%B4%EC%95%88"
+          "url": "https://www.google.com/search?q=%EC%A0%9C%EC%A1%B0%EC%97%85"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "보안",
+          "title": "제조업",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%B3%B4%EC%95%88"
+          "url": "https://www.google.com/search?q=%EC%A0%9C%EC%A1%B0%EC%97%85"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "인천경제자유구역",
+      "keyword": "패트릭 위즈덤",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%9D%B8%EC%B2%9C%EA%B2%BD%EC%A0%9C%EC%9E%90%EC%9C%A0%EA%B5%AC%EC%97%AD"
+          "url": "https://www.google.com/search?q=%ED%8C%A8%ED%8A%B8%EB%A6%AD%20%EC%9C%84%EC%A6%88%EB%8D%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "인천경제자유구역",
+          "title": "패트릭 위즈덤",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%9D%B8%EC%B2%9C%EA%B2%BD%EC%A0%9C%EC%9E%90%EC%9C%A0%EA%B5%AC%EC%97%AD"
+          "url": "https://www.google.com/search?q=%ED%8C%A8%ED%8A%B8%EB%A6%AD%20%EC%9C%84%EC%A6%88%EB%8D%A4"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "외환위기",
+      "keyword": "회장",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%99%B8%ED%99%98%EC%9C%84%EA%B8%B0"
+          "url": "https://www.google.com/search?q=%ED%9A%8C%EC%9E%A5"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "외환위기",
+          "title": "회장",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%99%B8%ED%99%98%EC%9C%84%EA%B8%B0"
+          "url": "https://www.google.com/search?q=%ED%9A%8C%EC%9E%A5"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "서영교",
+      "keyword": "전주시",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%84%9C%EC%98%81%EA%B5%90"
+          "url": "https://www.google.com/search?q=%EC%A0%84%EC%A3%BC%EC%8B%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "서영교",
+          "title": "전주시",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%84%9C%EC%98%81%EA%B5%90"
+          "url": "https://www.google.com/search?q=%EC%A0%84%EC%A3%BC%EC%8B%9C"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "“교과서 속 삼권분립 지키",
+      "keyword": "이 대통령 “권한은 의사에",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9uM3l4WS01bEd3b2NVQ3RWS1g3T1JhbmtjNWYxbkxJRzF0eFJvQW9SR2o4R1czNFR5LWVHTU9IWlRHeVhXeEZqR1JLNjV0dUQ4ekFkVDlTUENwNG9rVG40b1FCQ0NYSGc2eXkyREx6d3ZYdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xeWEzQVNKUDU4OE55YXBKaml1WmRJZ2lHamxMcGkxNmxadDU4aEcxMjBuZThkbVFwemg2N1FCa3ZMZHc2Q19YbEsxdWhneWVrbXhWQzdhNDRYQjBIa3p3ZHF0SUtpaUlTcDhB?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "“교과서 속 삼권분립 지키자”…중고생 국회 앞 교복행진",
+          "title": "이 대통령 “권한은 의사에 반해 강제할 수 있는 힘”…주말 폭풍 SNS",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9uM3l4WS01bEd3b2NVQ3RWS1g3T1JhbmtjNWYxbkxJRzF0eFJvQW9SR2o4R1czNFR5LWVHTU9IWlRHeVhXeEZqR1JLNjV0dUQ4ekFkVDlTUENwNG9rVG40b1FCQ0NYSGc2eXkyREx6d3ZYdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xeWEzQVNKUDU4OE55YXBKaml1WmRJZ2lHamxMcGkxNmxadDU4aEcxMjBuZThkbVFwemg2N1FCa3ZMZHc2Q19YbEsxdWhneWVrbXhWQzdhNDRYQjBIa3p3ZHF0SUtpaUlTcDhB?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "전북 고창에 40cm 넘는",
+      "keyword": "\"교과서 속 삼권분립 지켜",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RTmdQRUJ3Skk2QkJIa1RhMmw5cUZxZVhtS0dQcW9kM21EdjYtZzZzOGg0YURtdlprRHA1cG0wbEZ3SnBVQ2czV0dCc2pZVHVpbXQyTFo3bU9RaVU?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTUMwNzRwb2E0dU0wX0FxNGo0bmtyMWJvWG1pYUstSDBMWFNUemx6eEEtWEJsUDJuR0U2OENSZ1VBZjVWc0xsNmtieWxNcXI0MHJjbW1jWUM3bTNqOWh0b2ZnX0N4bWpVdUZUSDNtWl9MM0lwUTdsb3hqM1BpZDA4NTRULUUxUzVYWFdub0pxdXc?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "전북 고창에 40cm 넘는 눈…고립·사고 잇따라",
+          "title": "\"교과서 속 삼권분립 지켜내자\"… 전국서 온 중고생들 국회 앞 행진",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RTmdQRUJ3Skk2QkJIa1RhMmw5cUZxZVhtS0dQcW9kM21EdjYtZzZzOGg0YURtdlprRHA1cG0wbEZ3SnBVQ2czV0dCc2pZVHVpbXQyTFo3bU9RaVU?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTUMwNzRwb2E0dU0wX0FxNGo0bmtyMWJvWG1pYUstSDBMWFNUemx6eEEtWEJsUDJuR0U2OENSZ1VBZjVWc0xsNmtieWxNcXI0MHJjbW1jWUM3bTNqOWh0b2ZnX0N4bWpVdUZUSDNtWl9MM0lwUTdsb3hqM1BpZDA4NTRULUUxUzVYWFdub0pxdXc?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "영정사진 앞 나란히 놓인 ",
+      "keyword": "전북 고창에 40cm 넘는",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TOGR0YlRkR3AtOEVVd3dtQXNnSXBJTFRNLUVSVGJxTzNuWW5ReE5YM1pEUkxtNWF5OVVoSkw3SWhZdkY4aUNWcHFuMTg0cVI3clVtSnIzeXUxd9IBX0FVX3lxTE1iOGZULVFRZW9Tb0NidlBTS1ptOUtqMGtBM1lDb2p1TURHR3VFbGFTR0p1Ym8zT0ctem1ac3o5VXFCRmt3VmdFQ3dDMWhyTkJpUVdYZG1vdlJHUXA1WkRj?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RTmdQRUJ3Skk2QkJIa1RhMmw5cUZxZVhtS0dQcW9kM21EdjYtZzZzOGg0YURtdlprRHA1cG0wbEZ3SnBVQ2czV0dCc2pZVHVpbXQyTFo3bU9RaVU?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "영정사진 앞 나란히 놓인 장난감 3개···성탄절에 숨진 어린 세 남매, 온 마을이 슬픔에 잠겼다",
+          "title": "전북 고창에 40cm 넘는 눈…고립·사고 잇따라",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TOGR0YlRkR3AtOEVVd3dtQXNnSXBJTFRNLUVSVGJxTzNuWW5ReE5YM1pEUkxtNWF5OVVoSkw3SWhZdkY4aUNWcHFuMTg0cVI3clVtSnIzeXUxd9IBX0FVX3lxTE1iOGZULVFRZW9Tb0NidlBTS1ptOUtqMGtBM1lDb2p1TURHR3VFbGFTR0p1Ym8zT0ctem1ac3o5VXFCRmt3VmdFQ3dDMWhyTkJpUVdYZG1vdlJHUXA1WkRj?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RTmdQRUJ3Skk2QkJIa1RhMmw5cUZxZVhtS0dQcW9kM21EdjYtZzZzOGg0YURtdlprRHA1cG0wbEZ3SnBVQ2czV0dCc2pZVHVpbXQyTFo3bU9RaVU?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "李대통령 \"집값 경착륙해도",
+      "keyword": "영정사진 앞 나란히 놓인 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1c3hDSTgwTUlzMjdLQWZQbU5JQVdxMnppUjA3WjlqU1FaV2FLdnhIakNjZlZYY1BRNGpkNXM3TGY1MklPQVBBaVgxQ1BuOEFXaUZVQTFORXVtdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TOGR0YlRkR3AtOEVVd3dtQXNnSXBJTFRNLUVSVGJxTzNuWW5ReE5YM1pEUkxtNWF5OVVoSkw3SWhZdkY4aUNWcHFuMTg0cVI3clVtSnIzeXUxd9IBX0FVX3lxTE1iOGZULVFRZW9Tb0NidlBTS1ptOUtqMGtBM1lDb2p1TURHR3VFbGFTR0p1Ym8zT0ctem1ac3o5VXFCRmt3VmdFQ3dDMWhyTkJpUVdYZG1vdlJHUXA1WkRj?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "李대통령 \"집값 경착륙해도 시장개입 않을 것…'망국적 투기' 잡는다\"",
+          "title": "영정사진 앞 나란히 놓인 장난감 3개···성탄절에 숨진 어린 세 남매, 온 마을이 슬픔에 잠겼다",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1c3hDSTgwTUlzMjdLQWZQbU5JQVdxMnppUjA3WjlqU1FaV2FLdnhIakNjZlZYY1BRNGpkNXM3TGY1MklPQVBBaVgxQ1BuOEFXaUZVQTFORXVtdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TOGR0YlRkR3AtOEVVd3dtQXNnSXBJTFRNLUVSVGJxTzNuWW5ReE5YM1pEUkxtNWF5OVVoSkw3SWhZdkY4aUNWcHFuMTg0cVI3clVtSnIzeXUxd9IBX0FVX3lxTE1iOGZULVFRZW9Tb0NidlBTS1ptOUtqMGtBM1lDb2p1TURHR3VFbGFTR0p1Ym8zT0ctem1ac3o5VXFCRmt3VmdFQ3dDMWhyTkJpUVdYZG1vdlJHUXA1WkRj?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "李, X에 글 9개 \"기득",
+      "keyword": "李대통령 \"집값 경착륙해도",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSE1XVEZKSzhKeTh0THpmeDZjY1J4RWtFS3paSVAybDd0LWZNRGg0UzdBUHBUZFFtMXZUSEV2MGVpT1hNcXlqUlEwTVNUc3NSUDZEcmtiTmI4alpqeFByQ3BqUlFkeXpJSjA3ZnpzUVdzM0VZRUZ4N0xBQ0RSeV9OVEhOUmpTZFFHUjdES1J6bG8?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1c3hDSTgwTUlzMjdLQWZQbU5JQVdxMnppUjA3WjlqU1FaV2FLdnhIakNjZlZYY1BRNGpkNXM3TGY1MklPQVBBaVgxQ1BuOEFXaUZVQTFORXVtdw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "李, X에 글 9개 \"기득권 반발은 따르기 마련\"...대학생 집회엔 침묵",
+          "title": "李대통령 \"집값 경착륙해도 시장개입 않을 것…'망국적 투기' 잡는다\"",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSE1XVEZKSzhKeTh0THpmeDZjY1J4RWtFS3paSVAybDd0LWZNRGg0UzdBUHBUZFFtMXZUSEV2MGVpT1hNcXlqUlEwTVNUc3NSUDZEcmtiTmI4alpqeFByQ3BqUlFkeXpJSjA3ZnpzUVdzM0VZRUZ4N0xBQ0RSeV9OVEhOUmpTZFFHUjdES1J6bG8?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1c3hDSTgwTUlzMjdLQWZQbU5JQVdxMnppUjA3WjlqU1FaV2FLdnhIakNjZlZYY1BRNGpkNXM3TGY1MklPQVBBaVgxQ1BuOEFXaUZVQTFORXVtdw?oc=5"
         }
       ]
     }
