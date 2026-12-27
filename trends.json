@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-27 11:24:55",
+  "updated_at": "2026-12-27 11:57:24",
   "trends": [
     {
       "id": 1,
-      "keyword": "소방관",
+      "keyword": "이다현",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%86%8C%EB%B0%A9%EA%B4%80"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EB%8B%A4%ED%98%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "소방관",
+          "title": "이다현",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%86%8C%EB%B0%A9%EA%B4%80"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EB%8B%A4%ED%98%84"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "김재중",
+      "keyword": "소방관",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%9E%AC%EC%A4%91"
+          "url": "https://www.google.com/search?q=%EC%86%8C%EB%B0%A9%EA%B4%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "김재중",
+          "title": "소방관",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%9E%AC%EC%A4%91"
+          "url": "https://www.google.com/search?q=%EC%86%8C%EB%B0%A9%EA%B4%80"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "1박2일",
+      "keyword": "김재중",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,16 +63,16 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=1%EB%B0%952%EC%9D%BC"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%9E%AC%EC%A4%91"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "1박2일",
+          "title": "김재중",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=1%EB%B0%952%EC%9D%BC"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%9E%AC%EC%A4%91"
         }
       ]
     },
@@ -353,7 +353,7 @@
     },
     {
       "id": 15,
-      "keyword": "“1시간 만에 도로 뒤덮을",
+      "keyword": "李, X에 글 9개 \"기득",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4a1FGQzZoOGpCSXlmME5SUzc2azhrTHhSQjFVRzdyTFpXbmROZWxEM3JiMDFYdXR2M0RTd0tfTDFaYmNlQ2w0M0VmZlRYT0VjSmhCWHZ6Zm5FY3FZRWdvcFNnV1R4dm5NUzB4c1lneU85Zw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSE1XVEZKSzhKeTh0THpmeDZjY1J4RWtFS3paSVAybDd0LWZNRGg0UzdBUHBUZFFtMXZUSEV2MGVpT1hNcXlqUlEwTVNUc3NSUDZEcmtiTmI4alpqeFByQ3BqUlFkeXpJSjA3ZnpzUVdzM0VZRUZ4N0xBQ0RSeV9OVEhOUmpTZFFHUjdES1J6bG8?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "“1시간 만에 도로 뒤덮을 눈”…오늘 밤부터 내일 아침까지 대설",
+          "title": "李, X에 글 9개 \"기득권 반발은 따르기 마련\"...대학생 집회엔 침묵",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4a1FGQzZoOGpCSXlmME5SUzc2azhrTHhSQjFVRzdyTFpXbmROZWxEM3JiMDFYdXR2M0RTd0tfTDFaYmNlQ2w0M0VmZlRYT0VjSmhCWHZ6Zm5FY3FZRWdvcFNnV1R4dm5NUzB4c1lneU85Zw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSE1XVEZKSzhKeTh0THpmeDZjY1J4RWtFS3paSVAybDd0LWZNRGg0UzdBUHBUZFFtMXZUSEV2MGVpT1hNcXlqUlEwTVNUc3NSUDZEcmtiTmI4alpqeFByQ3BqUlFkeXpJSjA3ZnpzUVdzM0VZRUZ4N0xBQ0RSeV9OVEhOUmpTZFFHUjdES1J6bG8?oc=5"
         }
       ]
     }
