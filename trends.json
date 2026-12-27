@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-27 14:05:01",
+  "updated_at": "2026-12-27 14:36:56",
   "trends": [
     {
       "id": 1,
-      "keyword": "한경",
+      "keyword": "coventry vs ch",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B2%BD"
+          "url": "https://www.google.com/search?q=coventry%20vs%20chelsea"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "한경",
+          "title": "coventry vs chelsea",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B2%BD"
+          "url": "https://www.google.com/search?q=coventry%20vs%20chelsea"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "허경환 나이",
+      "keyword": "india vs sri l",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%ED%97%88%EA%B2%BD%ED%99%98%20%EB%82%98%EC%9D%B4"
+          "url": "https://www.google.com/search?q=india%20vs%20sri%20lanka"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "허경환 나이",
+          "title": "india vs sri lanka",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%ED%97%88%EA%B2%BD%ED%99%98%20%EB%82%98%EC%9D%B4"
+          "url": "https://www.google.com/search?q=india%20vs%20sri%20lanka"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "한국남부발전",
+      "keyword": "이원석",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EB%82%A8%EB%B6%80%EB%B0%9C%EC%A0%84"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%9B%90%EC%84%9D"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "한국남부발전",
+          "title": "이원석",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EB%82%A8%EB%B6%80%EB%B0%9C%EC%A0%84"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%9B%90%EC%84%9D"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "신유빈",
+      "keyword": "기프트",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%8B%A0%EC%9C%A0%EB%B9%88"
+          "url": "https://www.google.com/search?q=%EA%B8%B0%ED%94%84%ED%8A%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "신유빈",
+          "title": "기프트",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%8B%A0%EC%9C%A0%EB%B9%88"
+          "url": "https://www.google.com/search?q=%EA%B8%B0%ED%94%84%ED%8A%B8"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "새마을금고",
+      "keyword": "한경",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%83%88%EB%A7%88%EC%9D%84%EA%B8%88%EA%B3%A0"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B2%BD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "새마을금고",
+          "title": "한경",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%83%88%EB%A7%88%EC%9D%84%EA%B8%88%EA%B3%A0"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B2%BD"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "ind vs sl",
+      "keyword": "한국남부발전",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=ind%20vs%20sl"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EB%82%A8%EB%B6%80%EB%B0%9C%EC%A0%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "ind vs sl",
+          "title": "한국남부발전",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=ind%20vs%20sl"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EB%82%A8%EB%B6%80%EB%B0%9C%EC%A0%84"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "제조업",
+      "keyword": "허경환 나이",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%A0%9C%EC%A1%B0%EC%97%85"
+          "url": "https://www.google.com/search?q=%ED%97%88%EA%B2%BD%ED%99%98%20%EB%82%98%EC%9D%B4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "제조업",
+          "title": "허경환 나이",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%A0%9C%EC%A1%B0%EC%97%85"
+          "url": "https://www.google.com/search?q=%ED%97%88%EA%B2%BD%ED%99%98%20%EB%82%98%EC%9D%B4"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "패트릭 위즈덤",
+      "keyword": "신유빈",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%ED%8C%A8%ED%8A%B8%EB%A6%AD%20%EC%9C%84%EC%A6%88%EB%8D%A4"
+          "url": "https://www.google.com/search?q=%EC%8B%A0%EC%9C%A0%EB%B9%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "패트릭 위즈덤",
+          "title": "신유빈",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%ED%8C%A8%ED%8A%B8%EB%A6%AD%20%EC%9C%84%EC%A6%88%EB%8D%A4"
+          "url": "https://www.google.com/search?q=%EC%8B%A0%EC%9C%A0%EB%B9%88"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "회장",
+      "keyword": "새마을금고",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%ED%9A%8C%EC%9E%A5"
+          "url": "https://www.google.com/search?q=%EC%83%88%EB%A7%88%EC%9D%84%EA%B8%88%EA%B3%A0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "회장",
+          "title": "새마을금고",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%ED%9A%8C%EC%9E%A5"
+          "url": "https://www.google.com/search?q=%EC%83%88%EB%A7%88%EC%9D%84%EA%B8%88%EA%B3%A0"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "전주시",
+      "keyword": "제조업",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%A0%84%EC%A3%BC%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EC%A0%9C%EC%A1%B0%EC%97%85"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "전주시",
+          "title": "제조업",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%A0%84%EC%A3%BC%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EC%A0%9C%EC%A1%B0%EC%97%85"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "이 대통령 “권한은 의사에",
+      "keyword": "이 대통령 “권한은 의사 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -270,7 +270,7 @@
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "이 대통령 “권한은 의사에 반해 강제할 수 있는 힘”…주말 폭풍 SNS",
+          "title": "이 대통령 “권한은 의사 반해 강제할 수 있는 힘”…국힘 “독재 선언”",
           "meta": "네이버·뉴스 1위",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xeWEzQVNKUDU4OE55YXBKaml1WmRJZ2lHamxMcGkxNmxadDU4aEcxMjBuZThkbVFwemg2N1FCa3ZMZHc2Q19YbEsxdWhneWVrbXhWQzdhNDRYQjBIa3p3ZHF0SUtpaUlTcDhB?oc=5"
         }
@@ -353,7 +353,7 @@
     },
     {
       "id": 15,
-      "keyword": "李대통령 \"집값 경착륙해도",
+      "keyword": "李 “일각 집값 폭락 걱정",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1c3hDSTgwTUlzMjdLQWZQbU5JQVdxMnppUjA3WjlqU1FaV2FLdnhIakNjZlZYY1BRNGpkNXM3TGY1MklPQVBBaVgxQ1BuOEFXaUZVQTFORXVtdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1NLXZoaHVOWFhVVjR6bElDdV8ydDJaVWh6b1kwRWc4dFhPTHEyYmp2Vy1JYnloUmx6TzBlM2hVRVp1cG1YUVFLLTI3cGV1ZVNvampkMGUxbm51aGNiWW9jU2kzdDFLaU95S2lYT1Mxc2EyNzJOSk5z0gFmQVVfeXFMTUNGTWxWb2Y3ZnVVSGxmNFowM3MzZUtHOWRxNnFNWmRmVk82NV9SMVI1WGVfbFQwemRHZHRXdVZiX00zUmE1Z0IwX0paRFQ3aUJ5dmZXdW5oZlFselFfZjZXMFhpZHlB?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "李대통령 \"집값 경착륙해도 시장개입 않을 것…'망국적 투기' 잡는다\"",
+          "title": "李 “일각 집값 폭락 걱정, 경착륙해도 시장 개입 않겠다”",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1c3hDSTgwTUlzMjdLQWZQbU5JQVdxMnppUjA3WjlqU1FaV2FLdnhIakNjZlZYY1BRNGpkNXM3TGY1MklPQVBBaVgxQ1BuOEFXaUZVQTFORXVtdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1NLXZoaHVOWFhVVjR6bElDdV8ydDJaVWh6b1kwRWc4dFhPTHEyYmp2Vy1JYnloUmx6TzBlM2hVRVp1cG1YUVFLLTI3cGV1ZVNvampkMGUxbm51aGNiWW9jU2kzdDFLaU95S2lYT1Mxc2EyNzJOSk5z0gFmQVVfeXFMTUNGTWxWb2Y3ZnVVSGxmNFowM3MzZUtHOWRxNnFNWmRmVk82NV9SMVI1WGVfbFQwemRHZHRXdVZiX00zUmE1Z0IwX0paRFQ3aUJ5dmZXdW5oZlFselFfZjZXMFhpZHlB?oc=5"
         }
       ]
     }
