@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-27 16:10:58",
+  "updated_at": "2026-12-27 16:49:29",
   "trends": [
     {
       "id": 1,
-      "keyword": "coventry city ",
+      "keyword": "맨유 대 노팅엄 포레스트",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=coventry%20city%20vs%20chelsea"
+          "url": "https://www.google.com/search?q=%EB%A7%A8%EC%9C%A0%20%EB%8C%80%20%EB%85%B8%ED%8C%85%EC%97%84%20%ED%8F%AC%EB%A0%88%EC%8A%A4%ED%8A%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "coventry city vs chelsea",
+          "title": "맨유 대 노팅엄 포레스트",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=coventry%20city%20vs%20chelsea"
+          "url": "https://www.google.com/search?q=%EB%A7%A8%EC%9C%A0%20%EB%8C%80%20%EB%85%B8%ED%8C%85%EC%97%84%20%ED%8F%AC%EB%A0%88%EC%8A%A4%ED%8A%B8"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "첼시",
+      "keyword": "알나스르 대 알와슬",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%B2%BC%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EC%95%8C%EB%82%98%EC%8A%A4%EB%A5%B4%20%EB%8C%80%20%EC%95%8C%EC%99%80%EC%8A%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "첼시",
+          "title": "알나스르 대 알와슬",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%B2%BC%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EC%95%8C%EB%82%98%EC%8A%A4%EB%A5%B4%20%EB%8C%80%20%EC%95%8C%EC%99%80%EC%8A%AC"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "제니",
+      "keyword": "coventry city ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%A0%9C%EB%8B%88"
+          "url": "https://www.google.com/search?q=coventry%20city%20vs%20chelsea"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "제니",
+          "title": "coventry city vs chelsea",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%A0%9C%EB%8B%88"
+          "url": "https://www.google.com/search?q=coventry%20city%20vs%20chelsea"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "원더독스",
+      "keyword": "첼시",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%9B%90%EB%8D%94%EB%8F%85%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EC%B2%BC%EC%8B%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "원더독스",
+          "title": "첼시",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%9B%90%EB%8D%94%EB%8F%85%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EC%B2%BC%EC%8B%9C"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "천위페이",
+      "keyword": "제니",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%B2%9C%EC%9C%84%ED%8E%98%EC%9D%B4"
+          "url": "https://www.google.com/search?q=%EC%A0%9C%EB%8B%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "천위페이",
+          "title": "제니",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%B2%9C%EC%9C%84%ED%8E%98%EC%9D%B4"
+          "url": "https://www.google.com/search?q=%EC%A0%9C%EB%8B%88"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "청담동",
+      "keyword": "원더독스",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%B2%AD%EB%8B%B4%EB%8F%99"
+          "url": "https://www.google.com/search?q=%EC%9B%90%EB%8D%94%EB%8F%85%EC%8A%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "청담동",
+          "title": "원더독스",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%B2%AD%EB%8B%B4%EB%8F%99"
+          "url": "https://www.google.com/search?q=%EC%9B%90%EB%8D%94%EB%8F%85%EC%8A%A4"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "김지영",
+      "keyword": "천위페이",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%A7%80%EC%98%81"
+          "url": "https://www.google.com/search?q=%EC%B2%9C%EC%9C%84%ED%8E%98%EC%9D%B4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "김지영",
+          "title": "천위페이",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%A7%80%EC%98%81"
+          "url": "https://www.google.com/search?q=%EC%B2%9C%EC%9C%84%ED%8E%98%EC%9D%B4"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "coventry vs ch",
+      "keyword": "청담동",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=coventry%20vs%20chelsea"
+          "url": "https://www.google.com/search?q=%EC%B2%AD%EB%8B%B4%EB%8F%99"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "coventry vs chelsea",
+          "title": "청담동",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=coventry%20vs%20chelsea"
+          "url": "https://www.google.com/search?q=%EC%B2%AD%EB%8B%B4%EB%8F%99"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "india vs sri l",
+      "keyword": "김지영",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=india%20vs%20sri%20lanka"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%A7%80%EC%98%81"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "india vs sri lanka",
+          "title": "김지영",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=india%20vs%20sri%20lanka"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%A7%80%EC%98%81"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "이원석",
+      "keyword": "coventry vs ch",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%9B%90%EC%84%9D"
+          "url": "https://www.google.com/search?q=coventry%20vs%20chelsea"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "이원석",
+          "title": "coventry vs chelsea",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%9B%90%EC%84%9D"
+          "url": "https://www.google.com/search?q=coventry%20vs%20chelsea"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "이 대통령 “권한은 의사 ",
+      "keyword": "“교과서 속 삼권분립 지키",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xeWEzQVNKUDU4OE55YXBKaml1WmRJZ2lHamxMcGkxNmxadDU4aEcxMjBuZThkbVFwemg2N1FCa3ZMZHc2Q19YbEsxdWhneWVrbXhWQzdhNDRYQjBIa3p3ZHF0SUtpaUlTcDhB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9uM3l4WS01bEd3b2NVQ3RWS1g3T1JhbmtjNWYxbkxJRzF0eFJvQW9SR2o4R1czNFR5LWVHTU9IWlRHeVhXeEZqR1JLNjV0dUQ4ekFkVDlTUENwNG9rVG40b1FCQ0NYSGc2eXkyREx6d3ZYdw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "이 대통령 “권한은 의사 반해 강제할 수 있는 힘”…국힘 “독재 선언”",
+          "title": "“교과서 속 삼권분립 지키자”…중고생 국회 앞 교복행진",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xeWEzQVNKUDU4OE55YXBKaml1WmRJZ2lHamxMcGkxNmxadDU4aEcxMjBuZThkbVFwemg2N1FCa3ZMZHc2Q19YbEsxdWhneWVrbXhWQzdhNDRYQjBIa3p3ZHF0SUtpaUlTcDhB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9uM3l4WS01bEd3b2NVQ3RWS1g3T1JhbmtjNWYxbkxJRzF0eFJvQW9SR2o4R1czNFR5LWVHTU9IWlRHeVhXeEZqR1JLNjV0dUQ4ekFkVDlTUENwNG9rVG40b1FCQ0NYSGc2eXkyREx6d3ZYdw?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "\"교과서 속 삼권분립 지켜",
+      "keyword": "이 대통령 “권한은 의사 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTUMwNzRwb2E0dU0wX0FxNGo0bmtyMWJvWG1pYUstSDBMWFNUemx6eEEtWEJsUDJuR0U2OENSZ1VBZjVWc0xsNmtieWxNcXI0MHJjbW1jWUM3bTNqOWh0b2ZnX0N4bWpVdUZUSDNtWl9MM0lwUTdsb3hqM1BpZDA4NTRULUUxUzVYWFdub0pxdXc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xeWEzQVNKUDU4OE55YXBKaml1WmRJZ2lHamxMcGkxNmxadDU4aEcxMjBuZThkbVFwemg2N1FCa3ZMZHc2Q19YbEsxdWhneWVrbXhWQzdhNDRYQjBIa3p3ZHF0SUtpaUlTcDhB?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "\"교과서 속 삼권분립 지켜내자\"… 전국서 온 중고생들 국회 앞 행진",
+          "title": "이 대통령 “권한은 의사 반해 강제할 수 있는 힘”…국힘 “독재 선언”",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTUMwNzRwb2E0dU0wX0FxNGo0bmtyMWJvWG1pYUstSDBMWFNUemx6eEEtWEJsUDJuR0U2OENSZ1VBZjVWc0xsNmtieWxNcXI0MHJjbW1jWUM3bTNqOWh0b2ZnX0N4bWpVdUZUSDNtWl9MM0lwUTdsb3hqM1BpZDA4NTRULUUxUzVYWFdub0pxdXc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xeWEzQVNKUDU4OE55YXBKaml1WmRJZ2lHamxMcGkxNmxadDU4aEcxMjBuZThkbVFwemg2N1FCa3ZMZHc2Q19YbEsxdWhneWVrbXhWQzdhNDRYQjBIa3p3ZHF0SUtpaUlTcDhB?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "李대통령 \"집값 경착륙해도",
+      "keyword": "이젠 ‘중장기전’으로…한은",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1c3hDSTgwTUlzMjdLQWZQbU5JQVdxMnppUjA3WjlqU1FaV2FLdnhIakNjZlZYY1BRNGpkNXM3TGY1MklPQVBBaVgxQ1BuOEFXaUZVQTFORXVtdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdUkyX3FSRmNxcGhSLUNsT2VfUGN4VDBRX1FmNExxMXhWejRYR015V1Bya2FoRWRYTlZpMjJ4akVOMFF0ekpTcGhmLXV5U2pwQmU1WHNDSmRqY0FRdjdxMVhncG1oQUZDbjJGeG94anVYUkRwWTF0OGJ6cmxTb3ROajEtZmgxOFctR0RNWW1R?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "李대통령 \"집값 경착륙해도 시장개입 않을 것…'망국적 투기' 잡는다\"",
+          "title": "이젠 ‘중장기전’으로…한은, 지방 이전 대응 위해 부총재 단장 TF 구성",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1c3hDSTgwTUlzMjdLQWZQbU5JQVdxMnppUjA3WjlqU1FaV2FLdnhIakNjZlZYY1BRNGpkNXM3TGY1MklPQVBBaVgxQ1BuOEFXaUZVQTFORXVtdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdUkyX3FSRmNxcGhSLUNsT2VfUGN4VDBRX1FmNExxMXhWejRYR015V1Bya2FoRWRYTlZpMjJ4akVOMFF0ekpTcGhmLXV5U2pwQmU1WHNDSmRqY0FRdjdxMVhncG1oQUZDbjJGeG94anVYUkRwWTF0OGJ6cmxTb3ROajEtZmgxOFctR0RNWW1R?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "수도권 대설주의보... 오",
+      "keyword": "영하권 날씨에 빙판길 … ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdmYxWmtpeElNUUlPVVpFaS0xUnlmMGFBVjVrd3JKS184bjdJWnlmTFNuYlRpek5xNlVEREZvcm1sLXl0R3l3WTdzeFVHNF9LRHFQRWpGeXVWa2Eza3M3WURRSkdVb1RRUVI3dEc1MUlPTkcyNi1zRGtBUTEzdVFJVEt4cEtqOW5xbTU4cnhFZkVoZzA2SDFN?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5VcGk2ck85aHp2Z0JTRWVTeWtoVWRTbThVT1l6WU04YlBTdnExSE1KNVBhQnVucEI0UW5ZcE54TWlZSDdDY3llSVk3WTJ0clc5TUcwTw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "수도권 대설주의보... 오늘 출근길 전철 13회 증편",
+          "title": "영하권 날씨에 빙판길 … 월요일 출근대란 '비상'",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdmYxWmtpeElNUUlPVVpFaS0xUnlmMGFBVjVrd3JKS184bjdJWnlmTFNuYlRpek5xNlVEREZvcm1sLXl0R3l3WTdzeFVHNF9LRHFQRWpGeXVWa2Eza3M3WURRSkdVb1RRUVI3dEc1MUlPTkcyNi1zRGtBUTEzdVFJVEt4cEtqOW5xbTU4cnhFZkVoZzA2SDFN?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5VcGk2ck85aHp2Z0JTRWVTeWtoVWRTbThVT1l6WU04YlBTdnExSE1KNVBhQnVucEI0UW5ZcE54TWlZSDdDY3llSVk3WTJ0clc5TUcwTw?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "이 대통령, 한은 노조위원",
+      "keyword": "장동혁·한동훈·오세훈 따로",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Ga0JJOXg1YVowYmFRTVhZQ2Jwcmx4UW11NVR6Qmo3VzhOYUpMYVkzYjNWQWN5a1lOTVhEVUtlVUtvT0tpM0RhUDVhM1lOUDcxenVEUVM4Wi1wNS00WngtZGh1bmMxR0pHSlNEaWgtbFJFRklj?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8tNHM0MDQ4S2IzblRzdVdjVzhqYlFpc3lZaHo5SGtmdGNEajgzcnNaOW4xOGJ3ZGtkaElvc19HZTZzSjh6aDljUlFxeW5uZVo0WWU0YnpzQlBsZW1sOHpYbzk0Si1SZVRMT1daOU1ReUxwV1Q1?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "이 대통령, 한은 노조위원장에 “선비 정신 발휘해 지방이전 모범 보여주길”",
+          "title": "장동혁·한동훈·오세훈 따로따로…‘조희대 탄핵 반대’ 주도권 다툼",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Ga0JJOXg1YVowYmFRTVhZQ2Jwcmx4UW11NVR6Qmo3VzhOYUpMYVkzYjNWQWN5a1lOTVhEVUtlVUtvT0tpM0RhUDVhM1lOUDcxenVEUVM4Wi1wNS00WngtZGh1bmMxR0pHSlNEaWgtbFJFRklj?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8tNHM0MDQ4S2IzblRzdVdjVzhqYlFpc3lZaHo5SGtmdGNEajgzcnNaOW4xOGJ3ZGtkaElvc19HZTZzSjh6aDljUlFxeW5uZVo0WWU0YnpzQlBsZW1sOHpYbzk0Si1SZVRMT1daOU1ReUxwV1Q1?oc=5"
         }
       ]
     }
