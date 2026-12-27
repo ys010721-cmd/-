@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-27 22:59:06",
+  "updated_at": "2026-12-27 23:26:37",
   "trends": [
     {
       "id": 1,
-      "keyword": "조세",
+      "keyword": "머니투데이",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%A1%B0%EC%84%B8"
+          "url": "https://www.google.com/search?q=%EB%A8%B8%EB%8B%88%ED%88%AC%EB%8D%B0%EC%9D%B4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "조세",
+          "title": "머니투데이",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%A1%B0%EC%84%B8"
+          "url": "https://www.google.com/search?q=%EB%A8%B8%EB%8B%88%ED%88%AC%EB%8D%B0%EC%9D%B4"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "날씨",
+      "keyword": "캄보디아",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%82%A0%EC%94%A8"
+          "url": "https://www.google.com/search?q=%EC%BA%84%EB%B3%B4%EB%94%94%EC%95%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "날씨",
+          "title": "캄보디아",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%82%A0%EC%94%A8"
+          "url": "https://www.google.com/search?q=%EC%BA%84%EB%B3%B4%EB%94%94%EC%95%84"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "ลำดับของ คริสต",
+      "keyword": "대동",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%E0%B8%A5%E0%B8%B3%E0%B8%94%E0%B8%B1%E0%B8%9A%E0%B8%82%E0%B8%AD%E0%B8%87%20%E0%B8%84%E0%B8%A3%E0%B8%B4%E0%B8%AA%E0%B8%95%E0%B8%B1%E0%B8%A5%E0%B8%9E%E0%B8%B2%E0%B9%80%E0%B8%A5%E0%B8%8B%20%E0%B8%9E%E0%B8%9A%20%E0%B8%AD%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B9%80%E0%B8%8B%E0%B8%99%E0%B8%AD%E0%B8%A5"
+          "url": "https://www.google.com/search?q=%EB%8C%80%EB%8F%99"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "ลำดับของ คริสตัลพาเลซ พบ อาร์เซนอล",
+          "title": "대동",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%E0%B8%A5%E0%B8%B3%E0%B8%94%E0%B8%B1%E0%B8%9A%E0%B8%82%E0%B8%AD%E0%B8%87%20%E0%B8%84%E0%B8%A3%E0%B8%B4%E0%B8%AA%E0%B8%95%E0%B8%B1%E0%B8%A5%E0%B8%9E%E0%B8%B2%E0%B9%80%E0%B8%A5%E0%B8%8B%20%E0%B8%9E%E0%B8%9A%20%E0%B8%AD%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B9%80%E0%B8%8B%E0%B8%99%E0%B8%AD%E0%B8%A5"
+          "url": "https://www.google.com/search?q=%EB%8C%80%EB%8F%99"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "สภาพอากาศ",
+      "keyword": "crystal palace",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%E0%B8%AA%E0%B8%A0%E0%B8%B2%E0%B8%9E%E0%B8%AD%E0%B8%B2%E0%B8%81%E0%B8%B2%E0%B8%A8"
+          "url": "https://www.google.com/search?q=crystal%20palace%20f.c.%20vs%20arsenal%20f.c.%20standings"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "สภาพอากาศ",
+          "title": "crystal palace f.c. vs arsenal f.c. standings",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%E0%B8%AA%E0%B8%A0%E0%B8%B2%E0%B8%9E%E0%B8%AD%E0%B8%B2%E0%B8%81%E0%B8%B2%E0%B8%A8"
+          "url": "https://www.google.com/search?q=crystal%20palace%20f.c.%20vs%20arsenal%20f.c.%20standings"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "klasemen manch",
+      "keyword": "thứ hạng của c",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=klasemen%20manchester%20united%20f.c.%20vs%20nottingham%20forest"
+          "url": "https://www.google.com/search?q=th%E1%BB%A9%20h%E1%BA%A1ng%20c%E1%BB%A7a%20crystal%20palace%20g%E1%BA%B7p%20arsenal"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "klasemen manchester united f.c. vs nottingham forest",
+          "title": "thứ hạng của crystal palace gặp arsenal",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=klasemen%20manchester%20united%20f.c.%20vs%20nottingham%20forest"
+          "url": "https://www.google.com/search?q=th%E1%BB%A9%20h%E1%BA%A1ng%20c%E1%BB%A7a%20crystal%20palace%20g%E1%BA%B7p%20arsenal"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "소득세",
+      "keyword": "天気",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%86%8C%EB%93%9D%EC%84%B8"
+          "url": "https://www.google.com/search?q=%E5%A4%A9%E6%B0%97"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "소득세",
+          "title": "天気",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%86%8C%EB%93%9D%EC%84%B8"
+          "url": "https://www.google.com/search?q=%E5%A4%A9%E6%B0%97"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "김다현",
+      "keyword": "조세",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EB%8B%A4%ED%98%84"
+          "url": "https://www.google.com/search?q=%EC%A1%B0%EC%84%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "김다현",
+          "title": "조세",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EB%8B%A4%ED%98%84"
+          "url": "https://www.google.com/search?q=%EC%A1%B0%EC%84%B8"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "신인감독 김연경",
+      "keyword": "날씨",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%8B%A0%EC%9D%B8%EA%B0%90%EB%8F%85%20%EA%B9%80%EC%97%B0%EA%B2%BD"
+          "url": "https://www.google.com/search?q=%EB%82%A0%EC%94%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "신인감독 김연경",
+          "title": "날씨",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%8B%A0%EC%9D%B8%EA%B0%90%EB%8F%85%20%EA%B9%80%EC%97%B0%EA%B2%BD"
+          "url": "https://www.google.com/search?q=%EB%82%A0%EC%94%A8"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "thứ hạng của m",
+      "keyword": "ลำดับของ คริสต",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=th%E1%BB%A9%20h%E1%BA%A1ng%20c%E1%BB%A7a%20man%20utd%20g%E1%BA%B7p%20nottingham%20forest"
+          "url": "https://www.google.com/search?q=%E0%B8%A5%E0%B8%B3%E0%B8%94%E0%B8%B1%E0%B8%9A%E0%B8%82%E0%B8%AD%E0%B8%87%20%E0%B8%84%E0%B8%A3%E0%B8%B4%E0%B8%AA%E0%B8%95%E0%B8%B1%E0%B8%A5%E0%B8%9E%E0%B8%B2%E0%B9%80%E0%B8%A5%E0%B8%8B%20%E0%B8%9E%E0%B8%9A%20%E0%B8%AD%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B9%80%E0%B8%8B%E0%B8%99%E0%B8%AD%E0%B8%A5"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "thứ hạng của man utd gặp nottingham forest",
+          "title": "ลำดับของ คริสตัลพาเลซ พบ อาร์เซนอล",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=th%E1%BB%A9%20h%E1%BA%A1ng%20c%E1%BB%A7a%20man%20utd%20g%E1%BA%B7p%20nottingham%20forest"
+          "url": "https://www.google.com/search?q=%E0%B8%A5%E0%B8%B3%E0%B8%94%E0%B8%B1%E0%B8%9A%E0%B8%82%E0%B8%AD%E0%B8%87%20%E0%B8%84%E0%B8%A3%E0%B8%B4%E0%B8%AA%E0%B8%95%E0%B8%B1%E0%B8%A5%E0%B8%9E%E0%B8%B2%E0%B9%80%E0%B8%A5%E0%B8%8B%20%E0%B8%9E%E0%B8%9A%20%E0%B8%AD%E0%B8%B2%E0%B8%A3%E0%B9%8C%E0%B9%80%E0%B8%8B%E0%B8%99%E0%B8%AD%E0%B8%A5"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "ลำดับของ แมนยู",
+      "keyword": "สภาพอากาศ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%E0%B8%A5%E0%B8%B3%E0%B8%94%E0%B8%B1%E0%B8%9A%E0%B8%82%E0%B8%AD%E0%B8%87%20%E0%B9%81%E0%B8%A1%E0%B8%99%E0%B8%A2%E0%B8%B9%20%E0%B8%9E%E0%B8%9A%20%E0%B8%9F%E0%B8%AD%E0%B9%80%E0%B8%A3%E0%B8%AA%E0%B8%95%E0%B9%8C"
+          "url": "https://www.google.com/search?q=%E0%B8%AA%E0%B8%A0%E0%B8%B2%E0%B8%9E%E0%B8%AD%E0%B8%B2%E0%B8%81%E0%B8%B2%E0%B8%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "ลำดับของ แมนยู พบ ฟอเรสต์",
+          "title": "สภาพอากาศ",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%E0%B8%A5%E0%B8%B3%E0%B8%94%E0%B8%B1%E0%B8%9A%E0%B8%82%E0%B8%AD%E0%B8%87%20%E0%B9%81%E0%B8%A1%E0%B8%99%E0%B8%A2%E0%B8%B9%20%E0%B8%9E%E0%B8%9A%20%E0%B8%9F%E0%B8%AD%E0%B9%80%E0%B8%A3%E0%B8%AA%E0%B8%95%E0%B9%8C"
+          "url": "https://www.google.com/search?q=%E0%B8%AA%E0%B8%A0%E0%B8%B2%E0%B8%9E%E0%B8%AD%E0%B8%B2%E0%B8%81%E0%B8%B2%E0%B8%A8"
         }
       ]
     },
@@ -303,7 +303,7 @@
     },
     {
       "id": 13,
-      "keyword": "李 “반대 무릅쓰고 일 할",
+      "keyword": "산은 이전 땐 \"시장 있는",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1hdzBKY1hjbW9rY0RDLVlFbi1YZVRhV0pMOEpwYnRJNWdralg2WXZzYzNTNUFqWWpyWWFnSkdBa1BoSGtKNUZOSlVXc1RkcW9zeDJRUGM5WmtNY0RrTHduQUpTbmhRVGxuaTI0OWNuSTNURlVzeHYw0gFmQVVfeXFMT1VDUmg4ODVhb2xHRjFxUnBVb2hsbkFuT2NmVm1HMTBkend0LU55MlRtMnJQTUdKbFlaWGZZVG9JSzVLMk1wbkRNb2RBeG41cjYxNHg4cXZwSi03RGdVcDlFeC1wTVB3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE45Tl8zWEk1OVJhUTNWX29PZFFneFV5cDNLSmdiUTYzNUUtZ0ZaMHhFV0ZMNkVxR3FnR2NJeENjX1BUN0NBMll3Q1RsS2ZvdEVYREE2NWZwU09mbnp5TXY3cm1VaXAwamotc2JJbFNR0gFzQVVfeXFMTkdiaXE1Yjg5d0ViTHpwd0VBa002NG4tSlVPYkk2MDJkZWRsX2tJbkdSLWtCTTlIWEY0QXU1cmp3VnRJUl9rX1NnNWVtYWJMVXBJbDZxd212bUtzX196ZTQ4eEx6ZU5vWVJDMjVkTXk1bTRmUQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "李 “반대 무릅쓰고 일 할것” 지지율 하락에도 정책기조 밀고갈듯",
+          "title": "산은 이전 땐 \"시장 있는 곳에 있어야\"… 민주당, 한은엔 다른 잣대?",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1hdzBKY1hjbW9rY0RDLVlFbi1YZVRhV0pMOEpwYnRJNWdralg2WXZzYzNTNUFqWWpyWWFnSkdBa1BoSGtKNUZOSlVXc1RkcW9zeDJRUGM5WmtNY0RrTHduQUpTbmhRVGxuaTI0OWNuSTNURlVzeHYw0gFmQVVfeXFMT1VDUmg4ODVhb2xHRjFxUnBVb2hsbkFuT2NmVm1HMTBkend0LU55MlRtMnJQTUdKbFlaWGZZVG9JSzVLMk1wbkRNb2RBeG41cjYxNHg4cXZwSi03RGdVcDlFeC1wTVB3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE45Tl8zWEk1OVJhUTNWX29PZFFneFV5cDNLSmdiUTYzNUUtZ0ZaMHhFV0ZMNkVxR3FnR2NJeENjX1BUN0NBMll3Q1RsS2ZvdEVYREE2NWZwU09mbnp5TXY3cm1VaXAwamotc2JJbFNR0gFzQVVfeXFMTkdiaXE1Yjg5d0ViTHpwd0VBa002NG4tSlVPYkk2MDJkZWRsX2tJbkdSLWtCTTlIWEY0QXU1cmp3VnRJUl9rX1NnNWVtYWJMVXBJbDZxd212bUtzX196ZTQ4eEx6ZU5vWVJDMjVkTXk1bTRmUQ?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "산은 이전 땐 \"시장 있는",
+      "keyword": "[뉴스분석] 핵잠수함 연료",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE45Tl8zWEk1OVJhUTNWX29PZFFneFV5cDNLSmdiUTYzNUUtZ0ZaMHhFV0ZMNkVxR3FnR2NJeENjX1BUN0NBMll3Q1RsS2ZvdEVYREE2NWZwU09mbnp5TXY3cm1VaXAwamotc2JJbFNR0gFzQVVfeXFMTkdiaXE1Yjg5d0ViTHpwd0VBa002NG4tSlVPYkk2MDJkZWRsX2tJbkdSLWtCTTlIWEY0QXU1cmp3VnRJUl9rX1NnNWVtYWJMVXBJbDZxd212bUtzX196ZTQ4eEx6ZU5vWVJDMjVkTXk1bTRmUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1kemRNTWtHc0tDZl9EQW43U1RiQVdaU05YcWRrVjVDZFd4SnI1MnBzWWl3UFBpQUMxQVBYc3lYY0piNWk0NUF1b0lkS2tGam5iWVFKWGp5cjNqSHJh?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "산은 이전 땐 \"시장 있는 곳에 있어야\"… 민주당, 한은엔 다른 잣대?",
+          "title": "[뉴스분석] 핵잠수함 연료 협상 강조한 李대통령...동북아 안보환경 변화는?",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE45Tl8zWEk1OVJhUTNWX29PZFFneFV5cDNLSmdiUTYzNUUtZ0ZaMHhFV0ZMNkVxR3FnR2NJeENjX1BUN0NBMll3Q1RsS2ZvdEVYREE2NWZwU09mbnp5TXY3cm1VaXAwamotc2JJbFNR0gFzQVVfeXFMTkdiaXE1Yjg5d0ViTHpwd0VBa002NG4tSlVPYkk2MDJkZWRsX2tJbkdSLWtCTTlIWEY0QXU1cmp3VnRJUl9rX1NnNWVtYWJMVXBJbDZxd212bUtzX196ZTQ4eEx6ZU5vWVJDMjVkTXk1bTRmUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1kemRNTWtHc0tDZl9EQW43U1RiQVdaU05YcWRrVjVDZFd4SnI1MnBzWWl3UFBpQUMxQVBYc3lYY0piNWk0NUF1b0lkS2tGam5iWVFKWGp5cjNqSHJh?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "[뉴스분석] 핵잠수함 연료",
+      "keyword": "이 대통령 “국민의힘, 독",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1kemRNTWtHc0tDZl9EQW43U1RiQVdaU05YcWRrVjVDZFd4SnI1MnBzWWl3UFBpQUMxQVBYc3lYY0piNWk0NUF1b0lkS2tGam5iWVFKWGp5cjNqSHJh?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sNXNsc1MzSXY4N1RHZnluTnhjd19pLVA2bnYyU0ZDUExHWDVkRy04cXVMUThlWW1xdEVRUnNsZVRxUVBYeWNub19BTWpsSnNNUzhiRFpYS0pTUdIBX0FVX3lxTE83R3RWOW10Zi1OOFg1T3RKZXlIMHRCMEJOek1rTnoyWXRxcjlHSDY1UXFSNWZWSW0yVVRIX1pVUzBtQzlUcFhWQ25IdXo1ZVFNdXdxdVg5SElfVVVMNEE0?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "[뉴스분석] 핵잠수함 연료 협상 강조한 李대통령...동북아 안보환경 변화는?",
+          "title": "이 대통령 “국민의힘, 독재 말하기 전 반성부터…교통경찰 신호도 권한”",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1kemRNTWtHc0tDZl9EQW43U1RiQVdaU05YcWRrVjVDZFd4SnI1MnBzWWl3UFBpQUMxQVBYc3lYY0piNWk0NUF1b0lkS2tGam5iWVFKWGp5cjNqSHJh?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sNXNsc1MzSXY4N1RHZnluTnhjd19pLVA2bnYyU0ZDUExHWDVkRy04cXVMUThlWW1xdEVRUnNsZVRxUVBYeWNub19BTWpsSnNNUzhiRFpYS0pTUdIBX0FVX3lxTE83R3RWOW10Zi1OOFg1T3RKZXlIMHRCMEJOek1rTnoyWXRxcjlHSDY1UXFSNWZWSW0yVVRIX1pVUzBtQzlUcFhWQ25IdXo1ZVFNdXdxdVg5SElfVVVMNEE0?oc=5"
         }
       ]
     }
