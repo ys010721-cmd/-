@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-28 00:34:50",
+  "updated_at": "2026-12-28 01:47:32",
   "trends": [
     {
       "id": 1,
-      "keyword": "투자",
+      "keyword": "수출규제",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%ED%88%AC%EC%9E%90"
+          "url": "https://www.google.com/search?q=%EC%88%98%EC%B6%9C%EA%B7%9C%EC%A0%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "투자",
+          "title": "수출규제",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%ED%88%AC%EC%9E%90"
+          "url": "https://www.google.com/search?q=%EC%88%98%EC%B6%9C%EA%B7%9C%EC%A0%9C"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "갑질",
+      "keyword": "지역화폐",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EA%B0%91%EC%A7%88"
+          "url": "https://www.google.com/search?q=%EC%A7%80%EC%97%AD%ED%99%94%ED%8F%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "갑질",
+          "title": "지역화폐",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EA%B0%91%EC%A7%88"
+          "url": "https://www.google.com/search?q=%EC%A7%80%EC%97%AD%ED%99%94%ED%8F%90"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "유학생",
+      "keyword": "중동",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%9C%A0%ED%95%99%EC%83%9D"
+          "url": "https://www.google.com/search?q=%EC%A4%91%EB%8F%99"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "유학생",
+          "title": "중동",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%9C%A0%ED%95%99%EC%83%9D"
+          "url": "https://www.google.com/search?q=%EC%A4%91%EB%8F%99"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "대구날씨",
+      "keyword": "연세대학교",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B5%AC%EB%82%A0%EC%94%A8"
+          "url": "https://www.google.com/search?q=%EC%97%B0%EC%84%B8%EB%8C%80%ED%95%99%EA%B5%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "대구날씨",
+          "title": "연세대학교",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B5%AC%EB%82%A0%EC%94%A8"
+          "url": "https://www.google.com/search?q=%EC%97%B0%EC%84%B8%EB%8C%80%ED%95%99%EA%B5%90"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "권상우",
+      "keyword": "장례",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B6%8C%EC%83%81%EC%9A%B0"
+          "url": "https://www.google.com/search?q=%EC%9E%A5%EB%A1%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "권상우",
+          "title": "장례",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B6%8C%EC%83%81%EC%9A%B0"
+          "url": "https://www.google.com/search?q=%EC%9E%A5%EB%A1%80"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "주민등록증",
+      "keyword": "구제역",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%A3%BC%EB%AF%BC%EB%93%B1%EB%A1%9D%EC%A6%9D"
+          "url": "https://www.google.com/search?q=%EA%B5%AC%EC%A0%9C%EC%97%AD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "주민등록증",
+          "title": "구제역",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%A3%BC%EB%AF%BC%EB%93%B1%EB%A1%9D%EC%A6%9D"
+          "url": "https://www.google.com/search?q=%EA%B5%AC%EC%A0%9C%EC%97%AD"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "도로시 갓 데스",
+      "keyword": "관광객",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%8F%84%EB%A1%9C%EC%8B%9C%20%EA%B0%93%20%EB%8D%B0%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EA%B4%80%EA%B4%91%EA%B0%9D"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "도로시 갓 데스",
+          "title": "관광객",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%8F%84%EB%A1%9C%EC%8B%9C%20%EA%B0%93%20%EB%8D%B0%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EA%B4%80%EA%B4%91%EA%B0%9D"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "전현무",
+      "keyword": "투자",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%A0%84%ED%98%84%EB%AC%B4"
+          "url": "https://www.google.com/search?q=%ED%88%AC%EC%9E%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "전현무",
+          "title": "투자",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%A0%84%ED%98%84%EB%AC%B4"
+          "url": "https://www.google.com/search?q=%ED%88%AC%EC%9E%90"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "치프스 대 포티나이너스",
+      "keyword": "삼성증권",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%B9%98%ED%94%84%EC%8A%A4%20%EB%8C%80%20%ED%8F%AC%ED%8B%B0%EB%82%98%EC%9D%B4%EB%84%88%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1%EC%A6%9D%EA%B6%8C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "치프스 대 포티나이너스",
+          "title": "삼성증권",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%B9%98%ED%94%84%EC%8A%A4%20%EB%8C%80%20%ED%8F%AC%ED%8B%B0%EB%82%98%EC%9D%B4%EB%84%88%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1%EC%A6%9D%EA%B6%8C"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "klasemen cryst",
+      "keyword": "갑질",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=klasemen%20crystal%20palace%20vs%20arsenal"
+          "url": "https://www.google.com/search?q=%EA%B0%91%EC%A7%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "klasemen crystal palace vs arsenal",
+          "title": "갑질",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=klasemen%20crystal%20palace%20vs%20arsenal"
+          "url": "https://www.google.com/search?q=%EA%B0%91%EC%A7%88"
         }
       ]
     },
@@ -278,7 +278,7 @@
     },
     {
       "id": 12,
-      "keyword": "추운 성탄 연휴 지나고…월",
+      "keyword": "김민석 ‘曺 탄핵 기각’ ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA3SVFfYXIyWTNsaElRbU95RDlyYjU3TklEWFNfM0tsSmljQzZiTlB2WmU4VldhTWVYSWE0bGVRQUVHT2o1MVBWV0pEOHRmYnFTSTg1UVhaLWQxTk5kLUhYUTFxbkxsV1paemoyRXlvOGQ5UQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQR3pBNmtUaXk5N1N0NGhFUVR3eFMxYU9HOHctZk9sLVI2dVhYZUVnUy0xUFV3NnhweTlPcVBlcWNoOUZaa1ZlRDJNME9OZDk1YmlubzZtZzliZklPMFM1VHZlOHRjOXRCalJiRW14VzB1SUNMNGF6Rk1MeFpRTnlkNHp0bnZsUQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "추운 성탄 연휴 지나고…월요일 낮 간신히 영상권 회복",
+          "title": "김민석 ‘曺 탄핵 기각’ 질문에 “내 거취 연결할 사안 아냐”",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA3SVFfYXIyWTNsaElRbU95RDlyYjU3TklEWFNfM0tsSmljQzZiTlB2WmU4VldhTWVYSWE0bGVRQUVHT2o1MVBWV0pEOHRmYnFTSTg1UVhaLWQxTk5kLUhYUTFxbkxsV1paemoyRXlvOGQ5UQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQR3pBNmtUaXk5N1N0NGhFUVR3eFMxYU9HOHctZk9sLVI2dVhYZUVnUy0xUFV3NnhweTlPcVBlcWNoOUZaa1ZlRDJNME9OZDk1YmlubzZtZzliZklPMFM1VHZlOHRjOXRCalJiRW14VzB1SUNMNGF6Rk1MeFpRTnlkNHp0bnZsUQ?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "한국에 핵잠 허락하더니…1",
+      "keyword": "李, 野의 ‘독재’ 비판에",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tM3BMQVdUTmFzcDRCcko5WHdNN2IwVkFOei1OX1B6RHBaUEx6bjBpZEE0UHB1YlljNjZPb3JFQklfanlMYjk5UWJrS1B4UWJoVWdYN2l3RDd2Zw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWDdvQWxKUW1qU0llWkRBS1diU2EzeEVyaVJISUg3ZEdoektTRHZmRXUzLUJJU1dSai1abGtSc1JXbTQtV2MtdXYyUEVnYjNoMmNVN1JlaE5FbU1xMVp4czRwLVo4SlMwNWh3U0o0cFBGVXBlRXEtal9xZVZicmFUVzdTQ3BXc1lETTh6aHo3LWM?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "한국에 핵잠 허락하더니…1년 새 드러난 미국의 진짜 속내 [이상은의 워싱턴나우]",
+          "title": "李, 野의 ‘독재’ 비판에 “교통신호도 권한… 어떻게 단어 의미로 시비 거나”",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tM3BMQVdUTmFzcDRCcko5WHdNN2IwVkFOei1OX1B6RHBaUEx6bjBpZEE0UHB1YlljNjZPb3JFQklfanlMYjk5UWJrS1B4UWJoVWdYN2l3RDd2Zw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWDdvQWxKUW1qU0llWkRBS1diU2EzeEVyaVJISUg3ZEdoektTRHZmRXUzLUJJU1dSai1abGtSc1JXbTQtV2MtdXYyUEVnYjNoMmNVN1JlaE5FbU1xMVp4czRwLVo4SlMwNWh3U0o0cFBGVXBlRXEtal9xZVZicmFUVzdTQ3BXc1lETTh6aHo3LWM?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "李, 野의 ‘독재’ 비판에",
+      "keyword": "한국에 핵잠 허락하더니…1",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWDdvQWxKUW1qU0llWkRBS1diU2EzeEVyaVJISUg3ZEdoektTRHZmRXUzLUJJU1dSai1abGtSc1JXbTQtV2MtdXYyUEVnYjNoMmNVN1JlaE5FbU1xMVp4czRwLVo4SlMwNWh3U0o0cFBGVXBlRXEtal9xZVZicmFUVzdTQ3BXc1lETTh6aHo3LWM?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tM3BMQVdUTmFzcDRCcko5WHdNN2IwVkFOei1OX1B6RHBaUEx6bjBpZEE0UHB1YlljNjZPb3JFQklfanlMYjk5UWJrS1B4UWJoVWdYN2l3RDd2Zw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "李, 野의 ‘독재’ 비판에 “교통신호도 권한… 어떻게 단어 의미로 시비 거나”",
+          "title": "한국에 핵잠 허락하더니…1년 새 드러난 미국의 진짜 속내 [이상은의 워싱턴나우]",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWDdvQWxKUW1qU0llWkRBS1diU2EzeEVyaVJISUg3ZEdoektTRHZmRXUzLUJJU1dSai1abGtSc1JXbTQtV2MtdXYyUEVnYjNoMmNVN1JlaE5FbU1xMVp4czRwLVo4SlMwNWh3U0o0cFBGVXBlRXEtal9xZVZicmFUVzdTQ3BXc1lETTh6aHo3LWM?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tM3BMQVdUTmFzcDRCcko5WHdNN2IwVkFOei1OX1B6RHBaUEx6bjBpZEE0UHB1YlljNjZPb3JFQklfanlMYjk5UWJrS1B4UWJoVWdYN2l3RDd2Zw?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "조희대 탄핵심판, 29일 ",
+      "keyword": "젤렌스키 \"우크라산 미사일",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1LOXVvZnB3Sk9SNTYwZmRPR3h1d044d2VzLTdEY0h0UmVCNlg4aHN1ekpwdFBMQ2cwVE45czBCUFBXR0RfTmJfalZWdmczcnpMOEZZZ0pqZXR0dnVJOEpTMTBxMkJ2V1FhUGVKbThhcFctQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2VHk5d0pHVDItNkxBd3ZRUzgwX2ZlY2tVcVJyUzJfNmNyNTFVNkc3QTR5dzZ1T05IcG92MjRRVlpfOXU1b3pSUkhyckluTzBITnNGcFV6SHU0TzFtVHJ4eGtzd2hBUXdmc1p0ZXFIeWt5Ml9wMHfSAXZBVV95cUxQc0tuMHREVVFEcWxaWmYzSlhYVFJxQzBqQnphQmZVNS1RODRiazBBc1pWSGNjMU9NbFFneml4OExfcmlsTHU5WWp4b1dqbUxlbEc5NjQyZmNhT1A4MXlRbTVVaVpXRjJ1clJYRmhHRzFsMHgtUmpB?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "조희대 탄핵심판, 29일 헌재 첫 공방…대법관 증인채택·조기각하 쟁점",
+          "title": "젤렌스키 \"우크라산 미사일만으로 러시아 본토 첫 타격\"",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1LOXVvZnB3Sk9SNTYwZmRPR3h1d044d2VzLTdEY0h0UmVCNlg4aHN1ekpwdFBMQ2cwVE45czBCUFBXR0RfTmJfalZWdmczcnpMOEZZZ0pqZXR0dnVJOEpTMTBxMkJ2V1FhUGVKbThhcFctQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2VHk5d0pHVDItNkxBd3ZRUzgwX2ZlY2tVcVJyUzJfNmNyNTFVNkc3QTR5dzZ1T05IcG92MjRRVlpfOXU1b3pSUkhyckluTzBITnNGcFV6SHU0TzFtVHJ4eGtzd2hBUXdmc1p0ZXFIeWt5Ml9wMHfSAXZBVV95cUxQc0tuMHREVVFEcWxaWmYzSlhYVFJxQzBqQnphQmZVNS1RODRiazBBc1pWSGNjMU9NbFFneml4OExfcmlsTHU5WWp4b1dqbUxlbEc5NjQyZmNhT1A4MXlRbTVVaVpXRjJ1clJYRmhHRzFsMHgtUmpB?oc=5"
         }
       ]
     }
