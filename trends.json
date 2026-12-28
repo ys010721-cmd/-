@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-28 01:47:32",
+  "updated_at": "2026-12-28 02:34:38",
   "trends": [
     {
       "id": 1,
-      "keyword": "수출규제",
+      "keyword": "김민재",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%88%98%EC%B6%9C%EA%B7%9C%EC%A0%9C"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EB%AF%BC%EC%9E%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "수출규제",
+          "title": "김민재",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%88%98%EC%B6%9C%EA%B7%9C%EC%A0%9C"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EB%AF%BC%EC%9E%AC"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "지역화폐",
+      "keyword": "난방",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%A7%80%EC%97%AD%ED%99%94%ED%8F%90"
+          "url": "https://www.google.com/search?q=%EB%82%9C%EB%B0%A9"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "지역화폐",
+          "title": "난방",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%A7%80%EC%97%AD%ED%99%94%ED%8F%90"
+          "url": "https://www.google.com/search?q=%EB%82%9C%EB%B0%A9"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "중동",
+      "keyword": "음주 운전",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%A4%91%EB%8F%99"
+          "url": "https://www.google.com/search?q=%EC%9D%8C%EC%A3%BC%20%EC%9A%B4%EC%A0%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "중동",
+          "title": "음주 운전",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%A4%91%EB%8F%99"
+          "url": "https://www.google.com/search?q=%EC%9D%8C%EC%A3%BC%20%EC%9A%B4%EC%A0%84"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "연세대학교",
+      "keyword": "고덕역",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%97%B0%EC%84%B8%EB%8C%80%ED%95%99%EA%B5%90"
+          "url": "https://www.google.com/search?q=%EA%B3%A0%EB%8D%95%EC%97%AD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "연세대학교",
+          "title": "고덕역",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%97%B0%EC%84%B8%EB%8C%80%ED%95%99%EA%B5%90"
+          "url": "https://www.google.com/search?q=%EA%B3%A0%EB%8D%95%EC%97%AD"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "장례",
+      "keyword": "카를로스 발레바",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%9E%A5%EB%A1%80"
+          "url": "https://www.google.com/search?q=%EC%B9%B4%EB%A5%BC%EB%A1%9C%EC%8A%A4%20%EB%B0%9C%EB%A0%88%EB%B0%94"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "장례",
+          "title": "카를로스 발레바",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%9E%A5%EB%A1%80"
+          "url": "https://www.google.com/search?q=%EC%B9%B4%EB%A5%BC%EB%A1%9C%EC%8A%A4%20%EB%B0%9C%EB%A0%88%EB%B0%94"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "구제역",
+      "keyword": "kf-21 보라매",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EA%B5%AC%EC%A0%9C%EC%97%AD"
+          "url": "https://www.google.com/search?q=kf-21%20%EB%B3%B4%EB%9D%BC%EB%A7%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "구제역",
+          "title": "kf-21 보라매",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EA%B5%AC%EC%A0%9C%EC%97%AD"
+          "url": "https://www.google.com/search?q=kf-21%20%EB%B3%B4%EB%9D%BC%EB%A7%A4"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "관광객",
+      "keyword": "이효리",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B4%80%EA%B4%91%EA%B0%9D"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%ED%9A%A8%EB%A6%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "관광객",
+          "title": "이효리",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B4%80%EA%B4%91%EA%B0%9D"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%ED%9A%A8%EB%A6%AC"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "투자",
+      "keyword": "극우",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%ED%88%AC%EC%9E%90"
+          "url": "https://www.google.com/search?q=%EA%B7%B9%EC%9A%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "투자",
+          "title": "극우",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%ED%88%AC%EC%9E%90"
+          "url": "https://www.google.com/search?q=%EA%B7%B9%EC%9A%B0"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "삼성증권",
+      "keyword": "정치",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1%EC%A6%9D%EA%B6%8C"
+          "url": "https://www.google.com/search?q=%EC%A0%95%EC%B9%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "삼성증권",
+          "title": "정치",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1%EC%A6%9D%EA%B6%8C"
+          "url": "https://www.google.com/search?q=%EC%A0%95%EC%B9%98"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "갑질",
+      "keyword": "연말정산",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EA%B0%91%EC%A7%88"
+          "url": "https://www.google.com/search?q=%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "갑질",
+          "title": "연말정산",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EA%B0%91%EC%A7%88"
+          "url": "https://www.google.com/search?q=%EC%97%B0%EB%A7%90%EC%A0%95%EC%82%B0"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "‘시국선언’·‘대자보’ 청",
+      "keyword": "李, 野의 ‘독재’ 비판에",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE94R2dlS0FIOWNldjlIVVM5N3J2ZEhDWmJtb25MRy1xYldRLVFzRHlRT0h5RGpfc3Y0Nm9VdWpIQ3ZrRlE0UjZUeXY0TVdncnJCaHNUOXZ3RjZyeGxNRkVnT2RqSFRMUTRhUkY0QUVOczYwQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWDdvQWxKUW1qU0llWkRBS1diU2EzeEVyaVJISUg3ZEdoektTRHZmRXUzLUJJU1dSai1abGtSc1JXbTQtV2MtdXYyUEVnYjNoMmNVN1JlaE5FbU1xMVp4czRwLVo4SlMwNWh3U0o0cFBGVXBlRXEtal9xZVZicmFUVzdTQ3BXc1lETTh6aHo3LWM?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "‘시국선언’·‘대자보’ 청년에게 물었다, 삼권분립과 편가르기를",
+          "title": "李, 野의 ‘독재’ 비판에 “교통신호도 권한… 어떻게 단어 의미로 시비 거나”",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE94R2dlS0FIOWNldjlIVVM5N3J2ZEhDWmJtb25MRy1xYldRLVFzRHlRT0h5RGpfc3Y0Nm9VdWpIQ3ZrRlE0UjZUeXY0TVdncnJCaHNUOXZ3RjZyeGxNRkVnT2RqSFRMUTRhUkY0QUVOczYwQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWDdvQWxKUW1qU0llWkRBS1diU2EzeEVyaVJISUg3ZEdoektTRHZmRXUzLUJJU1dSai1abGtSc1JXbTQtV2MtdXYyUEVnYjNoMmNVN1JlaE5FbU1xMVp4czRwLVo4SlMwNWh3U0o0cFBGVXBlRXEtal9xZVZicmFUVzdTQ3BXc1lETTh6aHo3LWM?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "김민석 ‘曺 탄핵 기각’ ",
+      "keyword": "‘시국선언’·‘대자보’ 청",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQR3pBNmtUaXk5N1N0NGhFUVR3eFMxYU9HOHctZk9sLVI2dVhYZUVnUy0xUFV3NnhweTlPcVBlcWNoOUZaa1ZlRDJNME9OZDk1YmlubzZtZzliZklPMFM1VHZlOHRjOXRCalJiRW14VzB1SUNMNGF6Rk1MeFpRTnlkNHp0bnZsUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE94R2dlS0FIOWNldjlIVVM5N3J2ZEhDWmJtb25MRy1xYldRLVFzRHlRT0h5RGpfc3Y0Nm9VdWpIQ3ZrRlE0UjZUeXY0TVdncnJCaHNUOXZ3RjZyeGxNRkVnT2RqSFRMUTRhUkY0QUVOczYwQQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "김민석 ‘曺 탄핵 기각’ 질문에 “내 거취 연결할 사안 아냐”",
+          "title": "‘시국선언’·‘대자보’ 청년에게 물었다, 삼권분립과 편가르기를",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQR3pBNmtUaXk5N1N0NGhFUVR3eFMxYU9HOHctZk9sLVI2dVhYZUVnUy0xUFV3NnhweTlPcVBlcWNoOUZaa1ZlRDJNME9OZDk1YmlubzZtZzliZklPMFM1VHZlOHRjOXRCalJiRW14VzB1SUNMNGF6Rk1MeFpRTnlkNHp0bnZsUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE94R2dlS0FIOWNldjlIVVM5N3J2ZEhDWmJtb25MRy1xYldRLVFzRHlRT0h5RGpfc3Y0Nm9VdWpIQ3ZrRlE0UjZUeXY0TVdncnJCaHNUOXZ3RjZyeGxNRkVnT2RqSFRMUTRhUkY0QUVOczYwQQ?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "李, 野의 ‘독재’ 비판에",
+      "keyword": "김민석, 조희대 탄핵 기각",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,16 +313,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWDdvQWxKUW1qU0llWkRBS1diU2EzeEVyaVJISUg3ZEdoektTRHZmRXUzLUJJU1dSai1abGtSc1JXbTQtV2MtdXYyUEVnYjNoMmNVN1JlaE5FbU1xMVp4czRwLVo4SlMwNWh3U0o0cFBGVXBlRXEtal9xZVZicmFUVzdTQ3BXc1lETTh6aHo3LWM?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4yMmtHemVuYkg5Q0ZXcHEyN1F1UFctM0t0X21qU0xncWEzYWJ5aW9aZ2NXS1BTSW5kNWNRX0N2M0dEeEYtMHVHVlN5dWNjX2NiQl83TVkxMFhJZHk2ekphRGpQVU1nZ2VPdmc?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "李, 野의 ‘독재’ 비판에 “교통신호도 권한… 어떻게 단어 의미로 시비 거나”",
+          "title": "김민석, 조희대 탄핵 기각 경우에도 “대표 개인 거취 연결할 사안은 아냐”",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWDdvQWxKUW1qU0llWkRBS1diU2EzeEVyaVJISUg3ZEdoektTRHZmRXUzLUJJU1dSai1abGtSc1JXbTQtV2MtdXYyUEVnYjNoMmNVN1JlaE5FbU1xMVp4czRwLVo4SlMwNWh3U0o0cFBGVXBlRXEtal9xZVZicmFUVzdTQ3BXc1lETTh6aHo3LWM?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4yMmtHemVuYkg5Q0ZXcHEyN1F1UFctM0t0X21qU0xncWEzYWJ5aW9aZ2NXS1BTSW5kNWNRX0N2M0dEeEYtMHVHVlN5dWNjX2NiQl83TVkxMFhJZHk2ekphRGpQVU1nZ2VPdmc?oc=5"
         }
       ]
     },
