@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-28 03:25:33",
+  "updated_at": "2026-12-28 04:30:38",
   "trends": [
     {
       "id": 1,
-      "keyword": "la 클리퍼스 대 필라데피",
+      "keyword": "과천선",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=la%20%ED%81%B4%EB%A6%AC%ED%8D%BC%EC%8A%A4%20%EB%8C%80%20%ED%95%84%EB%9D%BC%EB%8D%B0%ED%94%BC%EC%95%84"
+          "url": "https://www.google.com/search?q=%EA%B3%BC%EC%B2%9C%EC%84%A0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "la 클리퍼스 대 필라데피아",
+          "title": "과천선",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=la%20%ED%81%B4%EB%A6%AC%ED%8D%BC%EC%8A%A4%20%EB%8C%80%20%ED%95%84%EB%9D%BC%EB%8D%B0%ED%94%BC%EC%95%84"
+          "url": "https://www.google.com/search?q=%EA%B3%BC%EC%B2%9C%EC%84%A0"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "경남신문",
+      "keyword": "조진웅",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EA%B2%BD%EB%82%A8%EC%8B%A0%EB%AC%B8"
+          "url": "https://www.google.com/search?q=%EC%A1%B0%EC%A7%84%EC%9B%85"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "경남신문",
+          "title": "조진웅",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EA%B2%BD%EB%82%A8%EC%8B%A0%EB%AC%B8"
+          "url": "https://www.google.com/search?q=%EC%A1%B0%EC%A7%84%EC%9B%85"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "제프리 힌턴",
+      "keyword": "황현필",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%A0%9C%ED%94%84%EB%A6%AC%20%ED%9E%8C%ED%84%B4"
+          "url": "https://www.google.com/search?q=%ED%99%A9%ED%98%84%ED%95%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "제프리 힌턴",
+          "title": "황현필",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%A0%9C%ED%94%84%EB%A6%AC%20%ED%9E%8C%ED%84%B4"
+          "url": "https://www.google.com/search?q=%ED%99%A9%ED%98%84%ED%95%84"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "한전",
+      "keyword": "서민금융진흥원",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EC%A0%84"
+          "url": "https://www.google.com/search?q=%EC%84%9C%EB%AF%BC%EA%B8%88%EC%9C%B5%EC%A7%84%ED%9D%A5%EC%9B%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "한전",
+          "title": "서민금융진흥원",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EC%A0%84"
+          "url": "https://www.google.com/search?q=%EC%84%9C%EB%AF%BC%EA%B8%88%EC%9C%B5%EC%A7%84%ED%9D%A5%EC%9B%90"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "tvn",
+      "keyword": "이기인",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=tvn"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EA%B8%B0%EC%9D%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "tvn",
+          "title": "이기인",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=tvn"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EA%B8%B0%EC%9D%B8"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "정의선",
+      "keyword": "한국고속철도",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%A0%95%EC%9D%98%EC%84%A0"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EA%B3%A0%EC%86%8D%EC%B2%A0%EB%8F%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "정의선",
+          "title": "한국고속철도",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%A0%95%EC%9D%98%EC%84%A0"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EA%B3%A0%EC%86%8D%EC%B2%A0%EB%8F%84"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "김민재",
+      "keyword": "고성군",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EB%AF%BC%EC%9E%AC"
+          "url": "https://www.google.com/search?q=%EA%B3%A0%EC%84%B1%EA%B5%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "김민재",
+          "title": "고성군",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EB%AF%BC%EC%9E%AC"
+          "url": "https://www.google.com/search?q=%EA%B3%A0%EC%84%B1%EA%B5%B0"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "난방",
+      "keyword": "로봇",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%82%9C%EB%B0%A9"
+          "url": "https://www.google.com/search?q=%EB%A1%9C%EB%B4%87"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "난방",
+          "title": "로봇",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%82%9C%EB%B0%A9"
+          "url": "https://www.google.com/search?q=%EB%A1%9C%EB%B4%87"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "고덕역",
+      "keyword": "이지현",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EA%B3%A0%EB%8D%95%EC%97%AD"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%A7%80%ED%98%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "고덕역",
+          "title": "이지현",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EA%B3%A0%EB%8D%95%EC%97%AD"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%A7%80%ED%98%84"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "음주 운전",
+      "keyword": "포포비치",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%9D%8C%EC%A3%BC%20%EC%9A%B4%EC%A0%84"
+          "url": "https://www.google.com/search?q=%ED%8F%AC%ED%8F%AC%EB%B9%84%EC%B9%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "음주 운전",
+          "title": "포포비치",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%9D%8C%EC%A3%BC%20%EC%9A%B4%EC%A0%84"
+          "url": "https://www.google.com/search?q=%ED%8F%AC%ED%8F%AC%EB%B9%84%EC%B9%98"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "이재명 대통령 \"한은도 국",
+      "keyword": "‘너는 어느 편’?…청년들",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOC0yc3JyR2tWd2pPY2dzTng2cVFraEZYNE9SaEFnX1g5Nm9jLUgyVW91S0NJNjRtRC0wMnh0dXFSeUpyTXlmZG1UYnRaWTlOZHhqRzhWQm92ODVPVV9YNGxpZWtFV0lVbE9VY1JRNGN1WUxQMEJfMHllOUlLUTBsSmFTajlwdmxKMXpN?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE94R2dlS0FIOWNldjlIVVM5N3J2ZEhDWmJtb25MRy1xYldRLVFzRHlRT0h5RGpfc3Y0Nm9VdWpIQ3ZrRlE0UjZUeXY0TVdncnJCaHNUOXZ3RjZyeGxNRkVnT2RqSFRMUTRhUkY0QUVOczYwQQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "이재명 대통령 \"한은도 국민 세금으로 운영\"… 실제론 세금 아닌 자체 수익으로 운영",
+          "title": "‘너는 어느 편’?…청년들 ‘문제는 태도와 민주주의’로 답하다",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOC0yc3JyR2tWd2pPY2dzTng2cVFraEZYNE9SaEFnX1g5Nm9jLUgyVW91S0NJNjRtRC0wMnh0dXFSeUpyTXlmZG1UYnRaWTlOZHhqRzhWQm92ODVPVV9YNGxpZWtFV0lVbE9VY1JRNGN1WUxQMEJfMHllOUlLUTBsSmFTajlwdmxKMXpN?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE94R2dlS0FIOWNldjlIVVM5N3J2ZEhDWmJtb25MRy1xYldRLVFzRHlRT0h5RGpfc3Y0Nm9VdWpIQ3ZrRlE0UjZUeXY0TVdncnJCaHNUOXZ3RjZyeGxNRkVnT2RqSFRMUTRhUkY0QUVOczYwQQ?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "‘시국선언’·‘대자보’ 청",
+      "keyword": "“조희대 탄핵 기각 시 책",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE94R2dlS0FIOWNldjlIVVM5N3J2ZEhDWmJtb25MRy1xYldRLVFzRHlRT0h5RGpfc3Y0Nm9VdWpIQ3ZrRlE0UjZUeXY0TVdncnJCaHNUOXZ3RjZyeGxNRkVnT2RqSFRMUTRhUkY0QUVOczYwQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4yMmtHemVuYkg5Q0ZXcHEyN1F1UFctM0t0X21qU0xncWEzYWJ5aW9aZ2NXS1BTSW5kNWNRX0N2M0dEeEYtMHVHVlN5dWNjX2NiQl83TVkxMFhJZHk2ekphRGpQVU1nZ2VPdmc?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "‘시국선언’·‘대자보’ 청년에게 물었다, 삼권분립과 편가르기를",
+          "title": "“조희대 탄핵 기각 시 책임?” 질문에…김민석 “거취 연결할 사안 아냐”",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE94R2dlS0FIOWNldjlIVVM5N3J2ZEhDWmJtb25MRy1xYldRLVFzRHlRT0h5RGpfc3Y0Nm9VdWpIQ3ZrRlE0UjZUeXY0TVdncnJCaHNUOXZ3RjZyeGxNRkVnT2RqSFRMUTRhUkY0QUVOczYwQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4yMmtHemVuYkg5Q0ZXcHEyN1F1UFctM0t0X21qU0xncWEzYWJ5aW9aZ2NXS1BTSW5kNWNRX0N2M0dEeEYtMHVHVlN5dWNjX2NiQl83TVkxMFhJZHk2ekphRGpQVU1nZ2VPdmc?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "“조희대 탄핵 기각 시 책",
+      "keyword": "\"권한은 강제할 수 있는 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4yMmtHemVuYkg5Q0ZXcHEyN1F1UFctM0t0X21qU0xncWEzYWJ5aW9aZ2NXS1BTSW5kNWNRX0N2M0dEeEYtMHVHVlN5dWNjX2NiQl83TVkxMFhJZHk2ekphRGpQVU1nZ2VPdmc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5TUHZZNVcwczdwYnlScHo3Vms0UnNsN2N1eEdWQjQ4QjRQek9aOUhuUk1aMzYyRkZGb2M2Nkd6WVZSalpkUGVnMm9KTXl4ZGVnUF94WXZIemsxR0NackE?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "“조희대 탄핵 기각 시 책임?” 질문에…김민석 “거취 연결할 사안 아냐”",
+          "title": "\"권한은 강제할 수 있는 힘\"...성탄절 연휴 폭풍 SNS [이슈톺]",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4yMmtHemVuYkg5Q0ZXcHEyN1F1UFctM0t0X21qU0xncWEzYWJ5aW9aZ2NXS1BTSW5kNWNRX0N2M0dEeEYtMHVHVlN5dWNjX2NiQl83TVkxMFhJZHk2ekphRGpQVU1nZ2VPdmc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5TUHZZNVcwczdwYnlScHo3Vms0UnNsN2N1eEdWQjQ4QjRQek9aOUhuUk1aMzYyRkZGb2M2Nkd6WVZSalpkUGVnMm9KTXl4ZGVnUF94WXZIemsxR0NackE?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "조희대 측 “탄핵심판 본질",
+      "keyword": "이 대통령, 한준호·강금실",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBvRGR6a29IUFEzM3ltYU45ZnAtMnVicFdpdDkwbnR6OF95UEptTWVYNkYtR3BGTHNlNGEtZXdiRWpUYXpUUjdkWWp0LWJ2TzhMQ3JRTUNKc3VpajN2U0U5cUdaVUZwQXFiSjBIcTg4Y3ZYUUxI?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5RQnNiRDRaV2gxdVpQUVFTdWZpVFZjckxTdjd1ZU1UNHAzaWV2UWpENHdCX1h2SEtMUnlZZ3lQMnZMS1RqQ2dsWndjZ0tSUHpocGNDT2Ztek9JMUwxVjFzNF9ELTVsWjdSN2tIVFVYdXNieEg3?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "조희대 측 “탄핵심판 본질은 특정 판결에 대한 불복”",
+          "title": "이 대통령, 한준호·강금실 등 신임 장차관급 인사에 임명장",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBvRGR6a29IUFEzM3ltYU45ZnAtMnVicFdpdDkwbnR6OF95UEptTWVYNkYtR3BGTHNlNGEtZXdiRWpUYXpUUjdkWWp0LWJ2TzhMQ3JRTUNKc3VpajN2U0U5cUdaVUZwQXFiSjBIcTg4Y3ZYUUxI?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5RQnNiRDRaV2gxdVpQUVFTdWZpVFZjckxTdjd1ZU1UNHAzaWV2UWpENHdCX1h2SEtMUnlZZ3lQMnZMS1RqQ2dsWndjZ0tSUHpocGNDT2Ztek9JMUwxVjFzNF9ELTVsWjdSN2tIVFVYdXNieEg3?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "젤렌스키 \"우크라산 미사일",
+      "keyword": "우크라, 자국산 미사일 4",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2VHk5d0pHVDItNkxBd3ZRUzgwX2ZlY2tVcVJyUzJfNmNyNTFVNkc3QTR5dzZ1T05IcG92MjRRVlpfOXU1b3pSUkhyckluTzBITnNGcFV6SHU0TzFtVHJ4eGtzd2hBUXdmc1p0ZXFIeWt5Ml9wMHfSAXZBVV95cUxQc0tuMHREVVFEcWxaWmYzSlhYVFJxQzBqQnphQmZVNS1RODRiazBBc1pWSGNjMU9NbFFneml4OExfcmlsTHU5WWp4b1dqbUxlbEc5NjQyZmNhT1A4MXlRbTVVaVpXRjJ1clJYRmhHRzFsMHgtUmpB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdkp4dkxVX0tqU0NKeWhRbUtwUDhpMk9SSThEMTZMbkkzOTJoa2RkRjREa1JIeWw3QUFESjVJbFZnN1dWWmxMc3dvc1VxTDRKNFpGd1laR1pOYktCWHFKUG5oOEFjZzJmNGxXTk9sb3BNSXFpNm5aSVRVTEVib3cybmplMHZzUUl0Vm02TjFWN3dpTmpfa0Fsc1BtVmt6Zw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "젤렌스키 \"우크라산 미사일만으로 러시아 본토 첫 타격\"",
+          "title": "우크라, 자국산 미사일 4종 ‘섞어쏘기’로 러 공장 타격했다",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2VHk5d0pHVDItNkxBd3ZRUzgwX2ZlY2tVcVJyUzJfNmNyNTFVNkc3QTR5dzZ1T05IcG92MjRRVlpfOXU1b3pSUkhyckluTzBITnNGcFV6SHU0TzFtVHJ4eGtzd2hBUXdmc1p0ZXFIeWt5Ml9wMHfSAXZBVV95cUxQc0tuMHREVVFEcWxaWmYzSlhYVFJxQzBqQnphQmZVNS1RODRiazBBc1pWSGNjMU9NbFFneml4OExfcmlsTHU5WWp4b1dqbUxlbEc5NjQyZmNhT1A4MXlRbTVVaVpXRjJ1clJYRmhHRzFsMHgtUmpB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdkp4dkxVX0tqU0NKeWhRbUtwUDhpMk9SSThEMTZMbkkzOTJoa2RkRjREa1JIeWw3QUFESjVJbFZnN1dWWmxMc3dvc1VxTDRKNFpGd1laR1pOYktCWHFKUG5oOEFjZzJmNGxXTk9sb3BNSXFpNm5aSVRVTEVib3cybmplMHZzUUl0Vm02TjFWN3dpTmpfa0Fsc1BtVmt6Zw?oc=5"
         }
       ]
     }
