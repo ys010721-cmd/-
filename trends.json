@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-28 16:29:49",
+  "updated_at": "2026-12-28 17:18:36",
   "trends": [
     {
       "id": 1,
-      "keyword": "롯데그룹",
+      "keyword": "전라남도",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%A1%AF%EB%8D%B0%EA%B7%B8%EB%A3%B9"
+          "url": "https://www.google.com/search?q=%EC%A0%84%EB%9D%BC%EB%82%A8%EB%8F%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "롯데그룹",
+          "title": "전라남도",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%A1%AF%EB%8D%B0%EA%B7%B8%EB%A3%B9"
+          "url": "https://www.google.com/search?q=%EC%A0%84%EB%9D%BC%EB%82%A8%EB%8F%84"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "삼성",
+      "keyword": "롯데그룹",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1"
+          "url": "https://www.google.com/search?q=%EB%A1%AF%EB%8D%B0%EA%B7%B8%EB%A3%B9"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "삼성",
+          "title": "롯데그룹",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1"
+          "url": "https://www.google.com/search?q=%EB%A1%AF%EB%8D%B0%EA%B7%B8%EB%A3%B9"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "옥주현",
+      "keyword": "삼성",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%98%A5%EC%A3%BC%ED%98%84"
+          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "옥주현",
+          "title": "삼성",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%98%A5%EC%A3%BC%ED%98%84"
+          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "달 착륙",
+      "keyword": "옥주현",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%8B%AC%20%EC%B0%A9%EB%A5%99"
+          "url": "https://www.google.com/search?q=%EC%98%A5%EC%A3%BC%ED%98%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "달 착륙",
+          "title": "옥주현",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%8B%AC%20%EC%B0%A9%EB%A5%99"
+          "url": "https://www.google.com/search?q=%EC%98%A5%EC%A3%BC%ED%98%84"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "카카오",
+      "keyword": "달 착륙",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%B9%B4%EC%B9%B4%EC%98%A4"
+          "url": "https://www.google.com/search?q=%EB%8B%AC%20%EC%B0%A9%EB%A5%99"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "카카오",
+          "title": "달 착륙",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%B9%B4%EC%B9%B4%EC%98%A4"
+          "url": "https://www.google.com/search?q=%EB%8B%AC%20%EC%B0%A9%EB%A5%99"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "화사",
+      "keyword": "카카오",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%ED%99%94%EC%82%AC"
+          "url": "https://www.google.com/search?q=%EC%B9%B4%EC%B9%B4%EC%98%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "화사",
+          "title": "카카오",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%ED%99%94%EC%82%AC"
+          "url": "https://www.google.com/search?q=%EC%B9%B4%EC%B9%B4%EC%98%A4"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "2028",
+      "keyword": "화사",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=2028"
+          "url": "https://www.google.com/search?q=%ED%99%94%EC%82%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "2028",
+          "title": "화사",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=2028"
+          "url": "https://www.google.com/search?q=%ED%99%94%EC%82%AC"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "에이티즈",
+      "keyword": "2028",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%97%90%EC%9D%B4%ED%8B%B0%EC%A6%88"
+          "url": "https://www.google.com/search?q=2028"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "에이티즈",
+          "title": "2028",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%97%90%EC%9D%B4%ED%8B%B0%EC%A6%88"
+          "url": "https://www.google.com/search?q=2028"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "서울 이랜드 fc",
+      "keyword": "에이티즈",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%84%9C%EC%9A%B8%20%EC%9D%B4%EB%9E%9C%EB%93%9C%20fc"
+          "url": "https://www.google.com/search?q=%EC%97%90%EC%9D%B4%ED%8B%B0%EC%A6%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "서울 이랜드 fc",
+          "title": "에이티즈",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%84%9C%EC%9A%B8%20%EC%9D%B4%EB%9E%9C%EB%93%9C%20fc"
+          "url": "https://www.google.com/search?q=%EC%97%90%EC%9D%B4%ED%8B%B0%EC%A6%88"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "소비",
+      "keyword": "서울 이랜드 fc",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%86%8C%EB%B9%84"
+          "url": "https://www.google.com/search?q=%EC%84%9C%EC%9A%B8%20%EC%9D%B4%EB%9E%9C%EB%93%9C%20fc"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "소비",
+          "title": "서울 이랜드 fc",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%86%8C%EB%B9%84"
+          "url": "https://www.google.com/search?q=%EC%84%9C%EC%9A%B8%20%EC%9D%B4%EB%9E%9C%EB%93%9C%20fc"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "미국, 2026년 쿠바 압",
+      "keyword": "미 “F-35 등 폭탄 3",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9yTm8xaWMyNGVXOVAwcmtDYzl5NzVqWTNkTDRFcUVrY1NCV212TWFHSjl3bGZZT3pMaGo3NXF2cU1xQ0Q0N2w1YXRBY3JrSTR60gFTQVVfeXFMUHFYQVREMmVmV3E5RGNyOXlYclRuOHVlRHZtZUVfNFA4SWRSc3dQUHZaaWo1TURpYURWWEx5cEpXRG5vU0N1RWhSd2Z3TGhzV2JxQWM?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5xOXVxR3VDYk0xaEh5cGQxeGwzbGlCNHJlOTZaU1ZQejN4T01QVzMyeEltaER3TzZWdnktWlpIbE5JM05PZFdRRVhiTWVLUjFXc1BiVWNhWUdHZllWekVRQWx2TUtyNUd2MUdrVWExaw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "미국, 2026년 쿠바 압박 강화…외교 채널은 유지",
+          "title": "미 “F-35 등 폭탄 32발 투하”…쿠바 봉쇄 11개월 만에 공습",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9yTm8xaWMyNGVXOVAwcmtDYzl5NzVqWTNkTDRFcUVrY1NCV212TWFHSjl3bGZZT3pMaGo3NXF2cU1xQ0Q0N2w1YXRBY3JrSTR60gFTQVVfeXFMUHFYQVREMmVmV3E5RGNyOXlYclRuOHVlRHZtZUVfNFA4SWRSc3dQUHZaaWo1TURpYURWWEx5cEpXRG5vU0N1RWhSd2Z3TGhzV2JxQWM?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5xOXVxR3VDYk0xaEh5cGQxeGwzbGlCNHJlOTZaU1ZQejN4T01QVzMyeEltaER3TzZWdnktWlpIbE5JM05PZFdRRVhiTWVLUjFXc1BiVWNhWUdHZllWekVRQWx2TUtyNUd2MUdrVWExaw?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "김민석 “탄핵 기각, 거취",
+      "keyword": "헌재, 조희대 탄핵 사건 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBUEE1dnVJc2VXal8wNWRDU2k4WjNiZEo3UzNPblhtTWUwWnFlUER0TWM1c2laeGJ4RWpsb0htM3JDRUt1YWZRNjRLR05iUTIzWkZiVnNyV3c0eC1tMXJBMXNxN3NDSW1wYXc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5za0hQY2UwclVUc0xDQ1oteUEzMnViUnNSekhlLTFwTnl2amtCOE05a3hCYTJjcURXLXdMOWdXM2dEaVBaWUpJQWpKMElkZ3FuR0hfUjB5RWh1d9IBX0FVX3lxTFBwWXNHY2xkc0ktRVVwV3ZjZ2FFTFJmNFExRENVdWRoUGg0Y2dyN3dVZElZcWYzcmg5WFlTdWw2eVVmYktDdl91VXVleWdocDJHYnpMX2lSV1JvRkRpczlJ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "김민석 “탄핵 기각, 거취와 무관”…철회 주장엔 징계 경고",
+          "title": "헌재, 조희대 탄핵 사건 “김상환·오영준 회피 안해...재판관 9인 체제로 심리”",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBUEE1dnVJc2VXal8wNWRDU2k4WjNiZEo3UzNPblhtTWUwWnFlUER0TWM1c2laeGJ4RWpsb0htM3JDRUt1YWZRNjRLR05iUTIzWkZiVnNyV3c0eC1tMXJBMXNxN3NDSW1wYXc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5za0hQY2UwclVUc0xDQ1oteUEzMnViUnNSekhlLTFwTnl2amtCOE05a3hCYTJjcURXLXdMOWdXM2dEaVBaWUpJQWpKMElkZ3FuR0hfUjB5RWh1d9IBX0FVX3lxTFBwWXNHY2xkc0ktRVVwV3ZjZ2FFTFJmNFExRENVdWRoUGg0Y2dyN3dVZElZcWYzcmg5WFlTdWw2eVVmYktDdl91VXVleWdocDJHYnpMX2lSV1JvRkRpczlJ?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "[속보]민주당 윤리심판원,",
+      "keyword": "사퇴론 일축한 김민석 “탄",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JUzVfQVRFaEVRMVR0eWVtX3JRU3JmU2xkRDZrdTBtQ3drUzUxcUJQSDhfS0d2TjVLNHpKNjRZcTd2c2xHRFhyNzBTVGE0VjBGWFViT2pLQUxZd9IBX0FVX3lxTE13TnRta0VOWWpUQWM3NU4wY29lNWxvcWtNTnVVQnNiVXNFMUU4M0RXRWhUbl84LVo1S19oeGNBYWphdlo3czJkc3N0eWRYVjZLa2FxVlFUbVh1aTNHOUZZ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Gd2Y2TFlpNXNSTzlXSXktVHUxaXBEUFpTcUlSV3pjRE44aGItTm5XaFBuV3d3YkhYTzZseGNlUTRONF9mSVNMbUtDb1hZWWxFajdFeTBSNk5nTlA1b1R2bUd0a3l5YlBXT3ZMa1h5OW1nVGZRSnIw0gFmQVVfeXFMTl83dmdsR284VXhSb0tFT1phWVdBV28wQVFrWXJxWjlxaVU5TktKTTU4QThjYTlkVFJWb3V0c2Znak9ENkMxTHoyMTZpajc0X0FWUU53SGp3RUVxdnlYbVNQcjZTRnh3?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "[속보]민주당 윤리심판원, ‘신천지 의혹 제기’ 김민석 징계 청원 기각",
+          "title": "사퇴론 일축한 김민석 “탄핵 철회 주장은 곁가지…징계할수도”",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JUzVfQVRFaEVRMVR0eWVtX3JRU3JmU2xkRDZrdTBtQ3drUzUxcUJQSDhfS0d2TjVLNHpKNjRZcTd2c2xHRFhyNzBTVGE0VjBGWFViT2pLQUxZd9IBX0FVX3lxTE13TnRta0VOWWpUQWM3NU4wY29lNWxvcWtNTnVVQnNiVXNFMUU4M0RXRWhUbl84LVo1S19oeGNBYWphdlo3czJkc3N0eWRYVjZLa2FxVlFUbVh1aTNHOUZZ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Gd2Y2TFlpNXNSTzlXSXktVHUxaXBEUFpTcUlSV3pjRE44aGItTm5XaFBuV3d3YkhYTzZseGNlUTRONF9mSVNMbUtDb1hZWWxFajdFeTBSNk5nTlA1b1R2bUd0a3l5YlBXT3ZMa1h5OW1nVGZRSnIw0gFmQVVfeXFMTl83dmdsR284VXhSb0tFT1phWVdBV28wQVFrWXJxWjlxaVU5TktKTTU4QThjYTlkVFJWb3V0c2Znak9ENkMxTHoyMTZpajc0X0FWUU53SGp3RUVxdnlYbVNQcjZTRnh3?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "이 대통령 “독재 비난 전",
+      "keyword": "김민석 ‘신천지’는 징계 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9oOFFxdzNpSlpNUjRIa0h2bkZGdXA2WWRYN2syZmxPb1lZSUdXc2taQng2Q2FqcW9YUFkxU2pLMEE2Njh3ZWprSGZjdkZoYVFEZmJtTmxieGg5QjR4bW1mUHpCOWVwc1JIYWxj?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPT0g4U3FEODM2ZFBQaXFyRzZzVWo4ZTZobnpidW1CQkJFN3d6M3A0NE9MRDNFeUZ2aFZtWGNpSFVHSXdpUVVhMHpXR1kwc0ZmU3MwWllWVDI5WUtZcjY2aWNPV0RZdXdZbE1KNWhvaUhhUDNxWjl0MFlPVWlVR1VjaVpEVTB1UQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "이 대통령 “독재 비난 전 반성부터”…‘야당 공격’ 국면전환 나서",
+          "title": "김민석 ‘신천지’는 징계 기각... 與 계파 갈등 격화할 듯",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9oOFFxdzNpSlpNUjRIa0h2bkZGdXA2WWRYN2syZmxPb1lZSUdXc2taQng2Q2FqcW9YUFkxU2pLMEE2Njh3ZWprSGZjdkZoYVFEZmJtTmxieGg5QjR4bW1mUHpCOWVwc1JIYWxj?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPT0g4U3FEODM2ZFBQaXFyRzZzVWo4ZTZobnpidW1CQkJFN3d6M3A0NE9MRDNFeUZ2aFZtWGNpSFVHSXdpUVVhMHpXR1kwc0ZmU3MwWllWVDI5WUtZcjY2aWNPV0RZdXdZbE1KNWhvaUhhUDNxWjl0MFlPVWlVR1VjaVpEVTB1UQ?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "카이스트, 조희대 탄핵 규",
+      "keyword": "이 대통령 “독재 비난 전",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUHltcmZNVHlOcS0yV3hURkQtRWpBMWR3Zm9qRFRjVklpUzBmY2R5cVZ1b2VLOEt3bFN2Q1pBQVFrRjR2R3hCMllxQUszOWFLcEVseE5lT0FuUlpPbHF5ZU5STGdzRFlQN0RFZlZrWkIzWi1jR2xlSHBpcEcwN1RPZTdGTm4tZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9oOFFxdzNpSlpNUjRIa0h2bkZGdXA2WWRYN2syZmxPb1lZSUdXc2taQng2Q2FqcW9YUFkxU2pLMEE2Njh3ZWprSGZjdkZoYVFEZmJtTmxieGg5QjR4bW1mUHpCOWVwc1JIYWxj?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "카이스트, 조희대 탄핵 규탄 결의안 가결... 846명 중 94.2% 찬성",
+          "title": "이 대통령 “독재 비난 전 반성부터”…‘야당 공격’ 국면전환 나서",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUHltcmZNVHlOcS0yV3hURkQtRWpBMWR3Zm9qRFRjVklpUzBmY2R5cVZ1b2VLOEt3bFN2Q1pBQVFrRjR2R3hCMllxQUszOWFLcEVseE5lT0FuUlpPbHF5ZU5STGdzRFlQN0RFZlZrWkIzWi1jR2xlSHBpcEcwN1RPZTdGTm4tZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9oOFFxdzNpSlpNUjRIa0h2bkZGdXA2WWRYN2syZmxPb1lZSUdXc2taQng2Q2FqcW9YUFkxU2pLMEE2Njh3ZWprSGZjdkZoYVFEZmJtTmxieGg5QjR4bW1mUHpCOWVwc1JIYWxj?oc=5"
         }
       ]
     }
