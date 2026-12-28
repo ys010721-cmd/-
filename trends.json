@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-28 10:37:30",
+  "updated_at": "2026-12-28 11:25:33",
   "trends": [
     {
       "id": 1,
-      "keyword": "여운국",
+      "keyword": "원주 db 대 수원 kt",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%97%AC%EC%9A%B4%EA%B5%AD"
+          "url": "https://www.google.com/search?q=%EC%9B%90%EC%A3%BC%20db%20%EB%8C%80%20%EC%88%98%EC%9B%90%20kt"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "여운국",
+          "title": "원주 db 대 수원 kt",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%97%AC%EC%9A%B4%EA%B5%AD"
+          "url": "https://www.google.com/search?q=%EC%9B%90%EC%A3%BC%20db%20%EB%8C%80%20%EC%88%98%EC%9B%90%20kt"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "편의점",
+      "keyword": "여운국",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%ED%8E%B8%EC%9D%98%EC%A0%90"
+          "url": "https://www.google.com/search?q=%EC%97%AC%EC%9A%B4%EA%B5%AD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "편의점",
+          "title": "여운국",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%ED%8E%B8%EC%9D%98%EC%A0%90"
+          "url": "https://www.google.com/search?q=%EC%97%AC%EC%9A%B4%EA%B5%AD"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "준장",
+      "keyword": "편의점",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%A4%80%EC%9E%A5"
+          "url": "https://www.google.com/search?q=%ED%8E%B8%EC%9D%98%EC%A0%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "준장",
+          "title": "편의점",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%A4%80%EC%9E%A5"
+          "url": "https://www.google.com/search?q=%ED%8E%B8%EC%9D%98%EC%A0%90"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "노종면",
+      "keyword": "준장",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%85%B8%EC%A2%85%EB%A9%B4"
+          "url": "https://www.google.com/search?q=%EC%A4%80%EC%9E%A5"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "노종면",
+          "title": "준장",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%85%B8%EC%A2%85%EB%A9%B4"
+          "url": "https://www.google.com/search?q=%EC%A4%80%EC%9E%A5"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "장동혁",
+      "keyword": "us cuba",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%9E%A5%EB%8F%99%ED%98%81"
+          "url": "https://www.google.com/search?q=us%20cuba"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "장동혁",
+          "title": "us cuba",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%9E%A5%EB%8F%99%ED%98%81"
+          "url": "https://www.google.com/search?q=us%20cuba"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "이스라엘",
+      "keyword": "노종면",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%8A%A4%EB%9D%BC%EC%97%98"
+          "url": "https://www.google.com/search?q=%EB%85%B8%EC%A2%85%EB%A9%B4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "이스라엘",
+          "title": "노종면",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%8A%A4%EB%9D%BC%EC%97%98"
+          "url": "https://www.google.com/search?q=%EB%85%B8%EC%A2%85%EB%A9%B4"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "강남구",
+      "keyword": "장동혁",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B0%95%EB%82%A8%EA%B5%AC"
+          "url": "https://www.google.com/search?q=%EC%9E%A5%EB%8F%99%ED%98%81"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "강남구",
+          "title": "장동혁",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B0%95%EB%82%A8%EA%B5%AC"
+          "url": "https://www.google.com/search?q=%EC%9E%A5%EB%8F%99%ED%98%81"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "탄핵",
+      "keyword": "이스라엘",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%ED%83%84%ED%95%B5"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%8A%A4%EB%9D%BC%EC%97%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "탄핵",
+          "title": "이스라엘",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%ED%83%84%ED%95%B5"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%8A%A4%EB%9D%BC%EC%97%98"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "파라타항공",
+      "keyword": "나스닥 선물",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%ED%8C%8C%EB%9D%BC%ED%83%80%ED%95%AD%EA%B3%B5"
+          "url": "https://www.google.com/search?q=%EB%82%98%EC%8A%A4%EB%8B%A5%20%EC%84%A0%EB%AC%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "파라타항공",
+          "title": "나스닥 선물",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%ED%8C%8C%EB%9D%BC%ED%83%80%ED%95%AD%EA%B3%B5"
+          "url": "https://www.google.com/search?q=%EB%82%98%EC%8A%A4%EB%8B%A5%20%EC%84%A0%EB%AC%BC"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "권력 분립",
+      "keyword": "강남구",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EA%B6%8C%EB%A0%A5%20%EB%B6%84%EB%A6%BD"
+          "url": "https://www.google.com/search?q=%EA%B0%95%EB%82%A8%EA%B5%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "권력 분립",
+          "title": "강남구",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EA%B6%8C%EB%A0%A5%20%EB%B6%84%EB%A6%BD"
+          "url": "https://www.google.com/search?q=%EA%B0%95%EB%82%A8%EA%B5%AC"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "[속보] 트럼프 \"미군, ",
+      "keyword": "트럼프 “쿠바는 독재정권,",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQ2M2YVZRSWxISVNXOVBNYU90Tl81ckZUcU1GQnFTZHdwOEJDc2VJZkZvZzdyZEN5NUZzTWVZWG9FU3Z1RlRBQ0pDcEhxR09TdDVfNDRvNXN3dkdHM2J3NElsd3VnSU9hQ3FrcHI3Yk8xbE5iQWxYTkZ5elNMUGdUVGxreGc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE52a0k0c0U2ZV9YTUkxMHFvcmxjSzBGb3hsRXpySzVGVmxZbFZMTkduNzhkRm5lYjJkay1UWGJrRk5IQWl0TnhRSFBXYm5wU0Y0b2NfaGx1VU9iMHZfTmI3OHVtR09PaVpfVjIzalhLaw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "[속보] 트럼프 \"미군, 쿠바 정밀 타격 개시… 완전히 성공적\"",
+          "title": "트럼프 “쿠바는 독재정권, 존속해선 안돼”…정권교체 의지 내비쳐",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQ2M2YVZRSWxISVNXOVBNYU90Tl81ckZUcU1GQnFTZHdwOEJDc2VJZkZvZzdyZEN5NUZzTWVZWG9FU3Z1RlRBQ0pDcEhxR09TdDVfNDRvNXN3dkdHM2J3NElsd3VnSU9hQ3FrcHI3Yk8xbE5iQWxYTkZ5elNMUGdUVGxreGc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE52a0k0c0U2ZV9YTUkxMHFvcmxjSzBGb3hsRXpySzVGVmxZbFZMTkduNzhkRm5lYjJkay1UWGJrRk5IQWl0TnhRSFBXYm5wU0Y0b2NfaGx1VU9iMHZfTmI3OHVtR09PaVpfVjIzalhLaw?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "본궤도 오른 ‘조희대 탄핵",
+      "keyword": "민주당 직격한 대학생들 \"",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFT3lLSm9CNTVVQU1IbDVlY3dNYXB4TXVfbWNRNWJxVTNaQXRFQ3llUk5HMV9fUFlIUmV2TnB2MHhiUHZ1YWRWWm5FZHF3Vm9xSDJ6b2FNSDh2Z9IBX0FVX3lxTE5LUVViU3pONWFLZU5IWlB4OWNHQlhlU2w4SEhwNWhDeW1iY1M2NjZZMHN4Y3I2eWFpRlVaUlVGZWQyZjZuRTZfTnl3dUp2OFRzYThpR0x6MzJ2UzA5U0NV?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQWNnWkRWb0VLOHNjUVBTelI1cVlxLXNvVTBfNzlVRGY4VjI1Y3ZYYkp1YWFYTUpKX3gxeG85NzdOdUVtMTc5RjFfU25uVVJucEdOc0txVWlXd0NxSTlDVk5ZdkNJemUyaVY2dUc0QmZZS20xNzU1ZWlIbHExVG9lUGlpRVRldw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "본궤도 오른 ‘조희대 탄핵심판’…헌재, 변론 전 마지막 재판관 회의",
+          "title": "민주당 직격한 대학생들 \"청년인식 교정 전에 자기 교정부터 해라\"",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBFT3lLSm9CNTVVQU1IbDVlY3dNYXB4TXVfbWNRNWJxVTNaQXRFQ3llUk5HMV9fUFlIUmV2TnB2MHhiUHZ1YWRWWm5FZHF3Vm9xSDJ6b2FNSDh2Z9IBX0FVX3lxTE5LUVViU3pONWFLZU5IWlB4OWNHQlhlU2w4SEhwNWhDeW1iY1M2NjZZMHN4Y3I2eWFpRlVaUlVGZWQyZjZuRTZfTnl3dUp2OFRzYThpR0x6MzJ2UzA5U0NV?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQWNnWkRWb0VLOHNjUVBTelI1cVlxLXNvVTBfNzlVRGY4VjI1Y3ZYYkp1YWFYTUpKX3gxeG85NzdOdUVtMTc5RjFfU25uVVJucEdOc0txVWlXd0NxSTlDVk5ZdkNJemUyaVY2dUc0QmZZS20xNzU1ZWlIbHExVG9lUGlpRVRldw?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "“너는 어느 편이냐”고 묻",
+      "keyword": "[사설]‘강제할 권한’ 강",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE94R2dlS0FIOWNldjlIVVM5N3J2ZEhDWmJtb25MRy1xYldRLVFzRHlRT0h5RGpfc3Y0Nm9VdWpIQ3ZrRlE0UjZUeXY0TVdncnJCaHNUOXZ3RjZyeGxNRkVnT2RqSFRMUTRhUkY0QUVOczYwQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QbXJrajcwSWxZdjEyRzluR08ySGVuUjFEOENfdGwwWGVBeFhkNUU0bTcxazdUOUxaY0ZseFZ5bGFZcFY3bXhCVGZaOUhWTXN1eXBxTjlCeVBkUdIBX0FVX3lxTE1MVEE3d241WUZBaFFUYjc3bjlta2IxUzl5VHFWbS1vX1RJUGdEalFJdnBmc1NvemVXemJLeGFuLUtZU1l0QW1qN09aSVdNUlhWQTBEZGp1c1l3eElUZU1z?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "“너는 어느 편이냐”고 묻는 말들에 청년들은 ‘민주주의와 태도’로 답하다",
+          "title": "[사설]‘강제할 권한’ 강조한 이 대통령, 지금 필요한 건 국정 신뢰 회복",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE94R2dlS0FIOWNldjlIVVM5N3J2ZEhDWmJtb25MRy1xYldRLVFzRHlRT0h5RGpfc3Y0Nm9VdWpIQ3ZrRlE0UjZUeXY0TVdncnJCaHNUOXZ3RjZyeGxNRkVnT2RqSFRMUTRhUkY0QUVOczYwQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QbXJrajcwSWxZdjEyRzluR08ySGVuUjFEOENfdGwwWGVBeFhkNUU0bTcxazdUOUxaY0ZseFZ5bGFZcFY3bXhCVGZaOUhWTXN1eXBxTjlCeVBkUdIBX0FVX3lxTE1MVEE3d241WUZBaFFUYjc3bjlta2IxUzl5VHFWbS1vX1RJUGdEalFJdnBmc1NvemVXemJLeGFuLUtZU1l0QW1qN09aSVdNUlhWQTBEZGp1c1l3eElUZU1z?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "日, 지적장애인 19명 살",
+      "keyword": "조희대 쪽 “김상환·오영준",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9aSThYUjFFcDlBbkF3ZXd1MTlETDBVSkVRXzRhRURCWW9sb1Q5cTFIbmJ6RmhnbmoyQ1llVV9EU0FXUlZmQkE2WXNXS2pYN3FZcUp1am9Bdmp4QXd5Wm9RNmFiN3g4dmc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9jTEFTMjU0RTQ4a2JVN29aYkxvS2tadjZFSjV4S2FpeGNJN0lEd1dpWkpibUU2a3EySE1EWHp0THVhWmROZF9vZmU2X09GYmlGUHlmOTgtUFRlTnZfNjFqX0xvNjJ5MFBqWDlMUGdfT0hhUQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "日, 지적장애인 19명 살해한 전 시설 직원 사형 집행",
+          "title": "조희대 쪽 “김상환·오영준 회피” 촉구…첫 변론준비기일 앞 의견서 제출",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9aSThYUjFFcDlBbkF3ZXd1MTlETDBVSkVRXzRhRURCWW9sb1Q5cTFIbmJ6RmhnbmoyQ1llVV9EU0FXUlZmQkE2WXNXS2pYN3FZcUp1am9Bdmp4QXd5Wm9RNmFiN3g4dmc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9jTEFTMjU0RTQ4a2JVN29aYkxvS2tadjZFSjV4S2FpeGNJN0lEd1dpWkpibUU2a3EySE1EWHp0THVhWmROZF9vZmU2X09GYmlGUHlmOTgtUFRlTnZfNjFqX0xvNjJ5MFBqWDlMUGdfT0hhUQ?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "유명 래퍼에 인방 BJ까지",
+      "keyword": "日, 지적장애인 19명 살",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDUjBCVDhQUndDaTJyVTluV19lcEt3LW9yeG1UZ3RIYjBmQVZ5VjlSdUZvak1sMS01UndScFpPZHYwQl85b1U3WUZac3BqbGI5b3VhWUR5WEg1d9IBX0FVX3lxTE1SaDBtTjIzcm9XWm9aVWlpZXpmMTFGeWNmeU9VWDJNTVNVNWY5ellHczlweTA4LWxUR2JWTWFCd1JBNWJFRFFrSENhd0czQk40ZjB0cWd3LTRxT2Y5b0cw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9aSThYUjFFcDlBbkF3ZXd1MTlETDBVSkVRXzRhRURCWW9sb1Q5cTFIbmJ6RmhnbmoyQ1llVV9EU0FXUlZmQkE2WXNXS2pYN3FZcUp1am9Bdmp4QXd5Wm9RNmFiN3g4dmc?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "유명 래퍼에 인방 BJ까지 걸렸다···강남·이태원 클럽서 마약류 유통·투약한 71명 검거",
+          "title": "日, 지적장애인 19명 살해한 전 시설 직원 사형 집행",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDUjBCVDhQUndDaTJyVTluV19lcEt3LW9yeG1UZ3RIYjBmQVZ5VjlSdUZvak1sMS01UndScFpPZHYwQl85b1U3WUZac3BqbGI5b3VhWUR5WEg1d9IBX0FVX3lxTE1SaDBtTjIzcm9XWm9aVWlpZXpmMTFGeWNmeU9VWDJNTVNVNWY5ellHczlweTA4LWxUR2JWTWFCd1JBNWJFRFFrSENhd0czQk40ZjB0cWd3LTRxT2Y5b0cw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9aSThYUjFFcDlBbkF3ZXd1MTlETDBVSkVRXzRhRURCWW9sb1Q5cTFIbmJ6RmhnbmoyQ1llVV9EU0FXUlZmQkE2WXNXS2pYN3FZcUp1am9Bdmp4QXd5Wm9RNmFiN3g4dmc?oc=5"
         }
       ]
     }
