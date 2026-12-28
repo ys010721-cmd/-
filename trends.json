@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-28 07:59:30",
+  "updated_at": "2026-12-28 08:55:35",
   "trends": [
     {
       "id": 1,
-      "keyword": "걸스데이",
+      "keyword": "권력 분립",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EA%B1%B8%EC%8A%A4%EB%8D%B0%EC%9D%B4"
+          "url": "https://www.google.com/search?q=%EA%B6%8C%EB%A0%A5%20%EB%B6%84%EB%A6%BD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "걸스데이",
+          "title": "권력 분립",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EA%B1%B8%EC%8A%A4%EB%8D%B0%EC%9D%B4"
+          "url": "https://www.google.com/search?q=%EA%B6%8C%EB%A0%A5%20%EB%B6%84%EB%A6%BD"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "유재환",
+      "keyword": "황연주",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%9C%A0%EC%9E%AC%ED%99%98"
+          "url": "https://www.google.com/search?q=%ED%99%A9%EC%97%B0%EC%A3%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "유재환",
+          "title": "황연주",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%9C%A0%EC%9E%AC%ED%99%98"
+          "url": "https://www.google.com/search?q=%ED%99%A9%EC%97%B0%EC%A3%BC"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "elle",
+      "keyword": "방탄소년단",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=elle"
+          "url": "https://www.google.com/search?q=%EB%B0%A9%ED%83%84%EC%86%8C%EB%85%84%EB%8B%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "elle",
+          "title": "방탄소년단",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=elle"
+          "url": "https://www.google.com/search?q=%EB%B0%A9%ED%83%84%EC%86%8C%EB%85%84%EB%8B%A8"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "이소정",
+      "keyword": "이해욱",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%86%8C%EC%A0%95"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%ED%95%B4%EC%9A%B1"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "이소정",
+          "title": "이해욱",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%86%8C%EC%A0%95"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%ED%95%B4%EC%9A%B1"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "전쟁",
+      "keyword": "sk그룹",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%A0%84%EC%9F%81"
+          "url": "https://www.google.com/search?q=sk%EA%B7%B8%EB%A3%B9"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "전쟁",
+          "title": "sk그룹",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%A0%84%EC%9F%81"
+          "url": "https://www.google.com/search?q=sk%EA%B7%B8%EB%A3%B9"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "경기도교육감",
+      "keyword": "더 시즌즈 - 성시경의 고",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EA%B2%BD%EA%B8%B0%EB%8F%84%EA%B5%90%EC%9C%A1%EA%B0%90"
+          "url": "https://www.google.com/search?q=%EB%8D%94%20%EC%8B%9C%EC%A6%8C%EC%A6%88%20-%20%EC%84%B1%EC%8B%9C%EA%B2%BD%EC%9D%98%20%EA%B3%A0%EB%A7%89%EB%82%A8%EC%B9%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "경기도교육감",
+          "title": "더 시즌즈 - 성시경의 고막남친",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EA%B2%BD%EA%B8%B0%EB%8F%84%EA%B5%90%EC%9C%A1%EA%B0%90"
+          "url": "https://www.google.com/search?q=%EB%8D%94%20%EC%8B%9C%EC%A6%8C%EC%A6%88%20-%20%EC%84%B1%EC%8B%9C%EA%B2%BD%EC%9D%98%20%EA%B3%A0%EB%A7%89%EB%82%A8%EC%B9%9C"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "안랩 주가",
+      "keyword": "bbc",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%95%88%EB%9E%A9%20%EC%A3%BC%EA%B0%80"
+          "url": "https://www.google.com/search?q=bbc"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "안랩 주가",
+          "title": "bbc",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%95%88%EB%9E%A9%20%EC%A3%BC%EA%B0%80"
+          "url": "https://www.google.com/search?q=bbc"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "권영선",
+      "keyword": "미국 쿠바",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EA%B6%8C%EC%98%81%EC%84%A0"
+          "url": "https://www.google.com/search?q=%EB%AF%B8%EA%B5%AD%20%EC%BF%A0%EB%B0%94"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "권영선",
+          "title": "미국 쿠바",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EA%B6%8C%EC%98%81%EC%84%A0"
+          "url": "https://www.google.com/search?q=%EB%AF%B8%EA%B5%AD%20%EC%BF%A0%EB%B0%94"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "아폴로 8 호",
+      "keyword": "cuba",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%95%84%ED%8F%B4%EB%A1%9C%208%20%ED%98%B8"
+          "url": "https://www.google.com/search?q=cuba"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "아폴로 8 호",
+          "title": "cuba",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%95%84%ED%8F%B4%EB%A1%9C%208%20%ED%98%B8"
+          "url": "https://www.google.com/search?q=cuba"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "타티아나 타라소바",
+      "keyword": "사미자",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%ED%83%80%ED%8B%B0%EC%95%84%EB%82%98%20%ED%83%80%EB%9D%BC%EC%86%8C%EB%B0%94"
+          "url": "https://www.google.com/search?q=%EC%82%AC%EB%AF%B8%EC%9E%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "타티아나 타라소바",
+          "title": "사미자",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%ED%83%80%ED%8B%B0%EC%95%84%EB%82%98%20%ED%83%80%EB%9D%BC%EC%86%8C%EB%B0%94"
+          "url": "https://www.google.com/search?q=%EC%82%AC%EB%AF%B8%EC%9E%90"
         }
       ]
     },
@@ -270,7 +270,7 @@
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "[속보] 트럼프 “쿠바 정밀타격 성공…공격 움직임 보이면 더 강력히 타격”",
+          "title": "[속보] 트럼프 “쿠바 정밀타격 성공”…반격 땐 “더 강력히 타격”",
           "meta": "네이버·뉴스 1위",
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBPZGZjZGpFY080NEx2ZlZERWhWZVBDR1o4aXI2ejV1cUNVRmxpXzBvMEV3U2d6ZGh1UEJEMDZwZkNQT3gtZjdDU2FyTUx6ODZvZ0NaVTMtdFhXODFuWGhNbTd0ZzBncmU5UGVQbzZnaw?oc=5"
         }
@@ -278,7 +278,7 @@
     },
     {
       "id": 12,
-      "keyword": "민주당 직격한 대학생들 \"",
+      "keyword": "“선탄핵 후설득 안돼” “",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQWNnWkRWb0VLOHNjUVBTelI1cVlxLXNvVTBfNzlVRGY4VjI1Y3ZYYkp1YWFYTUpKX3gxeG85NzdOdUVtMTc5RjFfU25uVVJucEdOc0txVWlXd0NxSTlDVk5ZdkNJemUyaVY2dUc0QmZZS20xNzU1ZWlIbHExVG9lUGlpRVRldw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aX3FTSndWV3U1SGg4ak9BV1ZNM2pCTWUtalNJSkJQSk9YQ0d4ZEl5NEdZWlpYUHhZNmE4VFRCRmtFT1V0MHBxQm9lck1oVzZpLXhBSFZlVTNSd9IBX0FVX3lxTE1fS1lVdGhQZGYya0hUa0NzMnc1TUdqMHNEUHVwOGdiTEtXWk1WWUMzVEt3X3h1TVJhYU1XTXpaYTlOTGQwcnctY09POGd2SXgwRW92ZVh2a0trTzRTeTZn?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "민주당 직격한 대학생들 \"청년인식 교정 전에 자기 교정부터 해라\"",
+          "title": "“선탄핵 후설득 안돼” “탄핵 반대했다고 극우로 몰고가는 이분법”…국회 토론회서 쏟아진 대학생들 쓴소리",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQWNnWkRWb0VLOHNjUVBTelI1cVlxLXNvVTBfNzlVRGY4VjI1Y3ZYYkp1YWFYTUpKX3gxeG85NzdOdUVtMTc5RjFfU25uVVJucEdOc0txVWlXd0NxSTlDVk5ZdkNJemUyaVY2dUc0QmZZS20xNzU1ZWlIbHExVG9lUGlpRVRldw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aX3FTSndWV3U1SGg4ak9BV1ZNM2pCTWUtalNJSkJQSk9YQ0d4ZEl5NEdZWlpYUHhZNmE4VFRCRmtFT1V0MHBxQm9lck1oVzZpLXhBSFZlVTNSd9IBX0FVX3lxTE1fS1lVdGhQZGYya0hUa0NzMnc1TUdqMHNEUHVwOGdiTEtXWk1WWUMzVEt3X3h1TVJhYU1XTXpaYTlOTGQwcnctY09POGd2SXgwRW92ZVh2a0trTzRTeTZn?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "‘사퇴론’ 일축 김민석, ",
+      "keyword": "李, 한준호 논란 의식했나",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4yMmtHemVuYkg5Q0ZXcHEyN1F1UFctM0t0X21qU0xncWEzYWJ5aW9aZ2NXS1BTSW5kNWNRX0N2M0dEeEYtMHVHVlN5dWNjX2NiQl83TVkxMFhJZHk2ekphRGpQVU1nZ2VPdmc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZ0lwNWVvaThYQXBSZmluZUUxZVZZOEtwbERXdm50RHhiOGtxVGFrVV9WNXdaRS03bjZ6aTBKbmV1VERNSFJIMmFEa1Z0UlZXYXFLLW9Hcm5NdHNlc2dIbE4ySWZQWXVLeEUtSW9ZTDl3Yjh4eDZid2dNUk1BTXB4VWFGSDNDVTlZcTlrRmktV0k?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "‘사퇴론’ 일축 김민석, 탄핵 철회론 겨냥 징계 가능성 열어놔",
+          "title": "李, 한준호 논란 의식했나... 당일 오전 공지해 ‘장관 임명장’ 수여",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4yMmtHemVuYkg5Q0ZXcHEyN1F1UFctM0t0X21qU0xncWEzYWJ5aW9aZ2NXS1BTSW5kNWNRX0N2M0dEeEYtMHVHVlN5dWNjX2NiQl83TVkxMFhJZHk2ekphRGpQVU1nZ2VPdmc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZ0lwNWVvaThYQXBSZmluZUUxZVZZOEtwbERXdm50RHhiOGtxVGFrVV9WNXdaRS03bjZ6aTBKbmV1VERNSFJIMmFEa1Z0UlZXYXFLLW9Hcm5NdHNlc2dIbE4ySWZQWXVLeEUtSW9ZTDl3Yjh4eDZid2dNUk1BTXB4VWFGSDNDVTlZcTlrRmktV0k?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "조희대 측 \"김상환·오영준",
+      "keyword": "조희대 쪽 “김상환·오영준",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBmQ2N1c0NEN1RLd3RES09pMTNWdk5PLTZWM0NVS2RtZ3d6SDZ0NDlOLWVrejVWQnFHVnVmNE9PTDJhX3VySFA5U0JrQ0piQjN2RVhWQi1lZmF6dWYxQUprU0tFcG5KQXlrUUszZGV3SDh0WXhoNVJXT9IBeEFVX3lxTE1EVUhoNnJxUTYwTFVQWVVHam5hMVlYbkduSXMtN1A0djhVemN0ODNHT1oyaURlSk9pZlhjZ01DY0FyWU9oQV9xb3ZZUjA3cjJKWmtLSF9pSTY4N2tRMXhtekVMbER6ZzdwSmxEdlJLd2xrWGxaXzlaYg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9jTEFTMjU0RTQ4a2JVN29aYkxvS2tadjZFSjV4S2FpeGNJN0lEd1dpWkpibUU2a3EySE1EWHp0THVhWmROZF9vZmU2X09GYmlGUHlmOTgtUFRlTnZfNjFqX0xvNjJ5MFBqWDlMUGdfT0hhUQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "조희대 측 \"김상환·오영준 회피해야‥법관 증인신문은 재판 독립 침해\"",
+          "title": "조희대 쪽 “김상환·오영준 회피” 촉구…첫 변론준비기일 앞 의견서 제출",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBmQ2N1c0NEN1RLd3RES09pMTNWdk5PLTZWM0NVS2RtZ3d6SDZ0NDlOLWVrejVWQnFHVnVmNE9PTDJhX3VySFA5U0JrQ0piQjN2RVhWQi1lZmF6dWYxQUprU0tFcG5KQXlrUUszZGV3SDh0WXhoNVJXT9IBeEFVX3lxTE1EVUhoNnJxUTYwTFVQWVVHam5hMVlYbkduSXMtN1A0djhVemN0ODNHT1oyaURlSk9pZlhjZ01DY0FyWU9oQV9xb3ZZUjA3cjJKWmtLSF9pSTY4N2tRMXhtekVMbER6ZzdwSmxEdlJLd2xrWGxaXzlaYg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9jTEFTMjU0RTQ4a2JVN29aYkxvS2tadjZFSjV4S2FpeGNJN0lEd1dpWkpibUU2a3EySE1EWHp0THVhWmROZF9vZmU2X09GYmlGUHlmOTgtUFRlTnZfNjFqX0xvNjJ5MFBqWDlMUGdfT0hhUQ?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "이 대통령, 한준호·강금실",
+      "keyword": "韓 핵잠 건조 착수에 中·",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5RQnNiRDRaV2gxdVpQUVFTdWZpVFZjckxTdjd1ZU1UNHAzaWV2UWpENHdCX1h2SEtMUnlZZ3lQMnZMS1RqQ2dsWndjZ0tSUHpocGNDT2Ztek9JMUwxVjFzNF9ELTVsWjdSN2tIVFVYdXNieEg3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81bDhkTHhNTTNCX1cyU2ZaLUpJQy1Dem1TUnUyTW9wX3lyLU9yTDNFU3I2NUEwN3V4Q1ozWjc4Y3RlRmsyNkx3aVdLM0ExZWllUm1CZDFzbGw0SkNKbTN6Yk5SX21EUU5zMEkyaWoyNW1TV200REliUTdnWWRGUGc?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "이 대통령, 한준호·강금실 등 신임 장차관급 인사에 임명장",
+          "title": "韓 핵잠 건조 착수에 中·日 변수까지…동북아 해상 군비 경쟁 가속 [밀리터리노트]",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5RQnNiRDRaV2gxdVpQUVFTdWZpVFZjckxTdjd1ZU1UNHAzaWV2UWpENHdCX1h2SEtMUnlZZ3lQMnZMS1RqQ2dsWndjZ0tSUHpocGNDT2Ztek9JMUwxVjFzNF9ELTVsWjdSN2tIVFVYdXNieEg3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81bDhkTHhNTTNCX1cyU2ZaLUpJQy1Dem1TUnUyTW9wX3lyLU9yTDNFU3I2NUEwN3V4Q1ozWjc4Y3RlRmsyNkx3aVdLM0ExZWllUm1CZDFzbGw0SkNKbTN6Yk5SX21EUU5zMEkyaWoyNW1TV200REliUTdnWWRGUGc?oc=5"
         }
       ]
     }
