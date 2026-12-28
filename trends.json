@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-28 22:44:58",
+  "updated_at": "2026-12-28 23:25:19",
   "trends": [
     {
       "id": 1,
-      "keyword": "광주경찰청",
+      "keyword": "스크린골프",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EA%B4%91%EC%A3%BC%EA%B2%BD%EC%B0%B0%EC%B2%AD"
+          "url": "https://www.google.com/search?q=%EC%8A%A4%ED%81%AC%EB%A6%B0%EA%B3%A8%ED%94%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "광주경찰청",
+          "title": "스크린골프",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EA%B4%91%EC%A3%BC%EA%B2%BD%EC%B0%B0%EC%B2%AD"
+          "url": "https://www.google.com/search?q=%EC%8A%A4%ED%81%AC%EB%A6%B0%EA%B3%A8%ED%94%84"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "연차",
+      "keyword": "이동건",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%97%B0%EC%B0%A8"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EB%8F%99%EA%B1%B4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "연차",
+          "title": "이동건",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%97%B0%EC%B0%A8"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EB%8F%99%EA%B1%B4"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "반도체",
+      "keyword": "skhy",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%B0%98%EB%8F%84%EC%B2%B4"
+          "url": "https://www.google.com/search?q=skhy"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "반도체",
+          "title": "skhy",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%B0%98%EB%8F%84%EC%B2%B4"
+          "url": "https://www.google.com/search?q=skhy"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "kbo 리그",
+      "keyword": "광주경찰청",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=kbo%20%EB%A6%AC%EA%B7%B8"
+          "url": "https://www.google.com/search?q=%EA%B4%91%EC%A3%BC%EA%B2%BD%EC%B0%B0%EC%B2%AD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "kbo 리그",
+          "title": "광주경찰청",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=kbo%20%EB%A6%AC%EA%B7%B8"
+          "url": "https://www.google.com/search?q=%EA%B4%91%EC%A3%BC%EA%B2%BD%EC%B0%B0%EC%B2%AD"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "한화오션",
+      "keyword": "연차",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98"
+          "url": "https://www.google.com/search?q=%EC%97%B0%EC%B0%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "한화오션",
+          "title": "연차",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98"
+          "url": "https://www.google.com/search?q=%EC%97%B0%EC%B0%A8"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "아파트",
+      "keyword": "반도체",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%95%84%ED%8C%8C%ED%8A%B8"
+          "url": "https://www.google.com/search?q=%EB%B0%98%EB%8F%84%EC%B2%B4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "아파트",
+          "title": "반도체",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%95%84%ED%8C%8C%ED%8A%B8"
+          "url": "https://www.google.com/search?q=%EB%B0%98%EB%8F%84%EC%B2%B4"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "자동차",
+      "keyword": "kbo 리그",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%9E%90%EB%8F%99%EC%B0%A8"
+          "url": "https://www.google.com/search?q=kbo%20%EB%A6%AC%EA%B7%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "자동차",
+          "title": "kbo 리그",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%9E%90%EB%8F%99%EC%B0%A8"
+          "url": "https://www.google.com/search?q=kbo%20%EB%A6%AC%EA%B7%B8"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "축구 선수",
+      "keyword": "매일경제",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%B6%95%EA%B5%AC%20%EC%84%A0%EC%88%98"
+          "url": "https://www.google.com/search?q=%EB%A7%A4%EC%9D%BC%EA%B2%BD%EC%A0%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "축구 선수",
+          "title": "매일경제",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%B6%95%EA%B5%AC%20%EC%84%A0%EC%88%98"
+          "url": "https://www.google.com/search?q=%EB%A7%A4%EC%9D%BC%EA%B2%BD%EC%A0%9C"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "카리나",
+      "keyword": "한화오션",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%B9%B4%EB%A6%AC%EB%82%98"
+          "url": "https://www.google.com/search?q=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "카리나",
+          "title": "한화오션",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%B9%B4%EB%A6%AC%EB%82%98"
+          "url": "https://www.google.com/search?q=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "이재명 대통령의 한준호 행",
+      "keyword": "아파트",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%9E%AC%EB%AA%85%20%EB%8C%80%ED%86%B5%EB%A0%B9%EC%9D%98%20%ED%95%9C%EC%A4%80%ED%98%B8%20%ED%96%89%EC%A0%95%EC%95%88%EC%A0%84%EB%B6%80%20%EC%9E%A5%EA%B4%80%20%EB%93%B1%20%EC%9E%84%EB%AA%85%20%EA%B0%95%ED%96%89%EA%B3%BC%20%EC%97%AC%EC%95%BC%EC%9D%98%20%EC%9E%85%EC%9E%A5%EC%9D%84%20%EC%95%8C%EB%A0%A4%EC%A3%BC%EC%84%B8%EC%9A%94."
+          "url": "https://www.google.com/search?q=%EC%95%84%ED%8C%8C%ED%8A%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "이재명 대통령의 한준호 행정안전부 장관 등 임명 강행과 여야의 입장을 알려주세요.",
+          "title": "아파트",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%9E%AC%EB%AA%85%20%EB%8C%80%ED%86%B5%EB%A0%B9%EC%9D%98%20%ED%95%9C%EC%A4%80%ED%98%B8%20%ED%96%89%EC%A0%95%EC%95%88%EC%A0%84%EB%B6%80%20%EC%9E%A5%EA%B4%80%20%EB%93%B1%20%EC%9E%84%EB%AA%85%20%EA%B0%95%ED%96%89%EA%B3%BC%20%EC%97%AC%EC%95%BC%EC%9D%98%20%EC%9E%85%EC%9E%A5%EC%9D%84%20%EC%95%8C%EB%A0%A4%EC%A3%BC%EC%84%B8%EC%9A%94."
+          "url": "https://www.google.com/search?q=%EC%95%84%ED%8C%8C%ED%8A%B8"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "마크롱 \"쿠바 공습, 국제",
+      "keyword": "트럼프, 외국정상 비판에 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,16 +263,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT3doMEJHNV82M040em1fZDBLUUJrLW5FN2cwQ3VGcmRaN0d6b0ZtUC12dUJ6ZW1NWDE5SWtOQnd4VzA2YXZ5TVR0QnE5WHF5bTlrcXU4WEdtMC1JS2h6aFBua3ZwZWJ5dmZkazl4N211RVJtZGhwODlIMllpMl9CUFRRVXhYV2l2M2RleDh3ZUFhekY2SEdpclU4VUZJUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBhYXBwU0F0TUV1ak9UWXZmLV9CMi0waElKSk5YZTBMWkZ5bExfaGtxU3QwR1hkbTVWVW1wNEtjbUl6SndWdVFWUE1wMzJ1Ylh2cDFBZTdzUU1FZ9IBX0FVX3lxTE5raW9JLXlsZ3ljX1JzNFBMSjJEV3RIYlI1MWR2UThfRjBQeXZUVW9ZMElDTWVuMm9Pc1EtRjZqbG9YdnRtRWIxOFI5aXFwYW9UbGw4WXY2LW5ZYjA0d3FV?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "마크롱 \"쿠바 공습, 국제법 위반\" 트럼프 \"곧 전직 대통령\"",
+          "title": "트럼프, 외국정상 비판에 “자기 나라 일이나 신경써라” 발끈···‘국제법 위반’ 일축",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT3doMEJHNV82M040em1fZDBLUUJrLW5FN2cwQ3VGcmRaN0d6b0ZtUC12dUJ6ZW1NWDE5SWtOQnd4VzA2YXZ5TVR0QnE5WHF5bTlrcXU4WEdtMC1JS2h6aFBua3ZwZWJ5dmZkazl4N211RVJtZGhwODlIMllpMl9CUFRRVXhYV2l2M2RleDh3ZUFhekY2SEdpclU4VUZJUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBhYXBwU0F0TUV1ak9UWXZmLV9CMi0waElKSk5YZTBMWkZ5bExfaGtxU3QwR1hkbTVWVW1wNEtjbUl6SndWdVFWUE1wMzJ1Ylh2cDFBZTdzUU1FZ9IBX0FVX3lxTE5raW9JLXlsZ3ljX1JzNFBMSjJEV3RIYlI1MWR2UThfRjBQeXZUVW9ZMElDTWVuMm9Pc1EtRjZqbG9YdnRtRWIxOFI5aXFwYW9UbGw4WXY2LW5ZYjA0d3FV?oc=5"
         }
       ]
     },
@@ -303,7 +303,7 @@
     },
     {
       "id": 13,
-      "keyword": "김민석 “탄핵 철회 주장,",
+      "keyword": "국회 간 대학생들 “집권당",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DS0loZEdRMk5uTzVsRFJtczFZS1JLLWJLeHZFSzl1NWQ4bGYwbHRFS2t4UVVlYk82czIyVk5NVjNWRzF6bmV1bTFPR3JBSlF0SUpSUDJPeDJ5d9IBX0FVX3lxTE9iVW1tTkFMU3lFTHJMeGE3Nk02WFJyR0ZSdDZ2WktzcndWNmVWYjJVN3c3bzlUZXZBQi1hMnpPYkhyRFhyZjdsdERUYTJ2dXJ3VTV3LS03aldBNjdJR0NV?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5QZnQ2M3E5X1RaRldBb0E2djlHMjEyYTMzbFZ5ZGZGVTV5NkVWckoxY1cwYXZRWFhfTm5iUHQyZ01uaUFHWTY1UXkwQVhvVlJ4VTNaR3V6S2VlU3lPN2VfdUNtbmZTSThjR2tfdm9sdlpwYjRm?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "김민석 “탄핵 철회 주장, 당론 위배”…곽상언·이언주 징계 시사",
+          "title": "국회 간 대학생들 “집권당 오판보다 수정능력 상실 더 위험”",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DS0loZEdRMk5uTzVsRFJtczFZS1JLLWJLeHZFSzl1NWQ4bGYwbHRFS2t4UVVlYk82czIyVk5NVjNWRzF6bmV1bTFPR3JBSlF0SUpSUDJPeDJ5d9IBX0FVX3lxTE9iVW1tTkFMU3lFTHJMeGE3Nk02WFJyR0ZSdDZ2WktzcndWNmVWYjJVN3c3bzlUZXZBQi1hMnpPYkhyRFhyZjdsdERUYTJ2dXJ3VTV3LS03aldBNjdJR0NV?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5QZnQ2M3E5X1RaRldBb0E2djlHMjEyYTMzbFZ5ZGZGVTV5NkVWckoxY1cwYXZRWFhfTm5iUHQyZ01uaUFHWTY1UXkwQVhvVlJ4VTNaR3V6S2VlU3lPN2VfdUNtbmZTSThjR2tfdm9sdlpwYjRm?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "김민석 징계 기각에 정청래",
+      "keyword": "이 대통령 “독재 비난 전",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBfenFsUmFNZUpkSE53YVRLMkNXcXdsTmtxSnZKVkx3NE95Y2E3a0VYZUJWRkJPeUZfVHVkV2tHQk83Q3VxVnM0aUFxTmIwM3lnY3Q3OGhMVDRhek84c0hVekRoT0d1YWxUWDdneWRsMUZzWEtn?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9oOFFxdzNpSlpNUjRIa0h2bkZGdXA2WWRYN2syZmxPb1lZSUdXc2taQng2Q2FqcW9YUFkxU2pLMEE2Njh3ZWprSGZjdkZoYVFEZmJtTmxieGg5QjR4bW1mUHpCOWVwc1JIYWxj?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "김민석 징계 기각에 정청래 “아니면 말고 식…납득할 수 없다”",
+          "title": "이 대통령 “독재 비난 전 반성부터”…‘야당 공격’ 국면전환 나서",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBfenFsUmFNZUpkSE53YVRLMkNXcXdsTmtxSnZKVkx3NE95Y2E3a0VYZUJWRkJPeUZfVHVkV2tHQk83Q3VxVnM0aUFxTmIwM3lnY3Q3OGhMVDRhek84c0hVekRoT0d1YWxUWDdneWRsMUZzWEtn?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9oOFFxdzNpSlpNUjRIa0h2bkZGdXA2WWRYN2syZmxPb1lZSUdXc2taQng2Q2FqcW9YUFkxU2pLMEE2Njh3ZWprSGZjdkZoYVFEZmJtTmxieGg5QjR4bW1mUHpCOWVwc1JIYWxj?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "노로바이러스 감염 7주 연",
+      "keyword": "꽝꽝 언 출근길…서울 영하",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTZGtnRVNOMHhwaVMtcmFSUU5XN0N5NXRTNmdtV0IzTkx6Q1hqbm5lSklPV3BXdGp1VzB0ZHhiaGc5RDYzZ1NTUVR3VW5ieTdnODBaOVpsOUxmeE0?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Obnd6YWZXcmlQVXBIY1lsekxBeVdrMjFCTTREUDZpNmxleG9wOUF4WE1SdzJFVzg3aVNXVG5XRWhjWnhDal9SMEtKaWxISld1eV9QWXhNeHJ1UdIBX0FVX3lxTFBRWjRvOGxTampHdkgtcjJzWTh0WDJaR1RoeWFRWTl3d3FrdXpkcTVVOV9nU3VYR2FWZ2VoSWZiTGhKN2dPalNvbDhiVllIUlFEc2NBaV9oeHpNRDRycVAw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "노로바이러스 감염 7주 연속 증가세…경남 양산에서 집단 감염",
+          "title": "꽝꽝 언 출근길…서울 영하 6.2도·춘천 영하 11.7도",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTZGtnRVNOMHhwaVMtcmFSUU5XN0N5NXRTNmdtV0IzTkx6Q1hqbm5lSklPV3BXdGp1VzB0ZHhiaGc5RDYzZ1NTUVR3VW5ieTdnODBaOVpsOUxmeE0?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Obnd6YWZXcmlQVXBIY1lsekxBeVdrMjFCTTREUDZpNmxleG9wOUF4WE1SdzJFVzg3aVNXVG5XRWhjWnhDal9SMEtKaWxISld1eV9QWXhNeHJ1UdIBX0FVX3lxTFBRWjRvOGxTampHdkgtcjJzWTh0WDJaR1RoeWFRWTl3d3FrdXpkcTVVOV9nU3VYR2FWZ2VoSWZiTGhKN2dPalNvbDhiVllIUlFEc2NBaV9oeHpNRDRycVAw?oc=5"
         }
       ]
     }
