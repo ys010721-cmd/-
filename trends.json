@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-27 23:56:43",
+  "updated_at": "2026-12-28 00:34:50",
   "trends": [
     {
       "id": 1,
-      "keyword": "치프스 대 포티나이너스",
+      "keyword": "투자",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%B9%98%ED%94%84%EC%8A%A4%20%EB%8C%80%20%ED%8F%AC%ED%8B%B0%EB%82%98%EC%9D%B4%EB%84%88%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%ED%88%AC%EC%9E%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "치프스 대 포티나이너스",
+          "title": "투자",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%B9%98%ED%94%84%EC%8A%A4%20%EB%8C%80%20%ED%8F%AC%ED%8B%B0%EB%82%98%EC%9D%B4%EB%84%88%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%ED%88%AC%EC%9E%90"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "klasemen cryst",
+      "keyword": "갑질",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=klasemen%20crystal%20palace%20vs%20arsenal"
+          "url": "https://www.google.com/search?q=%EA%B0%91%EC%A7%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "klasemen crystal palace vs arsenal",
+          "title": "갑질",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=klasemen%20crystal%20palace%20vs%20arsenal"
+          "url": "https://www.google.com/search?q=%EA%B0%91%EC%A7%88"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "머니투데이",
+      "keyword": "유학생",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%A8%B8%EB%8B%88%ED%88%AC%EB%8D%B0%EC%9D%B4"
+          "url": "https://www.google.com/search?q=%EC%9C%A0%ED%95%99%EC%83%9D"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "머니투데이",
+          "title": "유학생",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%A8%B8%EB%8B%88%ED%88%AC%EB%8D%B0%EC%9D%B4"
+          "url": "https://www.google.com/search?q=%EC%9C%A0%ED%95%99%EC%83%9D"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "캄보디아",
+      "keyword": "대구날씨",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%BA%84%EB%B3%B4%EB%94%94%EC%95%84"
+          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B5%AC%EB%82%A0%EC%94%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "캄보디아",
+          "title": "대구날씨",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%BA%84%EB%B3%B4%EB%94%94%EC%95%84"
+          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B5%AC%EB%82%A0%EC%94%A8"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "대동",
+      "keyword": "권상우",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%EB%8F%99"
+          "url": "https://www.google.com/search?q=%EA%B6%8C%EC%83%81%EC%9A%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "대동",
+          "title": "권상우",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%EB%8F%99"
+          "url": "https://www.google.com/search?q=%EA%B6%8C%EC%83%81%EC%9A%B0"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "crystal palace",
+      "keyword": "주민등록증",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=crystal%20palace%20f.c.%20vs%20arsenal%20f.c.%20standings"
+          "url": "https://www.google.com/search?q=%EC%A3%BC%EB%AF%BC%EB%93%B1%EB%A1%9D%EC%A6%9D"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "crystal palace f.c. vs arsenal f.c. standings",
+          "title": "주민등록증",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=crystal%20palace%20f.c.%20vs%20arsenal%20f.c.%20standings"
+          "url": "https://www.google.com/search?q=%EC%A3%BC%EB%AF%BC%EB%93%B1%EB%A1%9D%EC%A6%9D"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "thứ hạng của c",
+      "keyword": "도로시 갓 데스",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=th%E1%BB%A9%20h%E1%BA%A1ng%20c%E1%BB%A7a%20crystal%20palace%20g%E1%BA%B7p%20arsenal"
+          "url": "https://www.google.com/search?q=%EB%8F%84%EB%A1%9C%EC%8B%9C%20%EA%B0%93%20%EB%8D%B0%EC%8A%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "thứ hạng của crystal palace gặp arsenal",
+          "title": "도로시 갓 데스",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=th%E1%BB%A9%20h%E1%BA%A1ng%20c%E1%BB%A7a%20crystal%20palace%20g%E1%BA%B7p%20arsenal"
+          "url": "https://www.google.com/search?q=%EB%8F%84%EB%A1%9C%EC%8B%9C%20%EA%B0%93%20%EB%8D%B0%EC%8A%A4"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "al-nassr vs al",
+      "keyword": "전현무",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=al-nassr%20vs%20al%20wasl%20f.c.%20standings"
+          "url": "https://www.google.com/search?q=%EC%A0%84%ED%98%84%EB%AC%B4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "al-nassr vs al wasl f.c. standings",
+          "title": "전현무",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=al-nassr%20vs%20al%20wasl%20f.c.%20standings"
+          "url": "https://www.google.com/search?q=%EC%A0%84%ED%98%84%EB%AC%B4"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "天気",
+      "keyword": "치프스 대 포티나이너스",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%E5%A4%A9%E6%B0%97"
+          "url": "https://www.google.com/search?q=%EC%B9%98%ED%94%84%EC%8A%A4%20%EB%8C%80%20%ED%8F%AC%ED%8B%B0%EB%82%98%EC%9D%B4%EB%84%88%EC%8A%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "天気",
+          "title": "치프스 대 포티나이너스",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%E5%A4%A9%E6%B0%97"
+          "url": "https://www.google.com/search?q=%EC%B9%98%ED%94%84%EC%8A%A4%20%EB%8C%80%20%ED%8F%AC%ED%8B%B0%EB%82%98%EC%9D%B4%EB%84%88%EC%8A%A4"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "조세",
+      "keyword": "klasemen cryst",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%A1%B0%EC%84%B8"
+          "url": "https://www.google.com/search?q=klasemen%20crystal%20palace%20vs%20arsenal"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "조세",
+          "title": "klasemen crystal palace vs arsenal",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%A1%B0%EC%84%B8"
+          "url": "https://www.google.com/search?q=klasemen%20crystal%20palace%20vs%20arsenal"
         }
       ]
     },
@@ -278,7 +278,7 @@
     },
     {
       "id": 12,
-      "keyword": "출근길 교통안전 유의하세요",
+      "keyword": "추운 성탄 연휴 지나고…월",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1sRWNLNHNEYjZ6MnRnT0NUNlIyMUxhUUF1eWFaaVNkRG9XNlItVTVZWEowb0w0d3l3ZW5Dd2RMcVZITjhyRndfbWF0QnNqS1JKSnd1cjJkeTAtd9IBX0FVX3lxTE90Vmg2N0JVYlc4TWdYekF0Y3JZZ3ZYbjhwRTBkSzRKLVhVY0xhdkFlWE9pWFJ4SGhaY0k1TE56UmJUc1B2V0ZReDZHLXFQS1ZCNXFvOUJ6TXRCRkdUam5R?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA3SVFfYXIyWTNsaElRbU95RDlyYjU3TklEWFNfM0tsSmljQzZiTlB2WmU4VldhTWVYSWE0bGVRQUVHT2o1MVBWV0pEOHRmYnFTSTg1UVhaLWQxTk5kLUhYUTFxbkxsV1paemoyRXlvOGQ5UQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "출근길 교통안전 유의하세요···곳곳 아침까지 눈발",
+          "title": "추운 성탄 연휴 지나고…월요일 낮 간신히 영상권 회복",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1sRWNLNHNEYjZ6MnRnT0NUNlIyMUxhUUF1eWFaaVNkRG9XNlItVTVZWEowb0w0d3l3ZW5Dd2RMcVZITjhyRndfbWF0QnNqS1JKSnd1cjJkeTAtd9IBX0FVX3lxTE90Vmg2N0JVYlc4TWdYekF0Y3JZZ3ZYbjhwRTBkSzRKLVhVY0xhdkFlWE9pWFJ4SGhaY0k1TE56UmJUc1B2V0ZReDZHLXFQS1ZCNXFvOUJ6TXRCRkdUam5R?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA3SVFfYXIyWTNsaElRbU95RDlyYjU3TklEWFNfM0tsSmljQzZiTlB2WmU4VldhTWVYSWE0bGVRQUVHT2o1MVBWV0pEOHRmYnFTSTg1UVhaLWQxTk5kLUhYUTFxbkxsV1paemoyRXlvOGQ5UQ?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "[뉴스분석] 핵잠수함 연료",
+      "keyword": "한국에 핵잠 허락하더니…1",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1kemRNTWtHc0tDZl9EQW43U1RiQVdaU05YcWRrVjVDZFd4SnI1MnBzWWl3UFBpQUMxQVBYc3lYY0piNWk0NUF1b0lkS2tGam5iWVFKWGp5cjNqSHJh?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tM3BMQVdUTmFzcDRCcko5WHdNN2IwVkFOei1OX1B6RHBaUEx6bjBpZEE0UHB1YlljNjZPb3JFQklfanlMYjk5UWJrS1B4UWJoVWdYN2l3RDd2Zw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "[뉴스분석] 핵잠수함 연료 협상 강조한 李대통령...동북아 안보환경 변화는?",
+          "title": "한국에 핵잠 허락하더니…1년 새 드러난 미국의 진짜 속내 [이상은의 워싱턴나우]",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1kemRNTWtHc0tDZl9EQW43U1RiQVdaU05YcWRrVjVDZFd4SnI1MnBzWWl3UFBpQUMxQVBYc3lYY0piNWk0NUF1b0lkS2tGam5iWVFKWGp5cjNqSHJh?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tM3BMQVdUTmFzcDRCcko5WHdNN2IwVkFOei1OX1B6RHBaUEx6bjBpZEE0UHB1YlljNjZPb3JFQklfanlMYjk5UWJrS1B4UWJoVWdYN2l3RDd2Zw?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "\"한은, 공공기관?\" 법조",
+      "keyword": "李, 野의 ‘독재’ 비판에",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBpVkhmeURBeTRWQWQ1Z0FINWs3MF83V0JiYTFCTmxZTDNLVko1RDlHQTQ1NlVQM1BveXVjdkxvRDI5TlhDUEQyTTdhMDl5UnNaN09jSERJdlppQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWDdvQWxKUW1qU0llWkRBS1diU2EzeEVyaVJISUg3ZEdoektTRHZmRXUzLUJJU1dSai1abGtSc1JXbTQtV2MtdXYyUEVnYjNoMmNVN1JlaE5FbU1xMVp4czRwLVo4SlMwNWh3U0o0cFBGVXBlRXEtal9xZVZicmFUVzdTQ3BXc1lETTh6aHo3LWM?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "\"한은, 공공기관?\" 법조계 논란...\"본점 일방적 이전, 한은 자주성 침해\"",
+          "title": "李, 野의 ‘독재’ 비판에 “교통신호도 권한… 어떻게 단어 의미로 시비 거나”",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBpVkhmeURBeTRWQWQ1Z0FINWs3MF83V0JiYTFCTmxZTDNLVko1RDlHQTQ1NlVQM1BveXVjdkxvRDI5TlhDUEQyTTdhMDl5UnNaN09jSERJdlppQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWDdvQWxKUW1qU0llWkRBS1diU2EzeEVyaVJISUg3ZEdoektTRHZmRXUzLUJJU1dSai1abGtSc1JXbTQtV2MtdXYyUEVnYjNoMmNVN1JlaE5FbU1xMVp4czRwLVo4SlMwNWh3U0o0cFBGVXBlRXEtal9xZVZicmFUVzdTQ3BXc1lETTh6aHo3LWM?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "카리브해 국가들, 미국과 ",
+      "keyword": "조희대 탄핵심판, 29일 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE90SGVSeWtGYmozcVFOYnZlMWNqbG5qZk5oYTBXd2FjQkN6STlZS25YLXlQc1RTR2E1VWdNQ1pTMHpFMVhhbmZQV0w2Z0R2ckZE0gFTQVVfeXFMUERVWmRLRlUwRjgyZE5PN2ZnMWRMSHh0Zms3Q3NjLTI2SlNUU2NsN0I5R2c5d25henJDOXRZMzRBVnQwOGxRUXlFdjdGVVlZYUlRQWs?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1LOXVvZnB3Sk9SNTYwZmRPR3h1d044d2VzLTdEY0h0UmVCNlg4aHN1ekpwdFBMQ2cwVE45czBCUFBXR0RfTmJfalZWdmczcnpMOEZZZ0pqZXR0dnVJOEpTMTBxMkJ2V1FhUGVKbThhcFctQQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "카리브해 국가들, 미국과 쿠바 간 갈등 중재 제안",
+          "title": "조희대 탄핵심판, 29일 헌재 첫 공방…대법관 증인채택·조기각하 쟁점",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE90SGVSeWtGYmozcVFOYnZlMWNqbG5qZk5oYTBXd2FjQkN6STlZS25YLXlQc1RTR2E1VWdNQ1pTMHpFMVhhbmZQV0w2Z0R2ckZE0gFTQVVfeXFMUERVWmRLRlUwRjgyZE5PN2ZnMWRMSHh0Zms3Q3NjLTI2SlNUU2NsN0I5R2c5d25henJDOXRZMzRBVnQwOGxRUXlFdjdGVVlZYUlRQWs?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1LOXVvZnB3Sk9SNTYwZmRPR3h1d044d2VzLTdEY0h0UmVCNlg4aHN1ekpwdFBMQ2cwVE45czBCUFBXR0RfTmJfalZWdmczcnpMOEZZZ0pqZXR0dnVJOEpTMTBxMkJ2V1FhUGVKbThhcFctQQ?oc=5"
         }
       ]
     }
