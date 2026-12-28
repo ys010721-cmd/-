@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 12:10:16",
+  "updated_at": "2026-12-28 13:03:50",
   "trends": [
     {
       "id": 1,
@@ -278,7 +278,7 @@
     },
     {
       "id": 12,
-      "keyword": "대학생들 \"선탄핵·후설득,",
+      "keyword": "헌재 \"조희대 탄핵심판, ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kWUFuYW82a1RTMElGM054QXVqMzU5MGJjZ1A3OFp5MHg1RkYtUWluTmgxWHpCQmIwTWVRald5SWZRMG5KZUlrYmhXc2dKa3pneWVxU2N3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZWJ2WHJZMlNxVXoyWW1RZk5QazZaNlhmWTVreTdROUNVNGlTTlRSX2NwbjdOMDZtYllnNEJ4RWJjekFGdzF1U0RqVnlZZDhxR2pmUXpFSjNMWnVEWmI3QkNkdkl3eVF3ZXY0Yk93ckFsWm54SW1UUlozYnBBWncyVUV0WGlqUzg?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "대학생들 \"선탄핵·후설득, 말 안돼\"… 與 \"일자리 확대\" 달래기",
+          "title": "헌재 \"조희대 탄핵심판, 재판관 회피 없이 진행\"",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kWUFuYW82a1RTMElGM054QXVqMzU5MGJjZ1A3OFp5MHg1RkYtUWluTmgxWHpCQmIwTWVRald5SWZRMG5KZUlrYmhXc2dKa3pneWVxU2N3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZWJ2WHJZMlNxVXoyWW1RZk5QazZaNlhmWTVreTdROUNVNGlTTlRSX2NwbjdOMDZtYllnNEJ4RWJjekFGdzF1U0RqVnlZZDhxR2pmUXpFSjNMWnVEWmI3QkNkdkl3eVF3ZXY0Yk93ckFsWm54SW1UUlozYnBBWncyVUV0WGlqUzg?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "헌재 \"재판부 구성 그대로",
+      "keyword": "국회 간 대학생들 “집권당",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,16 +313,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZWJ2WHJZMlNxVXoyWW1RZk5QazZaNlhmWTVreTdROUNVNGlTTlRSX2NwbjdOMDZtYllnNEJ4RWJjekFGdzF1U0RqVnlZZDhxR2pmUXpFSjNMWnVEWmI3QkNkdkl3eVF3ZXY0Yk93ckFsWm54SW1UUlozYnBBWncyVUV0WGlqUzg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5QZnQ2M3E5X1RaRldBb0E2djlHMjEyYTMzbFZ5ZGZGVTV5NkVWckoxY1cwYXZRWFhfTm5iUHQyZ01uaUFHWTY1UXkwQVhvVlJ4VTNaR3V6S2VlU3lPN2VfdUNtbmZTSThjR2tfdm9sdlpwYjRm?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "헌재 \"재판부 구성 그대로 조희대 대법원장 탄핵 사건 심판 진행\"",
+          "title": "국회 간 대학생들 “집권당 오판보다 수정능력 상실 더 위험”",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZWJ2WHJZMlNxVXoyWW1RZk5QazZaNlhmWTVreTdROUNVNGlTTlRSX2NwbjdOMDZtYllnNEJ4RWJjekFGdzF1U0RqVnlZZDhxR2pmUXpFSjNMWnVEWmI3QkNkdkl3eVF3ZXY0Yk93ckFsWm54SW1UUlozYnBBWncyVUV0WGlqUzg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5QZnQ2M3E5X1RaRldBb0E2djlHMjEyYTMzbFZ5ZGZGVTV5NkVWckoxY1cwYXZRWFhfTm5iUHQyZ01uaUFHWTY1UXkwQVhvVlJ4VTNaR3V6S2VlU3lPN2VfdUNtbmZTSThjR2tfdm9sdlpwYjRm?oc=5"
         }
       ]
     },
@@ -353,7 +353,7 @@
     },
     {
       "id": 15,
-      "keyword": "'책임론' 일축하고 기강 ",
+      "keyword": "日, 지적장애인 19명 살",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9zQXNGQnk5Y29IVnhSMkFIQ0U4ZVJYX3JiTkdBMGhid2ExWFRCTXQyT0xDMEJzMjBLUDZ2UEtNV1FXblRla2hJRU9xbGhQQ0xfTjlHNU9RQlduWDVjVEE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9aSThYUjFFcDlBbkF3ZXd1MTlETDBVSkVRXzRhRURCWW9sb1Q5cTFIbmJ6RmhnbmoyQ1llVV9EU0FXUlZmQkE2WXNXS2pYN3FZcUp1am9Bdmp4QXd5Wm9RNmFiN3g4dmc?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "'책임론' 일축하고 기강 잡기 vs 4박 5일 도보투쟁 마무리",
+          "title": "日, 지적장애인 19명 살해한 전 시설 직원 사형 집행",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9zQXNGQnk5Y29IVnhSMkFIQ0U4ZVJYX3JiTkdBMGhid2ExWFRCTXQyT0xDMEJzMjBLUDZ2UEtNV1FXblRla2hJRU9xbGhQQ0xfTjlHNU9RQlduWDVjVEE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9aSThYUjFFcDlBbkF3ZXd1MTlETDBVSkVRXzRhRURCWW9sb1Q5cTFIbmJ6RmhnbmoyQ1llVV9EU0FXUlZmQkE2WXNXS2pYN3FZcUp1am9Bdmp4QXd5Wm9RNmFiN3g4dmc?oc=5"
         }
       ]
     }
