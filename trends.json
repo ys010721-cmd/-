@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-28 14:08:16",
+  "updated_at": "2026-12-28 14:57:03",
   "trends": [
     {
       "id": 1,
-      "keyword": "수입",
+      "keyword": "서울 이랜드 fc",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%88%98%EC%9E%85"
+          "url": "https://www.google.com/search?q=%EC%84%9C%EC%9A%B8%20%EC%9D%B4%EB%9E%9C%EB%93%9C%20fc"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "수입",
+          "title": "서울 이랜드 fc",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%88%98%EC%9E%85"
+          "url": "https://www.google.com/search?q=%EC%84%9C%EC%9A%B8%20%EC%9D%B4%EB%9E%9C%EB%93%9C%20fc"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "관세사",
+      "keyword": "소비",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EA%B4%80%EC%84%B8%EC%82%AC"
+          "url": "https://www.google.com/search?q=%EC%86%8C%EB%B9%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "관세사",
+          "title": "소비",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EA%B4%80%EC%84%B8%EC%82%AC"
+          "url": "https://www.google.com/search?q=%EC%86%8C%EB%B9%84"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "교수",
+      "keyword": "서울 경전철 서부선",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EA%B5%90%EC%88%98"
+          "url": "https://www.google.com/search?q=%EC%84%9C%EC%9A%B8%20%EA%B2%BD%EC%A0%84%EC%B2%A0%20%EC%84%9C%EB%B6%80%EC%84%A0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "교수",
+          "title": "서울 경전철 서부선",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EA%B5%90%EC%88%98"
+          "url": "https://www.google.com/search?q=%EC%84%9C%EC%9A%B8%20%EA%B2%BD%EC%A0%84%EC%B2%A0%20%EC%84%9C%EB%B6%80%EC%84%A0"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "분식회계",
+      "keyword": "다산정약용함",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%B6%84%EC%8B%9D%ED%9A%8C%EA%B3%84"
+          "url": "https://www.google.com/search?q=%EB%8B%A4%EC%82%B0%EC%A0%95%EC%95%BD%EC%9A%A9%ED%95%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "분식회계",
+          "title": "다산정약용함",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%B6%84%EC%8B%9D%ED%9A%8C%EA%B3%84"
+          "url": "https://www.google.com/search?q=%EB%8B%A4%EC%82%B0%EC%A0%95%EC%95%BD%EC%9A%A9%ED%95%A8"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "이상순",
+      "keyword": "박홍근",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%83%81%EC%88%9C"
+          "url": "https://www.google.com/search?q=%EB%B0%95%ED%99%8D%EA%B7%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "이상순",
+          "title": "박홍근",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%83%81%EC%88%9C"
+          "url": "https://www.google.com/search?q=%EB%B0%95%ED%99%8D%EA%B7%BC"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "원주 db 대 수원 kt",
+      "keyword": "유담",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%9B%90%EC%A3%BC%20db%20%EB%8C%80%20%EC%88%98%EC%9B%90%20kt"
+          "url": "https://www.google.com/search?q=%EC%9C%A0%EB%8B%B4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "원주 db 대 수원 kt",
+          "title": "유담",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%9B%90%EC%A3%BC%20db%20%EB%8C%80%20%EC%88%98%EC%9B%90%20kt"
+          "url": "https://www.google.com/search?q=%EC%9C%A0%EB%8B%B4"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "여운국",
+      "keyword": "삼성 갤럭시 z 폴드 6",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%97%AC%EC%9A%B4%EA%B5%AD"
+          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1%20%EA%B0%A4%EB%9F%AD%EC%8B%9C%20z%20%ED%8F%B4%EB%93%9C%206"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "여운국",
+          "title": "삼성 갤럭시 z 폴드 6",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%97%AC%EC%9A%B4%EA%B5%AD"
+          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1%20%EA%B0%A4%EB%9F%AD%EC%8B%9C%20z%20%ED%8F%B4%EB%93%9C%206"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "준장",
+      "keyword": "상표",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%A4%80%EC%9E%A5"
+          "url": "https://www.google.com/search?q=%EC%83%81%ED%91%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "준장",
+          "title": "상표",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%A4%80%EC%9E%A5"
+          "url": "https://www.google.com/search?q=%EC%83%81%ED%91%9C"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "편의점",
+      "keyword": "이하늬",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%ED%8E%B8%EC%9D%98%EC%A0%90"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%ED%95%98%EB%8A%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "편의점",
+          "title": "이하늬",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%ED%8E%B8%EC%9D%98%EC%A0%90"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%ED%95%98%EB%8A%AC"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "노종면",
+      "keyword": "경산시",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%85%B8%EC%A2%85%EB%A9%B4"
+          "url": "https://www.google.com/search?q=%EA%B2%BD%EC%82%B0%EC%8B%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "노종면",
+          "title": "경산시",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%85%B8%EC%A2%85%EB%A9%B4"
+          "url": "https://www.google.com/search?q=%EA%B2%BD%EC%82%B0%EC%8B%9C"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "‘마가’ 반대에도 쿠바 공",
+      "keyword": "미 “F-35 등 폭탄 3",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE55N3V2VGZwLU1nem1odjRpTFhxZ0lGNmpYT1J2V1N4SmttRnFkZzg5dWZWQ3ZLbVhvRE1SdXVaQTNSS2ZOTF9ydVMyOEFCaVlPNFRUYVY4cXFqQW9jeUEwTDhCTGZ2Q1VXOUpMS3d6dw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5xOXVxR3VDYk0xaEh5cGQxeGwzbGlCNHJlOTZaU1ZQejN4T01QVzMyeEltaER3TzZWdnktWlpIbE5JM05PZFdRRVhiTWVLUjFXc1BiVWNhWUdHZllWekVRQWx2TUtyNUd2MUdrVWExaw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "‘마가’ 반대에도 쿠바 공격한 트럼프…이란전 이어 장기전 번지나",
+          "title": "미 “F-35 등 폭탄 32발 투하”…쿠바 봉쇄 11개월 만에 공습",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE55N3V2VGZwLU1nem1odjRpTFhxZ0lGNmpYT1J2V1N4SmttRnFkZzg5dWZWQ3ZLbVhvRE1SdXVaQTNSS2ZOTF9ydVMyOEFCaVlPNFRUYVY4cXFqQW9jeUEwTDhCTGZ2Q1VXOUpMS3d6dw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5xOXVxR3VDYk0xaEh5cGQxeGwzbGlCNHJlOTZaU1ZQejN4T01QVzMyeEltaER3TzZWdnktWlpIbE5JM05PZFdRRVhiTWVLUjFXc1BiVWNhWUdHZllWekVRQWx2TUtyNUd2MUdrVWExaw?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "헌재, 조희대 탄핵 사건 ",
+      "keyword": "카이스트, 조희대 탄핵 규",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5za0hQY2UwclVUc0xDQ1oteUEzMnViUnNSekhlLTFwTnl2amtCOE05a3hCYTJjcURXLXdMOWdXM2dEaVBaWUpJQWpKMElkZ3FuR0hfUjB5RWh1d9IBX0FVX3lxTFBwWXNHY2xkc0ktRVVwV3ZjZ2FFTFJmNFExRENVdWRoUGg0Y2dyN3dVZElZcWYzcmg5WFlTdWw2eVVmYktDdl91VXVleWdocDJHYnpMX2lSV1JvRkRpczlJ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUHltcmZNVHlOcS0yV3hURkQtRWpBMWR3Zm9qRFRjVklpUzBmY2R5cVZ1b2VLOEt3bFN2Q1pBQVFrRjR2R3hCMllxQUszOWFLcEVseE5lT0FuUlpPbHF5ZU5STGdzRFlQN0RFZlZrWkIzWi1jR2xlSHBpcEcwN1RPZTdGTm4tZw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "헌재, 조희대 탄핵 사건 “김상환·오영준 회피 안해...재판관 9인 체제로 심리”",
+          "title": "카이스트, 조희대 탄핵 규탄 결의안 가결... 846명 중 94.2% 찬성",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5za0hQY2UwclVUc0xDQ1oteUEzMnViUnNSekhlLTFwTnl2amtCOE05a3hCYTJjcURXLXdMOWdXM2dEaVBaWUpJQWpKMElkZ3FuR0hfUjB5RWh1d9IBX0FVX3lxTFBwWXNHY2xkc0ktRVVwV3ZjZ2FFTFJmNFExRENVdWRoUGg0Y2dyN3dVZElZcWYzcmg5WFlTdWw2eVVmYktDdl91VXVleWdocDJHYnpMX2lSV1JvRkRpczlJ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUHltcmZNVHlOcS0yV3hURkQtRWpBMWR3Zm9qRFRjVklpUzBmY2R5cVZ1b2VLOEt3bFN2Q1pBQVFrRjR2R3hCMllxQUszOWFLcEVseE5lT0FuUlpPbHF5ZU5STGdzRFlQN0RFZlZrWkIzWi1jR2xlSHBpcEcwN1RPZTdGTm4tZw?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "노로바이러스 감염 7주 연",
+      "keyword": "헌재, 조희대 탄핵 사건 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTZGtnRVNOMHhwaVMtcmFSUU5XN0N5NXRTNmdtV0IzTkx6Q1hqbm5lSklPV3BXdGp1VzB0ZHhiaGc5RDYzZ1NTUVR3VW5ieTdnODBaOVpsOUxmeE0?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5za0hQY2UwclVUc0xDQ1oteUEzMnViUnNSekhlLTFwTnl2amtCOE05a3hCYTJjcURXLXdMOWdXM2dEaVBaWUpJQWpKMElkZ3FuR0hfUjB5RWh1d9IBX0FVX3lxTFBwWXNHY2xkc0ktRVVwV3ZjZ2FFTFJmNFExRENVdWRoUGg0Y2dyN3dVZElZcWYzcmg5WFlTdWw2eVVmYktDdl91VXVleWdocDJHYnpMX2lSV1JvRkRpczlJ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "노로바이러스 감염 7주 연속 증가세…경남 양산에서 집단 감염",
+          "title": "헌재, 조희대 탄핵 사건 “김상환·오영준 회피 안해...재판관 9인 체제로 심리”",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTZGtnRVNOMHhwaVMtcmFSUU5XN0N5NXRTNmdtV0IzTkx6Q1hqbm5lSklPV3BXdGp1VzB0ZHhiaGc5RDYzZ1NTUVR3VW5ieTdnODBaOVpsOUxmeE0?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5za0hQY2UwclVUc0xDQ1oteUEzMnViUnNSekhlLTFwTnl2amtCOE05a3hCYTJjcURXLXdMOWdXM2dEaVBaWUpJQWpKMElkZ3FuR0hfUjB5RWh1d9IBX0FVX3lxTFBwWXNHY2xkc0ktRVVwV3ZjZ2FFTFJmNFExRENVdWRoUGg0Y2dyN3dVZElZcWYzcmg5WFlTdWw2eVVmYktDdl91VXVleWdocDJHYnpMX2lSV1JvRkRpczlJ?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "‘야당 공격’으로 국면전환",
+      "keyword": "김민석 “탄핵 기각, 거취",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9oOFFxdzNpSlpNUjRIa0h2bkZGdXA2WWRYN2syZmxPb1lZSUdXc2taQng2Q2FqcW9YUFkxU2pLMEE2Njh3ZWprSGZjdkZoYVFEZmJtTmxieGg5QjR4bW1mUHpCOWVwc1JIYWxj?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBUEE1dnVJc2VXal8wNWRDU2k4WjNiZEo3UzNPblhtTWUwWnFlUER0TWM1c2laeGJ4RWpsb0htM3JDRUt1YWZRNjRLR05iUTIzWkZiVnNyV3c0eC1tMXJBMXNxN3NDSW1wYXc?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "‘야당 공격’으로 국면전환 나선 이 대통령",
+          "title": "김민석 “탄핵 기각, 거취와 무관” 일축…철회 주장엔 ‘당론에 위배’ 징계 경고",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9oOFFxdzNpSlpNUjRIa0h2bkZGdXA2WWRYN2syZmxPb1lZSUdXc2taQng2Q2FqcW9YUFkxU2pLMEE2Njh3ZWprSGZjdkZoYVFEZmJtTmxieGg5QjR4bW1mUHpCOWVwc1JIYWxj?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBUEE1dnVJc2VXal8wNWRDU2k4WjNiZEo3UzNPblhtTWUwWnFlUER0TWM1c2laeGJ4RWpsb0htM3JDRUt1YWZRNjRLR05iUTIzWkZiVnNyV3c0eC1tMXJBMXNxN3NDSW1wYXc?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "김민석 ‘신천지’ 징계 기",
+      "keyword": "김민석 징계 기각에 정청래",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPT0g4U3FEODM2ZFBQaXFyRzZzVWo4ZTZobnpidW1CQkJFN3d6M3A0NE9MRDNFeUZ2aFZtWGNpSFVHSXdpUVVhMHpXR1kwc0ZmU3MwWllWVDI5WUtZcjY2aWNPV0RZdXdZbE1KNWhvaUhhUDNxWjl0MFlPVWlVR1VjaVpEVTB1UQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBfenFsUmFNZUpkSE53YVRLMkNXcXdsTmtxSnZKVkx3NE95Y2E3a0VYZUJWRkJPeUZfVHVkV2tHQk83Q3VxVnM0aUFxTmIwM3lnY3Q3OGhMVDRhek84c0hVekRoT0d1YWxUWDdneWRsMUZzWEtn?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "김민석 ‘신천지’ 징계 기각... 與 계파 갈등 격화할 듯",
+          "title": "김민석 징계 기각에 정청래 “아니면 말고 식…납득할 수 없다”",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPT0g4U3FEODM2ZFBQaXFyRzZzVWo4ZTZobnpidW1CQkJFN3d6M3A0NE9MRDNFeUZ2aFZtWGNpSFVHSXdpUVVhMHpXR1kwc0ZmU3MwWllWVDI5WUtZcjY2aWNPV0RZdXdZbE1KNWhvaUhhUDNxWjl0MFlPVWlVR1VjaVpEVTB1UQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBfenFsUmFNZUpkSE53YVRLMkNXcXdsTmtxSnZKVkx3NE95Y2E3a0VYZUJWRkJPeUZfVHVkV2tHQk83Q3VxVnM0aUFxTmIwM3lnY3Q3OGhMVDRhek84c0hVekRoT0d1YWxUWDdneWRsMUZzWEtn?oc=5"
         }
       ]
     }
