@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-28 21:27:53",
+  "updated_at": "2026-12-28 22:05:55",
   "trends": [
     {
       "id": 1,
-      "keyword": "박수홍",
+      "keyword": "한화오션",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%B0%95%EC%88%98%ED%99%8D"
+          "url": "https://www.google.com/search?q=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "박수홍",
+          "title": "한화오션",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%B0%95%EC%88%98%ED%99%8D"
+          "url": "https://www.google.com/search?q=%ED%95%9C%ED%99%94%EC%98%A4%EC%85%98"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "조선대",
+      "keyword": "아파트",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%A1%B0%EC%84%A0%EB%8C%80"
+          "url": "https://www.google.com/search?q=%EC%95%84%ED%8C%8C%ED%8A%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "조선대",
+          "title": "아파트",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%A1%B0%EC%84%A0%EB%8C%80"
+          "url": "https://www.google.com/search?q=%EC%95%84%ED%8C%8C%ED%8A%B8"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "전라남도",
+      "keyword": "자동차",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%A0%84%EB%9D%BC%EB%82%A8%EB%8F%84"
+          "url": "https://www.google.com/search?q=%EC%9E%90%EB%8F%99%EC%B0%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "전라남도",
+          "title": "자동차",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%A0%84%EB%9D%BC%EB%82%A8%EB%8F%84"
+          "url": "https://www.google.com/search?q=%EC%9E%90%EB%8F%99%EC%B0%A8"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "롯데그룹",
+      "keyword": "축구 선수",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%A1%AF%EB%8D%B0%EA%B7%B8%EB%A3%B9"
+          "url": "https://www.google.com/search?q=%EC%B6%95%EA%B5%AC%20%EC%84%A0%EC%88%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "롯데그룹",
+          "title": "축구 선수",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%A1%AF%EB%8D%B0%EA%B7%B8%EB%A3%B9"
+          "url": "https://www.google.com/search?q=%EC%B6%95%EA%B5%AC%20%EC%84%A0%EC%88%98"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "삼성",
+      "keyword": "박수홍",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1"
+          "url": "https://www.google.com/search?q=%EB%B0%95%EC%88%98%ED%99%8D"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "삼성",
+          "title": "박수홍",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1"
+          "url": "https://www.google.com/search?q=%EB%B0%95%EC%88%98%ED%99%8D"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "옥주현",
+      "keyword": "전라남도",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%98%A5%EC%A3%BC%ED%98%84"
+          "url": "https://www.google.com/search?q=%EC%A0%84%EB%9D%BC%EB%82%A8%EB%8F%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "옥주현",
+          "title": "전라남도",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%98%A5%EC%A3%BC%ED%98%84"
+          "url": "https://www.google.com/search?q=%EC%A0%84%EB%9D%BC%EB%82%A8%EB%8F%84"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "달 착륙",
+      "keyword": "롯데그룹",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%8B%AC%20%EC%B0%A9%EB%A5%99"
+          "url": "https://www.google.com/search?q=%EB%A1%AF%EB%8D%B0%EA%B7%B8%EB%A3%B9"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "달 착륙",
+          "title": "롯데그룹",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%8B%AC%20%EC%B0%A9%EB%A5%99"
+          "url": "https://www.google.com/search?q=%EB%A1%AF%EB%8D%B0%EA%B7%B8%EB%A3%B9"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "카카오",
+      "keyword": "삼성",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%B9%B4%EC%B9%B4%EC%98%A4"
+          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "카카오",
+          "title": "삼성",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%B9%B4%EC%B9%B4%EC%98%A4"
+          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "화사",
+      "keyword": "옥주현",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%ED%99%94%EC%82%AC"
+          "url": "https://www.google.com/search?q=%EC%98%A5%EC%A3%BC%ED%98%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "화사",
+          "title": "옥주현",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%ED%99%94%EC%82%AC"
+          "url": "https://www.google.com/search?q=%EC%98%A5%EC%A3%BC%ED%98%84"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "에이티즈",
+      "keyword": "달 착륙",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%97%90%EC%9D%B4%ED%8B%B0%EC%A6%88"
+          "url": "https://www.google.com/search?q=%EB%8B%AC%20%EC%B0%A9%EB%A5%99"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "에이티즈",
+          "title": "달 착륙",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%97%90%EC%9D%B4%ED%8B%B0%EC%A6%88"
+          "url": "https://www.google.com/search?q=%EB%8B%AC%20%EC%B0%A9%EB%A5%99"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "이번엔 쿠바 공습, 고삐 ",
+      "keyword": "미 쿠바 공습에 국제사회 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,16 +263,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBCMjR6SkNzRXRZclRiTHE5RmpLS3NNUDN6Q1JfUnFoSFd2WUhaWkRFNUhJRGVYSzh3TnpYdXFMWnVoX1paSE1vSktPcEdIbi1TcTZuR1FuQU55ZnVoeEtQWjFic0FOMVc5NU45eXN2ZkZGaGPSAWZBVV95cUxNRF9QSy1CWHhndGk3Z2ZuMG45UFh2S0NYRzh5NGpBbGw4VnlMUUFiWkZPZnFvV1I2anItMEFTTEQ5dzJJWTZHUC14NGJwSmJ1R2lwSUR4d0owNTlqaHQ1c3hWMDRHN2c?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxQUliVmVDdnZqVEZOa0t5V252N0Fnb2NqRkM2SzQzQ2pVa3o5SlJmZ09UZGY1SnYxbGNPTFhNRUtYQm5WZUVOVXkxNVp6bGdP0gFTQVVfeXFMTzhjS0tuSHlvekdKbkhnbFFXNXNoMm45U0JyRW5KaUh4WUR0X3lRdFlORHhCSEMxQmo2cHZDUWRuWjdLZzNWSExIWGZCUThrRUJjX3c?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "이번엔 쿠바 공습, 고삐 풀린 트럼프 패권주의",
+          "title": "미 쿠바 공습에 국제사회 규탄·지지 속 자제 촉구",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBCMjR6SkNzRXRZclRiTHE5RmpLS3NNUDN6Q1JfUnFoSFd2WUhaWkRFNUhJRGVYSzh3TnpYdXFMWnVoX1paSE1vSktPcEdIbi1TcTZuR1FuQU55ZnVoeEtQWjFic0FOMVc5NU45eXN2ZkZGaGPSAWZBVV95cUxNRF9QSy1CWHhndGk3Z2ZuMG45UFh2S0NYRzh5NGpBbGw4VnlMUUFiWkZPZnFvV1I2anItMEFTTEQ5dzJJWTZHUC14NGJwSmJ1R2lwSUR4d0owNTlqaHQ1c3hWMDRHN2c?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxQUliVmVDdnZqVEZOa0t5V252N0Fnb2NqRkM2SzQzQ2pVa3o5SlJmZ09UZGY1SnYxbGNPTFhNRUtYQm5WZUVOVXkxNVp6bGdP0gFTQVVfeXFMTzhjS0tuSHlvekdKbkhnbFFXNXNoMm45U0JyRW5KaUh4WUR0X3lRdFlORHhCSEMxQmo2cHZDUWRuWjdLZzNWSExIWGZCUThrRUJjX3c?oc=5"
         }
       ]
     },
@@ -328,7 +328,7 @@
     },
     {
       "id": 14,
-      "keyword": "김민석 “탄핵 철회 주장,",
+      "keyword": "김민석 “탄핵 기각, 거취",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DS0loZEdRMk5uTzVsRFJtczFZS1JLLWJLeHZFSzl1NWQ4bGYwbHRFS2t4UVVlYk82czIyVk5NVjNWRzF6bmV1bTFPR3JBSlF0SUpSUDJPeDJ5d9IBX0FVX3lxTE9iVW1tTkFMU3lFTHJMeGE3Nk02WFJyR0ZSdDZ2WktzcndWNmVWYjJVN3c3bzlUZXZBQi1hMnpPYkhyRFhyZjdsdERUYTJ2dXJ3VTV3LS03aldBNjdJR0NV?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBUEE1dnVJc2VXal8wNWRDU2k4WjNiZEo3UzNPblhtTWUwWnFlUER0TWM1c2laeGJ4RWpsb0htM3JDRUt1YWZRNjRLR05iUTIzWkZiVnNyV3c0eC1tMXJBMXNxN3NDSW1wYXc?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "김민석 “탄핵 철회 주장, 당론 위배”…곽상언·이언주 징계 시사",
+          "title": "김민석 “탄핵 기각, 거취와 무관”…철회 주장엔 징계 경고",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DS0loZEdRMk5uTzVsRFJtczFZS1JLLWJLeHZFSzl1NWQ4bGYwbHRFS2t4UVVlYk82czIyVk5NVjNWRzF6bmV1bTFPR3JBSlF0SUpSUDJPeDJ5d9IBX0FVX3lxTE9iVW1tTkFMU3lFTHJMeGE3Nk02WFJyR0ZSdDZ2WktzcndWNmVWYjJVN3c3bzlUZXZBQi1hMnpPYkhyRFhyZjdsdERUYTJ2dXJ3VTV3LS03aldBNjdJR0NV?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBUEE1dnVJc2VXal8wNWRDU2k4WjNiZEo3UzNPblhtTWUwWnFlUER0TWM1c2laeGJ4RWpsb0htM3JDRUt1YWZRNjRLR05iUTIzWkZiVnNyV3c0eC1tMXJBMXNxN3NDSW1wYXc?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "헌재 \"탄핵심판, 재판관 ",
+      "keyword": "헌재 \"조희대 탄핵심판, ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZUp6VHkxLWdsSm5CODMwZm9JTlBhYzNVZm1rNXNma3ZxTEtRMHY2T0hZMjlveTVobng1ZTZSakk2aDJROVRaMno1LUhMVkxRTlZvVHB2dllhMlJ3MUZMUXotcEdheWJDRHdLaS1ob2JkT2kzeGxOWDN0TWw5el9YRm80REszeTQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZWJ2WHJZMlNxVXoyWW1RZk5QazZaNlhmWTVreTdROUNVNGlTTlRSX2NwbjdOMDZtYllnNEJ4RWJjekFGdzF1U0RqVnlZZDhxR2pmUXpFSjNMWnVEWmI3QkNkdkl3eVF3ZXY0Yk93ckFsWm54SW1UUlozYnBBWncyVUV0WGlqUzg?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "헌재 \"탄핵심판, 재판관 회피 없이 진행\"… 曺 요구 거부",
+          "title": "헌재 \"조희대 탄핵심판, 재판관 회피 없이 진행\"",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZUp6VHkxLWdsSm5CODMwZm9JTlBhYzNVZm1rNXNma3ZxTEtRMHY2T0hZMjlveTVobng1ZTZSakk2aDJROVRaMno1LUhMVkxRTlZvVHB2dllhMlJ3MUZMUXotcEdheWJDRHdLaS1ob2JkT2kzeGxOWDN0TWw5el9YRm80REszeTQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZWJ2WHJZMlNxVXoyWW1RZk5QazZaNlhmWTVreTdROUNVNGlTTlRSX2NwbjdOMDZtYllnNEJ4RWJjekFGdzF1U0RqVnlZZDhxR2pmUXpFSjNMWnVEWmI3QkNkdkl3eVF3ZXY0Yk93ckFsWm54SW1UUlozYnBBWncyVUV0WGlqUzg?oc=5"
         }
       ]
     }
