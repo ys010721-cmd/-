@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-29 03:06:48",
+  "updated_at": "2026-12-29 05:01:41",
   "trends": [
     {
       "id": 1,
-      "keyword": "충남교육청",
+      "keyword": "한국배구연맹",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%B6%A9%EB%82%A8%EA%B5%90%EC%9C%A1%EC%B2%AD"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EB%B0%B0%EA%B5%AC%EC%97%B0%EB%A7%B9"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "충남교육청",
+          "title": "한국배구연맹",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%B6%A9%EB%82%A8%EA%B5%90%EC%9C%A1%EC%B2%AD"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EB%B0%B0%EA%B5%AC%EC%97%B0%EB%A7%B9"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "손범수",
+      "keyword": "가격",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%86%90%EB%B2%94%EC%88%98"
+          "url": "https://www.google.com/search?q=%EA%B0%80%EA%B2%A9"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "손범수",
+          "title": "가격",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%86%90%EB%B2%94%EC%88%98"
+          "url": "https://www.google.com/search?q=%EA%B0%80%EA%B2%A9"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "셀트리온",
+      "keyword": "등반",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%85%80%ED%8A%B8%EB%A6%AC%EC%98%A8"
+          "url": "https://www.google.com/search?q=%EB%93%B1%EB%B0%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "셀트리온",
+          "title": "등반",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%85%80%ED%8A%B8%EB%A6%AC%EC%98%A8"
+          "url": "https://www.google.com/search?q=%EB%93%B1%EB%B0%98"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "포스텍",
+      "keyword": "태극기",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%ED%8F%AC%EC%8A%A4%ED%85%8D"
+          "url": "https://www.google.com/search?q=%ED%83%9C%EA%B7%B9%EA%B8%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "포스텍",
+          "title": "태극기",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%ED%8F%AC%EC%8A%A4%ED%85%8D"
+          "url": "https://www.google.com/search?q=%ED%83%9C%EA%B7%B9%EA%B8%B0"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "투자 전략",
+      "keyword": "가수",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%ED%88%AC%EC%9E%90%20%EC%A0%84%EB%9E%B5"
+          "url": "https://www.google.com/search?q=%EA%B0%80%EC%88%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "투자 전략",
+          "title": "가수",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%ED%88%AC%EC%9E%90%20%EC%A0%84%EB%9E%B5"
+          "url": "https://www.google.com/search?q=%EA%B0%80%EC%88%98"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "팔당대교",
+      "keyword": "예금",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%ED%8C%94%EB%8B%B9%EB%8C%80%EA%B5%90"
+          "url": "https://www.google.com/search?q=%EC%98%88%EA%B8%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "팔당대교",
+          "title": "예금",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%ED%8C%94%EB%8B%B9%EB%8C%80%EA%B5%90"
+          "url": "https://www.google.com/search?q=%EC%98%88%EA%B8%88"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "서울시교육청",
+      "keyword": "임옥서",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%84%9C%EC%9A%B8%EC%8B%9C%EA%B5%90%EC%9C%A1%EC%B2%AD"
+          "url": "https://www.google.com/search?q=%EC%9E%84%EC%98%A5%EC%84%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "서울시교육청",
+          "title": "임옥서",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%84%9C%EC%9A%B8%EC%8B%9C%EA%B5%90%EC%9C%A1%EC%B2%AD"
+          "url": "https://www.google.com/search?q=%EC%9E%84%EC%98%A5%EC%84%9C"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "추미애",
+      "keyword": "원더독스 창단",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%B6%94%EB%AF%B8%EC%95%A0"
+          "url": "https://www.google.com/search?q=%EC%9B%90%EB%8D%94%EB%8F%85%EC%8A%A4%20%EC%B0%BD%EB%8B%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "추미애",
+          "title": "원더독스 창단",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%B6%94%EB%AF%B8%EC%95%A0"
+          "url": "https://www.google.com/search?q=%EC%9B%90%EB%8D%94%EB%8F%85%EC%8A%A4%20%EC%B0%BD%EB%8B%A8"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "재산세",
+      "keyword": "이한범",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%9E%AC%EC%82%B0%EC%84%B8"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%ED%95%9C%EB%B2%94"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "재산세",
+          "title": "이한범",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%9E%AC%EC%82%B0%EC%84%B8"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%ED%95%9C%EB%B2%94"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "방학",
+      "keyword": "세액공제",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,141 +238,141 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%B0%A9%ED%95%99"
+          "url": "https://www.google.com/search?q=%EC%84%B8%EC%95%A1%EA%B3%B5%EC%A0%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "방학",
+          "title": "세액공제",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%B0%A9%ED%95%99"
+          "url": "https://www.google.com/search?q=%EC%84%B8%EC%95%A1%EA%B3%B5%EC%A0%9C"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "\"이런 수준의 드론으로 미",
+      "keyword": "ìµìì ì£¼ì",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "naver": 67
+        "x": 67
       },
       "badges": [
         {
-          "site": "naver",
-          "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRElNTmlqMTRiM3diVTljbE8xWGM2WDducmpyX2ZZQW41VkZOc2xLc2RqaC1ERnpzMlhxRXBEUDBXVVY0bDFsV29QclNRZEZTZ0QtdGwwa3d0ck9jbE94d0R5NXpPTDVIb0VhLVE5bjNCM05rOGlLdEFmR3FjRDktUWlQSGgtOFU3bnJIbGxSc282SVFiLWFQMUUyZE1xQQ?oc=5"
+          "site": "x",
+          "label": "X 트렌드 1위",
+          "url": "https://x.com/search?q=%C3%AC%C2%B5%C2%9C%C3%AC%C2%95%C2%85%C3%AC%C2%9D%C2%98%20%C3%AC%C2%A3%C2%BC%C3%AC%C2%9E%C2%A5"
         }
       ],
       "posts": [
         {
-          "site": "naver",
-          "board": "네이버·뉴스 1위",
-          "title": "\"이런 수준의 드론으로 미국에 닿을 수 있을까?\" 미·유럽 전문가들 의문",
-          "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRElNTmlqMTRiM3diVTljbE8xWGM2WDducmpyX2ZZQW41VkZOc2xLc2RqaC1ERnpzMlhxRXBEUDBXVVY0bDFsV29QclNRZEZTZ0QtdGwwa3d0ck9jbE94d0R5NXpPTDVIb0VhLVE5bjNCM05rOGlLdEFmR3FjRDktUWlQSGgtOFU3bnJIbGxSc282SVFiLWFQMUUyZE1xQQ?oc=5"
+          "site": "x",
+          "board": "X 트렌드 1위",
+          "title": "ìµìì ì£¼ì¥",
+          "meta": "X 트렌드 1위",
+          "url": "https://x.com/search?q=%C3%AC%C2%B5%C2%9C%C3%AC%C2%95%C2%85%C3%AC%C2%9D%C2%98%20%C3%AC%C2%A3%C2%BC%C3%AC%C2%9E%C2%A5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "이 대통령, 공공기관 이전",
+      "keyword": "ì ëªí ì´ì",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "naver": 64
+        "x": 64
       },
       "badges": [
         {
-          "site": "naver",
-          "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSU2RxcUdyV0VqWmJiaDNyb21xN21YM2w5MGFxajh5a2tzdFVMQk1CMUhxc0lSUzZXY2V3YmVfNHhCal8tcG9kYmItZnpBY2V5Y1Z5QkpFNnVudVFVYlIxSUVoR3JRWFhQdVE4?oc=5"
+          "site": "x",
+          "label": "X 트렌드 2위",
+          "url": "https://x.com/search?q=%C3%AC%C2%9C%C2%A0%C3%AB%C2%AA%C2%85%C3%AD%C2%95%C2%9C%20%C3%AC%C2%9D%C2%B4%C3%AC%C2%9C"
         }
       ],
       "posts": [
         {
-          "site": "naver",
-          "board": "네이버·뉴스 2위",
-          "title": "이 대통령, 공공기관 이전 반발에 “과도한 조직 이기주의에 흔들려선 안 돼”",
-          "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSU2RxcUdyV0VqWmJiaDNyb21xN21YM2w5MGFxajh5a2tzdFVMQk1CMUhxc0lSUzZXY2V3YmVfNHhCal8tcG9kYmItZnpBY2V5Y1Z5QkpFNnVudVFVYlIxSUVoR3JRWFhQdVE4?oc=5"
+          "site": "x",
+          "board": "X 트렌드 2위",
+          "title": "ì ëªí ì´ì",
+          "meta": "X 트렌드 2위",
+          "url": "https://x.com/search?q=%C3%AC%C2%9C%C2%A0%C3%AB%C2%AA%C2%85%C3%AD%C2%95%C2%9C%20%C3%AC%C2%9D%C2%B4%C3%AC%C2%9C"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "김민석 \"조희대 탄핵 앞장",
+      "keyword": "#ëë¸ì ë°ì",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "naver": 61
+        "x": 61
       },
       "badges": [
         {
-          "site": "naver",
-          "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9yeHBTUnpWUW9rdGxaWHFFNXVXOVB1WGY4cHhzMXVjdDRKOUd1cWZ5S2V3RVhoS09WQ2Jtdi1sbEtxYTFBX3BqNGltS2tPRFlCVWlKS09rdUFUckdNdzFtMEFnRUFNM05UZklmRlU0MHZ0TjJQeWZ1dzNn0gF6QVVfeXFMT0cxMl9raFo2SEpCMlk5SER2MmJJUlg3c3RtbXc5NVk5cmdLYVh5RENRU0QyNldIX3hiYXdFZDRjdUw5Z3pXTDhuYmlQWE5tV3diclduWkpQNnk3cDJhRldNaXViMWo4eTFacjlFdEFENWI0a2FTZzdCcEE?oc=5"
+          "site": "x",
+          "label": "X 트렌드 3위",
+          "url": "https://x.com/search?q=%23%C3%AB%C2%8B%C2%88%C3%AB%C2%85%C2%B8%C3%AC%C2%84%C2%A0%C3%AB%C2%8D%C2%B0%C3%AC%C2%9D%C2%B4_%C3%AB%C2%B0%C2%B0%C3%AD%C2%84%C2%B0%C3%AB%C2%A6%C2%AC%C3%AC%C2%82%C2%AC"
         }
       ],
       "posts": [
         {
-          "site": "naver",
-          "board": "네이버·뉴스 3위",
-          "title": "김민석 \"조희대 탄핵 앞장선 의원, 내후년 총선에서 가점 줘야\"",
-          "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9yeHBTUnpWUW9rdGxaWHFFNXVXOVB1WGY4cHhzMXVjdDRKOUd1cWZ5S2V3RVhoS09WQ2Jtdi1sbEtxYTFBX3BqNGltS2tPRFlCVWlKS09rdUFUckdNdzFtMEFnRUFNM05UZklmRlU0MHZ0TjJQeWZ1dzNn0gF6QVVfeXFMT0cxMl9raFo2SEpCMlk5SER2MmJJUlg3c3RtbXc5NVk5cmdLYVh5RENRU0QyNldIX3hiYXdFZDRjdUw5Z3pXTDhuYmlQWE5tV3diclduWkpQNnk3cDJhRldNaXViMWo4eTFacjlFdEFENWI0a2FTZzdCcEE?oc=5"
+          "site": "x",
+          "board": "X 트렌드 3위",
+          "title": "#ëë¸ì ë°ì´_ë°°í°ë¦¬ì¬",
+          "meta": "X 트렌드 3위",
+          "url": "https://x.com/search?q=%23%C3%AB%C2%8B%C2%88%C3%AB%C2%85%C2%B8%C3%AC%C2%84%C2%A0%C3%AB%C2%8D%C2%B0%C3%AC%C2%9D%C2%B4_%C3%AB%C2%B0%C2%B0%C3%AD%C2%84%C2%B0%C3%AB%C2%A6%C2%AC%C3%AC%C2%82%C2%AC"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "국회 탄핵소추단 “헌법재판",
+      "keyword": "#My2026onX",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "naver": 58
+        "x": 58
       },
       "badges": [
         {
-          "site": "naver",
-          "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9QbENpS2pwblhWMDBYQ3dVcG1hcGNNckZjUXl3ZlZQc2xzdmZEM21xRnVqZi0zWFRUdGUxUTluTWxNdFBlczJoYmNKamI4TzlmaVVPWFhHOFUtTHc?oc=5"
+          "site": "x",
+          "label": "X 트렌드 4위",
+          "url": "https://x.com/search?q=%23My2026onX"
         }
       ],
       "posts": [
         {
-          "site": "naver",
-          "board": "네이버·뉴스 4위",
-          "title": "국회 탄핵소추단 “헌법재판소 변론에 조희대 대법원장 직접 나오라”",
-          "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9QbENpS2pwblhWMDBYQ3dVcG1hcGNNckZjUXl3ZlZQc2xzdmZEM21xRnVqZi0zWFRUdGUxUTluTWxNdFBlczJoYmNKamI4TzlmaVVPWFhHOFUtTHc?oc=5"
+          "site": "x",
+          "board": "X 트렌드 4위",
+          "title": "#My2026onX",
+          "meta": "X 트렌드 4위",
+          "url": "https://x.com/search?q=%23My2026onX"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "정청래, 김민석 징계 기각",
+      "keyword": "íì´ë¸ íì",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "naver": 55
+        "x": 55
       },
       "badges": [
         {
-          "site": "naver",
-          "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNc0xaZTVReUZVTHYxdWVvLUhRb1I5N1NkSlo3aGx6amhyWVZsUjcyTHdrcHRfMDd2VXhzeTRvX0prdXRtN0U5RUtFZTdoNXpFbnRyb1lWZVdZMEo4V1l1SlBURDhqakJ5bFdhZkczVW5ManBLcWtPQkhQd2ZXNm0teTk4V3pvdw?oc=5"
+          "site": "x",
+          "label": "X 트렌드 5위",
+          "url": "https://x.com/search?q=%C3%AD%C2%95%C2%98%C3%AC%C2%9D%C2%B4%C3%AB%C2%B8%C2%8C%20%C3%AD%C2%8C%C2%9D%C3%AC%C2%97"
         }
       ],
       "posts": [
         {
-          "site": "naver",
-          "board": "네이버·뉴스 5위",
-          "title": "정청래, 김민석 징계 기각에 연이틀 반발 \"납득불가\" \"당원과 어깨 걸고 나아갈 것\"",
-          "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNc0xaZTVReUZVTHYxdWVvLUhRb1I5N1NkSlo3aGx6amhyWVZsUjcyTHdrcHRfMDd2VXhzeTRvX0prdXRtN0U5RUtFZTdoNXpFbnRyb1lWZVdZMEo4V1l1SlBURDhqakJ5bFdhZkczVW5ManBLcWtPQkhQd2ZXNm0teTk4V3pvdw?oc=5"
+          "site": "x",
+          "board": "X 트렌드 5위",
+          "title": "íì´ë¸ íì",
+          "meta": "X 트렌드 5위",
+          "url": "https://x.com/search?q=%C3%AD%C2%95%C2%98%C3%AC%C2%9D%C2%B4%C3%AB%C2%B8%C2%8C%20%C3%AD%C2%8C%C2%9D%C3%AC%C2%97"
         }
       ]
     }
