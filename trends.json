@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 18:16:20",
+  "updated_at": "2026-12-29 19:11:02",
   "trends": [
     {
       "id": 1,
@@ -128,7 +128,7 @@
     },
     {
       "id": 6,
-      "keyword": "우물",
+      "keyword": "영덕군청",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%9A%B0%EB%AC%BC"
+          "url": "https://www.google.com/search?q=%EC%98%81%EB%8D%95%EA%B5%B0%EC%B2%AD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "우물",
+          "title": "영덕군청",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%9A%B0%EB%AC%BC"
+          "url": "https://www.google.com/search?q=%EC%98%81%EB%8D%95%EA%B5%B0%EC%B2%AD"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "영덕군청",
+      "keyword": "우물",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,16 +163,16 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%98%81%EB%8D%95%EA%B5%B0%EC%B2%AD"
+          "url": "https://www.google.com/search?q=%EC%9A%B0%EB%AC%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "영덕군청",
+          "title": "우물",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%98%81%EB%8D%95%EA%B5%B0%EC%B2%AD"
+          "url": "https://www.google.com/search?q=%EC%9A%B0%EB%AC%BC"
         }
       ]
     },
@@ -203,7 +203,7 @@
     },
     {
       "id": 9,
-      "keyword": "피싱",
+      "keyword": "저축은행",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%ED%94%BC%EC%8B%B1"
+          "url": "https://www.google.com/search?q=%EC%A0%80%EC%B6%95%EC%9D%80%ED%96%89"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "피싱",
+          "title": "저축은행",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%ED%94%BC%EC%8B%B1"
+          "url": "https://www.google.com/search?q=%EC%A0%80%EC%B6%95%EC%9D%80%ED%96%89"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "삼성전기",
+      "keyword": "피싱",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,141 +238,141 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1%EC%A0%84%EA%B8%B0"
+          "url": "https://www.google.com/search?q=%ED%94%BC%EC%8B%B1"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "삼성전기",
+          "title": "피싱",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1%EC%A0%84%EA%B8%B0"
+          "url": "https://www.google.com/search?q=%ED%94%BC%EC%8B%B1"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "#ê²¨ì¸ì_í",
+      "keyword": "탄핵심판 1회초 ‘소추권 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "x": 67
+        "naver": 67
       },
       "badges": [
         {
-          "site": "x",
-          "label": "X 트렌드 1위",
-          "url": "https://x.com/search?q=%23%C3%AA%C2%B2%C2%A8%C3%AC%C2%9A%C2%B8%C3%AC%C2%97%C2%90_%C3%AD%C2%83%C2%9C%C3%AC%C2%96%C2%B4%C3%AB%C2%82%C2%9C_%C3%AC%C2%9A%C2%B0%C3%AB%C2%A6%C2%AC%C3%AC%C2%9D%C2%98_%C3%AB%C2%B4%C2%84_%C3%AD%C2%83%C2%9C%C3%AD%C2%98%C2%95"
+          "site": "naver",
+          "label": "네이버·뉴스 1위",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5oVTZMclkwM0c3d1J5N0lLVzdESDZicGtfV3FFOEpaOGFiRlJGc1YtdTlIN2xldnRQTDVhZzBMcE5XUzVVZjhFNE5ET29jeFFBaExZYzhrRDN4UXJ5TmVpT0h1X0dxQU1CYTJnVlllYUxaZw?oc=5"
         }
       ],
       "posts": [
         {
-          "site": "x",
-          "board": "X 트렌드 1위",
-          "title": "#ê²¨ì¸ì_íì´ë_ì°ë¦¬ì_ë´_íí",
-          "meta": "X 트렌드 1위",
-          "url": "https://x.com/search?q=%23%C3%AA%C2%B2%C2%A8%C3%AC%C2%9A%C2%B8%C3%AC%C2%97%C2%90_%C3%AD%C2%83%C2%9C%C3%AC%C2%96%C2%B4%C3%AB%C2%82%C2%9C_%C3%AC%C2%9A%C2%B0%C3%AB%C2%A6%C2%AC%C3%AC%C2%9D%C2%98_%C3%AB%C2%B4%C2%84_%C3%AD%C2%83%C2%9C%C3%AD%C2%98%C2%95"
+          "site": "naver",
+          "board": "네이버·뉴스 1위",
+          "title": "탄핵심판 1회초 ‘소추권 남용’ vs ‘사법권 일탈’…‘대법관 격려금’ 공방에 고성",
+          "meta": "네이버·뉴스 1위",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5oVTZMclkwM0c3d1J5N0lLVzdESDZicGtfV3FFOEpaOGFiRlJGc1YtdTlIN2xldnRQTDVhZzBMcE5XUzVVZjhFNE5ET29jeFFBaExZYzhrRDN4UXJ5TmVpT0h1X0dxQU1CYTJnVlllYUxaZw?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "#ìì¼ì¶íí",
+      "keyword": "연봉 5000만원이면 '2",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "x": 64
+        "naver": 64
       },
       "badges": [
         {
-          "site": "x",
-          "label": "X 트렌드 2위",
-          "url": "https://x.com/search?q=%23%C3%AC%C2%83%C2%9D%C3%AC%C2%9D%C2%BC%C3%AC%C2%B6%C2%95%C3%AD%C2%95%C2%98%C3%AD%C2%95%C2%B4_%C3%AC%C2%96%C2%B8%C3%AC%C2%A0%C2%9C%C3%AB%C2%82%C2%98%C3%AC%C2%9D%C2%B8%C3%AD%C2%88%C2%AC%C3%AB%C2%8D%C2%94%C3%AD%C2%83%C2%9C%C3%AD%C2%98%C2%95"
+          "site": "naver",
+          "label": "네이버·뉴스 2위",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNWW9qRHJJalNBWUl2X2RZLXNtaXZFeWFUZ2JKbndsZDJUY2FVaVNrRmJUWG5pT1RFYm1fTE9iSDdWNF8yTWU2TmY4ZnlhM004VUpVLVpkOWtvQQ?oc=5"
         }
       ],
       "posts": [
         {
-          "site": "x",
-          "board": "X 트렌드 2위",
-          "title": "#ìì¼ì¶íí´_ì¸ì ëì¸í¬ëíí",
-          "meta": "X 트렌드 2위",
-          "url": "https://x.com/search?q=%23%C3%AC%C2%83%C2%9D%C3%AC%C2%9D%C2%BC%C3%AC%C2%B6%C2%95%C3%AD%C2%95%C2%98%C3%AD%C2%95%C2%B4_%C3%AC%C2%96%C2%B8%C3%AC%C2%A0%C2%9C%C3%AB%C2%82%C2%98%C3%AC%C2%9D%C2%B8%C3%AD%C2%88%C2%AC%C3%AB%C2%8D%C2%94%C3%AD%C2%83%C2%9C%C3%AD%C2%98%C2%95"
+          "site": "naver",
+          "board": "네이버·뉴스 2위",
+          "title": "연봉 5000만원이면 '20만원' 감세…'스텔스 증세' 칼 댄다",
+          "meta": "네이버·뉴스 2위",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNWW9qRHJJalNBWUl2X2RZLXNtaXZFeWFUZ2JKbndsZDJUY2FVaVNrRmJUWG5pT1RFYm1fTE9iSDdWNF8yTWU2TmY4ZnlhM004VUpVLVpkOWtvQQ?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "#ííì_ì°",
+      "keyword": "안보리, 미 쿠바 공습 긴",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "x": 61
+        "naver": 61
       },
       "badges": [
         {
-          "site": "x",
-          "label": "X 트렌드 3위",
-          "url": "https://x.com/search?q=%23%C3%AD%C2%83%C2%9C%C3%AD%C2%98%C2%95%C3%AC%C2%95%C2%84_%C3%AC%C2%9A%C2%B0%C3%AB%C2%A6%C2%AC%C3%AC%C2%9D%C2%98_%C3%AC%C2%82%C2%AC%C3%AB%C2%9E%C2%91%C3%AC%C2%9D%C2%80_%C3%AB%C2%8A%C2%98_%C3%AB%C2%84%C2%A4%C3%AD%C2%8E%C2%B8%C3%AC%C2%9D%C2%B4%C3%AC%C2%95%C2%BC"
+          "site": "naver",
+          "label": "네이버·뉴스 3위",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB3TVdBMEhqaFh1S1ZJajVZbkRMUlZ4YmlHNVVZZ1RoTnNURWhwRW9vZ011RVljVGlYNk56ZnhvZVZpTkpMQzNHNWxUdkJyd25u0gFTQVVfeXFMT2dvZFJDU0pQNU5VUWFoTWtNYzIyOUdYSldocUVYZVc1a2dBU0EtR2d1U0t2ejRtdjlTLWsyVzVvWnVGSU5XN1QzX2xaM0ZZMUQ4SW8?oc=5"
         }
       ],
       "posts": [
         {
-          "site": "x",
-          "board": "X 트렌드 3위",
-          "title": "#ííì_ì°ë¦¬ì_ì¬ëì_ë_ë¤í¸ì´ì¼",
-          "meta": "X 트렌드 3위",
-          "url": "https://x.com/search?q=%23%C3%AD%C2%83%C2%9C%C3%AD%C2%98%C2%95%C3%AC%C2%95%C2%84_%C3%AC%C2%9A%C2%B0%C3%AB%C2%A6%C2%AC%C3%AC%C2%9D%C2%98_%C3%AC%C2%82%C2%AC%C3%AB%C2%9E%C2%91%C3%AC%C2%9D%C2%80_%C3%AB%C2%8A%C2%98_%C3%AB%C2%84%C2%A4%C3%AD%C2%8E%C2%B8%C3%AC%C2%9D%C2%B4%C3%AC%C2%95%C2%BC"
+          "site": "naver",
+          "board": "네이버·뉴스 3위",
+          "title": "안보리, 미 쿠바 공습 긴급회의…각국 외교적 해결 촉구",
+          "meta": "네이버·뉴스 3위",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB3TVdBMEhqaFh1S1ZJajVZbkRMUlZ4YmlHNVVZZ1RoTnNURWhwRW9vZ011RVljVGlYNk56ZnhvZVZpTkpMQzNHNWxUdkJyd25u0gFTQVVfeXFMT2dvZFJDU0pQNU5VUWFoTWtNYzIyOUdYSldocUVYZVc1a2dBU0EtR2d1U0t2ejRtdjlTLWsyVzVvWnVGSU5XN1QzX2xaM0ZZMUQ4SW8?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "ê¼¬ë¤ 1824",
+      "keyword": "'李, 한준호에 가짜뉴스 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "x": 58
+        "naver": 58
       },
       "badges": [
         {
-          "site": "x",
-          "label": "X 트렌드 4위",
-          "url": "https://x.com/search?q=%C3%AA%C2%BC%C2%AC%C3%AB%C2%93%C2%A4%201824"
+          "site": "naver",
+          "label": "네이버·뉴스 4위",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Kakd4Tkhuak92b3RqeTYxaDgzaW1hdGc0cGdQcGVCZmRScnVxZ3JsLVdobXQ5N3F4cUVpeEs3SHVCVm5KenRRdXJzX0dZT0pyQTN2cGs2OENVa1Roak00aWE1Y25LbHdidGlrNHpQdERhbUlPaDhCdVln0gF6QVVfeXFMUGNEMmtDNXdOZWtOVnVzbm5nMmJxdDlwbEtXdXFIRy1lWEQwdXJZcWE1c2xaLTZYNlJJNXp2V0FYQkc5d1hhcGt4ck9pSW4yc2FoT09NYkFCaEVCY1FYM2hSWnZXeWx1T2gzUzBYOUlOdXZINFF3akFQY3c?oc=5"
         }
       ],
       "posts": [
         {
-          "site": "x",
-          "board": "X 트렌드 4위",
-          "title": "ê¼¬ë¤ 1824",
-          "meta": "X 트렌드 4위",
-          "url": "https://x.com/search?q=%C3%AA%C2%BC%C2%AC%C3%AB%C2%93%C2%A4%201824"
+          "site": "naver",
+          "board": "네이버·뉴스 4위",
+          "title": "'李, 한준호에 가짜뉴스 대응 지시'에 국힘 \"가짜뉴스인 줄 알아\"",
+          "meta": "네이버·뉴스 4위",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Kakd4Tkhuak92b3RqeTYxaDgzaW1hdGc0cGdQcGVCZmRScnVxZ3JsLVdobXQ5N3F4cUVpeEs3SHVCVm5KenRRdXJzX0dZT0pyQTN2cGs2OENVa1Roak00aWE1Y25LbHdidGlrNHpQdERhbUlPaDhCdVln0gF6QVVfeXFMUGNEMmtDNXdOZWtOVnVzbm5nMmJxdDlwbEtXdXFIRy1lWEQwdXJZcWE1c2xaLTZYNlJJNXp2V0FYQkc5d1hhcGt4ck9pSW4yc2FoT09NYkFCaEVCY1FYM2hSWnZXeWx1T2gzUzBYOUlOdXZINFF3akFQY3c?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "#HAPPYVDAY",
+      "keyword": "6시간 기다려 개교 첫 학",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "x": 55
+        "naver": 55
       },
       "badges": [
         {
-          "site": "x",
-          "label": "X 트렌드 5위",
-          "url": "https://x.com/search?q=%23HAPPYVDAY"
+          "site": "naver",
+          "label": "네이버·뉴스 5위",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPS253MzJ1ei14QXcwdkx0bG5DcnBIMThkajB2b0t4OEFyM0VCNW5ET1ZLdHhtTlR3d3k4NngyUWN1bm9Eb09UcGE1ekpXMTU0V2c0UEFoVkkya3pFOHpuNG1TUVljLTVNMGxJOWdJR1hKT0RJSGhEWlZiZ05CeXZ5MHRhajB1Zw?oc=5"
         }
       ],
       "posts": [
         {
-          "site": "x",
-          "board": "X 트렌드 5위",
-          "title": "#HAPPYVDAY",
-          "meta": "X 트렌드 5위",
-          "url": "https://x.com/search?q=%23HAPPYVDAY"
+          "site": "naver",
+          "board": "네이버·뉴스 5위",
+          "title": "6시간 기다려 개교 첫 학생총회… 울산대 99.3%·유니스트 98.2% 탄핵 규탄",
+          "meta": "네이버·뉴스 5위",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPS253MzJ1ei14QXcwdkx0bG5DcnBIMThkajB2b0t4OEFyM0VCNW5ET1ZLdHhtTlR3d3k4NngyUWN1bm9Eb09UcGE1ekpXMTU0V2c0UEFoVkkya3pFOHpuNG1TUVljLTVNMGxJOWdJR1hKT0RJSGhEWlZiZ05CeXZ5MHRhajB1Zw?oc=5"
         }
       ]
     }
