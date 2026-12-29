@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-29 13:44:50",
+  "updated_at": "2026-12-29 14:29:15",
   "trends": [
     {
       "id": 1,
-      "keyword": "공공",
+      "keyword": "저축은행",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EA%B3%B5%EA%B3%B5"
+          "url": "https://www.google.com/search?q=%EC%A0%80%EC%B6%95%EC%9D%80%ED%96%89"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "공공",
+          "title": "저축은행",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EA%B3%B5%EA%B3%B5"
+          "url": "https://www.google.com/search?q=%EC%A0%80%EC%B6%95%EC%9D%80%ED%96%89"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "경감",
+      "keyword": "피싱",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EA%B2%BD%EA%B0%90"
+          "url": "https://www.google.com/search?q=%ED%94%BC%EC%8B%B1"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "경감",
+          "title": "피싱",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EA%B2%BD%EA%B0%90"
+          "url": "https://www.google.com/search?q=%ED%94%BC%EC%8B%B1"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "김재원",
+      "keyword": "삼성전기",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%9E%AC%EC%9B%90"
+          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1%EC%A0%84%EA%B8%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "김재원",
+          "title": "삼성전기",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%9E%AC%EC%9B%90"
+          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1%EC%A0%84%EA%B8%B0"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "네이처",
+      "keyword": "철도망",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%84%A4%EC%9D%B4%EC%B2%98"
+          "url": "https://www.google.com/search?q=%EC%B2%A0%EB%8F%84%EB%A7%9D"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "네이처",
+          "title": "철도망",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%84%A4%EC%9D%B4%EC%B2%98"
+          "url": "https://www.google.com/search?q=%EC%B2%A0%EB%8F%84%EB%A7%9D"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "현대제철",
+      "keyword": "새해",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%ED%98%84%EB%8C%80%EC%A0%9C%EC%B2%A0"
+          "url": "https://www.google.com/search?q=%EC%83%88%ED%95%B4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "현대제철",
+          "title": "새해",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%ED%98%84%EB%8C%80%EC%A0%9C%EC%B2%A0"
+          "url": "https://www.google.com/search?q=%EC%83%88%ED%95%B4"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "압수수색",
+      "keyword": "공공",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%95%95%EC%88%98%EC%88%98%EC%83%89"
+          "url": "https://www.google.com/search?q=%EA%B3%B5%EA%B3%B5"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "압수수색",
+          "title": "공공",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%95%95%EC%88%98%EC%88%98%EC%83%89"
+          "url": "https://www.google.com/search?q=%EA%B3%B5%EA%B3%B5"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "ai 데이터 센터",
+      "keyword": "경감",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=ai%20%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EC%84%BC%ED%84%B0"
+          "url": "https://www.google.com/search?q=%EA%B2%BD%EA%B0%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "ai 데이터 센터",
+          "title": "경감",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=ai%20%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EC%84%BC%ED%84%B0"
+          "url": "https://www.google.com/search?q=%EA%B2%BD%EA%B0%90"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "mbc",
+      "keyword": "김재원",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=mbc"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%9E%AC%EC%9B%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "mbc",
+          "title": "김재원",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=mbc"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%9E%AC%EC%9B%90"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "최재훈",
+      "keyword": "네이처",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%B5%9C%EC%9E%AC%ED%9B%88"
+          "url": "https://www.google.com/search?q=%EB%84%A4%EC%9D%B4%EC%B2%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "최재훈",
+          "title": "네이처",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%B5%9C%EC%9E%AC%ED%9B%88"
+          "url": "https://www.google.com/search?q=%EB%84%A4%EC%9D%B4%EC%B2%98"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "현대자동차그룹",
+      "keyword": "현대제철",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%ED%98%84%EB%8C%80%EC%9E%90%EB%8F%99%EC%B0%A8%EA%B7%B8%EB%A3%B9"
+          "url": "https://www.google.com/search?q=%ED%98%84%EB%8C%80%EC%A0%9C%EC%B2%A0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "현대자동차그룹",
+          "title": "현대제철",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%ED%98%84%EB%8C%80%EC%9E%90%EB%8F%99%EC%B0%A8%EA%B7%B8%EB%A3%B9"
+          "url": "https://www.google.com/search?q=%ED%98%84%EB%8C%80%EC%A0%9C%EC%B2%A0"
         }
       ]
     },
@@ -278,7 +278,7 @@
     },
     {
       "id": 12,
-      "keyword": "대학가에 커피·핫팩 보낸 ",
+      "keyword": "‘연봉 8500만원’ 소득",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yaFZuajFFaWlrT09qZFBkTDhlbE1FblIwbmYxVVdwSkhONXlIQzQzVlZ2LTdGVDVlejBpYzY5SEhaVDFMaWo3a0IzM0x2RklvZjVlVE1xeW1kUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NZVhSSkY2eFQtejBfTUNoNUplMVUtNGZZSDVOSHUzTGV1X0hFOVd5blJVWWxqUVU2aWtJbGNUcDlNc2RnNW9XSVhoaEV5R2Uzd2hCQjdrMXhaOFVBYjNqcUZza19jbU5qV2U1RXh2M2pmZw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "대학가에 커피·핫팩 보낸 30대…2026년판 '넥타이 부대' 되나",
+          "title": "‘연봉 8500만원’ 소득세 40만원 줄어…과세기반 더 약화 우려",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yaFZuajFFaWlrT09qZFBkTDhlbE1FblIwbmYxVVdwSkhONXlIQzQzVlZ2LTdGVDVlejBpYzY5SEhaVDFMaWo3a0IzM0x2RklvZjVlVE1xeW1kUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NZVhSSkY2eFQtejBfTUNoNUplMVUtNGZZSDVOSHUzTGV1X0hFOVd5blJVWWxqUVU2aWtJbGNUcDlNc2RnNW9XSVhoaEV5R2Uzd2hCQjdrMXhaOFVBYjNqcUZza19jbU5qV2U1RXh2M2pmZw?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "연봉 5000만원이면 '2",
+      "keyword": "정부, 미 정부에 핵추진잠",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNWW9qRHJJalNBWUl2X2RZLXNtaXZFeWFUZ2JKbndsZDJUY2FVaVNrRmJUWG5pT1RFYm1fTE9iSDdWNF8yTWU2TmY4ZnlhM004VUpVLVpkOWtvQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BQ2dJS3loTlRFemk1VGRmRU1taGktSUZ4LUsyYXNRZmN6RmFIS3ExbE42emNqQl9nU2tXamVqaFJkbjBxWXNSQ0tSTTg5ZnllZkpCLTh6QTJlQdIBX0FVX3lxTE9KeW5yeFVKVnZCWkNYRXdkT2R3Wkg5Ny1oc04xcDM3bUxQbkZXYkE0eUx5LXN1U3BqQThERGlXVjQzT0pCdWFVMk9YWWNTOElPS243WHRNd1d1ZXNqRExz?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "연봉 5000만원이면 '20만원' 감세…'스텔스 증세' 칼 댄다",
+          "title": "정부, 미 정부에 핵추진잠수함 연료 ‘고체 형태’ 우라늄 필요하다는 의견 전달",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNWW9qRHJJalNBWUl2X2RZLXNtaXZFeWFUZ2JKbndsZDJUY2FVaVNrRmJUWG5pT1RFYm1fTE9iSDdWNF8yTWU2TmY4ZnlhM004VUpVLVpkOWtvQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BQ2dJS3loTlRFemk1VGRmRU1taGktSUZ4LUsyYXNRZmN6RmFIS3ExbE42emNqQl9nU2tXamVqaFJkbjBxWXNSQ0tSTTg5ZnllZkpCLTh6QTJlQdIBX0FVX3lxTE9KeW5yeFVKVnZCWkNYRXdkT2R3Wkg5Ny1oc04xcDM3bUxQbkZXYkE0eUx5LXN1U3BqQThERGlXVjQzT0pCdWFVMk9YWWNTOElPS243WHRNd1d1ZXNqRExz?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "정부, 미 정부에 핵추진잠",
+      "keyword": "'李, 한준호에 가짜뉴스 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BQ2dJS3loTlRFemk1VGRmRU1taGktSUZ4LUsyYXNRZmN6RmFIS3ExbE42emNqQl9nU2tXamVqaFJkbjBxWXNSQ0tSTTg5ZnllZkpCLTh6QTJlQdIBX0FVX3lxTE9KeW5yeFVKVnZCWkNYRXdkT2R3Wkg5Ny1oc04xcDM3bUxQbkZXYkE0eUx5LXN1U3BqQThERGlXVjQzT0pCdWFVMk9YWWNTOElPS243WHRNd1d1ZXNqRExz?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Kakd4Tkhuak92b3RqeTYxaDgzaW1hdGc0cGdQcGVCZmRScnVxZ3JsLVdobXQ5N3F4cUVpeEs3SHVCVm5KenRRdXJzX0dZT0pyQTN2cGs2OENVa1Roak00aWE1Y25LbHdidGlrNHpQdERhbUlPaDhCdVln0gF6QVVfeXFMUGNEMmtDNXdOZWtOVnVzbm5nMmJxdDlwbEtXdXFIRy1lWEQwdXJZcWE1c2xaLTZYNlJJNXp2V0FYQkc5d1hhcGt4ck9pSW4yc2FoT09NYkFCaEVCY1FYM2hSWnZXeWx1T2gzUzBYOUlOdXZINFF3akFQY3c?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "정부, 미 정부에 핵추진잠수함 연료 ‘고체 형태’ 우라늄 필요하다는 의견 전달",
+          "title": "'李, 한준호에 가짜뉴스 대응 지시'에 국힘 \"가짜뉴스인 줄 알아\"",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BQ2dJS3loTlRFemk1VGRmRU1taGktSUZ4LUsyYXNRZmN6RmFIS3ExbE42emNqQl9nU2tXamVqaFJkbjBxWXNSQ0tSTTg5ZnllZkpCLTh6QTJlQdIBX0FVX3lxTE9KeW5yeFVKVnZCWkNYRXdkT2R3Wkg5Ny1oc04xcDM3bUxQbkZXYkE0eUx5LXN1U3BqQThERGlXVjQzT0pCdWFVMk9YWWNTOElPS243WHRNd1d1ZXNqRExz?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Kakd4Tkhuak92b3RqeTYxaDgzaW1hdGc0cGdQcGVCZmRScnVxZ3JsLVdobXQ5N3F4cUVpeEs3SHVCVm5KenRRdXJzX0dZT0pyQTN2cGs2OENVa1Roak00aWE1Y25LbHdidGlrNHpQdERhbUlPaDhCdVln0gF6QVVfeXFMUGNEMmtDNXdOZWtOVnVzbm5nMmJxdDlwbEtXdXFIRy1lWEQwdXJZcWE1c2xaLTZYNlJJNXp2V0FYQkc5d1hhcGt4ck9pSW4yc2FoT09NYkFCaEVCY1FYM2hSWnZXeWx1T2gzUzBYOUlOdXZINFF3akFQY3c?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "'李, 한준호에 가짜뉴스 ",
+      "keyword": "[논평] 제1차 지역 돌봄",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Kakd4Tkhuak92b3RqeTYxaDgzaW1hdGc0cGdQcGVCZmRScnVxZ3JsLVdobXQ5N3F4cUVpeEs3SHVCVm5KenRRdXJzX0dZT0pyQTN2cGs2OENVa1Roak00aWE1Y25LbHdidGlrNHpQdERhbUlPaDhCdVln0gF6QVVfeXFMUGNEMmtDNXdOZWtOVnVzbm5nMmJxdDlwbEtXdXFIRy1lWEQwdXJZcWE1c2xaLTZYNlJJNXp2V0FYQkc5d1hhcGt4ck9pSW4yc2FoT09NYkFCaEVCY1FYM2hSWnZXeWx1T2gzUzBYOUlOdXZINFF3akFQY3c?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB0cV9nbk9hbERrWm1FUWRNamh5VVZVa3hPQmdMZ0p5TkhCUjVzNVJsUVpvZzY4dERWSml0OUNGd1BveERXLWpVNFVNcjg1TzZacUdj?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "'李, 한준호에 가짜뉴스 대응 지시'에 국힘 \"가짜뉴스인 줄 알아\"",
+          "title": "[논평] 제1차 지역 돌봄 통합지원 기본계획, 지자체 중심의 보편적 권리 체계로 전환하는 계획이어야",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Kakd4Tkhuak92b3RqeTYxaDgzaW1hdGc0cGdQcGVCZmRScnVxZ3JsLVdobXQ5N3F4cUVpeEs3SHVCVm5KenRRdXJzX0dZT0pyQTN2cGs2OENVa1Roak00aWE1Y25LbHdidGlrNHpQdERhbUlPaDhCdVln0gF6QVVfeXFMUGNEMmtDNXdOZWtOVnVzbm5nMmJxdDlwbEtXdXFIRy1lWEQwdXJZcWE1c2xaLTZYNlJJNXp2V0FYQkc5d1hhcGt4ck9pSW4yc2FoT09NYkFCaEVCY1FYM2hSWnZXeWx1T2gzUzBYOUlOdXZINFF3akFQY3c?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB0cV9nbk9hbERrWm1FUWRNamh5VVZVa3hPQmdMZ0p5TkhCUjVzNVJsUVpvZzY4dERWSml0OUNGd1BveERXLWpVNFVNcjg1TzZacUdj?oc=5"
         }
       ]
     }
