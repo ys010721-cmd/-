@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-29 19:11:02",
+  "updated_at": "2026-12-29 20:00:06",
   "trends": [
     {
       "id": 1,
-      "keyword": "설현",
+      "keyword": "토트넘 대 브라이턴",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%84%A4%ED%98%84"
+          "url": "https://www.google.com/search?q=%ED%86%A0%ED%8A%B8%EB%84%98%20%EB%8C%80%20%EB%B8%8C%EB%9D%BC%EC%9D%B4%ED%84%B4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "설현",
+          "title": "토트넘 대 브라이턴",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%84%A4%ED%98%84"
+          "url": "https://www.google.com/search?q=%ED%86%A0%ED%8A%B8%EB%84%98%20%EB%8C%80%20%EB%B8%8C%EB%9D%BC%EC%9D%B4%ED%84%B4"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "ai",
+      "keyword": "설현",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=ai"
+          "url": "https://www.google.com/search?q=%EC%84%A4%ED%98%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "ai",
+          "title": "설현",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=ai"
+          "url": "https://www.google.com/search?q=%EC%84%A4%ED%98%84"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "종합 부동산 세",
+      "keyword": "ai",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%A2%85%ED%95%A9%20%EB%B6%80%EB%8F%99%EC%82%B0%20%EC%84%B8"
+          "url": "https://www.google.com/search?q=ai"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "종합 부동산 세",
+          "title": "ai",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%A2%85%ED%95%A9%20%EB%B6%80%EB%8F%99%EC%82%B0%20%EC%84%B8"
+          "url": "https://www.google.com/search?q=ai"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "김진수",
+      "keyword": "종합 부동산 세",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%A7%84%EC%88%98"
+          "url": "https://www.google.com/search?q=%EC%A2%85%ED%95%A9%20%EB%B6%80%EB%8F%99%EC%82%B0%20%EC%84%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "김진수",
+          "title": "종합 부동산 세",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%A7%84%EC%88%98"
+          "url": "https://www.google.com/search?q=%EC%A2%85%ED%95%A9%20%EB%B6%80%EB%8F%99%EC%82%B0%20%EC%84%B8"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "감염",
+      "keyword": "김진수",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B0%90%EC%97%BC"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%A7%84%EC%88%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "감염",
+          "title": "김진수",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B0%90%EC%97%BC"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%A7%84%EC%88%98"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "영덕군청",
+      "keyword": "감염",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%98%81%EB%8D%95%EA%B5%B0%EC%B2%AD"
+          "url": "https://www.google.com/search?q=%EA%B0%90%EC%97%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "영덕군청",
+          "title": "감염",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%98%81%EB%8D%95%EA%B5%B0%EC%B2%AD"
+          "url": "https://www.google.com/search?q=%EA%B0%90%EC%97%BC"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "우물",
+      "keyword": "영덕군청",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,16 +163,16 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%9A%B0%EB%AC%BC"
+          "url": "https://www.google.com/search?q=%EC%98%81%EB%8D%95%EA%B5%B0%EC%B2%AD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "우물",
+          "title": "영덕군청",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%9A%B0%EB%AC%BC"
+          "url": "https://www.google.com/search?q=%EC%98%81%EB%8D%95%EA%B5%B0%EC%B2%AD"
         }
       ]
     },
@@ -203,7 +203,7 @@
     },
     {
       "id": 9,
-      "keyword": "저축은행",
+      "keyword": "우물",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,16 +213,16 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%A0%80%EC%B6%95%EC%9D%80%ED%96%89"
+          "url": "https://www.google.com/search?q=%EC%9A%B0%EB%AC%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "저축은행",
+          "title": "우물",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%A0%80%EC%B6%95%EC%9D%80%ED%96%89"
+          "url": "https://www.google.com/search?q=%EC%9A%B0%EB%AC%BC"
         }
       ]
     },
@@ -278,7 +278,7 @@
     },
     {
       "id": 12,
-      "keyword": "연봉 5000만원이면 '2",
+      "keyword": "안보리, 미 쿠바 공습 긴",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNWW9qRHJJalNBWUl2X2RZLXNtaXZFeWFUZ2JKbndsZDJUY2FVaVNrRmJUWG5pT1RFYm1fTE9iSDdWNF8yTWU2TmY4ZnlhM004VUpVLVpkOWtvQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB3TVdBMEhqaFh1S1ZJajVZbkRMUlZ4YmlHNVVZZ1RoTnNURWhwRW9vZ011RVljVGlYNk56ZnhvZVZpTkpMQzNHNWxUdkJyd25u0gFTQVVfeXFMT2dvZFJDU0pQNU5VUWFoTWtNYzIyOUdYSldocUVYZVc1a2dBU0EtR2d1U0t2ejRtdjlTLWsyVzVvWnVGSU5XN1QzX2xaM0ZZMUQ4SW8?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "연봉 5000만원이면 '20만원' 감세…'스텔스 증세' 칼 댄다",
+          "title": "안보리, 미 쿠바 공습 긴급회의…각국 외교적 해결 촉구",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNWW9qRHJJalNBWUl2X2RZLXNtaXZFeWFUZ2JKbndsZDJUY2FVaVNrRmJUWG5pT1RFYm1fTE9iSDdWNF8yTWU2TmY4ZnlhM004VUpVLVpkOWtvQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB3TVdBMEhqaFh1S1ZJajVZbkRMUlZ4YmlHNVVZZ1RoTnNURWhwRW9vZ011RVljVGlYNk56ZnhvZVZpTkpMQzNHNWxUdkJyd25u0gFTQVVfeXFMT2dvZFJDU0pQNU5VUWFoTWtNYzIyOUdYSldocUVYZVc1a2dBU0EtR2d1U0t2ejRtdjlTLWsyVzVvWnVGSU5XN1QzX2xaM0ZZMUQ4SW8?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "안보리, 미 쿠바 공습 긴",
+      "keyword": "연봉 5000만원이면 '2",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,16 +313,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB3TVdBMEhqaFh1S1ZJajVZbkRMUlZ4YmlHNVVZZ1RoTnNURWhwRW9vZ011RVljVGlYNk56ZnhvZVZpTkpMQzNHNWxUdkJyd25u0gFTQVVfeXFMT2dvZFJDU0pQNU5VUWFoTWtNYzIyOUdYSldocUVYZVc1a2dBU0EtR2d1U0t2ejRtdjlTLWsyVzVvWnVGSU5XN1QzX2xaM0ZZMUQ4SW8?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNWW9qRHJJalNBWUl2X2RZLXNtaXZFeWFUZ2JKbndsZDJUY2FVaVNrRmJUWG5pT1RFYm1fTE9iSDdWNF8yTWU2TmY4ZnlhM004VUpVLVpkOWtvQQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "안보리, 미 쿠바 공습 긴급회의…각국 외교적 해결 촉구",
+          "title": "연봉 5000만원이면 '20만원' 감세…'스텔스 증세' 칼 댄다",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB3TVdBMEhqaFh1S1ZJajVZbkRMUlZ4YmlHNVVZZ1RoTnNURWhwRW9vZ011RVljVGlYNk56ZnhvZVZpTkpMQzNHNWxUdkJyd25u0gFTQVVfeXFMT2dvZFJDU0pQNU5VUWFoTWtNYzIyOUdYSldocUVYZVc1a2dBU0EtR2d1U0t2ejRtdjlTLWsyVzVvWnVGSU5XN1QzX2xaM0ZZMUQ4SW8?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNWW9qRHJJalNBWUl2X2RZLXNtaXZFeWFUZ2JKbndsZDJUY2FVaVNrRmJUWG5pT1RFYm1fTE9iSDdWNF8yTWU2TmY4ZnlhM004VUpVLVpkOWtvQQ?oc=5"
         }
       ]
     },
