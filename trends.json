@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-29 20:00:06",
+  "updated_at": "2026-12-29 20:38:33",
   "trends": [
     {
       "id": 1,
-      "keyword": "토트넘 대 브라이턴",
+      "keyword": "헐 시티 대 리즈 유나이티",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%ED%86%A0%ED%8A%B8%EB%84%98%20%EB%8C%80%20%EB%B8%8C%EB%9D%BC%EC%9D%B4%ED%84%B4"
+          "url": "https://www.google.com/search?q=%ED%97%90%20%EC%8B%9C%ED%8B%B0%20%EB%8C%80%20%EB%A6%AC%EC%A6%88%20%EC%9C%A0%EB%82%98%EC%9D%B4%ED%8B%B0%EB%93%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "토트넘 대 브라이턴",
+          "title": "헐 시티 대 리즈 유나이티드",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%ED%86%A0%ED%8A%B8%EB%84%98%20%EB%8C%80%20%EB%B8%8C%EB%9D%BC%EC%9D%B4%ED%84%B4"
+          "url": "https://www.google.com/search?q=%ED%97%90%20%EC%8B%9C%ED%8B%B0%20%EB%8C%80%20%EB%A6%AC%EC%A6%88%20%EC%9C%A0%EB%82%98%EC%9D%B4%ED%8B%B0%EB%93%9C"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "설현",
+      "keyword": "epl",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%84%A4%ED%98%84"
+          "url": "https://www.google.com/search?q=epl"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "설현",
+          "title": "epl",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%84%A4%ED%98%84"
+          "url": "https://www.google.com/search?q=epl"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "ai",
+      "keyword": "토트넘 대 브라이턴",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=ai"
+          "url": "https://www.google.com/search?q=%ED%86%A0%ED%8A%B8%EB%84%98%20%EB%8C%80%20%EB%B8%8C%EB%9D%BC%EC%9D%B4%ED%84%B4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "ai",
+          "title": "토트넘 대 브라이턴",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=ai"
+          "url": "https://www.google.com/search?q=%ED%86%A0%ED%8A%B8%EB%84%98%20%EB%8C%80%20%EB%B8%8C%EB%9D%BC%EC%9D%B4%ED%84%B4"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "종합 부동산 세",
+      "keyword": "설현",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%A2%85%ED%95%A9%20%EB%B6%80%EB%8F%99%EC%82%B0%20%EC%84%B8"
+          "url": "https://www.google.com/search?q=%EC%84%A4%ED%98%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "종합 부동산 세",
+          "title": "설현",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%A2%85%ED%95%A9%20%EB%B6%80%EB%8F%99%EC%82%B0%20%EC%84%B8"
+          "url": "https://www.google.com/search?q=%EC%84%A4%ED%98%84"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "김진수",
+      "keyword": "ai",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%A7%84%EC%88%98"
+          "url": "https://www.google.com/search?q=ai"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "김진수",
+          "title": "ai",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%A7%84%EC%88%98"
+          "url": "https://www.google.com/search?q=ai"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "감염",
+      "keyword": "종합 부동산 세",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EA%B0%90%EC%97%BC"
+          "url": "https://www.google.com/search?q=%EC%A2%85%ED%95%A9%20%EB%B6%80%EB%8F%99%EC%82%B0%20%EC%84%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "감염",
+          "title": "종합 부동산 세",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EA%B0%90%EC%97%BC"
+          "url": "https://www.google.com/search?q=%EC%A2%85%ED%95%A9%20%EB%B6%80%EB%8F%99%EC%82%B0%20%EC%84%B8"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "영덕군청",
+      "keyword": "김진수",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%98%81%EB%8D%95%EA%B5%B0%EC%B2%AD"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%A7%84%EC%88%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "영덕군청",
+          "title": "김진수",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%98%81%EB%8D%95%EA%B5%B0%EC%B2%AD"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%A7%84%EC%88%98"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "장동민",
+      "keyword": "현대자동차",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%9E%A5%EB%8F%99%EB%AF%BC"
+          "url": "https://www.google.com/search?q=%ED%98%84%EB%8C%80%EC%9E%90%EB%8F%99%EC%B0%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "장동민",
+          "title": "현대자동차",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%9E%A5%EB%8F%99%EB%AF%BC"
+          "url": "https://www.google.com/search?q=%ED%98%84%EB%8C%80%EC%9E%90%EB%8F%99%EC%B0%A8"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "우물",
+      "keyword": "감염",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%9A%B0%EB%AC%BC"
+          "url": "https://www.google.com/search?q=%EA%B0%90%EC%97%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "우물",
+          "title": "감염",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%9A%B0%EB%AC%BC"
+          "url": "https://www.google.com/search?q=%EA%B0%90%EC%97%BC"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "피싱",
+      "keyword": "방송",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%ED%94%BC%EC%8B%B1"
+          "url": "https://www.google.com/search?q=%EB%B0%A9%EC%86%A1"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "피싱",
+          "title": "방송",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%ED%94%BC%EC%8B%B1"
+          "url": "https://www.google.com/search?q=%EB%B0%A9%EC%86%A1"
         }
       ]
     },
