@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 16:52:10",
+  "updated_at": "2026-12-29 17:33:29",
   "trends": [
     {
       "id": 1,
@@ -128,7 +128,7 @@
     },
     {
       "id": 6,
-      "keyword": "방송",
+      "keyword": "우물",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%B0%A9%EC%86%A1"
+          "url": "https://www.google.com/search?q=%EC%9A%B0%EB%AC%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "방송",
+          "title": "우물",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%B0%A9%EC%86%A1"
+          "url": "https://www.google.com/search?q=%EC%9A%B0%EB%AC%BC"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "우물",
+      "keyword": "영덕군청",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%9A%B0%EB%AC%BC"
+          "url": "https://www.google.com/search?q=%EC%98%81%EB%8D%95%EA%B5%B0%EC%B2%AD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "우물",
+          "title": "영덕군청",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%9A%B0%EB%AC%BC"
+          "url": "https://www.google.com/search?q=%EC%98%81%EB%8D%95%EA%B5%B0%EC%B2%AD"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "영덕군청",
+      "keyword": "장동민",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%98%81%EB%8D%95%EA%B5%B0%EC%B2%AD"
+          "url": "https://www.google.com/search?q=%EC%9E%A5%EB%8F%99%EB%AF%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "영덕군청",
+          "title": "장동민",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%98%81%EB%8D%95%EA%B5%B0%EC%B2%AD"
+          "url": "https://www.google.com/search?q=%EC%9E%A5%EB%8F%99%EB%AF%BC"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "장동민",
+      "keyword": "피싱",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%9E%A5%EB%8F%99%EB%AF%BC"
+          "url": "https://www.google.com/search?q=%ED%94%BC%EC%8B%B1"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "장동민",
+          "title": "피싱",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%9E%A5%EB%8F%99%EB%AF%BC"
+          "url": "https://www.google.com/search?q=%ED%94%BC%EC%8B%B1"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "피싱",
+      "keyword": "삼성전기",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%ED%94%BC%EC%8B%B1"
+          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1%EC%A0%84%EA%B8%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "피싱",
+          "title": "삼성전기",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%ED%94%BC%EC%8B%B1"
+          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1%EC%A0%84%EA%B8%B0"
         }
       ]
     },
@@ -278,7 +278,7 @@
     },
     {
       "id": 12,
-      "keyword": "연봉 5000만원이면 '2",
+      "keyword": "‘집에서 재활부터 임종까지",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNWW9qRHJJalNBWUl2X2RZLXNtaXZFeWFUZ2JKbndsZDJUY2FVaVNrRmJUWG5pT1RFYm1fTE9iSDdWNF8yTWU2TmY4ZnlhM004VUpVLVpkOWtvQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TTTNhREZmUHpUbEd5YTR6RFFqQVMzcjV1VzNvVG1ZeDU2V0k1eUtoTDB0Yi16YzZfdUNqUXFaWFpsMDFmUUUwZ05IUDFaMkpfWWhLTEZxOURQQQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "연봉 5000만원이면 '20만원' 감세…'스텔스 증세' 칼 댄다",
+          "title": "‘집에서 재활부터 임종까지’ 2030년까지 노인 98만 명 통합돌봄 지원",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNWW9qRHJJalNBWUl2X2RZLXNtaXZFeWFUZ2JKbndsZDJUY2FVaVNrRmJUWG5pT1RFYm1fTE9iSDdWNF8yTWU2TmY4ZnlhM004VUpVLVpkOWtvQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TTTNhREZmUHpUbEd5YTR6RFFqQVMzcjV1VzNvVG1ZeDU2V0k1eUtoTDB0Yi16YzZfdUNqUXFaWFpsMDFmUUUwZ05IUDFaMkpfWWhLTEZxOURQQQ?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "‘집에서 재활부터 임종까지",
+      "keyword": "연봉 5000만원이면 '2",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,16 +313,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TTTNhREZmUHpUbEd5YTR6RFFqQVMzcjV1VzNvVG1ZeDU2V0k1eUtoTDB0Yi16YzZfdUNqUXFaWFpsMDFmUUUwZ05IUDFaMkpfWWhLTEZxOURQQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNWW9qRHJJalNBWUl2X2RZLXNtaXZFeWFUZ2JKbndsZDJUY2FVaVNrRmJUWG5pT1RFYm1fTE9iSDdWNF8yTWU2TmY4ZnlhM004VUpVLVpkOWtvQQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "‘집에서 재활부터 임종까지’ 2030년까지 노인 98만 명 통합돌봄 지원",
+          "title": "연봉 5000만원이면 '20만원' 감세…'스텔스 증세' 칼 댄다",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TTTNhREZmUHpUbEd5YTR6RFFqQVMzcjV1VzNvVG1ZeDU2V0k1eUtoTDB0Yi16YzZfdUNqUXFaWFpsMDFmUUUwZ05IUDFaMkpfWWhLTEZxOURQQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNWW9qRHJJalNBWUl2X2RZLXNtaXZFeWFUZ2JKbndsZDJUY2FVaVNrRmJUWG5pT1RFYm1fTE9iSDdWNF8yTWU2TmY4ZnlhM004VUpVLVpkOWtvQQ?oc=5"
         }
       ]
     },
