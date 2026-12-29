@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-29 11:13:05",
+  "updated_at": "2026-12-29 11:56:39",
   "trends": [
     {
       "id": 1,
-      "keyword": "안양 정관장 대 창원 lg",
+      "keyword": "의약품",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%95%88%EC%96%91%20%EC%A0%95%EA%B4%80%EC%9E%A5%20%EB%8C%80%20%EC%B0%BD%EC%9B%90%20lg"
+          "url": "https://www.google.com/search?q=%EC%9D%98%EC%95%BD%ED%92%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "안양 정관장 대 창원 lg",
+          "title": "의약품",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%95%88%EC%96%91%20%EC%A0%95%EA%B4%80%EC%9E%A5%20%EB%8C%80%20%EC%B0%BD%EC%9B%90%20lg"
+          "url": "https://www.google.com/search?q=%EC%9D%98%EC%95%BD%ED%92%88"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "노현정",
+      "keyword": "한국보훈복지의료공단",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%85%B8%ED%98%84%EC%A0%95"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EB%B3%B4%ED%9B%88%EB%B3%B5%EC%A7%80%EC%9D%98%EB%A3%8C%EA%B3%B5%EB%8B%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "노현정",
+          "title": "한국보훈복지의료공단",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%85%B8%ED%98%84%EC%A0%95"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EB%B3%B4%ED%9B%88%EB%B3%B5%EC%A7%80%EC%9D%98%EB%A3%8C%EA%B3%B5%EB%8B%A8"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "김민경",
+      "keyword": "지참금",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EB%AF%BC%EA%B2%BD"
+          "url": "https://www.google.com/search?q=%EC%A7%80%EC%B0%B8%EA%B8%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "김민경",
+          "title": "지참금",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EB%AF%BC%EA%B2%BD"
+          "url": "https://www.google.com/search?q=%EC%A7%80%EC%B0%B8%EA%B8%88"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "북대서양 조약 기구",
+      "keyword": "과태료",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%B6%81%EB%8C%80%EC%84%9C%EC%96%91%20%EC%A1%B0%EC%95%BD%20%EA%B8%B0%EA%B5%AC"
+          "url": "https://www.google.com/search?q=%EA%B3%BC%ED%83%9C%EB%A3%8C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "북대서양 조약 기구",
+          "title": "과태료",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%B6%81%EB%8C%80%EC%84%9C%EC%96%91%20%EC%A1%B0%EC%95%BD%20%EA%B8%B0%EA%B5%AC"
+          "url": "https://www.google.com/search?q=%EA%B3%BC%ED%83%9C%EB%A3%8C"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "장봉도",
+      "keyword": "수성못",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%9E%A5%EB%B4%89%EB%8F%84"
+          "url": "https://www.google.com/search?q=%EC%88%98%EC%84%B1%EB%AA%BB"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "장봉도",
+          "title": "수성못",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%9E%A5%EB%B4%89%EB%8F%84"
+          "url": "https://www.google.com/search?q=%EC%88%98%EC%84%B1%EB%AA%BB"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "마이클 버리",
+      "keyword": "안양 정관장 대 창원 lg",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%A7%88%EC%9D%B4%ED%81%B4%20%EB%B2%84%EB%A6%AC"
+          "url": "https://www.google.com/search?q=%EC%95%88%EC%96%91%20%EC%A0%95%EA%B4%80%EC%9E%A5%20%EB%8C%80%20%EC%B0%BD%EC%9B%90%20lg"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "마이클 버리",
+          "title": "안양 정관장 대 창원 lg",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%A7%88%EC%9D%B4%ED%81%B4%20%EB%B2%84%EB%A6%AC"
+          "url": "https://www.google.com/search?q=%EC%95%88%EC%96%91%20%EC%A0%95%EA%B4%80%EC%9E%A5%20%EB%8C%80%20%EC%B0%BD%EC%9B%90%20lg"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "탄핵",
+      "keyword": "노현정",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%ED%83%84%ED%95%B5"
+          "url": "https://www.google.com/search?q=%EB%85%B8%ED%98%84%EC%A0%95"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "탄핵",
+          "title": "노현정",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%ED%83%84%ED%95%B5"
+          "url": "https://www.google.com/search?q=%EB%85%B8%ED%98%84%EC%A0%95"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "대한민국 청와대",
+      "keyword": "김민경",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20%EC%B2%AD%EC%99%80%EB%8C%80"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EB%AF%BC%EA%B2%BD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "대한민국 청와대",
+          "title": "김민경",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20%EC%B2%AD%EC%99%80%EB%8C%80"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EB%AF%BC%EA%B2%BD"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "김민수",
+      "keyword": "북대서양 조약 기구",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EB%AF%BC%EC%88%98"
+          "url": "https://www.google.com/search?q=%EB%B6%81%EB%8C%80%EC%84%9C%EC%96%91%20%EC%A1%B0%EC%95%BD%20%EA%B8%B0%EA%B5%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "김민수",
+          "title": "북대서양 조약 기구",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EB%AF%BC%EC%88%98"
+          "url": "https://www.google.com/search?q=%EB%B6%81%EB%8C%80%EC%84%9C%EC%96%91%20%EC%A1%B0%EC%95%BD%20%EA%B8%B0%EA%B5%AC"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "은행",
+      "keyword": "장봉도",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%9D%80%ED%96%89"
+          "url": "https://www.google.com/search?q=%EC%9E%A5%EB%B4%89%EB%8F%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "은행",
+          "title": "장봉도",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%9D%80%ED%96%89"
+          "url": "https://www.google.com/search?q=%EC%9E%A5%EB%B4%89%EB%8F%84"
         }
       ]
     },
@@ -278,7 +278,7 @@
     },
     {
       "id": 12,
-      "keyword": "연봉 8500만원이면 55",
+      "keyword": "대학가에 커피·핫팩 보낸 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tU2lMSGlRZTlrY3pOZ3VHUGhWb3hiUzlxMkhlY2ZaMkJ5SEZUWVFxYUpDRWdEazlFdXBfdzR0cnVvWnVmZ2RDTkZJR0tGa1p3QUhqU0hETV9wUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yaFZuajFFaWlrT09qZFBkTDhlbE1FblIwbmYxVVdwSkhONXlIQzQzVlZ2LTdGVDVlejBpYzY5SEhaVDFMaWo3a0IzM0x2RklvZjVlVE1xeW1kUQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "연봉 8500만원이면 55만원 덜 낸다?…직장인들 새해 '희소식'",
+          "title": "대학가에 커피·핫팩 보낸 30대…2026년판 '넥타이 부대' 되나",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tU2lMSGlRZTlrY3pOZ3VHUGhWb3hiUzlxMkhlY2ZaMkJ5SEZUWVFxYUpDRWdEazlFdXBfdzR0cnVvWnVmZ2RDTkZJR0tGa1p3QUhqU0hETV9wUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yaFZuajFFaWlrT09qZFBkTDhlbE1FblIwbmYxVVdwSkhONXlIQzQzVlZ2LTdGVDVlejBpYzY5SEhaVDFMaWo3a0IzM0x2RklvZjVlVE1xeW1kUQ?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "정부, 핵잠 연료봉 국내 ",
+      "keyword": "연봉 8500만원이면 55",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,16 +313,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Sa0YwWVdGWFhEWGlfU0llQlhfN0lKdWdCLVFoZXhIQjVaZEZySV84eVZBVk9obGdIRUlCRWszdEd5X2M0eVloeS1FdjNvODRTQy1VQXZRMUVEVTJKbWppc3lkcm9rT1g4?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tU2lMSGlRZTlrY3pOZ3VHUGhWb3hiUzlxMkhlY2ZaMkJ5SEZUWVFxYUpDRWdEazlFdXBfdzR0cnVvWnVmZ2RDTkZJR0tGa1p3QUhqU0hETV9wUQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "정부, 핵잠 연료봉 국내 제조 추진…“미국과 별도 협정 신속 협의”",
+          "title": "연봉 8500만원이면 55만원 덜 낸다?…직장인들 새해 '희소식'",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Sa0YwWVdGWFhEWGlfU0llQlhfN0lKdWdCLVFoZXhIQjVaZEZySV84eVZBVk9obGdIRUlCRWszdEd5X2M0eVloeS1FdjNvODRTQy1VQXZRMUVEVTJKbWppc3lkcm9rT1g4?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tU2lMSGlRZTlrY3pOZ3VHUGhWb3hiUzlxMkhlY2ZaMkJ5SEZUWVFxYUpDRWdEazlFdXBfdzR0cnVvWnVmZ2RDTkZJR0tGa1p3QUhqU0hETV9wUQ?oc=5"
         }
       ]
     },
@@ -353,7 +353,7 @@
     },
     {
       "id": 15,
-      "keyword": "'李, 한준호에 가짜뉴스 ",
+      "keyword": "[사설] 드론이 ‘위협’이",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Kakd4Tkhuak92b3RqeTYxaDgzaW1hdGc0cGdQcGVCZmRScnVxZ3JsLVdobXQ5N3F4cUVpeEs3SHVCVm5KenRRdXJzX0dZT0pyQTN2cGs2OENVa1Roak00aWE1Y25LbHdidGlrNHpQdERhbUlPaDhCdVln0gF6QVVfeXFMUGNEMmtDNXdOZWtOVnVzbm5nMmJxdDlwbEtXdXFIRy1lWEQwdXJZcWE1c2xaLTZYNlJJNXp2V0FYQkc5d1hhcGt4ck9pSW4yc2FoT09NYkFCaEVCY1FYM2hSWnZXeWx1T2gzUzBYOUlOdXZINFF3akFQY3c?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zVFR0SDE3dzhXcWxWZHc1N3RqX3JGNDV5dFdmVWJtMkE5QTFubkdtNm1seTRYcTNYUVBUMEE5YVMzRGgxTmQ1U3JMRElybkp4ZjVveXZBVTUxclVONjdyYk5mMFYzV0lKTXc?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "'李, 한준호에 가짜뉴스 대응 지시'에 국힘 \"가짜뉴스인 줄 알아\"",
+          "title": "[사설] 드론이 ‘위협’이라는 미국, 세계 이끌 영도력 잃었다",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1Kakd4Tkhuak92b3RqeTYxaDgzaW1hdGc0cGdQcGVCZmRScnVxZ3JsLVdobXQ5N3F4cUVpeEs3SHVCVm5KenRRdXJzX0dZT0pyQTN2cGs2OENVa1Roak00aWE1Y25LbHdidGlrNHpQdERhbUlPaDhCdVln0gF6QVVfeXFMUGNEMmtDNXdOZWtOVnVzbm5nMmJxdDlwbEtXdXFIRy1lWEQwdXJZcWE1c2xaLTZYNlJJNXp2V0FYQkc5d1hhcGt4ck9pSW4yc2FoT09NYkFCaEVCY1FYM2hSWnZXeWx1T2gzUzBYOUlOdXZINFF3akFQY3c?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zVFR0SDE3dzhXcWxWZHc1N3RqX3JGNDV5dFdmVWJtMkE5QTFubkdtNm1seTRYcTNYUVBUMEE5YVMzRGgxTmQ1U3JMRElybkp4ZjVveXZBVTUxclVONjdyYk5mMFYzV0lKTXc?oc=5"
         }
       ]
     }
