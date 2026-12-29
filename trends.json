@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-29 22:27:45",
+  "updated_at": "2026-12-29 22:59:36",
   "trends": [
     {
       "id": 1,
-      "keyword": "everton đấu vớ",
+      "keyword": "엄지성",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=everton%20%C4%91%E1%BA%A5u%20v%E1%BB%9Bi%20man%20city"
+          "url": "https://www.google.com/search?q=%EC%97%84%EC%A7%80%EC%84%B1"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "everton đấu với man city",
+          "title": "엄지성",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=everton%20%C4%91%E1%BA%A5u%20v%E1%BB%9Bi%20man%20city"
+          "url": "https://www.google.com/search?q=%EC%97%84%EC%A7%80%EC%84%B1"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "의사",
+      "keyword": "예금",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%9D%98%EC%82%AC"
+          "url": "https://www.google.com/search?q=%EC%98%88%EA%B8%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "의사",
+          "title": "예금",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%9D%98%EC%82%AC"
+          "url": "https://www.google.com/search?q=%EC%98%88%EA%B8%88"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "경제",
+      "keyword": "박수홍",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EA%B2%BD%EC%A0%9C"
+          "url": "https://www.google.com/search?q=%EB%B0%95%EC%88%98%ED%99%8D"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "경제",
+          "title": "박수홍",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EA%B2%BD%EC%A0%9C"
+          "url": "https://www.google.com/search?q=%EB%B0%95%EC%88%98%ED%99%8D"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "세르비아",
+      "keyword": "เอฟเวอร์ตัน พบ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%84%B8%EB%A5%B4%EB%B9%84%EC%95%84"
+          "url": "https://www.google.com/search?q=%E0%B9%80%E0%B8%AD%E0%B8%9F%E0%B9%80%E0%B8%A7%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%95%E0%B8%B1%E0%B8%99%20%E0%B8%9E%E0%B8%9A%20%E0%B9%81%E0%B8%A1%E0%B8%99%E0%B8%8B%E0%B8%B4%E0%B8%95%E0%B8%B5"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "세르비아",
+          "title": "เอฟเวอร์ตัน พบ แมนซิตี",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%84%B8%EB%A5%B4%EB%B9%84%EC%95%84"
+          "url": "https://www.google.com/search?q=%E0%B9%80%E0%B8%AD%E0%B8%9F%E0%B9%80%E0%B8%A7%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%95%E0%B8%B1%E0%B8%99%20%E0%B8%9E%E0%B8%9A%20%E0%B9%81%E0%B8%A1%E0%B8%99%E0%B8%8B%E0%B8%B4%E0%B8%95%E0%B8%B5"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "spurs vs brigh",
+      "keyword": "최불암",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=spurs%20vs%20brighton"
+          "url": "https://www.google.com/search?q=%EC%B5%9C%EB%B6%88%EC%95%94"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "spurs vs brighton",
+          "title": "최불암",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=spurs%20vs%20brighton"
+          "url": "https://www.google.com/search?q=%EC%B5%9C%EB%B6%88%EC%95%94"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "kia 타이거즈",
+      "keyword": "사고",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=kia%20%ED%83%80%EC%9D%B4%EA%B1%B0%EC%A6%88"
+          "url": "https://www.google.com/search?q=%EC%82%AC%EA%B3%A0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "kia 타이거즈",
+          "title": "사고",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=kia%20%ED%83%80%EC%9D%B4%EA%B1%B0%EC%A6%88"
+          "url": "https://www.google.com/search?q=%EC%82%AC%EA%B3%A0"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "브리스틀 시티 대 스토크 ",
+      "keyword": "의사",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%B8%8C%EB%A6%AC%EC%8A%A4%ED%8B%80%20%EC%8B%9C%ED%8B%B0%20%EB%8C%80%20%EC%8A%A4%ED%86%A0%ED%81%AC%20%EC%8B%9C%ED%8B%B0"
+          "url": "https://www.google.com/search?q=%EC%9D%98%EC%82%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "브리스틀 시티 대 스토크 시티",
+          "title": "의사",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%B8%8C%EB%A6%AC%EC%8A%A4%ED%8B%80%20%EC%8B%9C%ED%8B%B0%20%EB%8C%80%20%EC%8A%A4%ED%86%A0%ED%81%AC%20%EC%8B%9C%ED%8B%B0"
+          "url": "https://www.google.com/search?q=%EC%9D%98%EC%82%AC"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "everton vs man",
+      "keyword": "everton đấu vớ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=everton%20vs%20man%20city"
+          "url": "https://www.google.com/search?q=everton%20%C4%91%E1%BA%A5u%20v%E1%BB%9Bi%20man%20city"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "everton vs man city",
+          "title": "everton đấu với man city",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=everton%20vs%20man%20city"
+          "url": "https://www.google.com/search?q=everton%20%C4%91%E1%BA%A5u%20v%E1%BB%9Bi%20man%20city"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "원자력 잠수함",
+      "keyword": "경제",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%9B%90%EC%9E%90%EB%A0%A5%20%EC%9E%A0%EC%88%98%ED%95%A8"
+          "url": "https://www.google.com/search?q=%EA%B2%BD%EC%A0%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "원자력 잠수함",
+          "title": "경제",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%9B%90%EC%9E%90%EB%A0%A5%20%EC%9E%A0%EC%88%98%ED%95%A8"
+          "url": "https://www.google.com/search?q=%EA%B2%BD%EC%A0%9C"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "스완지 시티 대 qpr",
+      "keyword": "세르비아",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%8A%A4%EC%99%84%EC%A7%80%20%EC%8B%9C%ED%8B%B0%20%EB%8C%80%20qpr"
+          "url": "https://www.google.com/search?q=%EC%84%B8%EB%A5%B4%EB%B9%84%EC%95%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "스완지 시티 대 qpr",
+          "title": "세르비아",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%8A%A4%EC%99%84%EC%A7%80%20%EC%8B%9C%ED%8B%B0%20%EB%8C%80%20qpr"
+          "url": "https://www.google.com/search?q=%EC%84%B8%EB%A5%B4%EB%B9%84%EC%95%84"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "미국, 유엔서 쿠바 ‘대북",
+      "keyword": "트럼프, ‘쿠바 랠리’ 홍",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,16 +263,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1jOUxqbWFCNExXRmJFZzZvdEZFNXF6eDFjSlphSTZ4VWlCUjdiRjFLSnAydGNhNzZzV0dROWlCd09SWVdpUEZRY3NrUERzaWxL0gFTQVVfeXFMTXNpOWNlR081alZuLWNtRm9KeXBiTm5BSTExOS12Z19hZElvNW5sUWxRLTlzUjB5bC1jc3NwcXN0VlBJTXJaZ2NxV3Z5dnAwLUV4Tjg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90M1NzSWlVLVNpYS1NbVE1NlJ2dHVvZEMyNF8xQkJjdlZhVWttSzBNbHlteEFMUUs0eGpDMEJjbTdueHQtRzFFNG5hQmwwZFZpQnFsT0RTcnBKb28?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "미국, 유엔서 쿠바 ‘대북 불법 무기 거래’ 지적…“대북제재 위반 정권 훈계 안 받아”",
+          "title": "트럼프, ‘쿠바 랠리’ 홍보…‘피맛 본 트럼프’ 폭주 우려",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1jOUxqbWFCNExXRmJFZzZvdEZFNXF6eDFjSlphSTZ4VWlCUjdiRjFLSnAydGNhNzZzV0dROWlCd09SWVdpUEZRY3NrUERzaWxL0gFTQVVfeXFMTXNpOWNlR081alZuLWNtRm9KeXBiTm5BSTExOS12Z19hZElvNW5sUWxRLTlzUjB5bC1jc3NwcXN0VlBJTXJaZ2NxV3Z5dnAwLUV4Tjg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90M1NzSWlVLVNpYS1NbVE1NlJ2dHVvZEMyNF8xQkJjdlZhVWttSzBNbHlteEFMUUs0eGpDMEJjbTdueHQtRzFFNG5hQmwwZFZpQnFsT0RTcnBKb28?oc=5"
         }
       ]
     },
@@ -303,7 +303,7 @@
     },
     {
       "id": 13,
-      "keyword": "[속보] 북한, 최고인민회",
+      "keyword": "김정은 “미국과 좋게 지내",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,16 +313,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3U1J0eDZoMkY2QUY5cXpHTnZpd1NSOWIzU0R3algwZlFGQnl5ZlZjblRtcHI0X2F5QV9qLWZsU0ZteXFfN3J5YVdWTWxpd3lxWkdzOWhMM3k5WFE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yejRONXdDc3M3RzlnZFZ2R1R4QTBFeFZHWXNwUnNEYklYaHVuZEQ5ekhPdUlsNUNmd21SRjU4d1BvWGo2d2NUdXAwYjZjNGJLeEw1bXFfb1lIQdIBX0FVX3lxTE1RWmE3SUZyMkNRLUNVRWJ0Vm0xbDFhQkIwZHp6RVVxMmxSYzJ5SkVPVmxwdlg3SFcyN3pTallmOG1QOGdrejdlMFQ0TU80QWI1eE4xbFphbVpJSkRNU3o4?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "[속보] 북한, 최고인민회의 개최…김정은 “트럼프에 좋은 감정·한국, 경계 대상”",
+          "title": "김정은 “미국과 좋게 지내지 못할 이유 없어…무조건적 배척 대상은 한국”",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3U1J0eDZoMkY2QUY5cXpHTnZpd1NSOWIzU0R3algwZlFGQnl5ZlZjblRtcHI0X2F5QV9qLWZsU0ZteXFfN3J5YVdWTWxpd3lxWkdzOWhMM3k5WFE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yejRONXdDc3M3RzlnZFZ2R1R4QTBFeFZHWXNwUnNEYklYaHVuZEQ5ekhPdUlsNUNmd21SRjU4d1BvWGo2d2NUdXAwYjZjNGJLeEw1bXFfb1lIQdIBX0FVX3lxTE1RWmE3SUZyMkNRLUNVRWJ0Vm0xbDFhQkIwZHp6RVVxMmxSYzJ5SkVPVmxwdlg3SFcyN3pTallmOG1QOGdrejdlMFQ0TU80QWI1eE4xbFphbVpJSkRNU3o4?oc=5"
         }
       ]
     },
@@ -353,7 +353,7 @@
     },
     {
       "id": 15,
-      "keyword": "‘스텔스 증세’ 막아라··",
+      "keyword": "치매 노인 돌보는 배우자도",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3OU5reWZqR2pldWVEU1RPLVdyY3F4ZEdsZl9TU2luMnctZ0dUNk9UWlFTMzA4QkJ3MDZaWm1feVl3ZU1jcGNaWXNUQ0N5XzBjREdkcENiVFdLQdIBX0FVX3lxTE43TDVzcmFMM3haTG9zMXhuTzlHX3U1dm53ZnNubkFrLVVsUi0zR0tCQl82YU5qZHM3RGFUQ1hIUGtWa05zOEk0N2xjWTUzRGdFR0Y0Q2FLMC1LSVRZek5v?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4ya1ZZRWNGQUYtQ0JkX0Rhc0gtaGpOdVB4RUgwZFJqRkFSaE9LMzl2WlJRZFVwTktXT2d1eE43TVNaNmZ3VDlwNVBMc1JTNDhxTnY5QWF5dHNzUdIBX0FVX3lxTE56UmNxYTFxWjB0NjNYcWpaZGpncjU0OW9SNG5IN0VYYWlJeGJLZkZaTVZUbHUtZHJMUkhzNDFKZGgtWVdqQjJRM2tnLV9DU1ZkQlFWaGlWdk9TVUtRaVdV?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "‘스텔스 증세’ 막아라···연봉 5천만원 직장인 세금 19만원 줄어든다",
+          "title": "치매 노인 돌보는 배우자도 살핀다···통합돌봄 2030년까지 113만명으로 확대",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3OU5reWZqR2pldWVEU1RPLVdyY3F4ZEdsZl9TU2luMnctZ0dUNk9UWlFTMzA4QkJ3MDZaWm1feVl3ZU1jcGNaWXNUQ0N5XzBjREdkcENiVFdLQdIBX0FVX3lxTE43TDVzcmFMM3haTG9zMXhuTzlHX3U1dm53ZnNubkFrLVVsUi0zR0tCQl82YU5qZHM3RGFUQ1hIUGtWa05zOEk0N2xjWTUzRGdFR0Y0Q2FLMC1LSVRZek5v?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4ya1ZZRWNGQUYtQ0JkX0Rhc0gtaGpOdVB4RUgwZFJqRkFSaE9LMzl2WlJRZFVwTktXT2d1eE43TVNaNmZ3VDlwNVBMc1JTNDhxTnY5QWF5dHNzUdIBX0FVX3lxTE56UmNxYTFxWjB0NjNYcWpaZGpncjU0OW9SNG5IN0VYYWlJeGJLZkZaTVZUbHUtZHJMUkhzNDFKZGgtWVdqQjJRM2tnLV9DU1ZkQlFWaGlWdk9TVUtRaVdV?oc=5"
         }
       ]
     }
