@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-29 16:06:42",
+  "updated_at": "2026-12-29 16:52:10",
   "trends": [
     {
       "id": 1,
-      "keyword": "종합 부동산 세",
+      "keyword": "설현",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%A2%85%ED%95%A9%20%EB%B6%80%EB%8F%99%EC%82%B0%20%EC%84%B8"
+          "url": "https://www.google.com/search?q=%EC%84%A4%ED%98%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "종합 부동산 세",
+          "title": "설현",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%A2%85%ED%95%A9%20%EB%B6%80%EB%8F%99%EC%82%B0%20%EC%84%B8"
+          "url": "https://www.google.com/search?q=%EC%84%A4%ED%98%84"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "김진수",
+      "keyword": "ai",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%A7%84%EC%88%98"
+          "url": "https://www.google.com/search?q=ai"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "김진수",
+          "title": "ai",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%A7%84%EC%88%98"
+          "url": "https://www.google.com/search?q=ai"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "감염",
+      "keyword": "종합 부동산 세",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EA%B0%90%EC%97%BC"
+          "url": "https://www.google.com/search?q=%EC%A2%85%ED%95%A9%20%EB%B6%80%EB%8F%99%EC%82%B0%20%EC%84%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "감염",
+          "title": "종합 부동산 세",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EA%B0%90%EC%97%BC"
+          "url": "https://www.google.com/search?q=%EC%A2%85%ED%95%A9%20%EB%B6%80%EB%8F%99%EC%82%B0%20%EC%84%B8"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "방송",
+      "keyword": "김진수",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%B0%A9%EC%86%A1"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%A7%84%EC%88%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "방송",
+          "title": "김진수",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%B0%A9%EC%86%A1"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%A7%84%EC%88%98"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "우물",
+      "keyword": "감염",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%9A%B0%EB%AC%BC"
+          "url": "https://www.google.com/search?q=%EA%B0%90%EC%97%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "우물",
+          "title": "감염",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%9A%B0%EB%AC%BC"
+          "url": "https://www.google.com/search?q=%EA%B0%90%EC%97%BC"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "영덕군청",
+      "keyword": "방송",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%98%81%EB%8D%95%EA%B5%B0%EC%B2%AD"
+          "url": "https://www.google.com/search?q=%EB%B0%A9%EC%86%A1"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "영덕군청",
+          "title": "방송",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%98%81%EB%8D%95%EA%B5%B0%EC%B2%AD"
+          "url": "https://www.google.com/search?q=%EB%B0%A9%EC%86%A1"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "장동민",
+      "keyword": "우물",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%9E%A5%EB%8F%99%EB%AF%BC"
+          "url": "https://www.google.com/search?q=%EC%9A%B0%EB%AC%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "장동민",
+          "title": "우물",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%9E%A5%EB%8F%99%EB%AF%BC"
+          "url": "https://www.google.com/search?q=%EC%9A%B0%EB%AC%BC"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "피싱",
+      "keyword": "영덕군청",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%ED%94%BC%EC%8B%B1"
+          "url": "https://www.google.com/search?q=%EC%98%81%EB%8D%95%EA%B5%B0%EC%B2%AD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "피싱",
+          "title": "영덕군청",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%ED%94%BC%EC%8B%B1"
+          "url": "https://www.google.com/search?q=%EC%98%81%EB%8D%95%EA%B5%B0%EC%B2%AD"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "삼성전기",
+      "keyword": "장동민",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1%EC%A0%84%EA%B8%B0"
+          "url": "https://www.google.com/search?q=%EC%9E%A5%EB%8F%99%EB%AF%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "삼성전기",
+          "title": "장동민",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1%EC%A0%84%EA%B8%B0"
+          "url": "https://www.google.com/search?q=%EC%9E%A5%EB%8F%99%EB%AF%BC"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "철도망",
+      "keyword": "피싱",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%B2%A0%EB%8F%84%EB%A7%9D"
+          "url": "https://www.google.com/search?q=%ED%94%BC%EC%8B%B1"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "철도망",
+          "title": "피싱",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%B2%A0%EB%8F%84%EB%A7%9D"
+          "url": "https://www.google.com/search?q=%ED%94%BC%EC%8B%B1"
         }
       ]
     },
@@ -278,7 +278,7 @@
     },
     {
       "id": 12,
-      "keyword": "‘집에서 재활부터 임종까지",
+      "keyword": "연봉 5000만원이면 '2",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TTTNhREZmUHpUbEd5YTR6RFFqQVMzcjV1VzNvVG1ZeDU2V0k1eUtoTDB0Yi16YzZfdUNqUXFaWFpsMDFmUUUwZ05IUDFaMkpfWWhLTEZxOURQQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNWW9qRHJJalNBWUl2X2RZLXNtaXZFeWFUZ2JKbndsZDJUY2FVaVNrRmJUWG5pT1RFYm1fTE9iSDdWNF8yTWU2TmY4ZnlhM004VUpVLVpkOWtvQQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "‘집에서 재활부터 임종까지’ 2030년까지 노인 98만 명 통합돌봄 지원",
+          "title": "연봉 5000만원이면 '20만원' 감세…'스텔스 증세' 칼 댄다",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TTTNhREZmUHpUbEd5YTR6RFFqQVMzcjV1VzNvVG1ZeDU2V0k1eUtoTDB0Yi16YzZfdUNqUXFaWFpsMDFmUUUwZ05IUDFaMkpfWWhLTEZxOURQQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNWW9qRHJJalNBWUl2X2RZLXNtaXZFeWFUZ2JKbndsZDJUY2FVaVNrRmJUWG5pT1RFYm1fTE9iSDdWNF8yTWU2TmY4ZnlhM004VUpVLVpkOWtvQQ?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "연봉 5000만원이면 '2",
+      "keyword": "‘집에서 재활부터 임종까지",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,16 +313,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNWW9qRHJJalNBWUl2X2RZLXNtaXZFeWFUZ2JKbndsZDJUY2FVaVNrRmJUWG5pT1RFYm1fTE9iSDdWNF8yTWU2TmY4ZnlhM004VUpVLVpkOWtvQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TTTNhREZmUHpUbEd5YTR6RFFqQVMzcjV1VzNvVG1ZeDU2V0k1eUtoTDB0Yi16YzZfdUNqUXFaWFpsMDFmUUUwZ05IUDFaMkpfWWhLTEZxOURQQQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "연봉 5000만원이면 '20만원' 감세…'스텔스 증세' 칼 댄다",
+          "title": "‘집에서 재활부터 임종까지’ 2030년까지 노인 98만 명 통합돌봄 지원",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNWW9qRHJJalNBWUl2X2RZLXNtaXZFeWFUZ2JKbndsZDJUY2FVaVNrRmJUWG5pT1RFYm1fTE9iSDdWNF8yTWU2TmY4ZnlhM004VUpVLVpkOWtvQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TTTNhREZmUHpUbEd5YTR6RFFqQVMzcjV1VzNvVG1ZeDU2V0k1eUtoTDB0Yi16YzZfdUNqUXFaWFpsMDFmUUUwZ05IUDFaMkpfWWhLTEZxOURQQQ?oc=5"
         }
       ]
     },
@@ -353,7 +353,7 @@
     },
     {
       "id": 15,
-      "keyword": "트럼프, 시진핑이 대만 치",
+      "keyword": "쿠바 공습에 민주 \"불법 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbkRQR09CT0JqZ2oydUJXN0dOTUlpY2U2ZkFTOUNNWFNpRlNfVy1KV1NwbDN4M01oNWJmYTF6Z3NWdlVaTmFMWWtqakEwOGdvamlMR09uQW8zdGhPSDVvNXoxekJiMloteDBEcG1PYUYwRkJFOEhyUUxPMFp5Y3NwU1pCNjZ1SlB1WVJ5TlNQWThSYUkzSVBLZkM1V083dw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVV9sdER5ZHVpeFZxc0RTdFR5ZmY2U2o3WUZJT2k0M3lTRGthUEFReGkydWdwNXM0MkhMTkZDc2F0WVZQbnVRUnlQR3ltYmZMYzhubzZjQWk5V2h5SW0yUGJGbUV2RVVSNnpzbXV6b1M2alhWU3dLYVVGd1NiZ2ZrVTg1QTnSAYcBQVVfeXFMT3N4UFZ1djhRVzY5YkN1RmlZV215b0padTFqNEFuUndqdl82QW5ocW00MlVicVNXLW1PLWZwZ0NCZk5iNlRHOUtJeEtUdkFFVFVVYjlEYkd6Wmhwd3ZxY3BYbWtGY3hXcTI4QTktWW8ybUlIakt4aklCQnRhUVpJTFBQN3BMYm1r?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "트럼프, 시진핑이 대만 치고 푸틴이 EU 때려도 할 말 없어졌다",
+          "title": "쿠바 공습에 민주 \"불법 무력 사용\", 공화 \"안보상 필수\"",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbkRQR09CT0JqZ2oydUJXN0dOTUlpY2U2ZkFTOUNNWFNpRlNfVy1KV1NwbDN4M01oNWJmYTF6Z3NWdlVaTmFMWWtqakEwOGdvamlMR09uQW8zdGhPSDVvNXoxekJiMloteDBEcG1PYUYwRkJFOEhyUUxPMFp5Y3NwU1pCNjZ1SlB1WVJ5TlNQWThSYUkzSVBLZkM1V083dw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVV9sdER5ZHVpeFZxc0RTdFR5ZmY2U2o3WUZJT2k0M3lTRGthUEFReGkydWdwNXM0MkhMTkZDc2F0WVZQbnVRUnlQR3ltYmZMYzhubzZjQWk5V2h5SW0yUGJGbUV2RVVSNnpzbXV6b1M2alhWU3dLYVVGd1NiZ2ZrVTg1QTnSAYcBQVVfeXFMT3N4UFZ1djhRVzY5YkN1RmlZV215b0padTFqNEFuUndqdl82QW5ocW00MlVicVNXLW1PLWZwZ0NCZk5iNlRHOUtJeEtUdkFFVFVVYjlEYkd6Wmhwd3ZxY3BYbWtGY3hXcTI4QTktWW8ybUlIakt4aklCQnRhUVpJTFBQN3BMYm1r?oc=5"
         }
       ]
     }
