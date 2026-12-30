@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-30 19:52:22",
+  "updated_at": "2026-12-30 20:30:50",
   "trends": [
     {
       "id": 1,
-      "keyword": "맨유 대 선덜랜드",
+      "keyword": "쿠팡플레이",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%A7%A8%EC%9C%A0%20%EB%8C%80%20%EC%84%A0%EB%8D%9C%EB%9E%9C%EB%93%9C"
+          "url": "https://www.google.com/search?q=%EC%BF%A0%ED%8C%A1%ED%94%8C%EB%A0%88%EC%9D%B4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "맨유 대 선덜랜드",
+          "title": "쿠팡플레이",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%A7%A8%EC%9C%A0%20%EB%8C%80%20%EC%84%A0%EB%8D%9C%EB%9E%9C%EB%93%9C"
+          "url": "https://www.google.com/search?q=%EC%BF%A0%ED%8C%A1%ED%94%8C%EB%A0%88%EC%9D%B4"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "의료",
+      "keyword": "주진우",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%9D%98%EB%A3%8C"
+          "url": "https://www.google.com/search?q=%EC%A3%BC%EC%A7%84%EC%9A%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "의료",
+          "title": "주진우",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%9D%98%EB%A3%8C"
+          "url": "https://www.google.com/search?q=%EC%A3%BC%EC%A7%84%EC%9A%B0"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "new year's eve",
+      "keyword": "풀럼 대 아스널",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=new%20year%27s%20eve"
+          "url": "https://www.google.com/search?q=%ED%92%80%EB%9F%BC%20%EB%8C%80%20%EC%95%84%EC%8A%A4%EB%84%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "new year's eve",
+          "title": "풀럼 대 아스널",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=new%20year%27s%20eve"
+          "url": "https://www.google.com/search?q=%ED%92%80%EB%9F%BC%20%EB%8C%80%20%EC%95%84%EC%8A%A4%EB%84%90"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "새해 전야",
+      "keyword": "맨유 대 선덜랜드",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%83%88%ED%95%B4%20%EC%A0%84%EC%95%BC"
+          "url": "https://www.google.com/search?q=%EB%A7%A8%EC%9C%A0%20%EB%8C%80%20%EC%84%A0%EB%8D%9C%EB%9E%9C%EB%93%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "새해 전야",
+          "title": "맨유 대 선덜랜드",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%83%88%ED%95%B4%20%EC%A0%84%EC%95%BC"
+          "url": "https://www.google.com/search?q=%EB%A7%A8%EC%9C%A0%20%EB%8C%80%20%EC%84%A0%EB%8D%9C%EB%9E%9C%EB%93%9C"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "사찰",
+      "keyword": "의료",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%82%AC%EC%B0%B0"
+          "url": "https://www.google.com/search?q=%EC%9D%98%EB%A3%8C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "사찰",
+          "title": "의료",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%82%AC%EC%B0%B0"
+          "url": "https://www.google.com/search?q=%EC%9D%98%EB%A3%8C"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "올리브영",
+      "keyword": "new year's eve",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81"
+          "url": "https://www.google.com/search?q=new%20year%27s%20eve"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "올리브영",
+          "title": "new year's eve",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81"
+          "url": "https://www.google.com/search?q=new%20year%27s%20eve"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "공소청",
+      "keyword": "새해 전야",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B3%B5%EC%86%8C%EC%B2%AD"
+          "url": "https://www.google.com/search?q=%EC%83%88%ED%95%B4%20%EC%A0%84%EC%95%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "공소청",
+          "title": "새해 전야",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B3%B5%EC%86%8C%EC%B2%AD"
+          "url": "https://www.google.com/search?q=%EC%83%88%ED%95%B4%20%EC%A0%84%EC%95%BC"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "시그널",
+      "keyword": "사찰",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%8B%9C%EA%B7%B8%EB%84%90"
+          "url": "https://www.google.com/search?q=%EC%82%AC%EC%B0%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "시그널",
+          "title": "사찰",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%8B%9C%EA%B7%B8%EB%84%90"
+          "url": "https://www.google.com/search?q=%EC%82%AC%EC%B0%B0"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "문상민",
+      "keyword": "올리브영",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%AC%B8%EC%83%81%EB%AF%BC"
+          "url": "https://www.google.com/search?q=%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "문상민",
+          "title": "올리브영",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%AC%B8%EC%83%81%EB%AF%BC"
+          "url": "https://www.google.com/search?q=%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "한양증권",
+      "keyword": "공소청",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EC%96%91%EC%A6%9D%EA%B6%8C"
+          "url": "https://www.google.com/search?q=%EA%B3%B5%EC%86%8C%EC%B2%AD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "한양증권",
+          "title": "공소청",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EC%96%91%EC%A6%9D%EA%B6%8C"
+          "url": "https://www.google.com/search?q=%EA%B3%B5%EC%86%8C%EC%B2%AD"
         }
       ]
     },
@@ -345,7 +345,7 @@
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "김민석 “웃고 넘어가는건 연말까지”…‘징계기각’ 반발 친청계에 경고",
+          "title": "김민석 “웃고 넘어가는건 연말까지…탄핵당론 위배엔 적정조치”",
           "meta": "네이버·뉴스 4위",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YVlhRZlVaa2dHMHlXb2FUeVZQVUN6LUk3OVNzdmd6UndlOG5MbUo4OERqQmJNd2FLQjlvNV96X3RDY2wtYmhPU05seVh1TTRrMkVXUllSd3V0VEduMWVXdFYwdGxTVTE5VlFNNGR3YXFCSzdydzhB0gFmQVVfeXFMT3M3SXJSMkFwRXd1M1pRSlNBX01Fdl9BVmlNemdWalNnMm0tbGkzVDhoazhBSzdEa2VlcWlsVkU3c2d5QWhib3hKNlQzU2tYbExuTHgzdDJ3MEhrWnBtQjRmZ01qUDdB?oc=5"
         }
