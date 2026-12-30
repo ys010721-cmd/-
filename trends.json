@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-30 22:28:25",
+  "updated_at": "2026-12-30 23:04:06",
   "trends": [
     {
       "id": 1,
-      "keyword": "박병 은",
+      "keyword": "날씨",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%B0%95%EB%B3%91%20%EC%9D%80"
+          "url": "https://www.google.com/search?q=%EB%82%A0%EC%94%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "박병 은",
+          "title": "날씨",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%B0%95%EB%B3%91%20%EC%9D%80"
+          "url": "https://www.google.com/search?q=%EB%82%A0%EC%94%A8"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "퇴직",
+      "keyword": "부산 도시철도",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%ED%87%B4%EC%A7%81"
+          "url": "https://www.google.com/search?q=%EB%B6%80%EC%82%B0%20%EB%8F%84%EC%8B%9C%EC%B2%A0%EB%8F%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "퇴직",
+          "title": "부산 도시철도",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%ED%87%B4%EC%A7%81"
+          "url": "https://www.google.com/search?q=%EB%B6%80%EC%82%B0%20%EB%8F%84%EC%8B%9C%EC%B2%A0%EB%8F%84"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "구축함",
+      "keyword": "2027년",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EA%B5%AC%EC%B6%95%ED%95%A8"
+          "url": "https://www.google.com/search?q=2027%EB%85%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "구축함",
+          "title": "2027년",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EA%B5%AC%EC%B6%95%ED%95%A8"
+          "url": "https://www.google.com/search?q=2027%EB%85%84"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "한국지엠",
+      "keyword": "나는 solo",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EC%A7%80%EC%97%A0"
+          "url": "https://www.google.com/search?q=%EB%82%98%EB%8A%94%20solo"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "한국지엠",
+          "title": "나는 solo",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EC%A7%80%EC%97%A0"
+          "url": "https://www.google.com/search?q=%EB%82%98%EB%8A%94%20solo"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "유튜버",
+      "keyword": "weather",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%9C%A0%ED%8A%9C%EB%B2%84"
+          "url": "https://www.google.com/search?q=weather"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "유튜버",
+          "title": "weather",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%9C%A0%ED%8A%9C%EB%B2%84"
+          "url": "https://www.google.com/search?q=weather"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "แอสตันวิลลา พบ",
+      "keyword": "맥도날드",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%E0%B9%81%E0%B8%AD%E0%B8%AA%E0%B8%95%E0%B8%B1%E0%B8%99%E0%B8%A7%E0%B8%B4%E0%B8%A5%E0%B8%A5%E0%B8%B2%20%E0%B8%9E%E0%B8%9A%20%E0%B8%A5%E0%B8%B4%E0%B9%80%E0%B8%A7%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%9E%E0%B8%B9%E0%B8%A5"
+          "url": "https://www.google.com/search?q=%EB%A7%A5%EB%8F%84%EB%82%A0%EB%93%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "แอสตันวิลลา พบ ลิเวอร์พูล",
+          "title": "맥도날드",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%E0%B9%81%E0%B8%AD%E0%B8%AA%E0%B8%95%E0%B8%B1%E0%B8%99%E0%B8%A7%E0%B8%B4%E0%B8%A5%E0%B8%A5%E0%B8%B2%20%E0%B8%9E%E0%B8%9A%20%E0%B8%A5%E0%B8%B4%E0%B9%80%E0%B8%A7%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%9E%E0%B8%B9%E0%B8%A5"
+          "url": "https://www.google.com/search?q=%EB%A7%A5%EB%8F%84%EB%82%A0%EB%93%9C"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "aston villa vs",
+      "keyword": "สภาพอากาศ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=aston%20villa%20vs%20liverpool"
+          "url": "https://www.google.com/search?q=%E0%B8%AA%E0%B8%A0%E0%B8%B2%E0%B8%9E%E0%B8%AD%E0%B8%B2%E0%B8%81%E0%B8%B2%E0%B8%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "aston villa vs liverpool",
+          "title": "สภาพอากาศ",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=aston%20villa%20vs%20liverpool"
+          "url": "https://www.google.com/search?q=%E0%B8%AA%E0%B8%A0%E0%B8%B2%E0%B8%9E%E0%B8%AD%E0%B8%B2%E0%B8%81%E0%B8%B2%E0%B8%A8"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "권희동",
+      "keyword": "평촌신도시",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EA%B6%8C%ED%9D%AC%EB%8F%99"
+          "url": "https://www.google.com/search?q=%ED%8F%89%EC%B4%8C%EC%8B%A0%EB%8F%84%EC%8B%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "권희동",
+          "title": "평촌신도시",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EA%B6%8C%ED%9D%AC%EB%8F%99"
+          "url": "https://www.google.com/search?q=%ED%8F%89%EC%B4%8C%EC%8B%A0%EB%8F%84%EC%8B%9C"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "삼전 닉스",
+      "keyword": "ob-havo",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%82%BC%EC%A0%84%20%EB%8B%89%EC%8A%A4"
+          "url": "https://www.google.com/search?q=ob-havo"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "삼전 닉스",
+          "title": "ob-havo",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%82%BC%EC%A0%84%20%EB%8B%89%EC%8A%A4"
+          "url": "https://www.google.com/search?q=ob-havo"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "문화일보",
+      "keyword": "알렉스 바에나",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%AC%B8%ED%99%94%EC%9D%BC%EB%B3%B4"
+          "url": "https://www.google.com/search?q=%EC%95%8C%EB%A0%89%EC%8A%A4%20%EB%B0%94%EC%97%90%EB%82%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "문화일보",
+          "title": "알렉스 바에나",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%AC%B8%ED%99%94%EC%9D%BC%EB%B3%B4"
+          "url": "https://www.google.com/search?q=%EC%95%8C%EB%A0%89%EC%8A%A4%20%EB%B0%94%EC%97%90%EB%82%98"
         }
       ]
     },
@@ -353,7 +353,7 @@
     },
     {
       "id": 15,
-      "keyword": "\"김정은, 트럼프와 대화 ",
+      "keyword": "트럼프·푸틴 통화 “1월 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMNG5KMTZXZWF4TWNuWTlFMkd1ZW5tdHhic05Lak14QmpGblhmanZ6amRWSlN4T1VmZEtSY3RFVGVyVklSMzNsOC1XVWhOQ09oYmRMZVNiU1RwU1pxMWsyRmYtVklXa0hMMVNEdVhzUVN6VGNMenfSAXZBVV95cUxPVy1UMm50X3Z5RGhfUE1aU00xT21GY05fZTlGaUhVNWx2djNhVGtraDd6R01Wbmx1UTJhV0FpVUpqV0pfRU5tZ1laLTRCYVJEQVNpWEhOR3NITzdVbklyX1YxZEIybXc4TmVnS0Z5b3ZmUXhOTlhB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Mb1FwQk9SclBXUExQaVUyNV9iNFo1Mk5qNmxtUXFFRFFFbkFQQkczMl9FSzRySmxMOXAyd3hhMGdvY2FWQjhGZ2VoNWlsNzVrTXN2eXUzd0lnZ9IBX0FVX3lxTE5wc2dKdmN6VWtIcU9VanJMZTMxWVRHejgwQkhaZ3JHOEZPYmNpWTVjYmhuLXFFbklIZzR1V0Q5QVYwa1JqMEQ3bDRQWDlmRnIyT2NFTFJNcVRyQVhrYlZr?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "\"김정은, 트럼프와 대화 여지‥미 쿠바 공격에 핵보유 의지 강화\"",
+          "title": "트럼프·푸틴 통화 “1월 아부다비서 우크라 평화협상 재개”···포로 교환도 합의",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMNG5KMTZXZWF4TWNuWTlFMkd1ZW5tdHhic05Lak14QmpGblhmanZ6amRWSlN4T1VmZEtSY3RFVGVyVklSMzNsOC1XVWhOQ09oYmRMZVNiU1RwU1pxMWsyRmYtVklXa0hMMVNEdVhzUVN6VGNMenfSAXZBVV95cUxPVy1UMm50X3Z5RGhfUE1aU00xT21GY05fZTlGaUhVNWx2djNhVGtraDd6R01Wbmx1UTJhV0FpVUpqV0pfRU5tZ1laLTRCYVJEQVNpWEhOR3NITzdVbklyX1YxZEIybXc4TmVnS0Z5b3ZmUXhOTlhB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Mb1FwQk9SclBXUExQaVUyNV9iNFo1Mk5qNmxtUXFFRFFFbkFQQkczMl9FSzRySmxMOXAyd3hhMGdvY2FWQjhGZ2VoNWlsNzVrTXN2eXUzd0lnZ9IBX0FVX3lxTE5wc2dKdmN6VWtIcU9VanJMZTMxWVRHejgwQkhaZ3JHOEZPYmNpWTVjYmhuLXFFbklIZzR1V0Q5QVYwa1JqMEQ3bDRQWDlmRnIyT2NFTFJNcVRyQVhrYlZr?oc=5"
         }
       ]
     }
