@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 17:37:23",
+  "updated_at": "2026-12-30 18:15:32",
   "trends": [
     {
       "id": 1,
@@ -253,126 +253,126 @@
     },
     {
       "id": 11,
-      "keyword": "ê¼¬ë¤ 1825",
+      "keyword": "대법원장만 ‘계엄 위헌’ ",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "x": 67
+        "naver": 67
       },
       "badges": [
         {
-          "site": "x",
-          "label": "X 트렌드 1위",
-          "url": "https://x.com/search?q=%C3%AA%C2%BC%C2%AC%C3%AB%C2%93%C2%A4%201825"
+          "site": "naver",
+          "label": "네이버·뉴스 1위",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE55QVp4MHBJTm1xNjRNMVowVF9nQ09KUGVjYm9CZDZWZEl2NmJEMjZodXpLdzlrNUhuUTJNWTh1Yzh1RkRHREl5ZHhKWldPbHVUcGxsa0JfVU12R29QLWxrUXBWbFFyRlQ2cV9HMm5lOEFEdw?oc=5"
         }
       ],
       "posts": [
         {
-          "site": "x",
-          "board": "X 트렌드 1위",
-          "title": "ê¼¬ë¤ 1825",
-          "meta": "X 트렌드 1위",
-          "url": "https://x.com/search?q=%C3%AA%C2%BC%C2%AC%C3%AB%C2%93%C2%A4%201825"
+          "site": "naver",
+          "board": "네이버·뉴스 1위",
+          "title": "대법원장만 ‘계엄 위헌’ 공표 의무?…이 대통령 사건 같은 신속심리 전례 있나?",
+          "meta": "네이버·뉴스 1위",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE55QVp4MHBJTm1xNjRNMVowVF9nQ09KUGVjYm9CZDZWZEl2NmJEMjZodXpLdzlrNUhuUTJNWTh1Yzh1RkRHREl5ZHhKWldPbHVUcGxsa0JfVU12R29QLWxrUXBWbFFyRlQ2cV9HMm5lOEFEdw?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "#ì¸ìì_êµ¬",
+      "keyword": "쿠바 공습 하루 뒤…트럼프",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "x": 64
+        "naver": 64
       },
       "badges": [
         {
-          "site": "x",
-          "label": "X 트렌드 2위",
-          "url": "https://x.com/search?q=%23%C3%AC%C2%84%C2%B8%C3%AC%C2%83%C2%81%C3%AC%C2%9D%C2%84_%C3%AA%C2%B5%C2%AC%C3%AD%C2%95%C2%A0_%C3%AA%C2%B3%C2%A0%C3%AC%C2%96%C2%91%C3%AC%C2%9D%C2%B4%C3%AC%C2%9D%C2%98_%C3%AC%C2%95%C2%88%C3%AC%C2%83%C2%9D%C3%AC%C2%9D%C2%BC"
+          "site": "naver",
+          "label": "네이버·뉴스 2위",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wYVBZdldzTDQzU0RrenJpYndhU0JvdThZSDF1dWRjV0hrbGl1N3BiME1nX2dEV3NEc2pMWjVEd1JPV0RrY3hid3pGY3E4M3pfYU94QmtUR1dHdw?oc=5"
         }
       ],
       "posts": [
         {
-          "site": "x",
-          "board": "X 트렌드 2위",
-          "title": "#ì¸ìì_êµ¬í _ê³ ìì´ì_ììì¼",
-          "meta": "X 트렌드 2위",
-          "url": "https://x.com/search?q=%23%C3%AC%C2%84%C2%B8%C3%AC%C2%83%C2%81%C3%AC%C2%9D%C2%84_%C3%AA%C2%B5%C2%AC%C3%AD%C2%95%C2%A0_%C3%AA%C2%B3%C2%A0%C3%AC%C2%96%C2%91%C3%AC%C2%9D%C2%B4%C3%AC%C2%9D%C2%98_%C3%AC%C2%95%C2%88%C3%AC%C2%83%C2%9D%C3%AC%C2%9D%C2%BC"
+          "site": "naver",
+          "board": "네이버·뉴스 2위",
+          "title": "쿠바 공습 하루 뒤…트럼프 \"서반구서 공산주의 몰아낼 것\"",
+          "meta": "네이버·뉴스 2위",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wYVBZdldzTDQzU0RrenJpYndhU0JvdThZSDF1dWRjV0hrbGl1N3BiME1nX2dEV3NEc2pMWjVEd1JPV0RrY3hid3pGY3E4M3pfYU94QmtUR1dHdw?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "#HAPPY_GOSEGU_",
+      "keyword": "방미통위, 윤석열 정부 Y",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "x": 61
+        "naver": 61
       },
       "badges": [
         {
-          "site": "x",
-          "label": "X 트렌드 3위",
-          "url": "https://x.com/search?q=%23HAPPY_GOSEGU_DAY"
+          "site": "naver",
+          "label": "네이버·뉴스 3위",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZV9IZlNNaDBmVzJ0M1NDUDJRclQ0MGV2cnZMVEd6SVZ2anQ4YWtKSTZGTjFLeUtLX294V0ZUdWpQTGFjYkJPamxYTVhWNld3N01GZUZFdGJJLUEzTm9TbnlFSkJrZkk2YkQzc3d3RVhwMHZETEhTSFdobGlRWmtUN3lJMmM5NTNxVUhwNjBhdw?oc=5"
         }
       ],
       "posts": [
         {
-          "site": "x",
-          "board": "X 트렌드 3위",
-          "title": "#HAPPY_GOSEGU_DAY",
-          "meta": "X 트렌드 3위",
-          "url": "https://x.com/search?q=%23HAPPY_GOSEGU_DAY"
+          "site": "naver",
+          "board": "네이버·뉴스 3위",
+          "title": "방미통위, 윤석열 정부 YTN 민영화 의결 직권취소",
+          "meta": "네이버·뉴스 3위",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZV9IZlNNaDBmVzJ0M1NDUDJRclQ0MGV2cnZMVEd6SVZ2anQ4YWtKSTZGTjFLeUtLX294V0ZUdWpQTGFjYkJPamxYTVhWNld3N01GZUZFdGJJLUEzTm9TbnlFSkJrZkk2YkQzc3d3RVhwMHZETEhTSFdobGlRWmtUN3lJMmM5NTNxVUhwNjBhdw?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "ì§ìì§ ëì",
+      "keyword": "김민석 “웃고 넘어가는건 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "x": 58
+        "naver": 58
       },
       "badges": [
         {
-          "site": "x",
-          "label": "X 트렌드 4위",
-          "url": "https://x.com/search?q=%C3%AC%C2%A7%C2%80%C3%AC%C2%84%C2%9D%C3%AC%C2%A7%C2%84%20%C3%AB%C2%8C%C2%80%C3%AC%C2%83%C2%81"
+          "site": "naver",
+          "label": "네이버·뉴스 4위",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YVlhRZlVaa2dHMHlXb2FUeVZQVUN6LUk3OVNzdmd6UndlOG5MbUo4OERqQmJNd2FLQjlvNV96X3RDY2wtYmhPU05seVh1TTRrMkVXUllSd3V0VEduMWVXdFYwdGxTVTE5VlFNNGR3YXFCSzdydzhB0gFmQVVfeXFMT3M3SXJSMkFwRXd1M1pRSlNBX01Fdl9BVmlNemdWalNnMm0tbGkzVDhoazhBSzdEa2VlcWlsVkU3c2d5QWhib3hKNlQzU2tYbExuTHgzdDJ3MEhrWnBtQjRmZ01qUDdB?oc=5"
         }
       ],
       "posts": [
         {
-          "site": "x",
-          "board": "X 트렌드 4위",
-          "title": "ì§ìì§ ëì",
-          "meta": "X 트렌드 4위",
-          "url": "https://x.com/search?q=%C3%AC%C2%A7%C2%80%C3%AC%C2%84%C2%9D%C3%AC%C2%A7%C2%84%20%C3%AB%C2%8C%C2%80%C3%AC%C2%83%C2%81"
+          "site": "naver",
+          "board": "네이버·뉴스 4위",
+          "title": "김민석 “웃고 넘어가는건 연말까지”…‘징계기각’ 반발 친청계에 경고",
+          "meta": "네이버·뉴스 4위",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YVlhRZlVaa2dHMHlXb2FUeVZQVUN6LUk3OVNzdmd6UndlOG5MbUo4OERqQmJNd2FLQjlvNV96X3RDY2wtYmhPU05seVh1TTRrMkVXUllSd3V0VEduMWVXdFYwdGxTVTE5VlFNNGR3YXFCSzdydzhB0gFmQVVfeXFMT3M3SXJSMkFwRXd1M1pRSlNBX01Fdl9BVmlNemdWalNnMm0tbGkzVDhoazhBSzdEa2VlcWlsVkU3c2d5QWhib3hKNlQzU2tYbExuTHgzdDJ3MEhrWnBtQjRmZ01qUDdB?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "ìí´ì²«ê³¡",
+      "keyword": "윤석열과 대립 후 좌천됐던",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "x": 55
+        "naver": 55
       },
       "badges": [
         {
-          "site": "x",
-          "label": "X 트렌드 5위",
-          "url": "https://x.com/search?q=%C3%AC%C2%83%C2%88%C3%AD%C2%95%C2%B4%C3%AC%C2%B2%C2%AB%C3%AA%C2%B3%C2%A1"
+          "site": "naver",
+          "label": "네이버·뉴스 5위",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBydmJnX25KTnJudmR2d2V0MmhjbW4xZnJ0WFduYVJmTWxOWGNhbUZwNVBKczV6STgzZkhXLUoyZkFXX1dKc0NDdUtZQmVxdEp4bC1yQ2dJYVREUdIBX0FVX3lxTE1LRTJJU2E3M01CajV6d1RtZTlGc2hodU9yNUJYY1hybjBxaVI5dE9DVE9sTUJGUUlaaElRN19lZUpjWF9ObTNjZXJfS3R0SHB1dnZ4aTBtb0dqN2IxMTAw?oc=5"
         }
       ],
       "posts": [
         {
-          "site": "x",
-          "board": "X 트렌드 5위",
-          "title": "ìí´ì²«ê³¡",
-          "meta": "X 트렌드 5위",
-          "url": "https://x.com/search?q=%C3%AC%C2%83%C2%88%C3%AD%C2%95%C2%B4%C3%AC%C2%B2%C2%AB%C3%AA%C2%B3%C2%A1"
+          "site": "naver",
+          "board": "네이버·뉴스 5위",
+          "title": "윤석열과 대립 후 좌천됐던 이정현, 검찰총장 후보로···“이 대통령 사건 공소취소 추진 본격화” 관측도",
+          "meta": "네이버·뉴스 5위",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBydmJnX25KTnJudmR2d2V0MmhjbW4xZnJ0WFduYVJmTWxOWGNhbUZwNVBKczV6STgzZkhXLUoyZkFXX1dKc0NDdUtZQmVxdEp4bC1yQ2dJYVREUdIBX0FVX3lxTE1LRTJJU2E3M01CajV6d1RtZTlGc2hodU9yNUJYY1hybjBxaVI5dE9DVE9sTUJGUUlaaElRN19lZUpjWF9ObTNjZXJfS3R0SHB1dnZ4aTBtb0dqN2IxMTAw?oc=5"
         }
       ]
     }
