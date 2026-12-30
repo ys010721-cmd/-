@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-30 19:05:55",
+  "updated_at": "2026-12-30 19:52:22",
   "trends": [
     {
       "id": 1,
-      "keyword": "의료",
+      "keyword": "맨유 대 선덜랜드",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%9D%98%EB%A3%8C"
+          "url": "https://www.google.com/search?q=%EB%A7%A8%EC%9C%A0%20%EB%8C%80%20%EC%84%A0%EB%8D%9C%EB%9E%9C%EB%93%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "의료",
+          "title": "맨유 대 선덜랜드",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%9D%98%EB%A3%8C"
+          "url": "https://www.google.com/search?q=%EB%A7%A8%EC%9C%A0%20%EB%8C%80%20%EC%84%A0%EB%8D%9C%EB%9E%9C%EB%93%9C"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "new year's eve",
+      "keyword": "의료",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=new%20year%27s%20eve"
+          "url": "https://www.google.com/search?q=%EC%9D%98%EB%A3%8C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "new year's eve",
+          "title": "의료",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=new%20year%27s%20eve"
+          "url": "https://www.google.com/search?q=%EC%9D%98%EB%A3%8C"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "새해 전야",
+      "keyword": "new year's eve",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%83%88%ED%95%B4%20%EC%A0%84%EC%95%BC"
+          "url": "https://www.google.com/search?q=new%20year%27s%20eve"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "새해 전야",
+          "title": "new year's eve",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%83%88%ED%95%B4%20%EC%A0%84%EC%95%BC"
+          "url": "https://www.google.com/search?q=new%20year%27s%20eve"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "사찰",
+      "keyword": "새해 전야",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%82%AC%EC%B0%B0"
+          "url": "https://www.google.com/search?q=%EC%83%88%ED%95%B4%20%EC%A0%84%EC%95%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "사찰",
+          "title": "새해 전야",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%82%AC%EC%B0%B0"
+          "url": "https://www.google.com/search?q=%EC%83%88%ED%95%B4%20%EC%A0%84%EC%95%BC"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "올리브영",
+      "keyword": "사찰",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81"
+          "url": "https://www.google.com/search?q=%EC%82%AC%EC%B0%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "올리브영",
+          "title": "사찰",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81"
+          "url": "https://www.google.com/search?q=%EC%82%AC%EC%B0%B0"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "시그널",
+      "keyword": "올리브영",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%8B%9C%EA%B7%B8%EB%84%90"
+          "url": "https://www.google.com/search?q=%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "시그널",
+          "title": "올리브영",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%8B%9C%EA%B7%B8%EB%84%90"
+          "url": "https://www.google.com/search?q=%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "한양증권",
+      "keyword": "공소청",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EC%96%91%EC%A6%9D%EA%B6%8C"
+          "url": "https://www.google.com/search?q=%EA%B3%B5%EC%86%8C%EC%B2%AD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "한양증권",
+          "title": "공소청",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EC%96%91%EC%A6%9D%EA%B6%8C"
+          "url": "https://www.google.com/search?q=%EA%B3%B5%EC%86%8C%EC%B2%AD"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "고독사",
+      "keyword": "시그널",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EA%B3%A0%EB%8F%85%EC%82%AC"
+          "url": "https://www.google.com/search?q=%EC%8B%9C%EA%B7%B8%EB%84%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "고독사",
+          "title": "시그널",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EA%B3%A0%EB%8F%85%EC%82%AC"
+          "url": "https://www.google.com/search?q=%EC%8B%9C%EA%B7%B8%EB%84%90"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "lck",
+      "keyword": "문상민",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=lck"
+          "url": "https://www.google.com/search?q=%EB%AC%B8%EC%83%81%EB%AF%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "lck",
+          "title": "문상민",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=lck"
+          "url": "https://www.google.com/search?q=%EB%AC%B8%EC%83%81%EB%AF%BC"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "비상식량",
+      "keyword": "한양증권",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%B9%84%EC%83%81%EC%8B%9D%EB%9F%89"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EC%96%91%EC%A6%9D%EA%B6%8C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "비상식량",
+          "title": "한양증권",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%B9%84%EC%83%81%EC%8B%9D%EB%9F%89"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EC%96%91%EC%A6%9D%EA%B6%8C"
         }
       ]
     },
@@ -278,7 +278,7 @@
     },
     {
       "id": 12,
-      "keyword": "방미통위, 윤석열 정부 Y",
+      "keyword": "[인터뷰] “쿠바인들, 내",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZV9IZlNNaDBmVzJ0M1NDUDJRclQ0MGV2cnZMVEd6SVZ2anQ4YWtKSTZGTjFLeUtLX294V0ZUdWpQTGFjYkJPamxYTVhWNld3N01GZUZFdGJJLUEzTm9TbnlFSkJrZkk2YkQzc3d3RVhwMHZETEhTSFdobGlRWmtUN3lJMmM5NTNxVUhwNjBhdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1OV0RaRG9ZUXBndFloU0toT0FNQi1HTlphaTZLUndKVlVVS2IxRE9PWTU0Rkl3eFg4OVNLYWxzTWl3djNpeERBY1NTYW94dGloNFVsVTRtUGhMZnc4MWFDc1NmTnZGbGdXUmNDT2JqYw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "방미통위, 윤석열 정부 YTN 민영화 의결 직권취소",
+          "title": "[인터뷰] “쿠바인들, 내부 변화 절망에 ‘외부의 힘’ 기대…소총 든 경찰은 시민 위협”",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZV9IZlNNaDBmVzJ0M1NDUDJRclQ0MGV2cnZMVEd6SVZ2anQ4YWtKSTZGTjFLeUtLX294V0ZUdWpQTGFjYkJPamxYTVhWNld3N01GZUZFdGJJLUEzTm9TbnlFSkJrZkk2YkQzc3d3RVhwMHZETEhTSFdobGlRWmtUN3lJMmM5NTNxVUhwNjBhdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1OV0RaRG9ZUXBndFloU0toT0FNQi1HTlphaTZLUndKVlVVS2IxRE9PWTU0Rkl3eFg4OVNLYWxzTWl3djNpeERBY1NTYW94dGloNFVsVTRtUGhMZnc4MWFDc1NmTnZGbGdXUmNDT2JqYw?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "김민석 “웃고 넘어가는건 ",
+      "keyword": "방미통위, 윤석열 정부 Y",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YVlhRZlVaa2dHMHlXb2FUeVZQVUN6LUk3OVNzdmd6UndlOG5MbUo4OERqQmJNd2FLQjlvNV96X3RDY2wtYmhPU05seVh1TTRrMkVXUllSd3V0VEduMWVXdFYwdGxTVTE5VlFNNGR3YXFCSzdydzhB0gFmQVVfeXFMT3M3SXJSMkFwRXd1M1pRSlNBX01Fdl9BVmlNemdWalNnMm0tbGkzVDhoazhBSzdEa2VlcWlsVkU3c2d5QWhib3hKNlQzU2tYbExuTHgzdDJ3MEhrWnBtQjRmZ01qUDdB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZV9IZlNNaDBmVzJ0M1NDUDJRclQ0MGV2cnZMVEd6SVZ2anQ4YWtKSTZGTjFLeUtLX294V0ZUdWpQTGFjYkJPamxYTVhWNld3N01GZUZFdGJJLUEzTm9TbnlFSkJrZkk2YkQzc3d3RVhwMHZETEhTSFdobGlRWmtUN3lJMmM5NTNxVUhwNjBhdw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "김민석 “웃고 넘어가는건 연말까지”…‘징계기각’ 반발 친청계에 경고",
+          "title": "방미통위, 윤석열 정부 YTN 민영화 의결 직권취소",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YVlhRZlVaa2dHMHlXb2FUeVZQVUN6LUk3OVNzdmd6UndlOG5MbUo4OERqQmJNd2FLQjlvNV96X3RDY2wtYmhPU05seVh1TTRrMkVXUllSd3V0VEduMWVXdFYwdGxTVTE5VlFNNGR3YXFCSzdydzhB0gFmQVVfeXFMT3M3SXJSMkFwRXd1M1pRSlNBX01Fdl9BVmlNemdWalNnMm0tbGkzVDhoazhBSzdEa2VlcWlsVkU3c2d5QWhib3hKNlQzU2tYbExuTHgzdDJ3MEhrWnBtQjRmZ01qUDdB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZV9IZlNNaDBmVzJ0M1NDUDJRclQ0MGV2cnZMVEd6SVZ2anQ4YWtKSTZGTjFLeUtLX294V0ZUdWpQTGFjYkJPamxYTVhWNld3N01GZUZFdGJJLUEzTm9TbnlFSkJrZkk2YkQzc3d3RVhwMHZETEhTSFdobGlRWmtUN3lJMmM5NTNxVUhwNjBhdw?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "쿠바 대통령 \"미 제국 앞",
+      "keyword": "김민석 “웃고 넘어가는건 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzTVVpZmF0M0toaHN5SGxCZVVPMm9DLXdibVJsclJYLUJGMFpwRlhZeVpZZ1FnTUdvcHQ2aThhSjNreTdkdTVuOVpjbWctWWJMY0txOE9wTHRIM2EyUm1yX0d4VDBXbkk?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YVlhRZlVaa2dHMHlXb2FUeVZQVUN6LUk3OVNzdmd6UndlOG5MbUo4OERqQmJNd2FLQjlvNV96X3RDY2wtYmhPU05seVh1TTRrMkVXUllSd3V0VEduMWVXdFYwdGxTVTE5VlFNNGR3YXFCSzdydzhB0gFmQVVfeXFMT3M3SXJSMkFwRXd1M1pRSlNBX01Fdl9BVmlNemdWalNnMm0tbGkzVDhoazhBSzdEa2VlcWlsVkU3c2d5QWhib3hKNlQzU2tYbExuTHgzdDJ3MEhrWnBtQjRmZ01qUDdB?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "쿠바 대통령 \"미 제국 앞에 무릎 꿇지 않겠다\"",
+          "title": "김민석 “웃고 넘어가는건 연말까지”…‘징계기각’ 반발 친청계에 경고",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzTVVpZmF0M0toaHN5SGxCZVVPMm9DLXdibVJsclJYLUJGMFpwRlhZeVpZZ1FnTUdvcHQ2aThhSjNreTdkdTVuOVpjbWctWWJMY0txOE9wTHRIM2EyUm1yX0d4VDBXbkk?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YVlhRZlVaa2dHMHlXb2FUeVZQVUN6LUk3OVNzdmd6UndlOG5MbUo4OERqQmJNd2FLQjlvNV96X3RDY2wtYmhPU05seVh1TTRrMkVXUllSd3V0VEduMWVXdFYwdGxTVTE5VlFNNGR3YXFCSzdydzhB0gFmQVVfeXFMT3M3SXJSMkFwRXd1M1pRSlNBX01Fdl9BVmlNemdWalNnMm0tbGkzVDhoazhBSzdEa2VlcWlsVkU3c2d5QWhib3hKNlQzU2tYbExuTHgzdDJ3MEhrWnBtQjRmZ01qUDdB?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "대구가톨릭대·전주대 등도 ",
+      "keyword": "‘이재명 아들 병역 면제’",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9UUGZpOFdSUmRWcmsxdi13R3MyeGRmbTNqSGFiRnlvTjhwNURPYVg1Ml94YjFSQ25WREoxN2RCeGxsWmNBdF9PdU5iMXNiazZOSk00QXdkTTRtNUJSVzRxTE9zemd4YTQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqZnFhcjlvQUxHbmtoYjlXYzRmU1dYclFLMjVJUzQ2R3hnZHJLUlp4Nk5ZZmp3T2JqUmhXVEphQmUzcE9aUWg3cVpWa282emtnTU9xRkk2cEVQQdIBX0FVX3lxTE03djhBTFlNdmN3TW01R3hPU0plX0Z1YllYdVBjcE1YOTVLV3ZNYWFTN2tVRmhncWEtX0RZZ2wwR0ZJM3VnUUZiWXhrUll5RkRneHNoWVhzTHZNZjB1a09B?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "대구가톨릭대·전주대 등도 ’탄핵 규탄’ 결의…일부는 난항",
+          "title": "‘이재명 아들 병역 면제’ 허위 글 올린 이수정, 경기대서 해임",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9UUGZpOFdSUmRWcmsxdi13R3MyeGRmbTNqSGFiRnlvTjhwNURPYVg1Ml94YjFSQ25WREoxN2RCeGxsWmNBdF9PdU5iMXNiazZOSk00QXdkTTRtNUJSVzRxTE9zemd4YTQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqZnFhcjlvQUxHbmtoYjlXYzRmU1dYclFLMjVJUzQ2R3hnZHJLUlp4Nk5ZZmp3T2JqUmhXVEphQmUzcE9aUWg3cVpWa282emtnTU9xRkk2cEVQQdIBX0FVX3lxTE03djhBTFlNdmN3TW01R3hPU0plX0Z1YllYdVBjcE1YOTVLV3ZNYWFTN2tVRmhncWEtX0RZZ2wwR0ZJM3VnUUZiWXhrUll5RkRneHNoWVhzTHZNZjB1a09B?oc=5"
         }
       ]
     }
