@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-29 23:29:12",
+  "updated_at": "2026-12-30 00:00:31",
   "trends": [
     {
       "id": 1,
-      "keyword": "출연료",
+      "keyword": "이민정",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%B6%9C%EC%97%B0%EB%A3%8C"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EB%AF%BC%EC%A0%95"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "출연료",
+          "title": "이민정",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%B6%9C%EC%97%B0%EB%A3%8C"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EB%AF%BC%EC%A0%95"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "필라델피아 반도체 지수",
+      "keyword": "everton vs man",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%ED%95%84%EB%9D%BC%EB%8D%B8%ED%94%BC%EC%95%84%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%A7%80%EC%88%98"
+          "url": "https://www.google.com/search?q=everton%20vs%20man%20city%20standings"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "필라델피아 반도체 지수",
+          "title": "everton vs man city standings",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%ED%95%84%EB%9D%BC%EB%8D%B8%ED%94%BC%EC%95%84%20%EB%B0%98%EB%8F%84%EC%B2%B4%20%EC%A7%80%EC%88%98"
+          "url": "https://www.google.com/search?q=everton%20vs%20man%20city%20standings"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "원혜영",
+      "keyword": "나스닥 지수",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%9B%90%ED%98%9C%EC%98%81"
+          "url": "https://www.google.com/search?q=%EB%82%98%EC%8A%A4%EB%8B%A5%20%EC%A7%80%EC%88%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "원혜영",
+          "title": "나스닥 지수",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%9B%90%ED%98%9C%EC%98%81"
+          "url": "https://www.google.com/search?q=%EB%82%98%EC%8A%A4%EB%8B%A5%20%EC%A7%80%EC%88%98"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "농협",
+      "keyword": "래미안원베일리",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%86%8D%ED%98%91"
+          "url": "https://www.google.com/search?q=%EB%9E%98%EB%AF%B8%EC%95%88%EC%9B%90%EB%B2%A0%EC%9D%BC%EB%A6%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "농협",
+          "title": "래미안원베일리",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%86%8D%ED%98%91"
+          "url": "https://www.google.com/search?q=%EB%9E%98%EB%AF%B8%EC%95%88%EC%9B%90%EB%B2%A0%EC%9D%BC%EB%A6%AC"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "두산에너빌리티",
+      "keyword": "간호사",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0"
+          "url": "https://www.google.com/search?q=%EA%B0%84%ED%98%B8%EC%82%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "두산에너빌리티",
+          "title": "간호사",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%91%90%EC%82%B0%EC%97%90%EB%84%88%EB%B9%8C%EB%A6%AC%ED%8B%B0"
+          "url": "https://www.google.com/search?q=%EA%B0%84%ED%98%B8%EC%82%AC"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "mu",
+      "keyword": "skhy",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=mu"
+          "url": "https://www.google.com/search?q=skhy"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "mu",
+          "title": "skhy",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=mu"
+          "url": "https://www.google.com/search?q=skhy"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "보안뉴스",
+      "keyword": "강혜연",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%B3%B4%EC%95%88%EB%89%B4%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EA%B0%95%ED%98%9C%EC%97%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "보안뉴스",
+          "title": "강혜연",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%B3%B4%EC%95%88%EB%89%B4%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EA%B0%95%ED%98%9C%EC%97%B0"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "운세",
+      "keyword": "출연료",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%9A%B4%EC%84%B8"
+          "url": "https://www.google.com/search?q=%EC%B6%9C%EC%97%B0%EB%A3%8C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "운세",
+          "title": "출연료",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%9A%B4%EC%84%B8"
+          "url": "https://www.google.com/search?q=%EC%B6%9C%EC%97%B0%EB%A3%8C"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "ionq",
+      "keyword": "sbs 연예대상",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=ionq"
+          "url": "https://www.google.com/search?q=sbs%20%EC%97%B0%EC%98%88%EB%8C%80%EC%83%81"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "ionq",
+          "title": "sbs 연예대상",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=ionq"
+          "url": "https://www.google.com/search?q=sbs%20%EC%97%B0%EC%98%88%EB%8C%80%EC%83%81"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "사우샘프턴 대 웨스트 햄",
+      "keyword": "원혜영",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%82%AC%EC%9A%B0%EC%83%98%ED%94%84%ED%84%B4%20%EB%8C%80%20%EC%9B%A8%EC%8A%A4%ED%8A%B8%20%ED%96%84"
+          "url": "https://www.google.com/search?q=%EC%9B%90%ED%98%9C%EC%98%81"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "사우샘프턴 대 웨스트 햄",
+          "title": "원혜영",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%82%AC%EC%9A%B0%EC%83%98%ED%94%84%ED%84%B4%20%EB%8C%80%20%EC%9B%A8%EC%8A%A4%ED%8A%B8%20%ED%96%84"
+          "url": "https://www.google.com/search?q=%EC%9B%90%ED%98%9C%EC%98%81"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "미국인 10명 중 6명 ‘",
+      "keyword": "탄핵심판 1회초 ‘소추권 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xUXJrdnFKWXJrQnJqQjhsZG5XSWJ2LVh3Z0FOQzJfMUpvUWR0V3ZqZ2l0X3FrTDVjNC10VlRDSUxBV0JlcW16ZzgxeVNnVUgtMTlvSjdSQTZuZ9IBX0FVX3lxTE1XM2lvODdVT0tJNTVWcVlMN2d4QTU3Xy1FQ2p1QXc0SnY2dGFyaDkzMENYalFfdjlKa0JCMm92aEUwUnM3eFJqVEdtZjdVWUk0cEJWNXQ3bkNqbE5fYWQw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5oVTZMclkwM0c3d1J5N0lLVzdESDZicGtfV3FFOEpaOGFiRlJGc1YtdTlIN2xldnRQTDVhZzBMcE5XUzVVZjhFNE5ET29jeFFBaExZYzhrRDN4UXJ5TmVpT0h1X0dxQU1CYTJnVlllYUxaZw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "미국인 10명 중 6명 ‘쿠바 공습’ 반대·‘대통령 권한 제한’ 찬성···절반은 ‘쿠바, 위협 아냐’",
+          "title": "탄핵심판 1회초 ‘소추권 남용’ vs ‘사법권 일탈’…‘대법관 격려금’ 공방에 고성",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xUXJrdnFKWXJrQnJqQjhsZG5XSWJ2LVh3Z0FOQzJfMUpvUWR0V3ZqZ2l0X3FrTDVjNC10VlRDSUxBV0JlcW16ZzgxeVNnVUgtMTlvSjdSQTZuZ9IBX0FVX3lxTE1XM2lvODdVT0tJNTVWcVlMN2d4QTU3Xy1FQ2p1QXc0SnY2dGFyaDkzMENYalFfdjlKa0JCMm92aEUwUnM3eFJqVEdtZjdVWUk0cEJWNXQ3bkNqbE5fYWQw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5oVTZMclkwM0c3d1J5N0lLVzdESDZicGtfV3FFOEpaOGFiRlJGc1YtdTlIN2xldnRQTDVhZzBMcE5XUzVVZjhFNE5ET29jeFFBaExZYzhrRDN4UXJ5TmVpT0h1X0dxQU1CYTJnVlllYUxaZw?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "탄핵심판 1회초 ‘소추권 ",
+      "keyword": "김정은 “미국과 좋게 지내",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5oVTZMclkwM0c3d1J5N0lLVzdESDZicGtfV3FFOEpaOGFiRlJGc1YtdTlIN2xldnRQTDVhZzBMcE5XUzVVZjhFNE5ET29jeFFBaExZYzhrRDN4UXJ5TmVpT0h1X0dxQU1CYTJnVlllYUxaZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yejRONXdDc3M3RzlnZFZ2R1R4QTBFeFZHWXNwUnNEYklYaHVuZEQ5ekhPdUlsNUNmd21SRjU4d1BvWGo2d2NUdXAwYjZjNGJLeEw1bXFfb1lIQdIBX0FVX3lxTE1RWmE3SUZyMkNRLUNVRWJ0Vm0xbDFhQkIwZHp6RVVxMmxSYzJ5SkVPVmxwdlg3SFcyN3pTallmOG1QOGdrejdlMFQ0TU80QWI1eE4xbFphbVpJSkRNU3o4?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "탄핵심판 1회초 ‘소추권 남용’ vs ‘사법권 일탈’…‘대법관 격려금’ 공방에 고성",
+          "title": "김정은 “미국과 좋게 지내지 못할 이유 없어…무조건적 배척 대상은 한국”",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5oVTZMclkwM0c3d1J5N0lLVzdESDZicGtfV3FFOEpaOGFiRlJGc1YtdTlIN2xldnRQTDVhZzBMcE5XUzVVZjhFNE5ET29jeFFBaExZYzhrRDN4UXJ5TmVpT0h1X0dxQU1CYTJnVlllYUxaZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yejRONXdDc3M3RzlnZFZ2R1R4QTBFeFZHWXNwUnNEYklYaHVuZEQ5ekhPdUlsNUNmd21SRjU4d1BvWGo2d2NUdXAwYjZjNGJLeEw1bXFfb1lIQdIBX0FVX3lxTE1RWmE3SUZyMkNRLUNVRWJ0Vm0xbDFhQkIwZHp6RVVxMmxSYzJ5SkVPVmxwdlg3SFcyN3pTallmOG1QOGdrejdlMFQ0TU80QWI1eE4xbFphbVpJSkRNU3o4?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "김정은 \"美 적대정책 철회",
+      "keyword": "‘연봉 8500만원’ 소득",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8zTTFmQkhMWUhlLTFfU2U4al9iMWVTTVE0OVJJalZmVHpWSkk0SE83TnFGM3F5MUxsM3JGQWtBeFdZekx3N09CTEFVNUlPXzFxX01kVU1va1dmMXY1T2FwblU0eVZlTkU?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NZVhSSkY2eFQtejBfTUNoNUplMVUtNGZZSDVOSHUzTGV1X0hFOVd5blJVWWxqUVU2aWtJbGNUcDlNc2RnNW9XSVhoaEV5R2Uzd2hCQjdrMXhaOFVBYjNqcUZza19jbU5qV2U1RXh2M2pmZw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "김정은 \"美 적대정책 철회시 못지낼 이유 없어…韓, 배척 대상\"",
+          "title": "‘연봉 8500만원’ 소득세 40만원 줄어…과세기반 더 약화 우려",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8zTTFmQkhMWUhlLTFfU2U4al9iMWVTTVE0OVJJalZmVHpWSkk0SE83TnFGM3F5MUxsM3JGQWtBeFdZekx3N09CTEFVNUlPXzFxX01kVU1va1dmMXY1T2FwblU0eVZlTkU?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NZVhSSkY2eFQtejBfTUNoNUplMVUtNGZZSDVOSHUzTGV1X0hFOVd5blJVWWxqUVU2aWtJbGNUcDlNc2RnNW9XSVhoaEV5R2Uzd2hCQjdrMXhaOFVBYjNqcUZza19jbU5qV2U1RXh2M2pmZw?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "과표 하위 2구간만 상한 ",
+      "keyword": "전국 아침 영하권 ‘강추위",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1QTENQVFRVZFd2OUNZaVdXSERJbHVCcWJGcTJoVjcyZkFoWnRFMU4xQ2FQUjFBRzdNaDFLd293Z2d1WmFKZFNvTlJqQzZ3VzVGN1JrQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1saVVhY08yTGVCbDBaNEY3UXJDWS1NdWZMbkpnY0RnZTZpSDVoYVc1Yjl1eldydVRIZVVBbGU0U01fNk5vNmFlSjJaenpUanQ0S2cxb1RnZ1pRUdIBX0FVX3lxTE1TOXRfVkl5bmpsNUdMN19wRlhvOVZBVW8wTVF1QmpvMzZ2TnJTYWxlS1ZfQVE0eG95ZzVEYWR4WjFqM3Q2OXRaeDlnc0poNHlON2doM0h6WHlQdkJLUWo4?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "과표 하위 2구간만 상한 높여…연봉 5천만원땐 年19만원 감세",
+          "title": "전국 아침 영하권 ‘강추위’···경기 북부·강원 영하 10도 이하",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1QTENQVFRVZFd2OUNZaVdXSERJbHVCcWJGcTJoVjcyZkFoWnRFMU4xQ2FQUjFBRzdNaDFLd293Z2d1WmFKZFNvTlJqQzZ3VzVGN1JrQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1saVVhY08yTGVCbDBaNEY3UXJDWS1NdWZMbkpnY0RnZTZpSDVoYVc1Yjl1eldydVRIZVVBbGU0U01fNk5vNmFlSjJaenpUanQ0S2cxb1RnZ1pRUdIBX0FVX3lxTE1TOXRfVkl5bmpsNUdMN19wRlhvOVZBVW8wTVF1QmpvMzZ2TnJTYWxlS1ZfQVE0eG95ZzVEYWR4WjFqM3Q2OXRaeDlnc0poNHlON2doM0h6WHlQdkJLUWo4?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "방학·한파에도 대학가 '탄",
+      "keyword": "치매 노인 돌보는 배우자도",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE16WHlCTkliMXNQQVJMM3piRGJQWnByUDZpVG9OSnhoSjNkSVltcllUTkozVHBScWxtcm9yVEVfVGw2R1ZhenlFZnJHay1TNHFrQldST3UzNEd1UmE2LXc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4ya1ZZRWNGQUYtQ0JkX0Rhc0gtaGpOdVB4RUgwZFJqRkFSaE9LMzl2WlJRZFVwTktXT2d1eE43TVNaNmZ3VDlwNVBMc1JTNDhxTnY5QWF5dHNzUdIBX0FVX3lxTE56UmNxYTFxWjB0NjNYcWpaZGpncjU0OW9SNG5IN0VYYWlJeGJLZkZaTVZUbHUtZHJMUkhzNDFKZGgtWVdqQjJRM2tnLV9DU1ZkQlFWaGlWdk9TVUtRaVdV?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "방학·한파에도 대학가 '탄핵 규탄' 계속...내일 대표자회의",
+          "title": "치매 노인 돌보는 배우자도 살핀다···통합돌봄 2030년까지 113만명으로 확대",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE16WHlCTkliMXNQQVJMM3piRGJQWnByUDZpVG9OSnhoSjNkSVltcllUTkozVHBScWxtcm9yVEVfVGw2R1ZhenlFZnJHay1TNHFrQldST3UzNEd1UmE2LXc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4ya1ZZRWNGQUYtQ0JkX0Rhc0gtaGpOdVB4RUgwZFJqRkFSaE9LMzl2WlJRZFVwTktXT2d1eE43TVNaNmZ3VDlwNVBMc1JTNDhxTnY5QWF5dHNzUdIBX0FVX3lxTE56UmNxYTFxWjB0NjNYcWpaZGpncjU0OW9SNG5IN0VYYWlJeGJLZkZaTVZUbHUtZHJMUkhzNDFKZGgtWVdqQjJRM2tnLV9DU1ZkQlFWaGlWdk9TVUtRaVdV?oc=5"
         }
       ]
     }
