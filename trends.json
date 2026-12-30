@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-30 00:00:31",
+  "updated_at": "2026-12-30 00:58:23",
   "trends": [
     {
       "id": 1,
-      "keyword": "이민정",
+      "keyword": "동구",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EB%AF%BC%EC%A0%95"
+          "url": "https://www.google.com/search?q=%EB%8F%99%EA%B5%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "이민정",
+          "title": "동구",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EB%AF%BC%EC%A0%95"
+          "url": "https://www.google.com/search?q=%EB%8F%99%EA%B5%AC"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "everton vs man",
+      "keyword": "김대호",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=everton%20vs%20man%20city%20standings"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EB%8C%80%ED%98%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "everton vs man city standings",
+          "title": "김대호",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=everton%20vs%20man%20city%20standings"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EB%8C%80%ED%98%B8"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "나스닥 지수",
+      "keyword": "김정은",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%82%98%EC%8A%A4%EB%8B%A5%20%EC%A7%80%EC%88%98"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%A0%95%EC%9D%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "나스닥 지수",
+          "title": "김정은",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%82%98%EC%8A%A4%EB%8B%A5%20%EC%A7%80%EC%88%98"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%A0%95%EC%9D%80"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "래미안원베일리",
+      "keyword": "나영석",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%9E%98%EB%AF%B8%EC%95%88%EC%9B%90%EB%B2%A0%EC%9D%BC%EB%A6%AC"
+          "url": "https://www.google.com/search?q=%EB%82%98%EC%98%81%EC%84%9D"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "래미안원베일리",
+          "title": "나영석",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%9E%98%EB%AF%B8%EC%95%88%EC%9B%90%EB%B2%A0%EC%9D%BC%EB%A6%AC"
+          "url": "https://www.google.com/search?q=%EB%82%98%EC%98%81%EC%84%9D"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "간호사",
+      "keyword": "박승수",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B0%84%ED%98%B8%EC%82%AC"
+          "url": "https://www.google.com/search?q=%EB%B0%95%EC%8A%B9%EC%88%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "간호사",
+          "title": "박승수",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B0%84%ED%98%B8%EC%82%AC"
+          "url": "https://www.google.com/search?q=%EB%B0%95%EC%8A%B9%EC%88%98"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "skhy",
+      "keyword": "나이스",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=skhy"
+          "url": "https://www.google.com/search?q=%EB%82%98%EC%9D%B4%EC%8A%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "skhy",
+          "title": "나이스",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=skhy"
+          "url": "https://www.google.com/search?q=%EB%82%98%EC%9D%B4%EC%8A%A4"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "강혜연",
+      "keyword": "한반도",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B0%95%ED%98%9C%EC%97%B0"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EB%B0%98%EB%8F%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "강혜연",
+          "title": "한반도",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B0%95%ED%98%9C%EC%97%B0"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EB%B0%98%EB%8F%84"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "출연료",
+      "keyword": "투수",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%B6%9C%EC%97%B0%EB%A3%8C"
+          "url": "https://www.google.com/search?q=%ED%88%AC%EC%88%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "출연료",
+          "title": "투수",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%B6%9C%EC%97%B0%EB%A3%8C"
+          "url": "https://www.google.com/search?q=%ED%88%AC%EC%88%98"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "sbs 연예대상",
+      "keyword": "thứ hạng của e",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=sbs%20%EC%97%B0%EC%98%88%EB%8C%80%EC%83%81"
+          "url": "https://www.google.com/search?q=th%E1%BB%A9%20h%E1%BA%A1ng%20c%E1%BB%A7a%20everton%20g%E1%BA%B7p%20man%20city"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "sbs 연예대상",
+          "title": "thứ hạng của everton gặp man city",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=sbs%20%EC%97%B0%EC%98%88%EB%8C%80%EC%83%81"
+          "url": "https://www.google.com/search?q=th%E1%BB%A9%20h%E1%BA%A1ng%20c%E1%BB%A7a%20everton%20g%E1%BA%B7p%20man%20city"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "원혜영",
+      "keyword": "앤서니 데이비스",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%9B%90%ED%98%9C%EC%98%81"
+          "url": "https://www.google.com/search?q=%EC%95%A4%EC%84%9C%EB%8B%88%20%EB%8D%B0%EC%9D%B4%EB%B9%84%EC%8A%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "원혜영",
+          "title": "앤서니 데이비스",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%9B%90%ED%98%9C%EC%98%81"
+          "url": "https://www.google.com/search?q=%EC%95%A4%EC%84%9C%EB%8B%88%20%EB%8D%B0%EC%9D%B4%EB%B9%84%EC%8A%A4"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "탄핵심판 1회초 ‘소추권 ",
+      "keyword": "미, 이스라엘 첩보받고 쿠",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5oVTZMclkwM0c3d1J5N0lLVzdESDZicGtfV3FFOEpaOGFiRlJGc1YtdTlIN2xldnRQTDVhZzBMcE5XUzVVZjhFNE5ET29jeFFBaExZYzhrRDN4UXJ5TmVpT0h1X0dxQU1CYTJnVlllYUxaZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9fWFVjUG91TlJsOE5uZm5KT1hhTWtqaTlDZkNPVmRpUFJLN1pSUXUtMVk4d0hiUldBVmIxUEdNOUtJQW91REpmVjl5YmxZYU4weldWY2VJcFRsd9IBX0FVX3lxTE5QVFU0MkdBSUUxRENoTlNnc3BROC14UnRCRk5CVE1pZ3laRXNXZlRqamhLYUdjbHo3bmdFcTNfOUI3QjlRbmZWa0NrWUxvVDVROXhpbTNsMGpnaVRlZjBF?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "탄핵심판 1회초 ‘소추권 남용’ vs ‘사법권 일탈’…‘대법관 격려금’ 공방에 고성",
+          "title": "미, 이스라엘 첩보받고 쿠바 공습?···“트럼프, 작년 ‘쿠바에 이란 드론’ ‘마러라고가 표적’ 보고받았다”",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5oVTZMclkwM0c3d1J5N0lLVzdESDZicGtfV3FFOEpaOGFiRlJGc1YtdTlIN2xldnRQTDVhZzBMcE5XUzVVZjhFNE5ET29jeFFBaExZYzhrRDN4UXJ5TmVpT0h1X0dxQU1CYTJnVlllYUxaZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9fWFVjUG91TlJsOE5uZm5KT1hhTWtqaTlDZkNPVmRpUFJLN1pSUXUtMVk4d0hiUldBVmIxUEdNOUtJQW91REpmVjl5YmxZYU4weldWY2VJcFRsd9IBX0FVX3lxTE5QVFU0MkdBSUUxRENoTlNnc3BROC14UnRCRk5CVE1pZ3laRXNXZlRqamhLYUdjbHo3bmdFcTNfOUI3QjlRbmZWa0NrWUxvVDVROXhpbTNsMGpnaVRlZjBF?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "김정은 “미국과 좋게 지내",
+      "keyword": "[속보] 김정은 “트럼프에",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yejRONXdDc3M3RzlnZFZ2R1R4QTBFeFZHWXNwUnNEYklYaHVuZEQ5ekhPdUlsNUNmd21SRjU4d1BvWGo2d2NUdXAwYjZjNGJLeEw1bXFfb1lIQdIBX0FVX3lxTE1RWmE3SUZyMkNRLUNVRWJ0Vm0xbDFhQkIwZHp6RVVxMmxSYzJ5SkVPVmxwdlg3SFcyN3pTallmOG1QOGdrejdlMFQ0TU80QWI1eE4xbFphbVpJSkRNU3o4?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE45NUdyM2xzX1VXRHJUR1FHdDdZdzFaY01lTnREdmpDTVR1TVBUUzFvZDlSUGd3UXVGMDJLQW05LWx3bDBmaEp1M2sxNDBISEd3T1NXeXNhY1ZmdUxwZXcyNzN4LXh5dVdJ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "김정은 “미국과 좋게 지내지 못할 이유 없어…무조건적 배척 대상은 한국”",
+          "title": "[속보] 김정은 “트럼프에 여전히 좋은 감정…한국은 무조건 배척 대상”",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8yejRONXdDc3M3RzlnZFZ2R1R4QTBFeFZHWXNwUnNEYklYaHVuZEQ5ekhPdUlsNUNmd21SRjU4d1BvWGo2d2NUdXAwYjZjNGJLeEw1bXFfb1lIQdIBX0FVX3lxTE1RWmE3SUZyMkNRLUNVRWJ0Vm0xbDFhQkIwZHp6RVVxMmxSYzJ5SkVPVmxwdlg3SFcyN3pTallmOG1QOGdrejdlMFQ0TU80QWI1eE4xbFphbVpJSkRNU3o4?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE45NUdyM2xzX1VXRHJUR1FHdDdZdzFaY01lTnREdmpDTVR1TVBUUzFvZDlSUGd3UXVGMDJLQW05LWx3bDBmaEp1M2sxNDBISEd3T1NXeXNhY1ZmdUxwZXcyNzN4LXh5dVdJ?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "‘연봉 8500만원’ 소득",
+      "keyword": "\"대법원장만 계엄 위헌 공",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NZVhSSkY2eFQtejBfTUNoNUplMVUtNGZZSDVOSHUzTGV1X0hFOVd5blJVWWxqUVU2aWtJbGNUcDlNc2RnNW9XSVhoaEV5R2Uzd2hCQjdrMXhaOFVBYjNqcUZza19jbU5qV2U1RXh2M2pmZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPellHN3dCcG5hWkZ0WHhOWU1PZUs3dmhxbW5RWk1ZQXdURGo0Z2gtc2N5b0FQbHZ5bEFYYV9ueUxfbFVYbEN5aHRDU3plX2Nhenh4M2FWZkhYam9zLVFRSGZ2NXVhQmQxWFMyTHFRaGp4aEFSQW05VC1YQ1lfaVVtVjl4RmlXN2s?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "‘연봉 8500만원’ 소득세 40만원 줄어…과세기반 더 약화 우려",
+          "title": "\"대법원장만 계엄 위헌 공표 의무 있나\"... 헌재, 국회 소추단에 추가 설명 요구",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5NZVhSSkY2eFQtejBfTUNoNUplMVUtNGZZSDVOSHUzTGV1X0hFOVd5blJVWWxqUVU2aWtJbGNUcDlNc2RnNW9XSVhoaEV5R2Uzd2hCQjdrMXhaOFVBYjNqcUZza19jbU5qV2U1RXh2M2pmZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPellHN3dCcG5hWkZ0WHhOWU1PZUs3dmhxbW5RWk1ZQXdURGo0Z2gtc2N5b0FQbHZ5bEFYYV9ueUxfbFVYbEN5aHRDU3plX2Nhenh4M2FWZkhYam9zLVFRSGZ2NXVhQmQxWFMyTHFRaGp4aEFSQW05VC1YQ1lfaVVtVjl4RmlXN2s?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "전국 아침 영하권 ‘강추위",
+      "keyword": "“탄핵 앞장선 의원 공천 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1saVVhY08yTGVCbDBaNEY3UXJDWS1NdWZMbkpnY0RnZTZpSDVoYVc1Yjl1eldydVRIZVVBbGU0U01fNk5vNmFlSjJaenpUanQ0S2cxb1RnZ1pRUdIBX0FVX3lxTE1TOXRfVkl5bmpsNUdMN19wRlhvOVZBVW8wTVF1QmpvMzZ2TnJTYWxlS1ZfQVE0eG95ZzVEYWR4WjFqM3Q2OXRaeDlnc0poNHlON2doM0h6WHlQdkJLUWo4?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TYkFuVXpWdC0tby1GZkpJS09VVGdIRl9saTRMOXQ2Mzh3VnZLdGotRXpRX01rYk9Vd0NqanpIOUNqN05jSmxmTDNfTnhYWE9rU2FqendZYldsQdIBX0FVX3lxTE1sOUJKSjhtZ2xRRnJGWlNaSWJFcmYzNVh0WXYwekUzV1ItWGl4a3k2Q1EwMG5vaVRhTVcwd0RkVjl6aW90bm5BSERFZTNFRTJKVk9WTzRKYTM1ano5Y24w?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "전국 아침 영하권 ‘강추위’···경기 북부·강원 영하 10도 이하",
+          "title": "“탄핵 앞장선 의원 공천 가산점” 주자는 여당 대표",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1saVVhY08yTGVCbDBaNEY3UXJDWS1NdWZMbkpnY0RnZTZpSDVoYVc1Yjl1eldydVRIZVVBbGU0U01fNk5vNmFlSjJaenpUanQ0S2cxb1RnZ1pRUdIBX0FVX3lxTE1TOXRfVkl5bmpsNUdMN19wRlhvOVZBVW8wTVF1QmpvMzZ2TnJTYWxlS1ZfQVE0eG95ZzVEYWR4WjFqM3Q2OXRaeDlnc0poNHlON2doM0h6WHlQdkJLUWo4?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TYkFuVXpWdC0tby1GZkpJS09VVGdIRl9saTRMOXQ2Mzh3VnZLdGotRXpRX01rYk9Vd0NqanpIOUNqN05jSmxmTDNfTnhYWE9rU2FqendZYldsQdIBX0FVX3lxTE1sOUJKSjhtZ2xRRnJGWlNaSWJFcmYzNVh0WXYwekUzV1ItWGl4a3k2Q1EwMG5vaVRhTVcwd0RkVjl6aW90bm5BSERFZTNFRTJKVk9WTzRKYTM1ano5Y24w?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "치매 노인 돌보는 배우자도",
+      "keyword": "아침엔 영하권, 낮엔 영상",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4ya1ZZRWNGQUYtQ0JkX0Rhc0gtaGpOdVB4RUgwZFJqRkFSaE9LMzl2WlJRZFVwTktXT2d1eE43TVNaNmZ3VDlwNVBMc1JTNDhxTnY5QWF5dHNzUdIBX0FVX3lxTE56UmNxYTFxWjB0NjNYcWpaZGpncjU0OW9SNG5IN0VYYWlJeGJLZkZaTVZUbHUtZHJMUkhzNDFKZGgtWVdqQjJRM2tnLV9DU1ZkQlFWaGlWdk9TVUtRaVdV?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBYNGlKWkpqMm9GS04tUkdsakpFWExGMEczdkFyWlB4Xy10bHhHRk8zVlE2XzVlZTF1eUphM240OTlOdHdJSmV2eFdiaTZGRlROUFJDRVNVNXhWWlN6bGh0bjd0WUJxTGVaRm1qaUYxYkw0dw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "치매 노인 돌보는 배우자도 살핀다···통합돌봄 2030년까지 113만명으로 확대",
+          "title": "아침엔 영하권, 낮엔 영상권…평년 수준 겨울 날씨 계속 전망",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4ya1ZZRWNGQUYtQ0JkX0Rhc0gtaGpOdVB4RUgwZFJqRkFSaE9LMzl2WlJRZFVwTktXT2d1eE43TVNaNmZ3VDlwNVBMc1JTNDhxTnY5QWF5dHNzUdIBX0FVX3lxTE56UmNxYTFxWjB0NjNYcWpaZGpncjU0OW9SNG5IN0VYYWlJeGJLZkZaTVZUbHUtZHJMUkhzNDFKZGgtWVdqQjJRM2tnLV9DU1ZkQlFWaGlWdk9TVUtRaVdV?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBYNGlKWkpqMm9GS04tUkdsakpFWExGMEczdkFyWlB4Xy10bHhHRk8zVlE2XzVlZTF1eUphM240OTlOdHdJSmV2eFdiaTZGRlROUFJDRVNVNXhWWlN6bGh0bjd0WUJxTGVaRm1qaUYxYkw0dw?oc=5"
         }
       ]
     }
