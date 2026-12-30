@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-30 16:14:10",
+  "updated_at": "2026-12-30 16:58:23",
   "trends": [
     {
       "id": 1,
-      "keyword": "새해 전야",
+      "keyword": "new year's eve",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%83%88%ED%95%B4%20%EC%A0%84%EC%95%BC"
+          "url": "https://www.google.com/search?q=new%20year%27s%20eve"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "새해 전야",
+          "title": "new year's eve",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%83%88%ED%95%B4%20%EC%A0%84%EC%95%BC"
+          "url": "https://www.google.com/search?q=new%20year%27s%20eve"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "올리브영",
+      "keyword": "새해 전야",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,16 +38,16 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81"
+          "url": "https://www.google.com/search?q=%EC%83%88%ED%95%B4%20%EC%A0%84%EC%95%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "올리브영",
+          "title": "새해 전야",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81"
+          "url": "https://www.google.com/search?q=%EC%83%88%ED%95%B4%20%EC%A0%84%EC%95%BC"
         }
       ]
     },
@@ -78,7 +78,7 @@
     },
     {
       "id": 4,
-      "keyword": "시그널",
+      "keyword": "올리브영",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%8B%9C%EA%B7%B8%EB%84%90"
+          "url": "https://www.google.com/search?q=%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "시그널",
+          "title": "올리브영",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%8B%9C%EA%B7%B8%EB%84%90"
+          "url": "https://www.google.com/search?q=%EC%98%AC%EB%A6%AC%EB%B8%8C%EC%98%81"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "공소청",
+      "keyword": "시그널",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B3%B5%EC%86%8C%EC%B2%AD"
+          "url": "https://www.google.com/search?q=%EC%8B%9C%EA%B7%B8%EB%84%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "공소청",
+          "title": "시그널",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B3%B5%EC%86%8C%EC%B2%AD"
+          "url": "https://www.google.com/search?q=%EC%8B%9C%EA%B7%B8%EB%84%90"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "한양증권",
+      "keyword": "공소청",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EC%96%91%EC%A6%9D%EA%B6%8C"
+          "url": "https://www.google.com/search?q=%EA%B3%B5%EC%86%8C%EC%B2%AD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "한양증권",
+          "title": "공소청",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EC%96%91%EC%A6%9D%EA%B6%8C"
+          "url": "https://www.google.com/search?q=%EA%B3%B5%EC%86%8C%EC%B2%AD"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "고독사",
+      "keyword": "한양증권",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B3%A0%EB%8F%85%EC%82%AC"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EC%96%91%EC%A6%9D%EA%B6%8C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "고독사",
+          "title": "한양증권",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B3%A0%EB%8F%85%EC%82%AC"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EC%96%91%EC%A6%9D%EA%B6%8C"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "lck",
+      "keyword": "고독사",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=lck"
+          "url": "https://www.google.com/search?q=%EA%B3%A0%EB%8F%85%EC%82%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "lck",
+          "title": "고독사",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=lck"
+          "url": "https://www.google.com/search?q=%EA%B3%A0%EB%8F%85%EC%82%AC"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "비상식량",
+      "keyword": "lck",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%B9%84%EC%83%81%EC%8B%9D%EB%9F%89"
+          "url": "https://www.google.com/search?q=lck"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "비상식량",
+          "title": "lck",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%B9%84%EC%83%81%EC%8B%9D%EB%9F%89"
+          "url": "https://www.google.com/search?q=lck"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "혈당",
+      "keyword": "비상식량",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%ED%98%88%EB%8B%B9"
+          "url": "https://www.google.com/search?q=%EB%B9%84%EC%83%81%EC%8B%9D%EB%9F%89"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "혈당",
+          "title": "비상식량",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%ED%98%88%EB%8B%B9"
+          "url": "https://www.google.com/search?q=%EB%B9%84%EC%83%81%EC%8B%9D%EB%9F%89"
         }
       ]
     },
@@ -328,7 +328,7 @@
     },
     {
       "id": 14,
-      "keyword": "방미통위, 유진그룹 YTN",
+      "keyword": "방미통위, 윤석열 정부 Y",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,16 +338,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CeTdvRExJVjBYb1UtVGN5dmlvT2g2dGVSSTFnZ2xTYkpTVmd3bEJCN2RLaUxmVGNSOUg2VnJUbmJCZDlIa1lTaW1icjN2S0Jja252N090Vl8wYWc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZV9IZlNNaDBmVzJ0M1NDUDJRclQ0MGV2cnZMVEd6SVZ2anQ4YWtKSTZGTjFLeUtLX294V0ZUdWpQTGFjYkJPamxYTVhWNld3N01GZUZFdGJJLUEzTm9TbnlFSkJrZkk2YkQzc3d3RVhwMHZETEhTSFdobGlRWmtUN3lJMmM5NTNxVUhwNjBhdw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "방미통위, 유진그룹 YTN 최대주주 승인 처분 취소",
+          "title": "방미통위, 윤석열 정부 YTN 민영화 의결 직권취소",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CeTdvRExJVjBYb1UtVGN5dmlvT2g2dGVSSTFnZ2xTYkpTVmd3bEJCN2RLaUxmVGNSOUg2VnJUbmJCZDlIa1lTaW1icjN2S0Jja252N090Vl8wYWc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZV9IZlNNaDBmVzJ0M1NDUDJRclQ0MGV2cnZMVEd6SVZ2anQ4YWtKSTZGTjFLeUtLX294V0ZUdWpQTGFjYkJPamxYTVhWNld3N01GZUZFdGJJLUEzTm9TbnlFSkJrZkk2YkQzc3d3RVhwMHZETEhTSFdobGlRWmtUN3lJMmM5NTNxVUhwNjBhdw?oc=5"
         }
       ]
     },
