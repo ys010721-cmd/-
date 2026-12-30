@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-30 11:25:11",
+  "updated_at": "2026-12-30 12:01:36",
   "trends": [
     {
       "id": 1,
-      "keyword": "주호영",
+      "keyword": "이재시",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%A3%BC%ED%98%B8%EC%98%81"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%9E%AC%EC%8B%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "주호영",
+          "title": "이재시",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%A3%BC%ED%98%B8%EC%98%81"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%9E%AC%EC%8B%9C"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "해돋이",
+      "keyword": "미스터 트롯 4",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%ED%95%B4%EB%8F%8B%EC%9D%B4"
+          "url": "https://www.google.com/search?q=%EB%AF%B8%EC%8A%A4%ED%84%B0%20%ED%8A%B8%EB%A1%AF%204"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "해돋이",
+          "title": "미스터 트롯 4",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%ED%95%B4%EB%8F%8B%EC%9D%B4"
+          "url": "https://www.google.com/search?q=%EB%AF%B8%EC%8A%A4%ED%84%B0%20%ED%8A%B8%EB%A1%AF%204"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "미스터트롯4",
+      "keyword": "반도체산업",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%AF%B8%EC%8A%A4%ED%84%B0%ED%8A%B8%EB%A1%AF4"
+          "url": "https://www.google.com/search?q=%EB%B0%98%EB%8F%84%EC%B2%B4%EC%82%B0%EC%97%85"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "미스터트롯4",
+          "title": "반도체산업",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%AF%B8%EC%8A%A4%ED%84%B0%ED%8A%B8%EB%A1%AF4"
+          "url": "https://www.google.com/search?q=%EB%B0%98%EB%8F%84%EC%B2%B4%EC%82%B0%EC%97%85"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "노무현",
+      "keyword": "뉴스",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%85%B8%EB%AC%B4%ED%98%84"
+          "url": "https://www.google.com/search?q=%EB%89%B4%EC%8A%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "노무현",
+          "title": "뉴스",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%85%B8%EB%AC%B4%ED%98%84"
+          "url": "https://www.google.com/search?q=%EB%89%B4%EC%8A%A4"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "울산 현대모비스 대 대구 ",
+      "keyword": "주호영",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%9A%B8%EC%82%B0%20%ED%98%84%EB%8C%80%EB%AA%A8%EB%B9%84%EC%8A%A4%20%EB%8C%80%20%EB%8C%80%EA%B5%AC%20%ED%95%9C%EA%B5%AD%EA%B0%80%EC%8A%A4%EA%B3%B5%EC%82%AC"
+          "url": "https://www.google.com/search?q=%EC%A3%BC%ED%98%B8%EC%98%81"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "울산 현대모비스 대 대구 한국가스공사",
+          "title": "주호영",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%9A%B8%EC%82%B0%20%ED%98%84%EB%8C%80%EB%AA%A8%EB%B9%84%EC%8A%A4%20%EB%8C%80%20%EB%8C%80%EA%B5%AC%20%ED%95%9C%EA%B5%AD%EA%B0%80%EC%8A%A4%EA%B3%B5%EC%82%AC"
+          "url": "https://www.google.com/search?q=%EC%A3%BC%ED%98%B8%EC%98%81"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "노태문",
+      "keyword": "노무현",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%85%B8%ED%83%9C%EB%AC%B8"
+          "url": "https://www.google.com/search?q=%EB%85%B8%EB%AC%B4%ED%98%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "노태문",
+          "title": "노무현",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%85%B8%ED%83%9C%EB%AC%B8"
+          "url": "https://www.google.com/search?q=%EB%85%B8%EB%AC%B4%ED%98%84"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "스포츠",
+      "keyword": "울산 현대모비스 대 대구 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%8A%A4%ED%8F%AC%EC%B8%A0"
+          "url": "https://www.google.com/search?q=%EC%9A%B8%EC%82%B0%20%ED%98%84%EB%8C%80%EB%AA%A8%EB%B9%84%EC%8A%A4%20%EB%8C%80%20%EB%8C%80%EA%B5%AC%20%ED%95%9C%EA%B5%AD%EA%B0%80%EC%8A%A4%EA%B3%B5%EC%82%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "스포츠",
+          "title": "울산 현대모비스 대 대구 한국가스공사",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%8A%A4%ED%8F%AC%EC%B8%A0"
+          "url": "https://www.google.com/search?q=%EC%9A%B8%EC%82%B0%20%ED%98%84%EB%8C%80%EB%AA%A8%EB%B9%84%EC%8A%A4%20%EB%8C%80%20%EB%8C%80%EA%B5%AC%20%ED%95%9C%EA%B5%AD%EA%B0%80%EC%8A%A4%EA%B3%B5%EC%82%AC"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "이정현 검찰 총장",
+      "keyword": "노태문",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%A0%95%ED%98%84%20%EA%B2%80%EC%B0%B0%20%EC%B4%9D%EC%9E%A5"
+          "url": "https://www.google.com/search?q=%EB%85%B8%ED%83%9C%EB%AC%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "이정현 검찰 총장",
+          "title": "노태문",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%A0%95%ED%98%84%20%EA%B2%80%EC%B0%B0%20%EC%B4%9D%EC%9E%A5"
+          "url": "https://www.google.com/search?q=%EB%85%B8%ED%83%9C%EB%AC%B8"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "김태희",
+      "keyword": "스포츠",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%ED%83%9C%ED%9D%AC"
+          "url": "https://www.google.com/search?q=%EC%8A%A4%ED%8F%AC%EC%B8%A0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "김태희",
+          "title": "스포츠",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%ED%83%9C%ED%9D%AC"
+          "url": "https://www.google.com/search?q=%EC%8A%A4%ED%8F%AC%EC%B8%A0"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "보스턴 다이내믹스",
+      "keyword": "이정현 검찰 총장",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,141 +238,141 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%B3%B4%EC%8A%A4%ED%84%B4%20%EB%8B%A4%EC%9D%B4%EB%82%B4%EB%AF%B9%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%A0%95%ED%98%84%20%EA%B2%80%EC%B0%B0%20%EC%B4%9D%EC%9E%A5"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "보스턴 다이내믹스",
+          "title": "이정현 검찰 총장",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%B3%B4%EC%8A%A4%ED%84%B4%20%EB%8B%A4%EC%9D%B4%EB%82%B4%EB%AF%B9%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%A0%95%ED%98%84%20%EA%B2%80%EC%B0%B0%20%EC%B4%9D%EC%9E%A5"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "이 대통령, 초대 공소청장",
+      "keyword": "íë ì´ë¸",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "naver": 67
+        "x": 67
       },
       "badges": [
         {
-          "site": "naver",
-          "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtVXp1US13OUhZbTNhRlVkUWRPYVV5emtFMmZycm5WbU9zQkVKQmE1OWlhVW1ZczNieTdNdjFWSE80Y1RGY1lic3psZ2VjZ2pFNkNpWDVNSENKd9IBX0FVX3lxTE5XNF93cW1LSjZvbjFLbWNvUmJ4UG1rRmg0VE1GekxmdHIwY0NCLWtwaVExYkQ1a1diUlB6VjVWQzZKWmdON2tSdEF3TElmLU5XN2ZUTkMzVlFOTWlnY2I0?oc=5"
+          "site": "x",
+          "label": "X 트렌드 1위",
+          "url": "https://x.com/search?q=%C3%AD%C2%95%C2%91%C3%AB%C2%A0%C2%88%C3%AC%C2%9D%C2%B4%C3%AB%C2%B8%C2%8C"
         }
       ],
       "posts": [
         {
-          "site": "naver",
-          "board": "네이버·뉴스 1위",
-          "title": "이 대통령, 초대 공소청장 후보로 이정현 지명···‘채널A 수사’ 때 윤석열과 대립",
-          "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAtVXp1US13OUhZbTNhRlVkUWRPYVV5emtFMmZycm5WbU9zQkVKQmE1OWlhVW1ZczNieTdNdjFWSE80Y1RGY1lic3psZ2VjZ2pFNkNpWDVNSENKd9IBX0FVX3lxTE5XNF93cW1LSjZvbjFLbWNvUmJ4UG1rRmg0VE1GekxmdHIwY0NCLWtwaVExYkQ1a1diUlB6VjVWQzZKWmdON2tSdEF3TElmLU5XN2ZUTkMzVlFOTWlnY2I0?oc=5"
+          "site": "x",
+          "board": "X 트렌드 1위",
+          "title": "íë ì´ë¸",
+          "meta": "X 트렌드 1위",
+          "url": "https://x.com/search?q=%C3%AD%C2%95%C2%91%C3%AB%C2%A0%C2%88%C3%AC%C2%9D%C2%B4%C3%AB%C2%B8%C2%8C"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "탄핵소추단 “조희대 대법,",
+      "keyword": "ë¯¸ì¤í°ë¯¸ì",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "naver": 64
+        "x": 64
       },
       "badges": [
         {
-          "site": "naver",
-          "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oLS00RTJrcEszVG9GalJYTDR1ZS1Cb1VPRGdVRW8yZjgtSDQxdi1mSWI4bGhZZlZLM1FYUnVlbGZtTkZKWl9EY0FBZ2RCM2V1Vk85c3QyWGdha3F4V0RwNzJkU1VncXE0TUQ2YUxEUXdjY3M1?oc=5"
+          "site": "x",
+          "label": "X 트렌드 2위",
+          "url": "https://x.com/search?q=%C3%AB%C2%AF%C2%B8%C3%AC%C2%8A%C2%A4%C3%AD%C2%84%C2%B0%C3%AB%C2%AF%C2%B8%C3%AC%C2%8A%C2%A4%C3%AD%C2%84%C2%B0"
         }
       ],
       "posts": [
         {
-          "site": "naver",
-          "board": "네이버·뉴스 2위",
-          "title": "탄핵소추단 “조희대 대법, 감사원 지적 뒤에도 격려금 2억 집행”",
-          "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oLS00RTJrcEszVG9GalJYTDR1ZS1Cb1VPRGdVRW8yZjgtSDQxdi1mSWI4bGhZZlZLM1FYUnVlbGZtTkZKWl9EY0FBZ2RCM2V1Vk85c3QyWGdha3F4V0RwNzJkU1VncXE0TUQ2YUxEUXdjY3M1?oc=5"
+          "site": "x",
+          "board": "X 트렌드 2위",
+          "title": "ë¯¸ì¤í°ë¯¸ì¤í°",
+          "meta": "X 트렌드 2위",
+          "url": "https://x.com/search?q=%C3%AB%C2%AF%C2%B8%C3%AC%C2%8A%C2%A4%C3%AD%C2%84%C2%B0%C3%AB%C2%AF%C2%B8%C3%AC%C2%8A%C2%A4%C3%AD%C2%84%C2%B0"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "방미통위, 유진그룹 YTN",
+      "keyword": "MBC ì°ê¸°ëì",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "naver": 61
+        "x": 61
       },
       "badges": [
         {
-          "site": "naver",
-          "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBqbDVZM1pTR0hYNDEwNWJDUHU0d2Q5MW9EY19kM092SzFFdUtRQVZBb0xzNV9tNmFhc3FtQ2stZl9MakxTcVVvejctUElHd3RLVnJSZXlZVENqbE00RUx6X2NTM3ZhUQ?oc=5"
+          "site": "x",
+          "label": "X 트렌드 3위",
+          "url": "https://x.com/search?q=MBC%20%C3%AC%C2%97%C2%B0%C3%AA%C2%B8%C2%B0%C3%AB%C2%8C%C2%80%C3%AC%C2%83%C2%81"
         }
       ],
       "posts": [
         {
-          "site": "naver",
-          "board": "네이버·뉴스 3위",
-          "title": "방미통위, 유진그룹 YTN 최대주주 승인 처분 취소",
-          "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBqbDVZM1pTR0hYNDEwNWJDUHU0d2Q5MW9EY19kM092SzFFdUtRQVZBb0xzNV9tNmFhc3FtQ2stZl9MakxTcVVvejctUElHd3RLVnJSZXlZVENqbE00RUx6X2NTM3ZhUQ?oc=5"
+          "site": "x",
+          "board": "X 트렌드 3위",
+          "title": "MBC ì°ê¸°ëì",
+          "meta": "X 트렌드 3위",
+          "url": "https://x.com/search?q=MBC%20%C3%AC%C2%97%C2%B0%C3%AA%C2%B8%C2%B0%C3%AB%C2%8C%C2%80%C3%AC%C2%83%C2%81"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "전·현직 교사들 “우리가 ",
+      "keyword": "ëë¹ ëë¬´",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "naver": 58
+        "x": 58
       },
       "badges": [
         {
-          "site": "naver",
-          "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YODAyS0xSNVl4SHcxRDFQczVTaTZQZjc5LVFPSWpvMmotb2NnNVpxWnppdHphcHdVbS1uNkhfdi1rcE9JY2dhbTRRelQ3YmVCX3EwempYWGtzQdIBX0FVX3lxTFBBdW5QSDlGNTZubXF1UlFxcUN3ejlvVnRWSjFOOGJMdGZtSm4yOEIzV3BSdk9JdzFuMTZmSHRDcEdvQzhhNjd1UVprS0FoMzVMVDVvNHpMV3d4djNuMGhr?oc=5"
+          "site": "x",
+          "label": "X 트렌드 4위",
+          "url": "https://x.com/search?q=%C3%AB%C2%8D%C2%94%C3%AB%C2%B9%C2%99%20%C3%AB%C2%84%C2%88%C3%AB%C2%AC%C2%B4"
         }
       ],
       "posts": [
         {
-          "site": "naver",
-          "board": "네이버·뉴스 4위",
-          "title": "전·현직 교사들 “우리가 가르친 학생들 ‘탄핵 규탄’ 안타까워”···“극우의 교실 침투 경계”",
-          "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YODAyS0xSNVl4SHcxRDFQczVTaTZQZjc5LVFPSWpvMmotb2NnNVpxWnppdHphcHdVbS1uNkhfdi1rcE9JY2dhbTRRelQ3YmVCX3EwempYWGtzQdIBX0FVX3lxTFBBdW5QSDlGNTZubXF1UlFxcUN3ejlvVnRWSjFOOGJMdGZtSm4yOEIzV3BSdk9JdzFuMTZmSHRDcEdvQzhhNjd1UVprS0FoMzVMVDVvNHpMV3d4djNuMGhr?oc=5"
+          "site": "x",
+          "board": "X 트렌드 4위",
+          "title": "ëë¹ ëë¬´",
+          "meta": "X 트렌드 4위",
+          "url": "https://x.com/search?q=%C3%AB%C2%8D%C2%94%C3%AB%C2%B9%C2%99%20%C3%AB%C2%84%C2%88%C3%AB%C2%AC%C2%B4"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "이 대통령 \"행정·공공기관",
+      "keyword": "ì£¼ëë ë¯¸",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "naver": 55
+        "x": 55
       },
       "badges": [
         {
-          "site": "naver",
-          "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcGMzVXdBRFI3N1pHUTZSRkFZNzhZUkV6ZTAxVmR2SWp4Uk5Gc09vRkZKZzM2VklLU1J6UTVianYxLTRXRjBzMjIwUkIzSGJjSVIxdGlKSHRhQkRucDBScW1VUmpnaG00bVhkT3NvWkNTMnZkdS1id0JueTJQcTNfcmFRZzlCS0VsbUJXUw?oc=5"
+          "site": "x",
+          "label": "X 트렌드 5위",
+          "url": "https://x.com/search?q=%C3%AC%C2%A3%C2%BC%C3%AB%C2%88%C2%84%C3%AB%C2%A0%C2%88%C3%AB%C2%AF%C2%B8"
         }
       ],
       "posts": [
         {
-          "site": "naver",
-          "board": "네이버·뉴스 5위",
-          "title": "이 대통령 \"행정·공공기관 이전, 지방 경제·산업 기반 구축에 정부 역량 총집중\"",
-          "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcGMzVXdBRFI3N1pHUTZSRkFZNzhZUkV6ZTAxVmR2SWp4Uk5Gc09vRkZKZzM2VklLU1J6UTVianYxLTRXRjBzMjIwUkIzSGJjSVIxdGlKSHRhQkRucDBScW1VUmpnaG00bVhkT3NvWkNTMnZkdS1id0JueTJQcTNfcmFRZzlCS0VsbUJXUw?oc=5"
+          "site": "x",
+          "board": "X 트렌드 5위",
+          "title": "ì£¼ëë ë¯¸",
+          "meta": "X 트렌드 5위",
+          "url": "https://x.com/search?q=%C3%AC%C2%A3%C2%BC%C3%AB%C2%88%C2%84%C3%AB%C2%A0%C2%88%C3%AB%C2%AF%C2%B8"
         }
       ]
     }
