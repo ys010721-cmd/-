@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-30 06:15:21",
+  "updated_at": "2026-12-30 07:24:35",
   "trends": [
     {
       "id": 1,
-      "keyword": "과징금",
+      "keyword": "전재수",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EA%B3%BC%EC%A7%95%EA%B8%88"
+          "url": "https://www.google.com/search?q=%EC%A0%84%EC%9E%AC%EC%88%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "과징금",
+          "title": "전재수",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EA%B3%BC%EC%A7%95%EA%B8%88"
+          "url": "https://www.google.com/search?q=%EC%A0%84%EC%9E%AC%EC%88%98"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "박건우",
+      "keyword": "박나래",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%B0%95%EA%B1%B4%EC%9A%B0"
+          "url": "https://www.google.com/search?q=%EB%B0%95%EB%82%98%EB%9E%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "박건우",
+          "title": "박나래",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%B0%95%EA%B1%B4%EC%9A%B0"
+          "url": "https://www.google.com/search?q=%EB%B0%95%EB%82%98%EB%9E%98"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "판결",
+      "keyword": "나주시",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%ED%8C%90%EA%B2%B0"
+          "url": "https://www.google.com/search?q=%EB%82%98%EC%A3%BC%EC%8B%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "판결",
+          "title": "나주시",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%ED%8C%90%EA%B2%B0"
+          "url": "https://www.google.com/search?q=%EB%82%98%EC%A3%BC%EC%8B%9C"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "exo",
+      "keyword": "lakers vs rock",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=exo"
+          "url": "https://www.google.com/search?q=lakers%20vs%20rockets"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "exo",
+          "title": "lakers vs rockets",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=exo"
+          "url": "https://www.google.com/search?q=lakers%20vs%20rockets"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "추미애",
+      "keyword": "부모",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%B6%94%EB%AF%B8%EC%95%A0"
+          "url": "https://www.google.com/search?q=%EB%B6%80%EB%AA%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "추미애",
+          "title": "부모",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%B6%94%EB%AF%B8%EC%95%A0"
+          "url": "https://www.google.com/search?q=%EB%B6%80%EB%AA%A8"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "김설현",
+      "keyword": "2026 mbc 방송연예대",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%84%A4%ED%98%84"
+          "url": "https://www.google.com/search?q=2026%20mbc%20%EB%B0%A9%EC%86%A1%EC%97%B0%EC%98%88%EB%8C%80%EC%83%81"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "김설현",
+          "title": "2026 mbc 방송연예대상",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%84%A4%ED%98%84"
+          "url": "https://www.google.com/search?q=2026%20mbc%20%EB%B0%A9%EC%86%A1%EC%97%B0%EC%98%88%EB%8C%80%EC%83%81"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "서인영",
+      "keyword": "동해선",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%84%9C%EC%9D%B8%EC%98%81"
+          "url": "https://www.google.com/search?q=%EB%8F%99%ED%95%B4%EC%84%A0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "서인영",
+          "title": "동해선",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%84%9C%EC%9D%B8%EC%98%81"
+          "url": "https://www.google.com/search?q=%EB%8F%99%ED%95%B4%EC%84%A0"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "메가프로젝트",
+      "keyword": "한서희",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%A9%94%EA%B0%80%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EC%84%9C%ED%9D%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "메가프로젝트",
+          "title": "한서희",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%A9%94%EA%B0%80%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EC%84%9C%ED%9D%AC"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "귀금속",
+      "keyword": "과징금",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EA%B7%80%EA%B8%88%EC%86%8D"
+          "url": "https://www.google.com/search?q=%EA%B3%BC%EC%A7%95%EA%B8%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "귀금속",
+          "title": "과징금",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EA%B7%80%EA%B8%88%EC%86%8D"
+          "url": "https://www.google.com/search?q=%EA%B3%BC%EC%A7%95%EA%B8%88"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "추신수",
+      "keyword": "박건우",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%B6%94%EC%8B%A0%EC%88%98"
+          "url": "https://www.google.com/search?q=%EB%B0%95%EA%B1%B4%EC%9A%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "추신수",
+          "title": "박건우",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%B6%94%EC%8B%A0%EC%88%98"
+          "url": "https://www.google.com/search?q=%EB%B0%95%EA%B1%B4%EC%9A%B0"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "쿠바에 집착하는 미국…트럼",
+      "keyword": "[속보] 이 대통령, 검찰",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZXpyVTd5QjFsMC1IeVJYOEh3M3l0ai1OQlZ2dlZ0SU9hbmRrbXQ4Rkt3WHluRGZ3REhHbVliY0lFSFE0X3M1WXlVcVpNN1pLelFwNVhNd2Iwd1JxQi15UjV5Qm5aenlKMGxFOVAyd0hqbzFDUTR6MTd1eHBNRFQyX3FR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBWenlJdGNwNmRwa2RnV3NBZ2U4Zm1ybVE2T1NMbThzbXBndkVpV1huYUFkYjI3ekVvOTNsU0NDakR3M3cxcGVHRXpqMl9SLWFYWEt1VkdNdVo2dHNRbVVEaUhWZjI2eHFKRjdPQUpGQUl2SzJT?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "쿠바에 집착하는 미국…트럼프 ‘돈로주의’, 카리브해 수렁에 빠지나",
+          "title": "[속보] 이 대통령, 검찰총장 후보에 이정현 직무대행 지명",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZXpyVTd5QjFsMC1IeVJYOEh3M3l0ai1OQlZ2dlZ0SU9hbmRrbXQ4Rkt3WHluRGZ3REhHbVliY0lFSFE0X3M1WXlVcVpNN1pLelFwNVhNd2Iwd1JxQi15UjV5Qm5aenlKMGxFOVAyd0hqbzFDUTR6MTd1eHBNRFQyX3FR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBWenlJdGNwNmRwa2RnV3NBZ2U4Zm1ybVE2T1NMbThzbXBndkVpV1huYUFkYjI3ekVvOTNsU0NDakR3M3cxcGVHRXpqMl9SLWFYWEt1VkdNdVo2dHNRbVVEaUhWZjI2eHFKRjdPQUpGQUl2SzJT?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "김민석 '공천 가산점' 언",
+      "keyword": "헌재, 각하 않고 본안 심",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA5cmN6RzVQNXhlMEpQejhkYlQ2TklIT29PMGRRSU92VndZVG1pejBXNGx1Sl9WbTV2bVRPTFBBUERxVGhLdnpvNHBhbWMyTm4yMktaTHBWY0pqLWNyMzlMdnVTZmhfNnFnLUxDbmJWOGJqX1g1MGM1QUR30gF6QVVfeXFMT3d6WDBSSkVfTkJIS2Rabk5QS2tERlI0djR6OXFEQVRPWjV4NzM3Qmk2NlhHSEhXVzZCRFFMUGR1RzBTRmhXMWFkRk5YV1hNLXhRV2ZjU0hMY0VUY1F6WURNRzNLdGpoSnlhSS1GbW5zVWpQYl9qOEd4OVE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTWdLVGpacEs3Xy0zc0VUNkwybzFVZkhLdlhxaTgtMV9rT3JESHdqc3pGVG5OcG56MTl2TGEwWmJJSWVsakRFZFNOOU50NGk4LVZWTTMwZmM0QTVrR3Y4bk56RWdZQWc0UmJ0SGVseWJDazE3YjhkdFdSMUl3dTNWcWNYWmlHc0E?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "김민석 '공천 가산점' 언급에 당내 비판‥\"줄 세우기 오해 소지\"",
+          "title": "헌재, 각하 않고 본안 심리로 가나…曺 측 \"소추권 남용, 끝까지 주장할 것\"",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA5cmN6RzVQNXhlMEpQejhkYlQ2TklIT29PMGRRSU92VndZVG1pejBXNGx1Sl9WbTV2bVRPTFBBUERxVGhLdnpvNHBhbWMyTm4yMktaTHBWY0pqLWNyMzlMdnVTZmhfNnFnLUxDbmJWOGJqX1g1MGM1QUR30gF6QVVfeXFMT3d6WDBSSkVfTkJIS2Rabk5QS2tERlI0djR6OXFEQVRPWjV4NzM3Qmk2NlhHSEhXVzZCRFFMUGR1RzBTRmhXMWFkRk5YV1hNLXhRV2ZjU0hMY0VUY1F6WURNRzNLdGpoSnlhSS1GbW5zVWpQYl9qOEd4OVE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTWdLVGpacEs3Xy0zc0VUNkwybzFVZkhLdlhxaTgtMV9rT3JESHdqc3pGVG5OcG56MTl2TGEwWmJJSWVsakRFZFNOOU50NGk4LVZWTTMwZmM0QTVrR3Y4bk56RWdZQWc0UmJ0SGVseWJDazE3YjhkdFdSMUl3dTNWcWNYWmlHc0E?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "이 대통령, 소득세 조정 ",
+      "keyword": "경기대, '이재명 아들 군",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1fZTVIUFpsSUxSemFmb0V4M2h4RkFTTWpjb2tLbFlvS1Bxd0FsQXF2OTlfSHdmSGtJZjlYc241YkNMTFRoXy1GSU52TmhHbEFqcnp2NGFIaTRjVVdDX0FDNWlzQXJ5N196eDBCcmJHelZsa0kxUE5XWnBn0gF6QVVfeXFMUDBqRG9TNE55TmZ6b2dVaUIxNG1ZWnVqVGo5dWJHUXEyNHhEZWVmWkNBVHJMSWZMVzNUVnVGRGJnYU5sSTY5cGc1bEVTY1dhVUFNRDRYNlVjWEZKOEgzaktaQndqR3ZQZjZuTl9TRTMwZDZlMEw2Ml9XNmc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTeTdvRjFUTG1YSFVFR1FWVG1tY3FtNTlNRWxoZlpvcXBteWFSLXJvTXU3SzcyOVVyMjl6NVp0QmZ5VmlRY3F3Vm00bkxla0taQjAzTkdvNjd2NzRfZDN3TEFXVjJndUNtSzZkLUtZYkhPblRyZUhhd9IBeEFVX3lxTFAxNEVhQUFrdHY3QzdIMEZRUFl3Mlo3S3BxVzluOVJQRWhnYWlDdVhBUlU1WFBjY3BKZ0ZyMlNCYXR6MVJGa256TWl5b09jQzZkV1Z6cGJmSlZHNkxyM2locS0yU3ZXVWdOTkJpUERKZnh6TGpDZkh0bg?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "이 대통령, 소득세 조정 '찔끔' 지적에 \"찔끔이라고요?\" 반박",
+          "title": "경기대, '이재명 아들 군면제' 허위 게시 혐의 이수정 교수 해임",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1fZTVIUFpsSUxSemFmb0V4M2h4RkFTTWpjb2tLbFlvS1Bxd0FsQXF2OTlfSHdmSGtJZjlYc241YkNMTFRoXy1GSU52TmhHbEFqcnp2NGFIaTRjVVdDX0FDNWlzQXJ5N196eDBCcmJHelZsa0kxUE5XWnBn0gF6QVVfeXFMUDBqRG9TNE55TmZ6b2dVaUIxNG1ZWnVqVGo5dWJHUXEyNHhEZWVmWkNBVHJMSWZMVzNUVnVGRGJnYU5sSTY5cGc1bEVTY1dhVUFNRDRYNlVjWEZKOEgzaktaQndqR3ZQZjZuTl9TRTMwZDZlMEw2Ml9XNmc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTeTdvRjFUTG1YSFVFR1FWVG1tY3FtNTlNRWxoZlpvcXBteWFSLXJvTXU3SzcyOVVyMjl6NVp0QmZ5VmlRY3F3Vm00bkxla0taQjAzTkdvNjd2NzRfZDN3TEFXVjJndUNtSzZkLUtZYkhPblRyZUhhd9IBeEFVX3lxTFAxNEVhQUFrdHY3QzdIMEZRUFl3Mlo3S3BxVzluOVJQRWhnYWlDdVhBUlU1WFBjY3BKZ0ZyMlNCYXR6MVJGa256TWl5b09jQzZkV1Z6cGJmSlZHNkxyM2locS0yU3ZXVWdOTkJpUERKZnh6TGpDZkh0bg?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "[속보] 이 대통령, 신임",
+      "keyword": "[속보]공소청, 추미애 아",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBWenlJdGNwNmRwa2RnV3NBZ2U4Zm1ybVE2T1NMbThzbXBndkVpV1huYUFkYjI3ekVvOTNsU0NDakR3M3cxcGVHRXpqMl9SLWFYWEt1VkdNdVo2dHNRbVVEaUhWZjI2eHFKRjdPQUpGQUl2SzJT?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLQ0FXdGgySTd4U2JlMWlQeDNIX0xqZnhYOWQyQVExVFpYX3RsLXZkUEQzX1EyeGtqZ00zbHhhWTdBRll4WkVNaC1kMWJxWklMUEZxcUhWemVYUdIBX0FVX3lxTFBnVlZJZW5NUlA4MVFKdmIxQzdpcWdpLVBZTGxFTFlQUmNaa0xfYTVkYjQyelBLSlFwYjNjUjNQYmVuZlNGWUNpMnU3akl2dGp4aUUxS05lOFVwZXpRMzZj?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "[속보] 이 대통령, 신임 검찰총장 후보에 이정현 공소청 차장 지명",
+          "title": "[속보]공소청, 추미애 아들 ‘군 복무 특혜 휴가 의혹’ 무혐의 처분",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBWenlJdGNwNmRwa2RnV3NBZ2U4Zm1ybVE2T1NMbThzbXBndkVpV1huYUFkYjI3ekVvOTNsU0NDakR3M3cxcGVHRXpqMl9SLWFYWEt1VkdNdVo2dHNRbVVEaUhWZjI2eHFKRjdPQUpGQUl2SzJT?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLQ0FXdGgySTd4U2JlMWlQeDNIX0xqZnhYOWQyQVExVFpYX3RsLXZkUEQzX1EyeGtqZ00zbHhhWTdBRll4WkVNaC1kMWJxWklMUEZxcUhWemVYUdIBX0FVX3lxTFBnVlZJZW5NUlA4MVFKdmIxQzdpcWdpLVBZTGxFTFlQUmNaa0xfYTVkYjQyelBLSlFwYjNjUjNQYmVuZlNGWUNpMnU3akl2dGp4aUUxS05lOFVwZXpRMzZj?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "공소청, 추미애 아들 ‘군",
+      "keyword": "청와대, 김정은 시정연설에",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1VTEVJN1lFYm5lN2o1QW1aTkltallDQXFCcjJEeHM0aHZZZGtBbk9Dd2hLXzN6eVZkVWlobUdXVDVZaDFKaFhqTUpmZGR1TjhSRmZ0V202RmtURmJFeGxUUmZJdTl3Zw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5jT3A0V3Z5VTZ5QjM2WERQRklfSFpDb3FXQ3FhMHp3N0NocWpCZFozRHg2NUxDVml0TWRFM0pEdHh1bmpOWDVrMHlmVFlORklwSjRTS2NQejctT0U?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "공소청, 추미애 아들 ‘군무 이탈 의혹’에 ‘혐의없음’ 결론",
+          "title": "청와대, 김정은 시정연설에 “북미대화 조속히 이뤄지도록 노력”",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1VTEVJN1lFYm5lN2o1QW1aTkltallDQXFCcjJEeHM0aHZZZGtBbk9Dd2hLXzN6eVZkVWlobUdXVDVZaDFKaFhqTUpmZGR1TjhSRmZ0V202RmtURmJFeGxUUmZJdTl3Zw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5jT3A0V3Z5VTZ5QjM2WERQRklfSFpDb3FXQ3FhMHp3N0NocWpCZFozRHg2NUxDVml0TWRFM0pEdHh1bmpOWDVrMHlmVFlORklwSjRTS2NQejctT0U?oc=5"
         }
       ]
     }
