@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-30 12:55:19",
+  "updated_at": "2026-12-30 13:46:49",
   "trends": [
     {
       "id": 1,
-      "keyword": "내일 날씨",
+      "keyword": "김다예",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%82%B4%EC%9D%BC%20%EB%82%A0%EC%94%A8"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EB%8B%A4%EC%98%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "내일 날씨",
+          "title": "김다예",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%82%B4%EC%9D%BC%20%EB%82%A0%EC%94%A8"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EB%8B%A4%EC%98%88"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "베냐민 네타냐후",
+      "keyword": "김재원",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%B2%A0%EB%83%90%EB%AF%BC%20%EB%84%A4%ED%83%80%EB%83%90%ED%9B%84"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%9E%AC%EC%9B%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "베냐민 네타냐후",
+          "title": "김재원",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%B2%A0%EB%83%90%EB%AF%BC%20%EB%84%A4%ED%83%80%EB%83%90%ED%9B%84"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%9E%AC%EC%9B%90"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "이데일리",
+      "keyword": "미나미 동생",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EB%8D%B0%EC%9D%BC%EB%A6%AC"
+          "url": "https://www.google.com/search?q=%EB%AF%B8%EB%82%98%EB%AF%B8%20%EB%8F%99%EC%83%9D"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "이데일리",
+          "title": "미나미 동생",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EB%8D%B0%EC%9D%BC%EB%A6%AC"
+          "url": "https://www.google.com/search?q=%EB%AF%B8%EB%82%98%EB%AF%B8%20%EB%8F%99%EC%83%9D"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "погода завтра",
+      "keyword": "주우재",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%D0%BF%D0%BE%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B7%D0%B0%D0%B2%D1%82%D1%80%D0%B0"
+          "url": "https://www.google.com/search?q=%EC%A3%BC%EC%9A%B0%EC%9E%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "погода завтра",
+          "title": "주우재",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%D0%BF%D0%BE%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B7%D0%B0%D0%B2%D1%82%D1%80%D0%B0"
+          "url": "https://www.google.com/search?q=%EC%A3%BC%EC%9A%B0%EC%9E%AC"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "불",
+      "keyword": "디플러스 기아",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%B6%88"
+          "url": "https://www.google.com/search?q=%EB%94%94%ED%94%8C%EB%9F%AC%EC%8A%A4%20%EA%B8%B0%EC%95%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "불",
+          "title": "디플러스 기아",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%B6%88"
+          "url": "https://www.google.com/search?q=%EB%94%94%ED%94%8C%EB%9F%AC%EC%8A%A4%20%EA%B8%B0%EC%95%84"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "weather tomorr",
+      "keyword": "sbs",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=weather%20tomorrow"
+          "url": "https://www.google.com/search?q=sbs"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "weather tomorrow",
+          "title": "sbs",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=weather%20tomorrow"
+          "url": "https://www.google.com/search?q=sbs"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "thời tiết ngày",
+      "keyword": "내일 날씨",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=th%E1%BB%9Di%20ti%E1%BA%BFt%20ng%C3%A0y%20mai"
+          "url": "https://www.google.com/search?q=%EB%82%B4%EC%9D%BC%20%EB%82%A0%EC%94%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "thời tiết ngày mai",
+          "title": "내일 날씨",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=th%E1%BB%9Di%20ti%E1%BA%BFt%20ng%C3%A0y%20mai"
+          "url": "https://www.google.com/search?q=%EB%82%B4%EC%9D%BC%20%EB%82%A0%EC%94%A8"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "cuaca besok",
+      "keyword": "사천시",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=cuaca%20besok"
+          "url": "https://www.google.com/search?q=%EC%82%AC%EC%B2%9C%EC%8B%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "cuaca besok",
+          "title": "사천시",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=cuaca%20besok"
+          "url": "https://www.google.com/search?q=%EC%82%AC%EC%B2%9C%EC%8B%9C"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "커피믹스",
+      "keyword": "베냐민 네타냐후",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%BB%A4%ED%94%BC%EB%AF%B9%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EB%B2%A0%EB%83%90%EB%AF%BC%20%EB%84%A4%ED%83%80%EB%83%90%ED%9B%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "커피믹스",
+          "title": "베냐민 네타냐후",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%BB%A4%ED%94%BC%EB%AF%B9%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EB%B2%A0%EB%83%90%EB%AF%BC%20%EB%84%A4%ED%83%80%EB%83%90%ED%9B%84"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "이재시",
+      "keyword": "погода завтра",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%9E%AC%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%D0%BF%D0%BE%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B7%D0%B0%D0%B2%D1%82%D1%80%D0%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "이재시",
+          "title": "погода завтра",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%9E%AC%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%D0%BF%D0%BE%D0%B3%D0%BE%D0%B4%D0%B0%20%D0%B7%D0%B0%D0%B2%D1%82%D1%80%D0%B0"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "“회피와 은폐 전략”·“국",
+      "keyword": "방미통위, 유진 ‘YTN ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UZUlBOWFhX3BhVVFMZ3BKVE5kY1otazZVR1RzR3BPdDlqc2RGQ2ktSDFpRGs2b1dhcnlYX3RxM3J5NjRHdGVfVmNPLUhnUG1jQld2QVNiYjVTbnc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9uRDh3T01rd284TVItQ0ZwWkRxdlBxeFVWWEtSakRlbmRuM1ZxRmdxdlhQSTBmSElFcWdLTXhUbnVmN2lnb3lkMUJCRlZob2E3aWY2dk5EQjRIbmRDTGpoVVpWX2c?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "“회피와 은폐 전략”·“국회가 입증하라”…재판 뒤 ‘난타전’",
+          "title": "방미통위, 유진 ‘YTN 최대주주’ 자격 취소…“2인 방통위에 하자”",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UZUlBOWFhX3BhVVFMZ3BKVE5kY1otazZVR1RzR3BPdDlqc2RGQ2ktSDFpRGs2b1dhcnlYX3RxM3J5NjRHdGVfVmNPLUhnUG1jQld2QVNiYjVTbnc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9uRDh3T01rd284TVItQ0ZwWkRxdlBxeFVWWEtSakRlbmRuM1ZxRmdxdlhQSTBmSElFcWdLTXhUbnVmN2lnb3lkMUJCRlZob2E3aWY2dk5EQjRIbmRDTGpoVVpWX2c?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "방미통위, YTN 최대주주",
+      "keyword": "대법원장만 ‘계엄 위헌’ ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,16 +288,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9uRDh3T01rd284TVItQ0ZwWkRxdlBxeFVWWEtSakRlbmRuM1ZxRmdxdlhQSTBmSElFcWdLTXhUbnVmN2lnb3lkMUJCRlZob2E3aWY2dk5EQjRIbmRDTGpoVVpWX2c?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE55QVp4MHBJTm1xNjRNMVowVF9nQ09KUGVjYm9CZDZWZEl2NmJEMjZodXpLdzlrNUhuUTJNWTh1Yzh1RkRHREl5ZHhKWldPbHVUcGxsa0JfVU12R29QLWxrUXBWbFFyRlQ2cV9HMm5lOEFEdw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "방미통위, YTN 최대주주 변경승인 직권취소…유진 법적 대응 예고",
+          "title": "대법원장만 ‘계엄 위헌’ 공표 의무?…이 대통령 사건 같은 신속심리 전례 있나?",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9uRDh3T01rd284TVItQ0ZwWkRxdlBxeFVWWEtSakRlbmRuM1ZxRmdxdlhQSTBmSElFcWdLTXhUbnVmN2lnb3lkMUJCRlZob2E3aWY2dk5EQjRIbmRDTGpoVVpWX2c?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE55QVp4MHBJTm1xNjRNMVowVF9nQ09KUGVjYm9CZDZWZEl2NmJEMjZodXpLdzlrNUhuUTJNWTh1Yzh1RkRHREl5ZHhKWldPbHVUcGxsa0JfVU12R29QLWxrUXBWbFFyRlQ2cV9HMm5lOEFEdw?oc=5"
         }
       ]
     },
@@ -328,7 +328,7 @@
     },
     {
       "id": 14,
-      "keyword": "전·현직 교사들 “우리가 ",
+      "keyword": "김민석 “웃고 넘어가는건 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YODAyS0xSNVl4SHcxRDFQczVTaTZQZjc5LVFPSWpvMmotb2NnNVpxWnppdHphcHdVbS1uNkhfdi1rcE9JY2dhbTRRelQ3YmVCX3EwempYWGtzQdIBX0FVX3lxTFBBdW5QSDlGNTZubXF1UlFxcUN3ejlvVnRWSjFOOGJMdGZtSm4yOEIzV3BSdk9JdzFuMTZmSHRDcEdvQzhhNjd1UVprS0FoMzVMVDVvNHpMV3d4djNuMGhr?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YVlhRZlVaa2dHMHlXb2FUeVZQVUN6LUk3OVNzdmd6UndlOG5MbUo4OERqQmJNd2FLQjlvNV96X3RDY2wtYmhPU05seVh1TTRrMkVXUllSd3V0VEduMWVXdFYwdGxTVTE5VlFNNGR3YXFCSzdydzhB0gFmQVVfeXFMT3M3SXJSMkFwRXd1M1pRSlNBX01Fdl9BVmlNemdWalNnMm0tbGkzVDhoazhBSzdEa2VlcWlsVkU3c2d5QWhib3hKNlQzU2tYbExuTHgzdDJ3MEhrWnBtQjRmZ01qUDdB?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "전·현직 교사들 “우리가 가르친 학생들 ‘탄핵 규탄’ 안타까워”···“극우의 교실 침투 경계”",
+          "title": "김민석 “웃고 넘어가는건 연말까지”…‘징계기각’ 반발 친청계에 경고",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YODAyS0xSNVl4SHcxRDFQczVTaTZQZjc5LVFPSWpvMmotb2NnNVpxWnppdHphcHdVbS1uNkhfdi1rcE9JY2dhbTRRelQ3YmVCX3EwempYWGtzQdIBX0FVX3lxTFBBdW5QSDlGNTZubXF1UlFxcUN3ejlvVnRWSjFOOGJMdGZtSm4yOEIzV3BSdk9JdzFuMTZmSHRDcEdvQzhhNjd1UVprS0FoMzVMVDVvNHpMV3d4djNuMGhr?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YVlhRZlVaa2dHMHlXb2FUeVZQVUN6LUk3OVNzdmd6UndlOG5MbUo4OERqQmJNd2FLQjlvNV96X3RDY2wtYmhPU05seVh1TTRrMkVXUllSd3V0VEduMWVXdFYwdGxTVTE5VlFNNGR3YXFCSzdydzhB0gFmQVVfeXFMT3M3SXJSMkFwRXd1M1pRSlNBX01Fdl9BVmlNemdWalNnMm0tbGkzVDhoazhBSzdEa2VlcWlsVkU3c2d5QWhib3hKNlQzU2tYbExuTHgzdDJ3MEhrWnBtQjRmZ01qUDdB?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "“K추위 ‘오 마이 갓’”",
+      "keyword": "내일 전국에 눈비...밤사",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1xTGgtWnk2QzNLTUw1OENZc1RuV1puSXg3X3ZxM244M0FNSzN2dE5VNENCWWdXOHNPZGpGWU03Z29IU2t0dTVELWl4UkRJdkYydHlQVg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNllDNlRod1BiWk42M05hUlNJU0RXNWxnSzlDN2Q0R2VTLVg3V2R0SlRDYVdCalZxWnlwalZvUnpQMVJPQ0pud2I4UG5Nd1FHY1BYM1k0WHFCdTRsbGdQc1I3RmxXa2lMdDQ2ZUMzb0I1RExpQUM3SUZraElXZGJaRTNlYzJDSHlNaS1SRVhnWE9LbWRIbm9r?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "“K추위 ‘오 마이 갓’”…31일은 영하 5도, 새해 첫날엔 체감온도 영하 20도",
+          "title": "내일 전국에 눈비...밤사이 기온 급락하며 새해 첫날 -15도 한파",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1xTGgtWnk2QzNLTUw1OENZc1RuV1puSXg3X3ZxM244M0FNSzN2dE5VNENCWWdXOHNPZGpGWU03Z29IU2t0dTVELWl4UkRJdkYydHlQVg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNllDNlRod1BiWk42M05hUlNJU0RXNWxnSzlDN2Q0R2VTLVg3V2R0SlRDYVdCalZxWnlwalZvUnpQMVJPQ0pud2I4UG5Nd1FHY1BYM1k0WHFCdTRsbGdQc1I3RmxXa2lMdDQ2ZUMzb0I1RExpQUM3SUZraElXZGJaRTNlYzJDSHlNaS1SRVhnWE9LbWRIbm9r?oc=5"
         }
       ]
     }
