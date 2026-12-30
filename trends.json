@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-30 09:14:00",
+  "updated_at": "2026-12-30 09:59:04",
   "trends": [
     {
       "id": 1,
-      "keyword": "이정현 검사",
+      "keyword": "이태석",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%A0%95%ED%98%84%20%EA%B2%80%EC%82%AC"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%ED%83%9C%EC%84%9D"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "이정현 검사",
+          "title": "이태석",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%A0%95%ED%98%84%20%EA%B2%80%EC%82%AC"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%ED%83%9C%EC%84%9D"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "미스터트롯",
+      "keyword": "삼전닉스",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%AF%B8%EC%8A%A4%ED%84%B0%ED%8A%B8%EB%A1%AF"
+          "url": "https://www.google.com/search?q=%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "미스터트롯",
+          "title": "삼전닉스",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%AF%B8%EC%8A%A4%ED%84%B0%ED%8A%B8%EB%A1%AF"
+          "url": "https://www.google.com/search?q=%EC%82%BC%EC%A0%84%EB%8B%89%EC%8A%A4"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "보스턴다이내믹스",
+      "keyword": "이정현 검사",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%B3%B4%EC%8A%A4%ED%84%B4%EB%8B%A4%EC%9D%B4%EB%82%B4%EB%AF%B9%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%A0%95%ED%98%84%20%EA%B2%80%EC%82%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "보스턴다이내믹스",
+          "title": "이정현 검사",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%B3%B4%EC%8A%A4%ED%84%B4%EB%8B%A4%EC%9D%B4%EB%82%B4%EB%AF%B9%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%A0%95%ED%98%84%20%EA%B2%80%EC%82%AC"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "ces",
+      "keyword": "미스터트롯",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=ces"
+          "url": "https://www.google.com/search?q=%EB%AF%B8%EC%8A%A4%ED%84%B0%ED%8A%B8%EB%A1%AF"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "ces",
+          "title": "미스터트롯",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=ces"
+          "url": "https://www.google.com/search?q=%EB%AF%B8%EC%8A%A4%ED%84%B0%ED%8A%B8%EB%A1%AF"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "정은경",
+      "keyword": "후보",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%A0%95%EC%9D%80%EA%B2%BD"
+          "url": "https://www.google.com/search?q=%ED%9B%84%EB%B3%B4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "정은경",
+          "title": "후보",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%A0%95%EC%9D%80%EA%B2%BD"
+          "url": "https://www.google.com/search?q=%ED%9B%84%EB%B3%B4"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "손태승",
+      "keyword": "보스턴다이내믹스",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%86%90%ED%83%9C%EC%8A%B9"
+          "url": "https://www.google.com/search?q=%EB%B3%B4%EC%8A%A4%ED%84%B4%EB%8B%A4%EC%9D%B4%EB%82%B4%EB%AF%B9%EC%8A%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "손태승",
+          "title": "보스턴다이내믹스",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%86%90%ED%83%9C%EC%8A%B9"
+          "url": "https://www.google.com/search?q=%EB%B3%B4%EC%8A%A4%ED%84%B4%EB%8B%A4%EC%9D%B4%EB%82%B4%EB%AF%B9%EC%8A%A4"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "김의겸",
+      "keyword": "ces",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%9D%98%EA%B2%B8"
+          "url": "https://www.google.com/search?q=ces"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "김의겸",
+          "title": "ces",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%9D%98%EA%B2%B8"
+          "url": "https://www.google.com/search?q=ces"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "배우",
+      "keyword": "정은경",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%B0%B0%EC%9A%B0"
+          "url": "https://www.google.com/search?q=%EC%A0%95%EC%9D%80%EA%B2%BD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "배우",
+          "title": "정은경",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%B0%B0%EC%9A%B0"
+          "url": "https://www.google.com/search?q=%EC%A0%95%EC%9D%80%EA%B2%BD"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "서경석",
+      "keyword": "손태승",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%84%9C%EA%B2%BD%EC%84%9D"
+          "url": "https://www.google.com/search?q=%EC%86%90%ED%83%9C%EC%8A%B9"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "서경석",
+          "title": "손태승",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%84%9C%EA%B2%BD%EC%84%9D"
+          "url": "https://www.google.com/search?q=%EC%86%90%ED%83%9C%EC%8A%B9"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "미래",
+      "keyword": "김의겸",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%AF%B8%EB%9E%98"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%9D%98%EA%B2%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "미래",
+          "title": "김의겸",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%AF%B8%EB%9E%98"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%9D%98%EA%B2%B8"
         }
       ]
     },
@@ -288,16 +288,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBGRng3VDdzZEk5aGxVMkFRX1FSNzlSQl9Fa2RlMjJtRzdCdkF0NFpLZ0w5Zk9GUEJNMjRENDdjS1pCbXU4S2xaNjY5RXN2N0NvMG1ieW9lYXRHajN0TTQ3Vl9hYTNXY2ctVVVsblEwN21oaUpx?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBWenlJdGNwNmRwa2RnV3NBZ2U4Zm1ybVE2T1NMbThzbXBndkVpV1huYUFkYjI3ekVvOTNsU0NDakR3M3cxcGVHRXpqMl9SLWFYWEt1VkdNdVo2dHNRbVVEaUhWZjI2eHFKRjdPQUpGQUl2SzJT?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "이 대통령, 검찰총장 후보에 이정현 지명…공석 1년반 만",
+          "title": "이 대통령, 검찰총장 후보에 이정현 직무대행 지명",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBGRng3VDdzZEk5aGxVMkFRX1FSNzlSQl9Fa2RlMjJtRzdCdkF0NFpLZ0w5Zk9GUEJNMjRENDdjS1pCbXU4S2xaNjY5RXN2N0NvMG1ieW9lYXRHajN0TTQ3Vl9hYTNXY2ctVVVsblEwN21oaUpx?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBWenlJdGNwNmRwa2RnV3NBZ2U4Zm1ybVE2T1NMbThzbXBndkVpV1huYUFkYjI3ekVvOTNsU0NDakR3M3cxcGVHRXpqMl9SLWFYWEt1VkdNdVo2dHNRbVVEaUhWZjI2eHFKRjdPQUpGQUl2SzJT?oc=5"
         }
       ]
     },
@@ -328,7 +328,7 @@
     },
     {
       "id": 14,
-      "keyword": "최민희, ‘당원권 2년 정",
+      "keyword": "안보리 15개국 중 13개",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1fUlBGdUxweUx6YjdJd2txcF9VTE1ySW5EMG52Y1dZR3pGT21MLUV4OHczS2pDNnQxVFdoOXpLd2FHQ013Ti1qcVJJRThmQ3RHUGxmczZndzNYT0taSHlQU0xBRl91TlpXYWRkSEZvRWFJcUww?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOOVEwWWVMM29rMkw3WElHTFo5Y21UUXdIT196ZXZQVlRndHF0NzFILXVTYlJ0cUh6X3J4RGFaWXJQd0tHMzdnVF9vdERRVXNNd2dwaU5sQTU5U2xFVXBhdkJ4MmFZU1R1Yng0UllsNUNaUUpYR1Bfck45VThubGRvQWRB?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "최민희, ‘당원권 2년 정지’ 징계 가처분 신청…“당원주권 뜻 실천”",
+          "title": "안보리 15개국 중 13개국 “쿠바 공습, 국제법 위반”…미국인 58%도 반대",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1fUlBGdUxweUx6YjdJd2txcF9VTE1ySW5EMG52Y1dZR3pGT21MLUV4OHczS2pDNnQxVFdoOXpLd2FHQ013Ti1qcVJJRThmQ3RHUGxmczZndzNYT0taSHlQU0xBRl91TlpXYWRkSEZvRWFJcUww?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOOVEwWWVMM29rMkw3WElHTFo5Y21UUXdIT196ZXZQVlRndHF0NzFILXVTYlJ0cUh6X3J4RGFaWXJQd0tHMzdnVF9vdERRVXNNd2dwaU5sQTU5U2xFVXBhdkJ4MmFZU1R1Yng0UllsNUNaUUpYR1Bfck45VThubGRvQWRB?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "안보리 15개국 중 13개",
+      "keyword": "새벽 버스서 쓰러진 70대",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOOVEwWWVMM29rMkw3WElHTFo5Y21UUXdIT196ZXZQVlRndHF0NzFILXVTYlJ0cUh6X3J4RGFaWXJQd0tHMzdnVF9vdERRVXNNd2dwaU5sQTU5U2xFVXBhdkJ4MmFZU1R1Yng0UllsNUNaUUpYR1Bfck45VThubGRvQWRB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9hUENURHljTldWbGJpUWw1OUphQjMxcGRmT0FsanNUaDlLaUVTN1dpRG1zM3BkTEFJQjlCaUJmUHU4TXRGTHpmY1gyWWhBdFBsVGpPR0FVZVlpYXpTT2R4VExldkRmOF9IRUU3MDAzdzBRMDZfQ3BDcNIBeEFVX3lxTFBrSEw4QjJEU3RlLVpzVmtOWnlQeGpBQUIyRGFGUXpmMlprQkdLRTRVNjFERFA4cUZaN0hjMjVNTVktMUVLYjdrTGF6LWtYeGhRQ3FrSUVtRzFYYnVDNXBackx3RFpoaGtyWDVIQ2ZyMzZQQ2wtNjdPRA?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "안보리 15개국 중 13개국 “쿠바 공습, 국제법 위반”…미국인 58%도 반대",
+          "title": "새벽 버스서 쓰러진 70대 승객‥버스기사가 구했다",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOOVEwWWVMM29rMkw3WElHTFo5Y21UUXdIT196ZXZQVlRndHF0NzFILXVTYlJ0cUh6X3J4RGFaWXJQd0tHMzdnVF9vdERRVXNNd2dwaU5sQTU5U2xFVXBhdkJ4MmFZU1R1Yng0UllsNUNaUUpYR1Bfck45VThubGRvQWRB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9hUENURHljTldWbGJpUWw1OUphQjMxcGRmT0FsanNUaDlLaUVTN1dpRG1zM3BkTEFJQjlCaUJmUHU4TXRGTHpmY1gyWWhBdFBsVGpPR0FVZVlpYXpTT2R4VExldkRmOF9IRUU3MDAzdzBRMDZfQ3BDcNIBeEFVX3lxTFBrSEw4QjJEU3RlLVpzVmtOWnlQeGpBQUIyRGFGUXpmMlprQkdLRTRVNjFERFA4cUZaN0hjMjVNTVktMUVLYjdrTGF6LWtYeGhRQ3FrSUVtRzFYYnVDNXBackx3RFpoaGtyWDVIQ2ZyMzZQQ2wtNjdPRA?oc=5"
         }
       ]
     }
