@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-31 16:41:03",
+  "updated_at": "2026-12-31 17:28:53",
   "trends": [
     {
       "id": 1,
-      "keyword": "주가",
+      "keyword": "new year's day",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%A3%BC%EA%B0%80"
+          "url": "https://www.google.com/search?q=new%20year%27s%20day"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "주가",
+          "title": "new year's day",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%A3%BC%EA%B0%80"
+          "url": "https://www.google.com/search?q=new%20year%27s%20day"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "멜론",
+      "keyword": "새해 첫날",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%A9%9C%EB%A1%A0"
+          "url": "https://www.google.com/search?q=%EC%83%88%ED%95%B4%20%EC%B2%AB%EB%82%A0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "멜론",
+          "title": "새해 첫날",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%A9%9C%EB%A1%A0"
+          "url": "https://www.google.com/search?q=%EC%83%88%ED%95%B4%20%EC%B2%AB%EB%82%A0"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "이상미",
+      "keyword": "주가",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%83%81%EB%AF%B8"
+          "url": "https://www.google.com/search?q=%EC%A3%BC%EA%B0%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "이상미",
+          "title": "주가",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%83%81%EB%AF%B8"
+          "url": "https://www.google.com/search?q=%EC%A3%BC%EA%B0%80"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "이찬원",
+      "keyword": "멜론",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%B0%AC%EC%9B%90"
+          "url": "https://www.google.com/search?q=%EB%A9%9C%EB%A1%A0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "이찬원",
+          "title": "멜론",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%B0%AC%EC%9B%90"
+          "url": "https://www.google.com/search?q=%EB%A9%9C%EB%A1%A0"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "디스패치",
+      "keyword": "이상미",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%94%94%EC%8A%A4%ED%8C%A8%EC%B9%98"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%83%81%EB%AF%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "디스패치",
+          "title": "이상미",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%94%94%EC%8A%A4%ED%8C%A8%EC%B9%98"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%83%81%EB%AF%B8"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "이도현",
+      "keyword": "이찬원",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EB%8F%84%ED%98%84"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%B0%AC%EC%9B%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "이도현",
+          "title": "이찬원",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EB%8F%84%ED%98%84"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%B0%AC%EC%9B%90"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "황정음",
+      "keyword": "디스패치",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%ED%99%A9%EC%A0%95%EC%9D%8C"
+          "url": "https://www.google.com/search?q=%EB%94%94%EC%8A%A4%ED%8C%A8%EC%B9%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "황정음",
+          "title": "디스패치",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%ED%99%A9%EC%A0%95%EC%9D%8C"
+          "url": "https://www.google.com/search?q=%EB%94%94%EC%8A%A4%ED%8C%A8%EC%B9%98"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "설날",
+      "keyword": "오늘",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%84%A4%EB%82%A0"
+          "url": "https://www.google.com/search?q=%EC%98%A4%EB%8A%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "설날",
+          "title": "오늘",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%84%A4%EB%82%A0"
+          "url": "https://www.google.com/search?q=%EC%98%A4%EB%8A%98"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "1월 1일",
+      "keyword": "이도현",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=1%EC%9B%94%201%EC%9D%BC"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EB%8F%84%ED%98%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "1월 1일",
+          "title": "이도현",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=1%EC%9B%94%201%EC%9D%BC"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EB%8F%84%ED%98%84"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "타종",
+      "keyword": "황정음",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%ED%83%80%EC%A2%85"
+          "url": "https://www.google.com/search?q=%ED%99%A9%EC%A0%95%EC%9D%8C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "타종",
+          "title": "황정음",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%ED%83%80%EC%A2%85"
+          "url": "https://www.google.com/search?q=%ED%99%A9%EC%A0%95%EC%9D%8C"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "여야, 지방세법안 등 2건",
+      "keyword": "지방세기본법·지방세법 일몰",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XRnZ6VndzYzBkWThQN2VvS1dLTXVIbmJFdDVhb09aV3NrTmVZUlFXRldvRFAyQ2tkOVVxRFh1QlIyM1N4WTRZanhSSDN4LVZlMkNQclBWbnNwU3VVOV9tQmVUT2NLTFFhdWc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZa2lCMmxyTFlITzhrZnczSENTMU1FWTFhZ1VIV2VkRXFTREY0V0lxcFVpMThGWTJaVXBJSFhmZFVtbGlBNlBJMTBoc3FXV0h4Q2V1d25fX2dBd9IBX0FVX3lxTE11aW5TeDJLWHVZRGRWekJMd2tudThVWHN4bTVQTFFSQndzbDR3Q0tNR2tpbVBMeXU0ZWhQb0ZWS1ZSakhCZHhEckMxbWxHODUwM0Q4WWdsUG5fUnVVTkxz?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "여야, 지방세법안 등 2건 막판 합의 처리…남은 일몰법안 3건은 1월 중에",
+          "title": "지방세기본법·지방세법 일몰 4시간 앞두고 본회의 통과",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9XRnZ6VndzYzBkWThQN2VvS1dLTXVIbmJFdDVhb09aV3NrTmVZUlFXRldvRFAyQ2tkOVVxRFh1QlIyM1N4WTRZanhSSDN4LVZlMkNQclBWbnNwU3VVOV9tQmVUT2NLTFFhdWc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZa2lCMmxyTFlITzhrZnczSENTMU1FWTFhZ1VIV2VkRXFTREY0V0lxcFVpMThGWTJaVXBJSFhmZFVtbGlBNlBJMTBoc3FXV0h4Q2V1d25fX2dBd9IBX0FVX3lxTE11aW5TeDJLWHVZRGRWekJMd2tudThVWHN4bTVQTFFSQndzbDR3Q0tNR2tpbVBMeXU0ZWhQb0ZWS1ZSakhCZHhEckMxbWxHODUwM0Q4WWdsUG5fUnVVTkxz?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "‘격려금 지급 주체’ 놓고",
+      "keyword": "‘캄보디아 구금’ 경주시 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDNmZ5U0dQSUs4aktYY0ZGS1JNV0liWU9obkpMNXZJdl80N3BQWjAtT0VsNVpVRVBXaTdiRG5pMGtlbzlOUElDWURjVDJpazNybm83dU1sbFVxZ9IBX0FVX3lxTFBDUnZCSUZYM1RteVlyMnVTck9KeWkzaUlkQnVySXlBMDROT29ISXRZVHN3WHRhTWtrcHZxcEdMd2xDVmtXaV9OWjRQMlRxREJsaFdTNXVCM215ckpOSUNB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE11bTR0NG4tYjg2UTRnWE5Zem5fSWxpOXQyektxaTBTZk91VlF6OFhjdmhGQ2JSY3B3QWdqeUhYU1pySk9YZDhpVE9uQVJWU1hITkZ0bjV4WDl3RnRCZGJoMXJVcXM?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "‘격려금 지급 주체’ 놓고 국회 탄핵소추단·조 대법원장 측 충돌",
+          "title": "‘캄보디아 구금’ 경주시 공무원 등 한국인 2명, 18일 만에 석방",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDNmZ5U0dQSUs4aktYY0ZGS1JNV0liWU9obkpMNXZJdl80N3BQWjAtT0VsNVpVRVBXaTdiRG5pMGtlbzlOUElDWURjVDJpazNybm83dU1sbFVxZ9IBX0FVX3lxTFBDUnZCSUZYM1RteVlyMnVTck9KeWkzaUlkQnVySXlBMDROT29ISXRZVHN3WHRhTWtrcHZxcEdMd2xDVmtXaV9OWjRQMlRxREJsaFdTNXVCM215ckpOSUNB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE11bTR0NG4tYjg2UTRnWE5Zem5fSWxpOXQyektxaTBTZk91VlF6OFhjdmhGQ2JSY3B3QWdqeUhYU1pySk9YZDhpVE9uQVJWU1hITkZ0bjV4WDl3RnRCZGJoMXJVcXM?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "‘캄보디아 구금’ 경주시 ",
+      "keyword": "[단독] 학생총회, 줄어든",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE11bTR0NG4tYjg2UTRnWE5Zem5fSWxpOXQyektxaTBTZk91VlF6OFhjdmhGQ2JSY3B3QWdqeUhYU1pySk9YZDhpVE9uQVJWU1hITkZ0bjV4WDl3RnRCZGJoMXJVcXM?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1yRHFZcUd0YndWYUVGUVN5MVVLUzI2c0tyV1ViNG0wNW9nTkYwTzk0S2tiWHZvS1VUemhFMEhSdng3NW5jSmdXSmp0U3Q5dlYzeHQzcXFEd0RtbWdHOE8xNjdTaG9RbVNDejJDaGdTcUNHdw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "‘캄보디아 구금’ 경주시 공무원 등 한국인 2명, 18일 만에 석방",
+          "title": "[단독] 학생총회, 줄어든 여성 목소리…12·3 내란 땐 35%, 지금은 11%",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE11bTR0NG4tYjg2UTRnWE5Zem5fSWxpOXQyektxaTBTZk91VlF6OFhjdmhGQ2JSY3B3QWdqeUhYU1pySk9YZDhpVE9uQVJWU1hITkZ0bjV4WDl3RnRCZGJoMXJVcXM?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1yRHFZcUd0YndWYUVGUVN5MVVLUzI2c0tyV1ViNG0wNW9nTkYwTzk0S2tiWHZvS1VUemhFMEhSdng3NW5jSmdXSmp0U3Q5dlYzeHQzcXFEd0RtbWdHOE8xNjdTaG9RbVNDejJDaGdTcUNHdw?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "[단독] 학생총회, 줄어든",
+      "keyword": "여당 의총서 '탄핵·지지율",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,16 +338,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1yRHFZcUd0YndWYUVGUVN5MVVLUzI2c0tyV1ViNG0wNW9nTkYwTzk0S2tiWHZvS1VUemhFMEhSdng3NW5jSmdXSmp0U3Q5dlYzeHQzcXFEd0RtbWdHOE8xNjdTaG9RbVNDejJDaGdTcUNHdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE90RVN5OFZpeW8xSlhlME9EMmg5Y21VMF95YlBSMWhoRmV3N0prVHEzNnBLNmkxMGsyclFlQks5cElHUnNaNzdEcUJtNmhVYWE3RGd3Z0tSVUlsd2VCS1JhRmQxTjRRUGh5bGxZTUtZWGJuY1FRRFZuNXBB0gF6QVVfeXFMT0tfYU1xdmpPRTNNUVM0Q0I5cGlfdUpJM3JRNmhNUkg0YWVXSFRMVHFQYXR6TUxJYWVTazlYbW9McXpKVVpPeGRZOXRLcEZiNWtXUHBWa09vbjdXOEctWHQ4ZlRjTHpDWUtBVU1kZHZycGhkS2ZiRFRqWmc?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "[단독] 학생총회, 줄어든 여성 목소리…12·3 내란 땐 35%, 지금은 11%",
+          "title": "여당 의총서 '탄핵·지지율' 난상토론‥'가점 발언' 비판도",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1yRHFZcUd0YndWYUVGUVN5MVVLUzI2c0tyV1ViNG0wNW9nTkYwTzk0S2tiWHZvS1VUemhFMEhSdng3NW5jSmdXSmp0U3Q5dlYzeHQzcXFEd0RtbWdHOE8xNjdTaG9RbVNDejJDaGdTcUNHdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE90RVN5OFZpeW8xSlhlME9EMmg5Y21VMF95YlBSMWhoRmV3N0prVHEzNnBLNmkxMGsyclFlQks5cElHUnNaNzdEcUJtNmhVYWE3RGd3Z0tSVUlsd2VCS1JhRmQxTjRRUGh5bGxZTUtZWGJuY1FRRFZuNXBB0gF6QVVfeXFMT0tfYU1xdmpPRTNNUVM0Q0I5cGlfdUpJM3JRNmhNUkg0YWVXSFRMVHFQYXR6TUxJYWVTazlYbW9McXpKVVpPeGRZOXRLcEZiNWtXUHBWa09vbjdXOEctWHQ4ZlRjTHpDWUtBVU1kZHZycGhkS2ZiRFRqWmc?oc=5"
         }
       ]
     },
