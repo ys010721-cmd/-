@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-31 13:27:31",
+  "updated_at": "2026-12-31 14:20:52",
   "trends": [
     {
       "id": 1,
-      "keyword": "황연주",
+      "keyword": "紅白歌合戦",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%ED%99%A9%EC%97%B0%EC%A3%BC"
+          "url": "https://www.google.com/search?q=%E7%B4%85%E7%99%BD%E6%AD%8C%E5%90%88%E6%88%A6"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "황연주",
+          "title": "紅白歌合戦",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%ED%99%A9%EC%97%B0%EC%A3%BC"
+          "url": "https://www.google.com/search?q=%E7%B4%85%E7%99%BD%E6%AD%8C%E5%90%88%E6%88%A6"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "수원발 ktx",
+      "keyword": "육군사관학교",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%88%98%EC%9B%90%EB%B0%9C%20ktx"
+          "url": "https://www.google.com/search?q=%EC%9C%A1%EA%B5%B0%EC%82%AC%EA%B4%80%ED%95%99%EA%B5%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "수원발 ktx",
+          "title": "육군사관학교",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%88%98%EC%9B%90%EB%B0%9C%20ktx"
+          "url": "https://www.google.com/search?q=%EC%9C%A1%EA%B5%B0%EC%82%AC%EA%B4%80%ED%95%99%EA%B5%90"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "디즈니",
+      "keyword": "진세연",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%94%94%EC%A6%88%EB%8B%88"
+          "url": "https://www.google.com/search?q=%EC%A7%84%EC%84%B8%EC%97%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "디즈니",
+          "title": "진세연",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%94%94%EC%A6%88%EB%8B%88"
+          "url": "https://www.google.com/search?q=%EC%A7%84%EC%84%B8%EC%97%B0"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "kbs",
+      "keyword": "경무관",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=kbs"
+          "url": "https://www.google.com/search?q=%EA%B2%BD%EB%AC%B4%EA%B4%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "kbs",
+          "title": "경무관",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=kbs"
+          "url": "https://www.google.com/search?q=%EA%B2%BD%EB%AC%B4%EA%B4%80"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "서수민",
+      "keyword": "김해시",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%84%9C%EC%88%98%EB%AF%BC"
+          "url": "https://www.google.com/search?q=%EA%B9%80%ED%95%B4%EC%8B%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "서수민",
+          "title": "김해시",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%84%9C%EC%88%98%EB%AF%BC"
+          "url": "https://www.google.com/search?q=%EA%B9%80%ED%95%B4%EC%8B%9C"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "하이마트",
+      "keyword": "남지현",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%ED%95%98%EC%9D%B4%EB%A7%88%ED%8A%B8"
+          "url": "https://www.google.com/search?q=%EB%82%A8%EC%A7%80%ED%98%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "하이마트",
+          "title": "남지현",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%ED%95%98%EC%9D%B4%EB%A7%88%ED%8A%B8"
+          "url": "https://www.google.com/search?q=%EB%82%A8%EC%A7%80%ED%98%84"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "전소영",
+      "keyword": "변우석",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%A0%84%EC%86%8C%EC%98%81"
+          "url": "https://www.google.com/search?q=%EB%B3%80%EC%9A%B0%EC%84%9D"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "전소영",
+          "title": "변우석",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%A0%84%EC%86%8C%EC%98%81"
+          "url": "https://www.google.com/search?q=%EB%B3%80%EC%9A%B0%EC%84%9D"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "sbs",
+      "keyword": "황연주",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=sbs"
+          "url": "https://www.google.com/search?q=%ED%99%A9%EC%97%B0%EC%A3%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "sbs",
+          "title": "황연주",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=sbs"
+          "url": "https://www.google.com/search?q=%ED%99%A9%EC%97%B0%EC%A3%BC"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "웨이브",
+      "keyword": "수원발 ktx",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%9B%A8%EC%9D%B4%EB%B8%8C"
+          "url": "https://www.google.com/search?q=%EC%88%98%EC%9B%90%EB%B0%9C%20ktx"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "웨이브",
+          "title": "수원발 ktx",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%9B%A8%EC%9D%B4%EB%B8%8C"
+          "url": "https://www.google.com/search?q=%EC%88%98%EC%9B%90%EB%B0%9C%20ktx"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "남궁민",
+      "keyword": "kbs",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%82%A8%EA%B6%81%EB%AF%BC"
+          "url": "https://www.google.com/search?q=kbs"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "남궁민",
+          "title": "kbs",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%82%A8%EA%B6%81%EB%AF%BC"
+          "url": "https://www.google.com/search?q=kbs"
         }
       ]
     },
@@ -278,7 +278,7 @@
     },
     {
       "id": 12,
-      "keyword": "지방세기본법·지방세법, 일",
+      "keyword": "여당 의총서 '탄핵·지지율",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5EUE9Sdy1XcURrZzFMZFp2MXhYVXROaFpVM29aZHVzNVFvYWJBLVpiMEhDdXpIczFWN1ZEaHJBTHFNcl9Qb0hqZjNtcWNTRU9pb0phMVoxWnVVM2lxN0E?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE90RVN5OFZpeW8xSlhlME9EMmg5Y21VMF95YlBSMWhoRmV3N0prVHEzNnBLNmkxMGsyclFlQks5cElHUnNaNzdEcUJtNmhVYWE3RGd3Z0tSVUlsd2VCS1JhRmQxTjRRUGh5bGxZTUtZWGJuY1FRRFZuNXBB0gF6QVVfeXFMT0tfYU1xdmpPRTNNUVM0Q0I5cGlfdUpJM3JRNmhNUkg0YWVXSFRMVHFQYXR6TUxJYWVTazlYbW9McXpKVVpPeGRZOXRLcEZiNWtXUHBWa09vbjdXOEctWHQ4ZlRjTHpDWUtBVU1kZHZycGhkS2ZiRFRqWmc?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "지방세기본법·지방세법, 일몰 앞두고 가까스로 본회의 통과",
+          "title": "여당 의총서 '탄핵·지지율' 난상토론‥'가점 발언' 비판도",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5EUE9Sdy1XcURrZzFMZFp2MXhYVXROaFpVM29aZHVzNVFvYWJBLVpiMEhDdXpIczFWN1ZEaHJBTHFNcl9Qb0hqZjNtcWNTRU9pb0phMVoxWnVVM2lxN0E?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE90RVN5OFZpeW8xSlhlME9EMmg5Y21VMF95YlBSMWhoRmV3N0prVHEzNnBLNmkxMGsyclFlQks5cElHUnNaNzdEcUJtNmhVYWE3RGd3Z0tSVUlsd2VCS1JhRmQxTjRRUGh5bGxZTUtZWGJuY1FRRFZuNXBB0gF6QVVfeXFMT0tfYU1xdmpPRTNNUVM0Q0I5cGlfdUpJM3JRNmhNUkg0YWVXSFRMVHFQYXR6TUxJYWVTazlYbW9McXpKVVpPeGRZOXRLcEZiNWtXUHBWa09vbjdXOEctWHQ4ZlRjTHpDWUtBVU1kZHZycGhkS2ZiRFRqWmc?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "여당 의총서 '탄핵·지지율",
+      "keyword": "지방세기본법·지방세법 개정",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE90RVN5OFZpeW8xSlhlME9EMmg5Y21VMF95YlBSMWhoRmV3N0prVHEzNnBLNmkxMGsyclFlQks5cElHUnNaNzdEcUJtNmhVYWE3RGd3Z0tSVUlsd2VCS1JhRmQxTjRRUGh5bGxZTUtZWGJuY1FRRFZuNXBB0gF6QVVfeXFMT0tfYU1xdmpPRTNNUVM0Q0I5cGlfdUpJM3JRNmhNUkg0YWVXSFRMVHFQYXR6TUxJYWVTazlYbW9McXpKVVpPeGRZOXRLcEZiNWtXUHBWa09vbjdXOEctWHQ4ZlRjTHpDWUtBVU1kZHZycGhkS2ZiRFRqWmc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsU3B3ZE1ONGZnRDBqNmh5TE1GTXNKV3dDaEpUZ3RWMlV4TEM4Q3huaDMxNk9ZNG8yNWdxTEZTd3RubGtLV01HR2IyR1I3bm1fRjBEenAyenhrem8?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "여당 의총서 '탄핵·지지율' 난상토론‥'가점 발언' 비판도",
+          "title": "지방세기본법·지방세법 개정안, 일몰 앞두고 가까스로 본회의 통과",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE90RVN5OFZpeW8xSlhlME9EMmg5Y21VMF95YlBSMWhoRmV3N0prVHEzNnBLNmkxMGsyclFlQks5cElHUnNaNzdEcUJtNmhVYWE3RGd3Z0tSVUlsd2VCS1JhRmQxTjRRUGh5bGxZTUtZWGJuY1FRRFZuNXBB0gF6QVVfeXFMT0tfYU1xdmpPRTNNUVM0Q0I5cGlfdUpJM3JRNmhNUkg0YWVXSFRMVHFQYXR6TUxJYWVTazlYbW9McXpKVVpPeGRZOXRLcEZiNWtXUHBWa09vbjdXOEctWHQ4ZlRjTHpDWUtBVU1kZHZycGhkS2ZiRFRqWmc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsU3B3ZE1ONGZnRDBqNmh5TE1GTXNKV3dDaEpUZ3RWMlV4TEM4Q3huaDMxNk9ZNG8yNWdxTEZTd3RubGtLV01HR2IyR1I3bm1fRjBEenAyenhrem8?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "공소청, 제천 약혼남 살해",
+      "keyword": "‘캄보디아 구금’ 경주시 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,16 +338,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjRzdlWVJuLTYzQ19kMzF4MF85UUYtWTJEUXByVUQtSFB6LUJDQ3pyYTViZzNHVlpxU1JScUdoU0pFSjhYTm9vVFJoLVpqcnNDWmZfaEtSYXBJdnNhU3Qta3ViNG9QUTA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE11bTR0NG4tYjg2UTRnWE5Zem5fSWxpOXQyektxaTBTZk91VlF6OFhjdmhGQ2JSY3B3QWdqeUhYU1pySk9YZDhpVE9uQVJWU1hITkZ0bjV4WDl3RnRCZGJoMXJVcXM?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "공소청, 제천 약혼남 살해 피의자 신상정보 공개 결정",
+          "title": "‘캄보디아 구금’ 경주시 공무원 등 한국인 2명, 18일 만에 석방",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjRzdlWVJuLTYzQ19kMzF4MF85UUYtWTJEUXByVUQtSFB6LUJDQ3pyYTViZzNHVlpxU1JScUdoU0pFSjhYTm9vVFJoLVpqcnNDWmZfaEtSYXBJdnNhU3Qta3ViNG9QUTA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE11bTR0NG4tYjg2UTRnWE5Zem5fSWxpOXQyektxaTBTZk91VlF6OFhjdmhGQ2JSY3B3QWdqeUhYU1pySk9YZDhpVE9uQVJWU1hITkZ0bjV4WDl3RnRCZGJoMXJVcXM?oc=5"
         }
       ]
     },
