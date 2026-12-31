@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-31 12:22:41",
+  "updated_at": "2026-12-31 13:27:31",
   "trends": [
     {
       "id": 1,
-      "keyword": "김태효",
+      "keyword": "황연주",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%ED%83%9C%ED%9A%A8"
+          "url": "https://www.google.com/search?q=%ED%99%A9%EC%97%B0%EC%A3%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "김태효",
+          "title": "황연주",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%ED%83%9C%ED%9A%A8"
+          "url": "https://www.google.com/search?q=%ED%99%A9%EC%97%B0%EC%A3%BC"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "nhk one",
+      "keyword": "수원발 ktx",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=nhk%20one"
+          "url": "https://www.google.com/search?q=%EC%88%98%EC%9B%90%EB%B0%9C%20ktx"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "nhk one",
+          "title": "수원발 ktx",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=nhk%20one"
+          "url": "https://www.google.com/search?q=%EC%88%98%EC%9B%90%EB%B0%9C%20ktx"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "진기주",
+      "keyword": "디즈니",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%A7%84%EA%B8%B0%EC%A3%BC"
+          "url": "https://www.google.com/search?q=%EB%94%94%EC%A6%88%EB%8B%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "진기주",
+          "title": "디즈니",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%A7%84%EA%B8%B0%EC%A3%BC"
+          "url": "https://www.google.com/search?q=%EB%94%94%EC%A6%88%EB%8B%88"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "카운트다운",
+      "keyword": "kbs",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%B9%B4%EC%9A%B4%ED%8A%B8%EB%8B%A4%EC%9A%B4"
+          "url": "https://www.google.com/search?q=kbs"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "카운트다운",
+          "title": "kbs",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%B9%B4%EC%9A%B4%ED%8A%B8%EB%8B%A4%EC%9A%B4"
+          "url": "https://www.google.com/search?q=kbs"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "kbs 연기대상",
+      "keyword": "서수민",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=kbs%20%EC%97%B0%EA%B8%B0%EB%8C%80%EC%83%81"
+          "url": "https://www.google.com/search?q=%EC%84%9C%EC%88%98%EB%AF%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "kbs 연기대상",
+          "title": "서수민",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=kbs%20%EC%97%B0%EA%B8%B0%EB%8C%80%EC%83%81"
+          "url": "https://www.google.com/search?q=%EC%84%9C%EC%88%98%EB%AF%BC"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "mbc",
+      "keyword": "하이마트",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=mbc"
+          "url": "https://www.google.com/search?q=%ED%95%98%EC%9D%B4%EB%A7%88%ED%8A%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "mbc",
+          "title": "하이마트",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=mbc"
+          "url": "https://www.google.com/search?q=%ED%95%98%EC%9D%B4%EB%A7%88%ED%8A%B8"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "nhk",
+      "keyword": "전소영",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=nhk"
+          "url": "https://www.google.com/search?q=%EC%A0%84%EC%86%8C%EC%98%81"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "nhk",
+          "title": "전소영",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=nhk"
+          "url": "https://www.google.com/search?q=%EC%A0%84%EC%86%8C%EC%98%81"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "연기대상",
+      "keyword": "sbs",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%97%B0%EA%B8%B0%EB%8C%80%EC%83%81"
+          "url": "https://www.google.com/search?q=sbs"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "연기대상",
+          "title": "sbs",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%97%B0%EA%B8%B0%EB%8C%80%EC%83%81"
+          "url": "https://www.google.com/search?q=sbs"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "2026년",
+      "keyword": "웨이브",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=2026%EB%85%84"
+          "url": "https://www.google.com/search?q=%EC%9B%A8%EC%9D%B4%EB%B8%8C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "2026년",
+          "title": "웨이브",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=2026%EB%85%84"
+          "url": "https://www.google.com/search?q=%EC%9B%A8%EC%9D%B4%EB%B8%8C"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "삼성물산",
+      "keyword": "남궁민",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1%EB%AC%BC%EC%82%B0"
+          "url": "https://www.google.com/search?q=%EB%82%A8%EA%B6%81%EB%AF%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "삼성물산",
+          "title": "남궁민",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1%EB%AC%BC%EC%82%B0"
+          "url": "https://www.google.com/search?q=%EB%82%A8%EA%B6%81%EB%AF%BC"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "[속보] 대학생 공동행동 ",
+      "keyword": "[단독] 학생총회, 줄어든",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE55RGY1bFF2RWZTLUc3aHVxa0ZjVGJVcE1YVVpZYTctNEtLNm1FWkNpTlpnWEVhc3B3YjR6c1lqbWJBRFhKOWVjYlV5OUJVQS1FZzhkQ0NiS0FIcUN3NElsQU96U1NMNXpWY21XRkZLMVNnZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1yRHFZcUd0YndWYUVGUVN5MVVLUzI2c0tyV1ViNG0wNW9nTkYwTzk0S2tiWHZvS1VUemhFMEhSdng3NW5jSmdXSmp0U3Q5dlYzeHQzcXFEd0RtbWdHOE8xNjdTaG9RbVNDejJDaGdTcUNHdw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "[속보] 대학생 공동행동 “새해 초까지 탄핵철회 없으면 1월8일 2차 총궐기”",
+          "title": "[단독] 학생총회, 줄어든 여성 목소리…12·3 내란 땐 35%, 지금은 11%",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE55RGY1bFF2RWZTLUc3aHVxa0ZjVGJVcE1YVVpZYTctNEtLNm1FWkNpTlpnWEVhc3B3YjR6c1lqbWJBRFhKOWVjYlV5OUJVQS1FZzhkQ0NiS0FIcUN3NElsQU96U1NMNXpWY21XRkZLMVNnZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1yRHFZcUd0YndWYUVGUVN5MVVLUzI2c0tyV1ViNG0wNW9nTkYwTzk0S2tiWHZvS1VUemhFMEhSdng3NW5jSmdXSmp0U3Q5dlYzeHQzcXFEd0RtbWdHOE8xNjdTaG9RbVNDejJDaGdTcUNHdw?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "여당 의총서 '탄핵·지지율",
+      "keyword": "지방세기본법·지방세법, 일",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE90RVN5OFZpeW8xSlhlME9EMmg5Y21VMF95YlBSMWhoRmV3N0prVHEzNnBLNmkxMGsyclFlQks5cElHUnNaNzdEcUJtNmhVYWE3RGd3Z0tSVUlsd2VCS1JhRmQxTjRRUGh5bGxZTUtZWGJuY1FRRFZuNXBB0gF6QVVfeXFMT0tfYU1xdmpPRTNNUVM0Q0I5cGlfdUpJM3JRNmhNUkg0YWVXSFRMVHFQYXR6TUxJYWVTazlYbW9McXpKVVpPeGRZOXRLcEZiNWtXUHBWa09vbjdXOEctWHQ4ZlRjTHpDWUtBVU1kZHZycGhkS2ZiRFRqWmc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5EUE9Sdy1XcURrZzFMZFp2MXhYVXROaFpVM29aZHVzNVFvYWJBLVpiMEhDdXpIczFWN1ZEaHJBTHFNcl9Qb0hqZjNtcWNTRU9pb0phMVoxWnVVM2lxN0E?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "여당 의총서 '탄핵·지지율' 난상토론‥'가점 발언' 비판도",
+          "title": "지방세기본법·지방세법, 일몰 앞두고 가까스로 본회의 통과",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE90RVN5OFZpeW8xSlhlME9EMmg5Y21VMF95YlBSMWhoRmV3N0prVHEzNnBLNmkxMGsyclFlQks5cElHUnNaNzdEcUJtNmhVYWE3RGd3Z0tSVUlsd2VCS1JhRmQxTjRRUGh5bGxZTUtZWGJuY1FRRFZuNXBB0gF6QVVfeXFMT0tfYU1xdmpPRTNNUVM0Q0I5cGlfdUpJM3JRNmhNUkg0YWVXSFRMVHFQYXR6TUxJYWVTazlYbW9McXpKVVpPeGRZOXRLcEZiNWtXUHBWa09vbjdXOEctWHQ4ZlRjTHpDWUtBVU1kZHZycGhkS2ZiRFRqWmc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5EUE9Sdy1XcURrZzFMZFp2MXhYVXROaFpVM29aZHVzNVFvYWJBLVpiMEhDdXpIczFWN1ZEaHJBTHFNcl9Qb0hqZjNtcWNTRU9pb0phMVoxWnVVM2lxN0E?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "'약혼남 살해' 피의자 신",
+      "keyword": "여당 의총서 '탄핵·지지율",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1UU2NmQ21tSkZZY3h6RHFsMXdxU2czMFRFSXpVX0FDUzJzZ1V2Y3Y1b2VfNjJQR3p2ZS14ZmtCUkVOUVRzeEw5RXRjOHY3RFAySkhmRVFBbi1Ha1pvU3F2X1h3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE90RVN5OFZpeW8xSlhlME9EMmg5Y21VMF95YlBSMWhoRmV3N0prVHEzNnBLNmkxMGsyclFlQks5cElHUnNaNzdEcUJtNmhVYWE3RGd3Z0tSVUlsd2VCS1JhRmQxTjRRUGh5bGxZTUtZWGJuY1FRRFZuNXBB0gF6QVVfeXFMT0tfYU1xdmpPRTNNUVM0Q0I5cGlfdUpJM3JRNmhNUkg0YWVXSFRMVHFQYXR6TUxJYWVTazlYbW9McXpKVVpPeGRZOXRLcEZiNWtXUHBWa09vbjdXOEctWHQ4ZlRjTHpDWUtBVU1kZHZycGhkS2ZiRFRqWmc?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "'약혼남 살해' 피의자 신상정보 다음 달 6일 공개 결정",
+          "title": "여당 의총서 '탄핵·지지율' 난상토론‥'가점 발언' 비판도",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1UU2NmQ21tSkZZY3h6RHFsMXdxU2czMFRFSXpVX0FDUzJzZ1V2Y3Y1b2VfNjJQR3p2ZS14ZmtCUkVOUVRzeEw5RXRjOHY3RFAySkhmRVFBbi1Ha1pvU3F2X1h3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE90RVN5OFZpeW8xSlhlME9EMmg5Y21VMF95YlBSMWhoRmV3N0prVHEzNnBLNmkxMGsyclFlQks5cElHUnNaNzdEcUJtNmhVYWE3RGd3Z0tSVUlsd2VCS1JhRmQxTjRRUGh5bGxZTUtZWGJuY1FRRFZuNXBB0gF6QVVfeXFMT0tfYU1xdmpPRTNNUVM0Q0I5cGlfdUpJM3JRNmhNUkg0YWVXSFRMVHFQYXR6TUxJYWVTazlYbW9McXpKVVpPeGRZOXRLcEZiNWtXUHBWa09vbjdXOEctWHQ4ZlRjTHpDWUtBVU1kZHZycGhkS2ZiRFRqWmc?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "영치금 21억9000만원…",
+      "keyword": "공소청, 제천 약혼남 살해",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE41MWI0UkFMUnZFVU1EbFRMazAtc3ktQ2FIVndVWE1VYnJDWVhEcUJKa1ltcl9Hd3Ata3BYRS1OMHVhMVk4amhKWjQ1TUtIVzV6bDdOOQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjRzdlWVJuLTYzQ19kMzF4MF85UUYtWTJEUXByVUQtSFB6LUJDQ3pyYTViZzNHVlpxU1JScUdoU0pFSjhYTm9vVFJoLVpqcnNDWmZfaEtSYXBJdnNhU3Qta3ViNG9QUTA?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "영치금 21억9000만원…尹부부 ‘옥테크 논란’에 외부 송금 깐깐해진다",
+          "title": "공소청, 제천 약혼남 살해 피의자 신상정보 공개 결정",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE41MWI0UkFMUnZFVU1EbFRMazAtc3ktQ2FIVndVWE1VYnJDWVhEcUJKa1ltcl9Hd3Ata3BYRS1OMHVhMVk4amhKWjQ1TUtIVzV6bDdOOQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjRzdlWVJuLTYzQ19kMzF4MF85UUYtWTJEUXByVUQtSFB6LUJDQ3pyYTViZzNHVlpxU1JScUdoU0pFSjhYTm9vVFJoLVpqcnNDWmZfaEtSYXBJdnNhU3Qta3ViNG9QUTA?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "2차 특검, '서강대교 회",
+      "keyword": "미국의 ‘쿠바 정권교체’ ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBfMGwweWZSbVJPZzlyT05vdEV5NGY3dEQ3RkVUWHp6UWUtR2dEU3FDTzd4cnNmeW5kM2xBS2xkd1JGeThCWXFiM2phM0FzOC1nSDl2aTNiQkhNSEZpeDh3MWpiT09zdUdKQjBzYWNWOUZ4Nms3VC1yVNIBeEFVX3lxTE1DbndTVThVNmlJWHZKZnBGZTIyRnVxeXVsc2dxTlR1RXM2cUZWTnVrWU14RjFfczg1VVptWk1VeUpIdUs2Vi1lNGR0ZjZtdlBfLVplOUM4NXJicnQxOUJBVkZ0YXpEZDhSd2dlanA2eDFtMTRZTVA0SA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LRG8tRGVlcmI1X0ZNcElJWTJZZWFJXzZZdndnUG5qRE5xN2hEcS1ncW1PWUd4cFZBazBqVl8xMURmWWhBcXNZZmNkMHRnM0x1cXZLR0lBTHJQd9IBX0FVX3lxTE84N2txZGVITm95Q3BUV1AwRUFxMVZhNXJCSFNnN1NzYmRPcC1zeXlHMG9yanFRcjlLd2FkT0RpdEN1anV3MjZCNDdiNWM1cWpZeDVuU01tM2tHUkZBaGtz?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "2차 특검, '서강대교 회군 지시' 조성현 대령에 징역 7년 구형",
+          "title": "미국의 ‘쿠바 정권교체’ 거론되는 인물은…카스트로 가문 고려하나",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBfMGwweWZSbVJPZzlyT05vdEV5NGY3dEQ3RkVUWHp6UWUtR2dEU3FDTzd4cnNmeW5kM2xBS2xkd1JGeThCWXFiM2phM0FzOC1nSDl2aTNiQkhNSEZpeDh3MWpiT09zdUdKQjBzYWNWOUZ4Nms3VC1yVNIBeEFVX3lxTE1DbndTVThVNmlJWHZKZnBGZTIyRnVxeXVsc2dxTlR1RXM2cUZWTnVrWU14RjFfczg1VVptWk1VeUpIdUs2Vi1lNGR0ZjZtdlBfLVplOUM4NXJicnQxOUJBVkZ0YXpEZDhSd2dlanA2eDFtMTRZTVA0SA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LRG8tRGVlcmI1X0ZNcElJWTJZZWFJXzZZdndnUG5qRE5xN2hEcS1ncW1PWUd4cFZBazBqVl8xMURmWWhBcXNZZmNkMHRnM0x1cXZLR0lBTHJQd9IBX0FVX3lxTE84N2txZGVITm95Q3BUV1AwRUFxMVZhNXJCSFNnN1NzYmRPcC1zeXlHMG9yanFRcjlLd2FkT0RpdEN1anV3MjZCNDdiNWM1cWpZeDVuU01tM2tHUkZBaGtz?oc=5"
         }
       ]
     }
