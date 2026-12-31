@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-31 02:10:36",
+  "updated_at": "2026-12-31 03:02:01",
   "trends": [
     {
       "id": 1,
-      "keyword": "굿파트너",
+      "keyword": "롯데하이마트",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EA%B5%BF%ED%8C%8C%ED%8A%B8%EB%84%88"
+          "url": "https://www.google.com/search?q=%EB%A1%AF%EB%8D%B0%ED%95%98%EC%9D%B4%EB%A7%88%ED%8A%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "굿파트너",
+          "title": "롯데하이마트",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EA%B5%BF%ED%8C%8C%ED%8A%B8%EB%84%88"
+          "url": "https://www.google.com/search?q=%EB%A1%AF%EB%8D%B0%ED%95%98%EC%9D%B4%EB%A7%88%ED%8A%B8"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "한경",
+      "keyword": "전북은행",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B2%BD"
+          "url": "https://www.google.com/search?q=%EC%A0%84%EB%B6%81%EC%9D%80%ED%96%89"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "한경",
+          "title": "전북은행",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B2%BD"
+          "url": "https://www.google.com/search?q=%EC%A0%84%EB%B6%81%EC%9D%80%ED%96%89"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "북구",
+      "keyword": "정부",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%B6%81%EA%B5%AC"
+          "url": "https://www.google.com/search?q=%EC%A0%95%EB%B6%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "북구",
+          "title": "정부",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%B6%81%EA%B5%AC"
+          "url": "https://www.google.com/search?q=%EC%A0%95%EB%B6%80"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "happy new year",
+      "keyword": "연휴",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=happy%20new%20year"
+          "url": "https://www.google.com/search?q=%EC%97%B0%ED%9C%B4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "happy new year",
+          "title": "연휴",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=happy%20new%20year"
+          "url": "https://www.google.com/search?q=%EC%97%B0%ED%9C%B4"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "타일러 오스틴",
+      "keyword": "캄보디아",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%ED%83%80%EC%9D%BC%EB%9F%AC%20%EC%98%A4%EC%8A%A4%ED%8B%B4"
+          "url": "https://www.google.com/search?q=%EC%BA%84%EB%B3%B4%EB%94%94%EC%95%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "타일러 오스틴",
+          "title": "캄보디아",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%ED%83%80%EC%9D%BC%EB%9F%AC%20%EC%98%A4%EC%8A%A4%ED%8B%B4"
+          "url": "https://www.google.com/search?q=%EC%BA%84%EB%B3%B4%EB%94%94%EC%95%84"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "리그 오브 레전드 챔피언스",
+      "keyword": "차태현",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%A6%AC%EA%B7%B8%20%EC%98%A4%EB%B8%8C%20%EB%A0%88%EC%A0%84%EB%93%9C%20%EC%B1%94%ED%94%BC%EC%96%B8%EC%8A%A4%20%EC%BD%94%EB%A6%AC%EC%95%84"
+          "url": "https://www.google.com/search?q=%EC%B0%A8%ED%83%9C%ED%98%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "리그 오브 레전드 챔피언스 코리아",
+          "title": "차태현",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%A6%AC%EA%B7%B8%20%EC%98%A4%EB%B8%8C%20%EB%A0%88%EC%A0%84%EB%93%9C%20%EC%B1%94%ED%94%BC%EC%96%B8%EC%8A%A4%20%EC%BD%94%EB%A6%AC%EC%95%84"
+          "url": "https://www.google.com/search?q=%EC%B0%A8%ED%83%9C%ED%98%84"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "광주광역시",
+      "keyword": "이상일",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B4%91%EC%A3%BC%EA%B4%91%EC%97%AD%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%83%81%EC%9D%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "광주광역시",
+          "title": "이상일",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B4%91%EC%A3%BC%EA%B4%91%EC%97%AD%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%83%81%EC%9D%BC"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "학생",
+      "keyword": "굿파트너",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%ED%95%99%EC%83%9D"
+          "url": "https://www.google.com/search?q=%EA%B5%BF%ED%8C%8C%ED%8A%B8%EB%84%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "학생",
+          "title": "굿파트너",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%ED%95%99%EC%83%9D"
+          "url": "https://www.google.com/search?q=%EA%B5%BF%ED%8C%8C%ED%8A%B8%EB%84%88"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "총학생회",
+      "keyword": "한경",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%B4%9D%ED%95%99%EC%83%9D%ED%9A%8C"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B2%BD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "총학생회",
+          "title": "한경",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%B4%9D%ED%95%99%EC%83%9D%ED%9A%8C"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B2%BD"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "오정태",
+      "keyword": "새해 인사",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,141 +238,141 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%98%A4%EC%A0%95%ED%83%9C"
+          "url": "https://www.google.com/search?q=%EC%83%88%ED%95%B4%20%EC%9D%B8%EC%82%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "오정태",
+          "title": "새해 인사",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%98%A4%EC%A0%95%ED%83%9C"
+          "url": "https://www.google.com/search?q=%EC%83%88%ED%95%B4%20%EC%9D%B8%EC%82%AC"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "미 정보당국 “쿠바 정권,",
+      "keyword": "ì¡°ê¸°í´ê·¼",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "naver": 67
+        "x": 67
       },
       "badges": [
         {
-          "site": "naver",
-          "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5HYkRWX05GZjJmOGloTnRLZ3FjNGxZX3Q4ZGRZTms4Wl96b3ZCUFdXdl9ZcVR4Q0V4SVhGVC1SVXkwUllvZy1hTzB6ODZyWGFWc29WRUgwcEQ3NDlzVUNvTy10TTN5YVUwdHl1b0FtVQ?oc=5"
+          "site": "x",
+          "label": "X 트렌드 1위",
+          "url": "https://x.com/search?q=%C3%AC%C2%A1%C2%B0%C3%AA%C2%B8%C2%B0%C3%AD%C2%87%C2%B4%C3%AA%C2%B7%C2%BC"
         }
       ],
       "posts": [
         {
-          "site": "naver",
-          "board": "네이버·뉴스 1위",
-          "title": "미 정보당국 “쿠바 정권, 붕괴 조짐 없어”…공습 역효과 우려",
-          "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5HYkRWX05GZjJmOGloTnRLZ3FjNGxZX3Q4ZGRZTms4Wl96b3ZCUFdXdl9ZcVR4Q0V4SVhGVC1SVXkwUllvZy1hTzB6ODZyWGFWc29WRUgwcEQ3NDlzVUNvTy10TTN5YVUwdHl1b0FtVQ?oc=5"
+          "site": "x",
+          "board": "X 트렌드 1위",
+          "title": "ì¡°ê¸°í´ê·¼",
+          "meta": "X 트렌드 1위",
+          "url": "https://x.com/search?q=%C3%AC%C2%A1%C2%B0%C3%AA%C2%B8%C2%B0%C3%AD%C2%87%C2%B4%C3%AA%C2%B7%C2%BC"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "첫 준비기일 마치자마자..",
+      "keyword": "ë²ì¨ 2026ë",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "naver": 64
+        "x": 64
       },
       "badges": [
         {
-          "site": "naver",
-          "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9lTUpwWWZ3T1RwTkk3MkpNTHh1SmFBMWh2N29ESlJ1dU01NlpFUEtLVG5vdWFuLVdYTUFLa1pnYTlLR0RVeHZGLVF0bzNfYlNMSlMySkFsem16R1B0WVE?oc=5"
+          "site": "x",
+          "label": "X 트렌드 2위",
+          "url": "https://x.com/search?q=%C3%AB%C2%B2%C2%8C%C3%AC%C2%8D%C2%A8%202026%C3%AB%C2%85%C2%84"
         }
       ],
       "posts": [
         {
-          "site": "naver",
-          "board": "네이버·뉴스 2위",
-          "title": "첫 준비기일 마치자마자...'탄핵' 장외 공방 본격화",
-          "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9lTUpwWWZ3T1RwTkk3MkpNTHh1SmFBMWh2N29ESlJ1dU01NlpFUEtLVG5vdWFuLVdYTUFLa1pnYTlLR0RVeHZGLVF0bzNfYlNMSlMySkFsem16R1B0WVE?oc=5"
+          "site": "x",
+          "board": "X 트렌드 2위",
+          "title": "ë²ì¨ 2026ë",
+          "meta": "X 트렌드 2위",
+          "url": "https://x.com/search?q=%C3%AB%C2%B2%C2%8C%C3%AC%C2%8D%C2%A8%202026%C3%AB%C2%85%C2%84"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "방미통위, YTN 민영화 ",
+      "keyword": "íí´ ê³ ì",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "naver": 61
+        "x": 61
       },
       "badges": [
         {
-          "site": "naver",
-          "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BSm5wUnRGVFl6WTEtczU1TE5CSkJya0FLMlAyVFU2RGZHLWJmMVh5eWxnbE9wY1RZdk9PaTFQeHRTLU1va1JqUW9ST2pGdFM3UDk1Yy1oYmNUd9IBX0FVX3lxTE5VN0c0RTF0LWhLS01xS1NMN2EzV25XZEJvU0RFal9wTUFxR211M2tzSDN1Z0Y5SFZhR1AyLUh3RnlrcVlvbzBMa0ltb05iQm5VN2x1dEJ6YTNTV1dVZEkw?oc=5"
+          "site": "x",
+          "label": "X 트렌드 3위",
+          "url": "https://x.com/search?q=%C3%AD%C2%95%C2%9C%C3%AD%C2%95%C2%B4%20%C3%AA%C2%B3%C2%A0%C3%AC%C2%83%C2%9D"
         }
       ],
       "posts": [
         {
-          "site": "naver",
-          "board": "네이버·뉴스 3위",
-          "title": "방미통위, YTN 민영화 승인 직권취소···유진이엔티 법적 대응 예고",
-          "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BSm5wUnRGVFl6WTEtczU1TE5CSkJya0FLMlAyVFU2RGZHLWJmMVh5eWxnbE9wY1RZdk9PaTFQeHRTLU1va1JqUW9ST2pGdFM3UDk1Yy1oYmNUd9IBX0FVX3lxTE5VN0c0RTF0LWhLS01xS1NMN2EzV25XZEJvU0RFal9wTUFxR211M2tzSDN1Z0Y5SFZhR1AyLUh3RnlrcVlvbzBMa0ltb05iQm5VN2x1dEJ6YTNTV1dVZEkw?oc=5"
+          "site": "x",
+          "board": "X 트렌드 3위",
+          "title": "íí´ ê³ ì",
+          "meta": "X 트렌드 3위",
+          "url": "https://x.com/search?q=%C3%AD%C2%95%C2%9C%C3%AD%C2%95%C2%B4%20%C3%AA%C2%B3%C2%A0%C3%AC%C2%83%C2%9D"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "첫 해군 출신 합참 작전본",
+      "keyword": "í´í¼ë´ì´ì",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "naver": 58
+        "x": 58
       },
       "badges": [
         {
-          "site": "naver",
-          "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tTkxINmVFYlRRdEkxNkpUMW42cGtLMDN5S0xfeUhWa09IeTUxeU5PSmJQYWEwMTR3WXlpQkUzVUhrRFFnX3ZGYV9kdU4tZHVIakl6NnlVM05aanZ5NThiZC1QM3hNdDQ?oc=5"
+          "site": "x",
+          "label": "X 트렌드 4위",
+          "url": "https://x.com/search?q=%C3%AD%C2%95%C2%B4%C3%AD%C2%94%C2%BC%C3%AB%C2%89%C2%B4%C3%AC%C2%9D%C2%B4%C3%AC%C2%96%C2%B4"
         }
       ],
       "posts": [
         {
-          "site": "naver",
-          "board": "네이버·뉴스 4위",
-          "title": "첫 해군 출신 합참 작전본부장 임명…최초 여성 사단장 탄생",
-          "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0tTkxINmVFYlRRdEkxNkpUMW42cGtLMDN5S0xfeUhWa09IeTUxeU5PSmJQYWEwMTR3WXlpQkUzVUhrRFFnX3ZGYV9kdU4tZHVIakl6NnlVM05aanZ5NThiZC1QM3hNdDQ?oc=5"
+          "site": "x",
+          "board": "X 트렌드 4위",
+          "title": "í´í¼ë´ì´ì´",
+          "meta": "X 트렌드 4위",
+          "url": "https://x.com/search?q=%C3%AD%C2%95%C2%B4%C3%AD%C2%94%C2%BC%C3%AB%C2%89%C2%B4%C3%AC%C2%9D%C2%B4%C3%AC%C2%96%C2%B4"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "尹정부서 좌천됐던 검찰 ‘",
+      "keyword": "íí´ ë§ë¬´ë",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "naver": 55
+        "x": 55
       },
       "badges": [
         {
-          "site": "naver",
-          "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE84eEJQZGhvQzNwS0JvVjl0bFh6UGVCWjVpcjBxOE9pY0plU05faXVTSEktVkxMMjQwTW8wNWdOdHREWGIyd1hjN0picVI1M2Nvb3pNbkVB?oc=5"
+          "site": "x",
+          "label": "X 트렌드 5위",
+          "url": "https://x.com/search?q=%C3%AD%C2%95%C2%9C%C3%AD%C2%95%C2%B4%20%C3%AB%C2%A7%C2%88%C3%AB%C2%AC%C2%B4%C3%AB%C2%A6%C2%AC"
         }
       ],
       "posts": [
         {
-          "site": "naver",
-          "board": "네이버·뉴스 5위",
-          "title": "尹정부서 좌천됐던 검찰 ‘공안통’ 이정현…李정부 첫 검찰총장 후보로",
-          "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE84eEJQZGhvQzNwS0JvVjl0bFh6UGVCWjVpcjBxOE9pY0plU05faXVTSEktVkxMMjQwTW8wNWdOdHREWGIyd1hjN0picVI1M2Nvb3pNbkVB?oc=5"
+          "site": "x",
+          "board": "X 트렌드 5위",
+          "title": "íí´ ë§ë¬´ë¦¬",
+          "meta": "X 트렌드 5위",
+          "url": "https://x.com/search?q=%C3%AD%C2%95%C2%9C%C3%AD%C2%95%C2%B4%20%C3%AB%C2%A7%C2%88%C3%AB%C2%AC%C2%B4%C3%AB%C2%A6%C2%AC"
         }
       ]
     }
