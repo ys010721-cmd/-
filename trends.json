@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-31 04:43:29",
+  "updated_at": "2026-12-31 05:37:46",
   "trends": [
     {
       "id": 1,
-      "keyword": "인천신항",
+      "keyword": "한국투자공사",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%9D%B8%EC%B2%9C%EC%8B%A0%ED%95%AD"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%ED%88%AC%EC%9E%90%EA%B3%B5%EC%82%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "인천신항",
+          "title": "한국투자공사",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%9D%B8%EC%B2%9C%EC%8B%A0%ED%95%AD"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%ED%88%AC%EC%9E%90%EA%B3%B5%EC%82%AC"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "대한민국 행정안전부 장관",
+      "keyword": "최가온",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20%ED%96%89%EC%A0%95%EC%95%88%EC%A0%84%EB%B6%80%20%EC%9E%A5%EA%B4%80"
+          "url": "https://www.google.com/search?q=%EC%B5%9C%EA%B0%80%EC%98%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "대한민국 행정안전부 장관",
+          "title": "최가온",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20%ED%96%89%EC%A0%95%EC%95%88%EC%A0%84%EB%B6%80%20%EC%9E%A5%EA%B4%80"
+          "url": "https://www.google.com/search?q=%EC%B5%9C%EA%B0%80%EC%98%A8"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "여군",
+      "keyword": "미사일",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%97%AC%EA%B5%B0"
+          "url": "https://www.google.com/search?q=%EB%AF%B8%EC%82%AC%EC%9D%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "여군",
+          "title": "미사일",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%97%AC%EA%B5%B0"
+          "url": "https://www.google.com/search?q=%EB%AF%B8%EC%82%AC%EC%9D%BC"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "엘앤에프",
+      "keyword": "신창재",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%97%98%EC%95%A4%EC%97%90%ED%94%84"
+          "url": "https://www.google.com/search?q=%EC%8B%A0%EC%B0%BD%EC%9E%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "엘앤에프",
+          "title": "신창재",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%97%98%EC%95%A4%EC%97%90%ED%94%84"
+          "url": "https://www.google.com/search?q=%EC%8B%A0%EC%B0%BD%EC%9E%AC"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "연방공개시장위원회",
+      "keyword": "국민연금연구원이 발표한 1",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%97%B0%EB%B0%A9%EA%B3%B5%EA%B0%9C%EC%8B%9C%EC%9E%A5%EC%9C%84%EC%9B%90%ED%9A%8C"
+          "url": "https://www.google.com/search?q=%EA%B5%AD%EB%AF%BC%EC%97%B0%EA%B8%88%EC%97%B0%EA%B5%AC%EC%9B%90%EC%9D%B4%20%EB%B0%9C%ED%91%9C%ED%95%9C%201%EC%9D%B8%20%EB%85%B8%ED%9B%84%20%EC%A0%81%EC%A0%95%EC%83%9D%ED%99%9C%EB%B9%84%20200%EB%A7%8C%EC%9B%90%20%EB%8F%8C%ED%8C%8C%20%EB%B0%8F%20%EC%98%88%EC%83%81%20%EC%9D%80%ED%87%B4%20%EC%97%B0%EB%A0%B9%20%EC%A1%B0%EC%82%AC%20%EA%B2%B0%EA%B3%BC%EC%97%90%20%EB%8C%80%ED%95%B4%20%EC%9E%90%EC%84%B8%ED%9E%88%20%EC%95%8C%EB%A0%A4%EC%A4%98."
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "연방공개시장위원회",
+          "title": "국민연금연구원이 발표한 1인 노후 적정생활비 200만원 돌파 및 예상 은퇴 연령 조사 결과에 대해 자세히 알려줘.",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%97%B0%EB%B0%A9%EA%B3%B5%EA%B0%9C%EC%8B%9C%EC%9E%A5%EC%9C%84%EC%9B%90%ED%9A%8C"
+          "url": "https://www.google.com/search?q=%EA%B5%AD%EB%AF%BC%EC%97%B0%EA%B8%88%EC%97%B0%EA%B5%AC%EC%9B%90%EC%9D%B4%20%EB%B0%9C%ED%91%9C%ED%95%9C%201%EC%9D%B8%20%EB%85%B8%ED%9B%84%20%EC%A0%81%EC%A0%95%EC%83%9D%ED%99%9C%EB%B9%84%20200%EB%A7%8C%EC%9B%90%20%EB%8F%8C%ED%8C%8C%20%EB%B0%8F%20%EC%98%88%EC%83%81%20%EC%9D%80%ED%87%B4%20%EC%97%B0%EB%A0%B9%20%EC%A1%B0%EC%82%AC%20%EA%B2%B0%EA%B3%BC%EC%97%90%20%EB%8C%80%ED%95%B4%20%EC%9E%90%EC%84%B8%ED%9E%88%20%EC%95%8C%EB%A0%A4%EC%A4%98."
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "한국대학신문",
+      "keyword": "비발디 파크",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EB%8C%80%ED%95%99%EC%8B%A0%EB%AC%B8"
+          "url": "https://www.google.com/search?q=%EB%B9%84%EB%B0%9C%EB%94%94%20%ED%8C%8C%ED%81%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "한국대학신문",
+          "title": "비발디 파크",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EB%8C%80%ED%95%99%EC%8B%A0%EB%AC%B8"
+          "url": "https://www.google.com/search?q=%EB%B9%84%EB%B0%9C%EB%94%94%20%ED%8C%8C%ED%81%AC"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "디에고 시메오네",
+      "keyword": "warriors vs ro",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%94%94%EC%97%90%EA%B3%A0%20%EC%8B%9C%EB%A9%94%EC%98%A4%EB%84%A4"
+          "url": "https://www.google.com/search?q=warriors%20vs%20rockets"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "디에고 시메오네",
+          "title": "warriors vs rockets",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%94%94%EC%97%90%EA%B3%A0%20%EC%8B%9C%EB%A9%94%EC%98%A4%EB%84%A4"
+          "url": "https://www.google.com/search?q=warriors%20vs%20rockets"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "최혜진",
+      "keyword": "암",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%B5%9C%ED%98%9C%EC%A7%84"
+          "url": "https://www.google.com/search?q=%EC%95%94"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "최혜진",
+          "title": "암",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%B5%9C%ED%98%9C%EC%A7%84"
+          "url": "https://www.google.com/search?q=%EC%95%94"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "대한민국 해군",
+      "keyword": "과천시",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20%ED%95%B4%EA%B5%B0"
+          "url": "https://www.google.com/search?q=%EA%B3%BC%EC%B2%9C%EC%8B%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "대한민국 해군",
+          "title": "과천시",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20%ED%95%B4%EA%B5%B0"
+          "url": "https://www.google.com/search?q=%EA%B3%BC%EC%B2%9C%EC%8B%9C"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "2026 mbc 연기대상",
+      "keyword": "세액공제",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=2026%20mbc%20%EC%97%B0%EA%B8%B0%EB%8C%80%EC%83%81"
+          "url": "https://www.google.com/search?q=%EC%84%B8%EC%95%A1%EA%B3%B5%EC%A0%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "2026 mbc 연기대상",
+          "title": "세액공제",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=2026%20mbc%20%EC%97%B0%EA%B8%B0%EB%8C%80%EC%83%81"
+          "url": "https://www.google.com/search?q=%EC%84%B8%EC%95%A1%EA%B3%B5%EC%A0%9C"
         }
       ]
     },
@@ -328,7 +328,7 @@
     },
     {
       "id": 14,
-      "keyword": "1인 자영업자도 육아수당 ",
+      "keyword": "김민석 ‘재보선으로 재신임",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QV2pUaTFvVEF4VGp2b2tjaDRqdmZPalNEVnBoYW8yTXF5OEVUcm94Q2lhcDl2TWVYNnJCQ2Y5d19wY0dhOW1mMGNUZkIzUF9tXzBudXVDUU9YZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9DaG1XUExRbUJKYTlKX2p3d2ZVOFlzaVg4c3YwMlhwUFZ3VVlJVXVvaFluUHEzRlJCbm5vdmc5dUZZYXhjU0xId3B1MkRjcm9YQUFRbWI2RU5hb2VOTTRxbXUwQ2xlVmZ1bE5zRy14elVkbFY4b2pv0gFmQVVfeXFMTWRtbW8wMklSMkYzRnp2alhMX01CVFpZVjh5amhrYnlySklxUXktcko3UUptc3VrbkJXSEJwLWtnMFl4a1RhWHlGV08zeW9aQ1FLdVNILU5MUjlmd2w3Wmg0Z21OXzlR?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "1인 자영업자도 육아수당 150만원…내년에 달라지는 것들",
+          "title": "김민석 ‘재보선으로 재신임’ 약속 뭉개나…“서울시장 염두 둔것”",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QV2pUaTFvVEF4VGp2b2tjaDRqdmZPalNEVnBoYW8yTXF5OEVUcm94Q2lhcDl2TWVYNnJCQ2Y5d19wY0dhOW1mMGNUZkIzUF9tXzBudXVDUU9YZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9DaG1XUExRbUJKYTlKX2p3d2ZVOFlzaVg4c3YwMlhwUFZ3VVlJVXVvaFluUHEzRlJCbm5vdmc5dUZZYXhjU0xId3B1MkRjcm9YQUFRbWI2RU5hb2VOTTRxbXUwQ2xlVmZ1bE5zRy14elVkbFY4b2pv0gFmQVVfeXFMTWRtbW8wMklSMkYzRnp2alhMX01CVFpZVjh5amhrYnlySklxUXktcko3UUptc3VrbkJXSEJwLWtnMFl4a1RhWHlGV08zeW9aQ1FLdVNILU5MUjlmd2w3Wmg0Z21OXzlR?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "이 대통령, ’돌멩이’ 지",
+      "keyword": "군 첫 여성 사단장 탄생…",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9uOW5DbXRVVExPUGExZVlSUi1tM0ctbnRzMUhkcjRGS21UWFlYUndORlgyUnRFZjB5WGxrelo1bkRBNHphOWpfdk5aY0J0eTBkQUhHWl9zNUJWaVlPUmxWd2ZZUElaVGM?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE84dmctRGNadGxOUXJWeEF6dUhSZjVBSUpBellmQXJpUEpDdkpYR1BfTzZtek9RNkxBZWw3ck1Lc3lwY1RJYVZzNVFHaGJjYmRzTDQzdHNXbmwwek50bUozaUtoN3M3UWJ5?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "이 대통령, ’돌멩이’ 지지자 글 공유…“새해에 많은 것 바뀔 것“",
+          "title": "군 첫 여성 사단장 탄생…합참 작전본부장은 첫 해군 출신",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9uOW5DbXRVVExPUGExZVlSUi1tM0ctbnRzMUhkcjRGS21UWFlYUndORlgyUnRFZjB5WGxrelo1bkRBNHphOWpfdk5aY0J0eTBkQUhHWl9zNUJWaVlPUmxWd2ZZUElaVGM?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE84dmctRGNadGxOUXJWeEF6dUhSZjVBSUpBellmQXJpUEpDdkpYR1BfTzZtek9RNkxBZWw3ck1Lc3lwY1RJYVZzNVFHaGJjYmRzTDQzdHNXbmwwek50bUozaUtoN3M3UWJ5?oc=5"
         }
       ]
     }
