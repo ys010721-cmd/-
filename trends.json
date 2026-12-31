@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-31 22:27:05",
+  "updated_at": "2026-12-31 23:00:33",
   "trends": [
     {
       "id": 1,
-      "keyword": "원자력 잠수함",
+      "keyword": "골프",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%9B%90%EC%9E%90%EB%A0%A5%20%EC%9E%A0%EC%88%98%ED%95%A8"
+          "url": "https://www.google.com/search?q=%EA%B3%A8%ED%94%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "원자력 잠수함",
+          "title": "골프",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%9B%90%EC%9E%90%EB%A0%A5%20%EC%9E%A0%EC%88%98%ED%95%A8"
+          "url": "https://www.google.com/search?q=%EA%B3%A8%ED%94%84"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "이데일리",
+      "keyword": "한강 벨트",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EB%8D%B0%EC%9D%BC%EB%A6%AC"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B0%95%20%EB%B2%A8%ED%8A%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "이데일리",
+          "title": "한강 벨트",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EB%8D%B0%EC%9D%BC%EB%A6%AC"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B0%95%20%EB%B2%A8%ED%8A%B8"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "국가유공자",
+      "keyword": "사직야구장",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EA%B5%AD%EA%B0%80%EC%9C%A0%EA%B3%B5%EC%9E%90"
+          "url": "https://www.google.com/search?q=%EC%82%AC%EC%A7%81%EC%95%BC%EA%B5%AC%EC%9E%A5"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "국가유공자",
+          "title": "사직야구장",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EA%B5%AD%EA%B0%80%EC%9C%A0%EA%B3%B5%EC%9E%90"
+          "url": "https://www.google.com/search?q=%EC%82%AC%EC%A7%81%EC%95%BC%EA%B5%AC%EC%9E%A5"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "장은실",
+      "keyword": "추경호",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%9E%A5%EC%9D%80%EC%8B%A4"
+          "url": "https://www.google.com/search?q=%EC%B6%94%EA%B2%BD%ED%98%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "장은실",
+          "title": "추경호",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%9E%A5%EC%9D%80%EC%8B%A4"
+          "url": "https://www.google.com/search?q=%EC%B6%94%EA%B2%BD%ED%98%B8"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "넥슨",
+      "keyword": "원자력 잠수함",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%84%A5%EC%8A%A8"
+          "url": "https://www.google.com/search?q=%EC%9B%90%EC%9E%90%EB%A0%A5%20%EC%9E%A0%EC%88%98%ED%95%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "넥슨",
+          "title": "원자력 잠수함",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%84%A5%EC%8A%A8"
+          "url": "https://www.google.com/search?q=%EC%9B%90%EC%9E%90%EB%A0%A5%20%EC%9E%A0%EC%88%98%ED%95%A8"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "new year's day",
+      "keyword": "국가유공자",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=new%20year%27s%20day"
+          "url": "https://www.google.com/search?q=%EA%B5%AD%EA%B0%80%EC%9C%A0%EA%B3%B5%EC%9E%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "new year's day",
+          "title": "국가유공자",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=new%20year%27s%20day"
+          "url": "https://www.google.com/search?q=%EA%B5%AD%EA%B0%80%EC%9C%A0%EA%B3%B5%EC%9E%90"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "새해 첫날",
+      "keyword": "장은실",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%83%88%ED%95%B4%20%EC%B2%AB%EB%82%A0"
+          "url": "https://www.google.com/search?q=%EC%9E%A5%EC%9D%80%EC%8B%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "새해 첫날",
+          "title": "장은실",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%83%88%ED%95%B4%20%EC%B2%AB%EB%82%A0"
+          "url": "https://www.google.com/search?q=%EC%9E%A5%EC%9D%80%EC%8B%A4"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "주가",
+      "keyword": "넥슨",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%A3%BC%EA%B0%80"
+          "url": "https://www.google.com/search?q=%EB%84%A5%EC%8A%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "주가",
+          "title": "넥슨",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%A3%BC%EA%B0%80"
+          "url": "https://www.google.com/search?q=%EB%84%A5%EC%8A%A8"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "멜론",
+      "keyword": "new year's day",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%A9%9C%EB%A1%A0"
+          "url": "https://www.google.com/search?q=new%20year%27s%20day"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "멜론",
+          "title": "new year's day",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%A9%9C%EB%A1%A0"
+          "url": "https://www.google.com/search?q=new%20year%27s%20day"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "이상미",
+      "keyword": "새해 첫날",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%83%81%EB%AF%B8"
+          "url": "https://www.google.com/search?q=%EC%83%88%ED%95%B4%20%EC%B2%AB%EB%82%A0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "이상미",
+          "title": "새해 첫날",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%83%81%EB%AF%B8"
+          "url": "https://www.google.com/search?q=%EC%83%88%ED%95%B4%20%EC%B2%AB%EB%82%A0"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "李 “기득권 장벽 허물것”",
+      "keyword": "이 대통령 “새해 양극화 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,16 +263,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBrdTFuZlJ4ZjhRa1Rrd05YLUVOeVhEcGx1WDUxaEJncVNqemViT3JvbER3R2ZLX045OXNNVVpTcUljWlhyNlk3Rkxpc2pnNXExeTRoSnV6SmI4V002NXkwOUFjLUN5RGxIQXVpcFhwMlF0M3hua3hB0gFmQVVfeXFMTkFjZGFlZDJwTjhtZWdMNzh5NUc2TzI4MlB4ZDZ0QUtUbW5UeHRxUTRaMHdWY0FIcmN0VG9IZnBfSFZYX0toUmxiVjhSV3Uwak9pOXZvR3lDUGRuX0VRRlhRRmRHSEZR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDOU4zQVNHYVd0TTFsT2NTUXhkcEh2Ui1fRHVLdjdzNGJ5NGdUOFlFSm5MSnpyX0JFSUVZeElqeVdJcWxrdDI5RFl1d1g4ZzR1a3hsdHRsQkZsOTg?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "李 “기득권 장벽 허물것”… 신년사서 공공기관 이전 속도 강조",
+          "title": "이 대통령 “새해 양극화 해소로 민생 역전…비정상의 정상화”",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBrdTFuZlJ4ZjhRa1Rrd05YLUVOeVhEcGx1WDUxaEJncVNqemViT3JvbER3R2ZLX045OXNNVVpTcUljWlhyNlk3Rkxpc2pnNXExeTRoSnV6SmI4V002NXkwOUFjLUN5RGxIQXVpcFhwMlF0M3hua3hB0gFmQVVfeXFMTkFjZGFlZDJwTjhtZWdMNzh5NUc2TzI4MlB4ZDZ0QUtUbW5UeHRxUTRaMHdWY0FIcmN0VG9IZnBfSFZYX0toUmxiVjhSV3Uwak9pOXZvR3lDUGRuX0VRRlhRRmRHSEZR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDOU4zQVNHYVd0TTFsT2NTUXhkcEh2Ui1fRHVLdjdzNGJ5NGdUOFlFSm5MSnpyX0JFSUVZeElqeVdJcWxrdDI5RFl1d1g4ZzR1a3hsdHRsQkZsOTg?oc=5"
         }
       ]
     },
@@ -353,7 +353,7 @@
     },
     {
       "id": 15,
-      "keyword": "[단독] 학생총회, 줄어든",
+      "keyword": "서울 낮 영하 8도…새해 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1yRHFZcUd0YndWYUVGUVN5MVVLUzI2c0tyV1ViNG0wNW9nTkYwTzk0S2tiWHZvS1VUemhFMEhSdng3NW5jSmdXSmp0U3Q5dlYzeHQzcXFEd0RtbWdHOE8xNjdTaG9RbVNDejJDaGdTcUNHdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wbDcwdk9pbzEwWGZGV3pPSHphTVZrNWZ2R3dIRXZySGNPYVFYOTdmMV9jYTl6a2hndGEzWVY2UjBHeHZxOW5kOTRxM296bHJPbXVFRFcyX0t6SHM?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "[단독] 학생총회, 줄어든 여성 목소리…12·3 내란 땐 35%, 지금은 11%",
+          "title": "서울 낮 영하 8도…새해 첫날 종일 한파",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1yRHFZcUd0YndWYUVGUVN5MVVLUzI2c0tyV1ViNG0wNW9nTkYwTzk0S2tiWHZvS1VUemhFMEhSdng3NW5jSmdXSmp0U3Q5dlYzeHQzcXFEd0RtbWdHOE8xNjdTaG9RbVNDejJDaGdTcUNHdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wbDcwdk9pbzEwWGZGV3pPSHphTVZrNWZ2R3dIRXZySGNPYVFYOTdmMV9jYTl6a2hndGEzWVY2UjBHeHZxOW5kOTRxM296bHJPbXVFRFcyX0t6SHM?oc=5"
         }
       ]
     }
