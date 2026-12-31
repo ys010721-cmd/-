@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-31 10:58:09",
+  "updated_at": "2026-12-31 11:38:58",
   "trends": [
     {
       "id": 1,
-      "keyword": "수원 kt 대 고양 소노",
+      "keyword": "mbc",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%88%98%EC%9B%90%20kt%20%EB%8C%80%20%EA%B3%A0%EC%96%91%20%EC%86%8C%EB%85%B8"
+          "url": "https://www.google.com/search?q=mbc"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "수원 kt 대 고양 소노",
+          "title": "mbc",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%88%98%EC%9B%90%20kt%20%EB%8C%80%20%EA%B3%A0%EC%96%91%20%EC%86%8C%EB%85%B8"
+          "url": "https://www.google.com/search?q=mbc"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "중대범죄수사청",
+      "keyword": "nhk",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%A4%91%EB%8C%80%EB%B2%94%EC%A3%84%EC%88%98%EC%82%AC%EC%B2%AD"
+          "url": "https://www.google.com/search?q=nhk"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "중대범죄수사청",
+          "title": "nhk",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%A4%91%EB%8C%80%EB%B2%94%EC%A3%84%EC%88%98%EC%82%AC%EC%B2%AD"
+          "url": "https://www.google.com/search?q=nhk"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "김흥국",
+      "keyword": "연기대상",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%ED%9D%A5%EA%B5%AD"
+          "url": "https://www.google.com/search?q=%EC%97%B0%EA%B8%B0%EB%8C%80%EC%83%81"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "김흥국",
+          "title": "연기대상",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%ED%9D%A5%EA%B5%AD"
+          "url": "https://www.google.com/search?q=%EC%97%B0%EA%B8%B0%EB%8C%80%EC%83%81"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "sbs 연기대상",
+      "keyword": "2026년",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=sbs%20%EC%97%B0%EA%B8%B0%EB%8C%80%EC%83%81"
+          "url": "https://www.google.com/search?q=2026%EB%85%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "sbs 연기대상",
+          "title": "2026년",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=sbs%20%EC%97%B0%EA%B8%B0%EB%8C%80%EC%83%81"
+          "url": "https://www.google.com/search?q=2026%EB%85%84"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "홍수",
+      "keyword": "삼성물산",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%ED%99%8D%EC%88%98"
+          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1%EB%AC%BC%EC%82%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "홍수",
+          "title": "삼성물산",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%ED%99%8D%EC%88%98"
+          "url": "https://www.google.com/search?q=%EC%82%BC%EC%84%B1%EB%AC%BC%EC%82%B0"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "양띠",
+      "keyword": "새해 카운트다운",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%96%91%EB%9D%A0"
+          "url": "https://www.google.com/search?q=%EC%83%88%ED%95%B4%20%EC%B9%B4%EC%9A%B4%ED%8A%B8%EB%8B%A4%EC%9A%B4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "양띠",
+          "title": "새해 카운트다운",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%96%91%EB%9D%A0"
+          "url": "https://www.google.com/search?q=%EC%83%88%ED%95%B4%20%EC%B9%B4%EC%9A%B4%ED%8A%B8%EB%8B%A4%EC%9A%B4"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "international ",
+      "keyword": "수원 kt 대 고양 소노",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=international%20adoption"
+          "url": "https://www.google.com/search?q=%EC%88%98%EC%9B%90%20kt%20%EB%8C%80%20%EA%B3%A0%EC%96%91%20%EC%86%8C%EB%85%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "international adoption",
+          "title": "수원 kt 대 고양 소노",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=international%20adoption"
+          "url": "https://www.google.com/search?q=%EC%88%98%EC%9B%90%20kt%20%EB%8C%80%20%EA%B3%A0%EC%96%91%20%EC%86%8C%EB%85%B8"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "승리",
+      "keyword": "중대범죄수사청",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%8A%B9%EB%A6%AC"
+          "url": "https://www.google.com/search?q=%EC%A4%91%EB%8C%80%EB%B2%94%EC%A3%84%EC%88%98%EC%82%AC%EC%B2%AD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "승리",
+          "title": "중대범죄수사청",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%8A%B9%EB%A6%AC"
+          "url": "https://www.google.com/search?q=%EC%A4%91%EB%8C%80%EB%B2%94%EC%A3%84%EC%88%98%EC%82%AC%EC%B2%AD"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "배스킨라빈스",
+      "keyword": "김흥국",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%B0%B0%EC%8A%A4%ED%82%A8%EB%9D%BC%EB%B9%88%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EA%B9%80%ED%9D%A5%EA%B5%AD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "배스킨라빈스",
+          "title": "김흥국",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EB%B0%B0%EC%8A%A4%ED%82%A8%EB%9D%BC%EB%B9%88%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EA%B9%80%ED%9D%A5%EA%B5%AD"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "경기일보",
+      "keyword": "sbs 연기대상",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EA%B2%BD%EA%B8%B0%EC%9D%BC%EB%B3%B4"
+          "url": "https://www.google.com/search?q=sbs%20%EC%97%B0%EA%B8%B0%EB%8C%80%EC%83%81"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "경기일보",
+          "title": "sbs 연기대상",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EA%B2%BD%EA%B8%B0%EC%9D%BC%EB%B3%B4"
+          "url": "https://www.google.com/search?q=sbs%20%EC%97%B0%EA%B8%B0%EB%8C%80%EC%83%81"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "[속보]공동행동 “탄핵소추",
+      "keyword": "[속보] 대학생 공동행동 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uanFZZFlma0l6UmhtcENtMUlvVXJReU9FT3kzZnVvSlJwNldqYUVSSGF1VHdqSjl2YWhZSWx5ZlVLNnhFdkdQVHU5RmxZVjViWFp2d3l0T2N4Z9IBX0FVX3lxTE9URHlTdi15YTFLUUt2THl3OTN3UW1tUE5yaU8tbEEtX0ZoRHN5cW5RTzhrSHFkNE5aenp4SVZRcGNBNWtUbEZxeU9IXzlzUHl6QUMwZmZhTmh1WUhBWnpF?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE55RGY1bFF2RWZTLUc3aHVxa0ZjVGJVcE1YVVpZYTctNEtLNm1FWkNpTlpnWEVhc3B3YjR6c1lqbWJBRFhKOWVjYlV5OUJVQS1FZzhkQ0NiS0FIcUN3NElsQU96U1NMNXpWY21XRkZLMVNnZw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "[속보]공동행동 “탄핵소추 철회 않으면 8일 2차 총궐기···이 대통령, 입장 밝히라”",
+          "title": "[속보] 대학생 공동행동 “새해 초까지 탄핵철회 없으면 1월8일 2차 총궐기”",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uanFZZFlma0l6UmhtcENtMUlvVXJReU9FT3kzZnVvSlJwNldqYUVSSGF1VHdqSjl2YWhZSWx5ZlVLNnhFdkdQVHU5RmxZVjViWFp2d3l0T2N4Z9IBX0FVX3lxTE9URHlTdi15YTFLUUt2THl3OTN3UW1tUE5yaU8tbEEtX0ZoRHN5cW5RTzhrSHFkNE5aenp4SVZRcGNBNWtUbEZxeU9IXzlzUHl6QUMwZmZhTmh1WUhBWnpF?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE55RGY1bFF2RWZTLUc3aHVxa0ZjVGJVcE1YVVpZYTctNEtLNm1FWkNpTlpnWEVhc3B3YjR6c1lqbWJBRFhKOWVjYlV5OUJVQS1FZzhkQ0NiS0FIcUN3NElsQU96U1NMNXpWY21XRkZLMVNnZw?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "일몰법안 8건 처리 무산 ",
+      "keyword": "[속보] 여야, 일몰법안 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,16 +288,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAtMVBrTlNKN25GVk9mc2dKUXRaMjVhdzFzV3A4c3M2Nkc3NE1aZ1ZJdVR2Yzg0QnJselZwOU1Yam80YnhoY0JrRW5OQWNUZlp3UDd2ZG9SWU0yNFEtWkFXbVhBSmxZQWNLNTlUeWVVQkhNZXNk?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9TTnRCTFNjYVFKXzJGOTZWZjNQOU9WLS1YUnNWQm9YTld1RFFtT2lob3BBYTdfTWdUempnYjJBNTNlamIzaE9aeG83X3JKcWFrQV9NRjZkRVNpeFAwSnNOXzMwNkxHQ2x3WmlHNURHa2RqMGUw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "일몰법안 8건 처리 무산 위기…국힘 “3건이라도 이송하라” 민주 “전례 없다”",
+          "title": "[속보] 여야, 일몰법안 중 ‘지방세법’ 등 2건 처리 합의…소방재원 유지",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAtMVBrTlNKN25GVk9mc2dKUXRaMjVhdzFzV3A4c3M2Nkc3NE1aZ1ZJdVR2Yzg0QnJselZwOU1Yam80YnhoY0JrRW5OQWNUZlp3UDd2ZG9SWU0yNFEtWkFXbVhBSmxZQWNLNTlUeWVVQkhNZXNk?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9TTnRCTFNjYVFKXzJGOTZWZjNQOU9WLS1YUnNWQm9YTld1RFFtT2lob3BBYTdfTWdUempnYjJBNTNlamIzaE9aeG83X3JKcWFrQV9NRjZkRVNpeFAwSnNOXzMwNkxHQ2x3WmlHNURHa2RqMGUw?oc=5"
         }
       ]
     },
@@ -328,7 +328,7 @@
     },
     {
       "id": 14,
-      "keyword": "[속보]李, 국힘 필버 저",
+      "keyword": "[단독]“브로커 피하려 캄",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5XajFvMHBaRmdha2pyb3hFZFkzcVNJWW5zRVlDbURNV2FOM0s1SFNYaFlEV3JhUDZBVkx6VDRpVW9zQ2Q3ejZrcXBpRkJLQ0F2SjVjWmZNMk5Ua3AzOVpSdzQweWRnZXBjSTVNbU1WRkFlMXRxbHgw0gFmQVVfeXFMT2VaVkNvSjF6NFpGV1ZXWXd2QUtuSjlqNzdiWVdVRW5YWGZOQ1NkOXpRZC1KbHJmYnBoYW9odjgwc1hrVy1yRVR0U1dMOFJIS2JsZHpqQ3hvQnJscG50NE1UamM3a0ln?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xSHhqV3pzVDRzNXE2eXhDTFFkQjliSHhJWUVMNEYzYmh4OVNaTy1LVWpGQkF3ek5yQi1Pek4wNmY2RDN6Q1l3MjltYTJYNU9qLV9CczR0dDZGZ9IBX0FVX3lxTE1yNVViTzAxQW5GLUNnLXBRTzRWRV82RU5sSnFIaHlnVDc4U0RoUDA0N3dTdjg5S3BtMk9kcE55WXlnaVo3czBBX2FHSGNFVHh5aFV6WklnVjZ0TXNRRVNz?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "[속보]李, 국힘 필버 저격…“부부 싸움 심해도 살림 부수면 안돼”",
+          "title": "[단독]“브로커 피하려 캄보디아 택했다”던 경주시···결국 브로커 낀 거래였나",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5XajFvMHBaRmdha2pyb3hFZFkzcVNJWW5zRVlDbURNV2FOM0s1SFNYaFlEV3JhUDZBVkx6VDRpVW9zQ2Q3ejZrcXBpRkJLQ0F2SjVjWmZNMk5Ua3AzOVpSdzQweWRnZXBjSTVNbU1WRkFlMXRxbHgw0gFmQVVfeXFMT2VaVkNvSjF6NFpGV1ZXWXd2QUtuSjlqNzdiWVdVRW5YWGZOQ1NkOXpRZC1KbHJmYnBoYW9odjgwc1hrVy1yRVR0U1dMOFJIS2JsZHpqQ3hvQnJscG50NE1UamM3a0ln?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xSHhqV3pzVDRzNXE2eXhDTFFkQjliSHhJWUVMNEYzYmh4OVNaTy1LVWpGQkF3ek5yQi1Pek4wNmY2RDN6Q1l3MjltYTJYNU9qLV9CczR0dDZGZ9IBX0FVX3lxTE1yNVViTzAxQW5GLUNnLXBRTzRWRV82RU5sSnFIaHlnVDc4U0RoUDA0N3dTdjg5S3BtMk9kcE55WXlnaVo3czBBX2FHSGNFVHh5aFV6WklnVjZ0TXNRRVNz?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "2차 특검, '서강대교 회",
+      "keyword": "[속보]李, 국힘 필버 저",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBfMGwweWZSbVJPZzlyT05vdEV5NGY3dEQ3RkVUWHp6UWUtR2dEU3FDTzd4cnNmeW5kM2xBS2xkd1JGeThCWXFiM2phM0FzOC1nSDl2aTNiQkhNSEZpeDh3MWpiT09zdUdKQjBzYWNWOUZ4Nms3VC1yVNIBeEFVX3lxTE1DbndTVThVNmlJWHZKZnBGZTIyRnVxeXVsc2dxTlR1RXM2cUZWTnVrWU14RjFfczg1VVptWk1VeUpIdUs2Vi1lNGR0ZjZtdlBfLVplOUM4NXJicnQxOUJBVkZ0YXpEZDhSd2dlanA2eDFtMTRZTVA0SA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5XajFvMHBaRmdha2pyb3hFZFkzcVNJWW5zRVlDbURNV2FOM0s1SFNYaFlEV3JhUDZBVkx6VDRpVW9zQ2Q3ejZrcXBpRkJLQ0F2SjVjWmZNMk5Ua3AzOVpSdzQweWRnZXBjSTVNbU1WRkFlMXRxbHgw0gFmQVVfeXFMT2VaVkNvSjF6NFpGV1ZXWXd2QUtuSjlqNzdiWVdVRW5YWGZOQ1NkOXpRZC1KbHJmYnBoYW9odjgwc1hrVy1yRVR0U1dMOFJIS2JsZHpqQ3hvQnJscG50NE1UamM3a0ln?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "2차 특검, '서강대교 회군 지시' 조성현 대령에 징역 7년 구형",
+          "title": "[속보]李, 국힘 필버 저격…“부부 싸움 심해도 살림 부수면 안돼”",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBfMGwweWZSbVJPZzlyT05vdEV5NGY3dEQ3RkVUWHp6UWUtR2dEU3FDTzd4cnNmeW5kM2xBS2xkd1JGeThCWXFiM2phM0FzOC1nSDl2aTNiQkhNSEZpeDh3MWpiT09zdUdKQjBzYWNWOUZ4Nms3VC1yVNIBeEFVX3lxTE1DbndTVThVNmlJWHZKZnBGZTIyRnVxeXVsc2dxTlR1RXM2cUZWTnVrWU14RjFfczg1VVptWk1VeUpIdUs2Vi1lNGR0ZjZtdlBfLVplOUM4NXJicnQxOUJBVkZ0YXpEZDhSd2dlanA2eDFtMTRZTVA0SA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5XajFvMHBaRmdha2pyb3hFZFkzcVNJWW5zRVlDbURNV2FOM0s1SFNYaFlEV3JhUDZBVkx6VDRpVW9zQ2Q3ejZrcXBpRkJLQ0F2SjVjWmZNMk5Ua3AzOVpSdzQweWRnZXBjSTVNbU1WRkFlMXRxbHgw0gFmQVVfeXFMT2VaVkNvSjF6NFpGV1ZXWXd2QUtuSjlqNzdiWVdVRW5YWGZOQ1NkOXpRZC1KbHJmYnBoYW9odjgwc1hrVy1yRVR0U1dMOFJIS2JsZHpqQ3hvQnJscG50NE1UamM3a0ln?oc=5"
         }
       ]
     }
