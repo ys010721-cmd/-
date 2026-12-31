@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-31 03:53:14",
+  "updated_at": "2026-12-31 04:43:29",
   "trends": [
     {
       "id": 1,
-      "keyword": "디에고 시메오네",
+      "keyword": "인천신항",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%94%94%EC%97%90%EA%B3%A0%20%EC%8B%9C%EB%A9%94%EC%98%A4%EB%84%A4"
+          "url": "https://www.google.com/search?q=%EC%9D%B8%EC%B2%9C%EC%8B%A0%ED%95%AD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "디에고 시메오네",
+          "title": "인천신항",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%94%94%EC%97%90%EA%B3%A0%20%EC%8B%9C%EB%A9%94%EC%98%A4%EB%84%A4"
+          "url": "https://www.google.com/search?q=%EC%9D%B8%EC%B2%9C%EC%8B%A0%ED%95%AD"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "대한민국 해군",
+      "keyword": "대한민국 행정안전부 장관",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20%ED%95%B4%EA%B5%B0"
+          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20%ED%96%89%EC%A0%95%EC%95%88%EC%A0%84%EB%B6%80%20%EC%9E%A5%EA%B4%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "대한민국 해군",
+          "title": "대한민국 행정안전부 장관",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20%ED%95%B4%EA%B5%B0"
+          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20%ED%96%89%EC%A0%95%EC%95%88%EC%A0%84%EB%B6%80%20%EC%9E%A5%EA%B4%80"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "최혜진",
+      "keyword": "여군",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%B5%9C%ED%98%9C%EC%A7%84"
+          "url": "https://www.google.com/search?q=%EC%97%AC%EA%B5%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "최혜진",
+          "title": "여군",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%B5%9C%ED%98%9C%EC%A7%84"
+          "url": "https://www.google.com/search?q=%EC%97%AC%EA%B5%B0"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "ces",
+      "keyword": "엘앤에프",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=ces"
+          "url": "https://www.google.com/search?q=%EC%97%98%EC%95%A4%EC%97%90%ED%94%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "ces",
+          "title": "엘앤에프",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=ces"
+          "url": "https://www.google.com/search?q=%EC%97%98%EC%95%A4%EC%97%90%ED%94%84"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "2026 mbc 연기대상",
+      "keyword": "연방공개시장위원회",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=2026%20mbc%20%EC%97%B0%EA%B8%B0%EB%8C%80%EC%83%81"
+          "url": "https://www.google.com/search?q=%EC%97%B0%EB%B0%A9%EA%B3%B5%EA%B0%9C%EC%8B%9C%EC%9E%A5%EC%9C%84%EC%9B%90%ED%9A%8C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "2026 mbc 연기대상",
+          "title": "연방공개시장위원회",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=2026%20mbc%20%EC%97%B0%EA%B8%B0%EB%8C%80%EC%83%81"
+          "url": "https://www.google.com/search?q=%EC%97%B0%EB%B0%A9%EA%B3%B5%EA%B0%9C%EC%8B%9C%EC%9E%A5%EC%9C%84%EC%9B%90%ED%9A%8C"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "지참금",
+      "keyword": "한국대학신문",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%A7%80%EC%B0%B8%EA%B8%88"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EB%8C%80%ED%95%99%EC%8B%A0%EB%AC%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "지참금",
+          "title": "한국대학신문",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%A7%80%EC%B0%B8%EA%B8%88"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EB%8C%80%ED%95%99%EC%8B%A0%EB%AC%B8"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "해병대",
+      "keyword": "디에고 시메오네",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%ED%95%B4%EB%B3%91%EB%8C%80"
+          "url": "https://www.google.com/search?q=%EB%94%94%EC%97%90%EA%B3%A0%20%EC%8B%9C%EB%A9%94%EC%98%A4%EB%84%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "해병대",
+          "title": "디에고 시메오네",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%ED%95%B4%EB%B3%91%EB%8C%80"
+          "url": "https://www.google.com/search?q=%EB%94%94%EC%97%90%EA%B3%A0%20%EC%8B%9C%EB%A9%94%EC%98%A4%EB%84%A4"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "이승우",
+      "keyword": "최혜진",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%8A%B9%EC%9A%B0"
+          "url": "https://www.google.com/search?q=%EC%B5%9C%ED%98%9C%EC%A7%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "이승우",
+          "title": "최혜진",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%8A%B9%EC%9A%B0"
+          "url": "https://www.google.com/search?q=%EC%B5%9C%ED%98%9C%EC%A7%84"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "국방부",
+      "keyword": "대한민국 해군",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EA%B5%AD%EB%B0%A9%EB%B6%80"
+          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20%ED%95%B4%EA%B5%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "국방부",
+          "title": "대한민국 해군",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EA%B5%AD%EB%B0%A9%EB%B6%80"
+          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20%ED%95%B4%EA%B5%B0"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "новый год",
+      "keyword": "2026 mbc 연기대상",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%D0%BD%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%B3%D0%BE%D0%B4"
+          "url": "https://www.google.com/search?q=2026%20mbc%20%EC%97%B0%EA%B8%B0%EB%8C%80%EC%83%81"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "новый год",
+          "title": "2026 mbc 연기대상",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%D0%BD%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%B3%D0%BE%D0%B4"
+          "url": "https://www.google.com/search?q=2026%20mbc%20%EC%97%B0%EA%B8%B0%EB%8C%80%EC%83%81"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "미 정보당국 “쿠바 정권,",
+      "keyword": "2026년 마지막 밤, 체",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,16 +263,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5HYkRWX05GZjJmOGloTnRLZ3FjNGxZX3Q4ZGRZTms4Wl96b3ZCUFdXdl9ZcVR4Q0V4SVhGVC1SVXkwUllvZy1hTzB6ODZyWGFWc29WRUgwcEQ3NDlzVUNvTy10TTN5YVUwdHl1b0FtVQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9iZFBiUXpwQmVxY2RtNnQ0dGN4RVVJeF8zZUJZOHJFX3BjRkU0OVByblMzOWZvYURUWGEtN3NzLVdIZ1NhS2FFZkN4N29fQ3g2Z3liN3FOaHpUN2hldVc0QWpEUzUwUzdydXI5clpjd3Q1dw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "미 정보당국 “쿠바 정권, 붕괴 조짐 없어”…공습 역효과 우려",
+          "title": "2026년 마지막 밤, 체감 영하 20도…비 오거나 눈 내린다",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5HYkRWX05GZjJmOGloTnRLZ3FjNGxZX3Q4ZGRZTms4Wl96b3ZCUFdXdl9ZcVR4Q0V4SVhGVC1SVXkwUllvZy1hTzB6ODZyWGFWc29WRUgwcEQ3NDlzVUNvTy10TTN5YVUwdHl1b0FtVQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9iZFBiUXpwQmVxY2RtNnQ0dGN4RVVJeF8zZUJZOHJFX3BjRkU0OVByblMzOWZvYURUWGEtN3NzLVdIZ1NhS2FFZkN4N29fQ3g2Z3liN3FOaHpUN2hldVc0QWpEUzUwUzdydXI5clpjd3Q1dw?oc=5"
         }
       ]
     },
@@ -328,7 +328,7 @@
     },
     {
       "id": 14,
-      "keyword": "나경원 “曺 탄핵 규탄 ‘",
+      "keyword": "1인 자영업자도 육아수당 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVzJvc2hPV0o0dWdGaDlTR1JYZUQ5ZzdVenkyZ08tLWFVS1UxSVZhdzZqTWVRcnFNRVpWVThzcVhCQjFOTVBicjd6LWQwQTZYYjJLZ3VtR3lfTkRRSkZtakcxUjdvLWxUWDEtRDBaalZLZHdTQ3V5b3huZThCVndjVHctY0IzTnJwNnRpdFJmQzY?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QV2pUaTFvVEF4VGp2b2tjaDRqdmZPalNEVnBoYW8yTXF5OEVUcm94Q2lhcDl2TWVYNnJCQ2Y5d19wY0dhOW1mMGNUZkIzUF9tXzBudXVDUU9YZw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "나경원 “曺 탄핵 규탄 ‘교복행진’ 중학생 학교서 처벌 움직임”",
+          "title": "1인 자영업자도 육아수당 150만원…내년에 달라지는 것들",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVzJvc2hPV0o0dWdGaDlTR1JYZUQ5ZzdVenkyZ08tLWFVS1UxSVZhdzZqTWVRcnFNRVpWVThzcVhCQjFOTVBicjd6LWQwQTZYYjJLZ3VtR3lfTkRRSkZtakcxUjdvLWxUWDEtRDBaalZLZHdTQ3V5b3huZThCVndjVHctY0IzTnJwNnRpdFJmQzY?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QV2pUaTFvVEF4VGp2b2tjaDRqdmZPalNEVnBoYW8yTXF5OEVUcm94Q2lhcDl2TWVYNnJCQ2Y5d19wY0dhOW1mMGNUZkIzUF9tXzBudXVDUU9YZw?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "새해부터 혼인신고 하면 1",
+      "keyword": "이 대통령, ’돌멩이’ 지",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HTXBCSmxwOXhfWmMzVTBMbG9WdDFzQno2ZFd1eFQyeDRvRG5wSXh3QXY4R1VSeFdFTW5DRURSdWNzQXdzS0J5NF8zN1YtVW5VYXZ1VmZSMEFKdkU?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9uOW5DbXRVVExPUGExZVlSUi1tM0ctbnRzMUhkcjRGS21UWFlYUndORlgyUnRFZjB5WGxrelo1bkRBNHphOWpfdk5aY0J0eTBkQUhHWl9zNUJWaVlPUmxWd2ZZUElaVGM?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "새해부터 혼인신고 하면 100만원…비수도권 30개 국립대 등록금 무료",
+          "title": "이 대통령, ’돌멩이’ 지지자 글 공유…“새해에 많은 것 바뀔 것“",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HTXBCSmxwOXhfWmMzVTBMbG9WdDFzQno2ZFd1eFQyeDRvRG5wSXh3QXY4R1VSeFdFTW5DRURSdWNzQXdzS0J5NF8zN1YtVW5VYXZ1VmZSMEFKdkU?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9uOW5DbXRVVExPUGExZVlSUi1tM0ctbnRzMUhkcjRGS21UWFlYUndORlgyUnRFZjB5WGxrelo1bkRBNHphOWpfdk5aY0J0eTBkQUhHWl9zNUJWaVlPUmxWd2ZZUElaVGM?oc=5"
         }
       ]
     }
