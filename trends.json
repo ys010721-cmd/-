@@ -1,9 +1,9 @@
 {
-  "updated_at": "2027-01-01 23:17:11",
+  "updated_at": "2027-01-01 23:49:08",
   "trends": [
     {
       "id": 1,
-      "keyword": "치어리더",
+      "keyword": "sk하이닉스",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%B9%98%EC%96%B4%EB%A6%AC%EB%8D%94"
+          "url": "https://www.google.com/search?q=sk%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "치어리더",
+          "title": "sk하이닉스",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%B9%98%EC%96%B4%EB%A6%AC%EB%8D%94"
+          "url": "https://www.google.com/search?q=sk%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "보증금",
+      "keyword": "kf-21 보라매",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%B3%B4%EC%A6%9D%EA%B8%88"
+          "url": "https://www.google.com/search?q=kf-21%20%EB%B3%B4%EB%9D%BC%EB%A7%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "보증금",
+          "title": "kf-21 보라매",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%B3%B4%EC%A6%9D%EA%B8%88"
+          "url": "https://www.google.com/search?q=kf-21%20%EB%B3%B4%EB%9D%BC%EB%A7%A4"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "ลีดส์ พบ เอฟเว",
+      "keyword": "광장시장",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%E0%B8%A5%E0%B8%B5%E0%B8%94%E0%B8%AA%E0%B9%8C%20%E0%B8%9E%E0%B8%9A%20%E0%B9%80%E0%B8%AD%E0%B8%9F%E0%B9%80%E0%B8%A7%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%95%E0%B8%B1%E0%B8%99"
+          "url": "https://www.google.com/search?q=%EA%B4%91%EC%9E%A5%EC%8B%9C%EC%9E%A5"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "ลีดส์ พบ เอฟเวอร์ตัน",
+          "title": "광장시장",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%E0%B8%A5%E0%B8%B5%E0%B8%94%E0%B8%AA%E0%B9%8C%20%E0%B8%9E%E0%B8%9A%20%E0%B9%80%E0%B8%AD%E0%B8%9F%E0%B9%80%E0%B8%A7%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%95%E0%B8%B1%E0%B8%99"
+          "url": "https://www.google.com/search?q=%EA%B4%91%EC%9E%A5%EC%8B%9C%EC%9E%A5"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "환율",
+      "keyword": "해병대",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%ED%99%98%EC%9C%A8"
+          "url": "https://www.google.com/search?q=%ED%95%B4%EB%B3%91%EB%8C%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "환율",
+          "title": "해병대",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%ED%99%98%EC%9C%A8"
+          "url": "https://www.google.com/search?q=%ED%95%B4%EB%B3%91%EB%8C%80"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "leeds vs evert",
+      "keyword": "김세진",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=leeds%20vs%20everton"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%84%B8%EC%A7%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "leeds vs everton",
+          "title": "김세진",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=leeds%20vs%20everton"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%84%B8%EC%A7%84"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "박용진",
+      "keyword": "일산화탄소 중독",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%B0%95%EC%9A%A9%EC%A7%84"
+          "url": "https://www.google.com/search?q=%EC%9D%BC%EC%82%B0%ED%99%94%ED%83%84%EC%86%8C%20%EC%A4%91%EB%8F%85"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "박용진",
+          "title": "일산화탄소 중독",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%B0%95%EC%9A%A9%EC%A7%84"
+          "url": "https://www.google.com/search?q=%EC%9D%BC%EC%82%B0%ED%99%94%ED%83%84%EC%86%8C%20%EC%A4%91%EB%8F%85"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "사관학교",
+      "keyword": "치어리더",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%82%AC%EA%B4%80%ED%95%99%EA%B5%90"
+          "url": "https://www.google.com/search?q=%EC%B9%98%EC%96%B4%EB%A6%AC%EB%8D%94"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "사관학교",
+          "title": "치어리더",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%82%AC%EA%B4%80%ED%95%99%EA%B5%90"
+          "url": "https://www.google.com/search?q=%EC%B9%98%EC%96%B4%EB%A6%AC%EB%8D%94"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "중국",
+      "keyword": "보증금",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%A4%91%EA%B5%AD"
+          "url": "https://www.google.com/search?q=%EB%B3%B4%EC%A6%9D%EA%B8%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "중국",
+          "title": "보증금",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%A4%91%EA%B5%AD"
+          "url": "https://www.google.com/search?q=%EB%B3%B4%EC%A6%9D%EA%B8%88"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "중앙일보",
+      "keyword": "ลีดส์ พบ เอฟเว",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%A4%91%EC%95%99%EC%9D%BC%EB%B3%B4"
+          "url": "https://www.google.com/search?q=%E0%B8%A5%E0%B8%B5%E0%B8%94%E0%B8%AA%E0%B9%8C%20%E0%B8%9E%E0%B8%9A%20%E0%B9%80%E0%B8%AD%E0%B8%9F%E0%B9%80%E0%B8%A7%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%95%E0%B8%B1%E0%B8%99"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "중앙일보",
+          "title": "ลีดส์ พบ เอฟเวอร์ตัน",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%A4%91%EC%95%99%EC%9D%BC%EB%B3%B4"
+          "url": "https://www.google.com/search?q=%E0%B8%A5%E0%B8%B5%E0%B8%94%E0%B8%AA%E0%B9%8C%20%E0%B8%9E%E0%B8%9A%20%E0%B9%80%E0%B8%AD%E0%B8%9F%E0%B9%80%E0%B8%A7%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B8%95%E0%B8%B1%E0%B8%99"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "김도영",
+      "keyword": "환율",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EB%8F%84%EC%98%81"
+          "url": "https://www.google.com/search?q=%ED%99%98%EC%9C%A8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "김도영",
+          "title": "환율",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EB%8F%84%EC%98%81"
+          "url": "https://www.google.com/search?q=%ED%99%98%EC%9C%A8"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "레임덕 벼랑끝 트럼프, 새",
+      "keyword": "트럼프 “이란이 말썽”, ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE41eTM2SENadEVmcEd6WmFDRDJaZGRKWk5lVy15T0l1YWRDY1JRWl84UEotTkRmS3J3b25aOEtlQTF6TmFTZWkzWkFzTVFoa2tCSkJ3NVdZakEySzBkT3BmYjJYTEwyR2pPTnNobDZuLXBhRWPSAWZBVV95cUxPNVVEOGtYYnBZX09UejZuRjJQeTE2aS1Tb0hMVUVEbXRmWGFwVTJfZTBxN3h0ZjdqYW9nc3ZlRjVUcnROdHFRMFRsX1dLZnFQb2pwWndya3llY0gyUlFyTXlocktBRFE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xalJBeGI3Tlk0TUNoTEtweXNlejNzb0h1UV93Q1VIU2FhYjdYZkZwRklReUNGaWt2eUJoTk9pcEFmeVY5M3p0SXRlOWs0dTh3Qkk4di1USkFkSnhLMkVUcWpQTXRHdjYwMjFpRUNyc3YxOEk?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "레임덕 벼랑끝 트럼프, 새해부터 또 전쟁카드",
+          "title": "트럼프 “이란이 말썽”, 이스라엘 전투기 중무장…전운 고조",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE41eTM2SENadEVmcEd6WmFDRDJaZGRKWk5lVy15T0l1YWRDY1JRWl84UEotTkRmS3J3b25aOEtlQTF6TmFTZWkzWkFzTVFoa2tCSkJ3NVdZakEySzBkT3BmYjJYTEwyR2pPTnNobDZuLXBhRWPSAWZBVV95cUxPNVVEOGtYYnBZX09UejZuRjJQeTE2aS1Tb0hMVUVEbXRmWGFwVTJfZTBxN3h0ZjdqYW9nc3ZlRjVUcnROdHFRMFRsX1dLZnFQb2pwWndya3llY0gyUlFyTXlocktBRFE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xalJBeGI3Tlk0TUNoTEtweXNlejNzb0h1UV93Q1VIU2FhYjdYZkZwRklReUNGaWt2eUJoTk9pcEFmeVY5M3p0SXRlOWs0dTh3Qkk4di1USkFkSnhLMkVUcWpQTXRHdjYwMjFpRUNyc3YxOEk?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "반도체 호황에 세금 100",
+      "keyword": "쿠바 폭격 현장 첫 공개.",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Vb3d1VFNPRV90bWJ4S1pNRm42MUU4djQtUnZDeWs2NnNrZVI4T213SmNBX2w5U0ZraUp6STkwV1ZDSWxpVmNJbkVpVkhDSjZyc2NGVTMtTjFEZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBFRFNoUkJ4UW0wcXZtZURRbWpzMXdvZml0SUdXSWVPdjNLYmgyVGVOMzlvN1l4SzIxaWlvamhwNEhmSHlqcExGd2ZJMUJfMlBGVGczdlU5bGN1S1JjS3c?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "반도체 호황에 세금 100조 더 걷히자…李, 5년 만에 꺼낸 카드",
+          "title": "쿠바 폭격 현장 첫 공개...'드론 위협' 진실 공방 가열",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Vb3d1VFNPRV90bWJ4S1pNRm42MUU4djQtUnZDeWs2NnNrZVI4T213SmNBX2w5U0ZraUp6STkwV1ZDSWxpVmNJbkVpVkhDSjZyc2NGVTMtTjFEZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBFRFNoUkJ4UW0wcXZtZURRbWpzMXdvZml0SUdXSWVPdjNLYmgyVGVOMzlvN1l4SzIxaWlvamhwNEhmSHlqcExGd2ZJMUJfMlBGVGczdlU5bGN1S1JjS3c?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "내란 땐 16곳 그친 학생",
+      "keyword": "[속보] 서울역 진입하던 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ESGdSNUZtZFhzb1gxWkxyYzZNYXp4TjRCMkNVc2xJMHRRNWFRdVNLT29UNHUzaDJoQTVIdUJFcTNtck1TOHhDa0d5amxFd29jZGZKRkI0U0I5TDhSaDhIbEU1dU4zOE0yZ181M2RCNUdFZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5raFhnY19lZXhwTHNEeHdLU1gyNnRJYUVCcDNtV2Y2b3Fud0U4NWV6WkNXYUtpQXB5YUh4TGV3UVE3a2JFaFdzUUhwQU9VNG85MzMxeHd1dC1fZ9IBX0FVX3lxTFBNZTFlLUhPVlphT0otNmFlRnBERTd6U3VkLWhwYy12MzVjZm9zeFlJbk45cU9RRkJBOTE2Ym9lYXNuY0Q0TlcteTJPTkhsRUJ6U0hjXzVsOVdWQWZSSEVv?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "내란 땐 16곳 그친 학생총회, 115곳 소집…무엇이 달라졌나",
+          "title": "[속보] 서울역 진입하던 KTX, 선로 무단진입자와 접촉해 정차···1명 병원 이송",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ESGdSNUZtZFhzb1gxWkxyYzZNYXp4TjRCMkNVc2xJMHRRNWFRdVNLT29UNHUzaDJoQTVIdUJFcTNtck1TOHhDa0d5amxFd29jZGZKRkI0U0I5TDhSaDhIbEU1dU4zOE0yZ181M2RCNUdFZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5raFhnY19lZXhwTHNEeHdLU1gyNnRJYUVCcDNtV2Y2b3Fud0U4NWV6WkNXYUtpQXB5YUh4TGV3UVE3a2JFaFdzUUhwQU9VNG85MzMxeHd1dC1fZ9IBX0FVX3lxTFBNZTFlLUhPVlphT0otNmFlRnBERTd6U3VkLWhwYy12MzVjZm9zeFlJbk45cU9RRkJBOTE2Ym9lYXNuY0Q0TlcteTJPTkhsRUJ6U0hjXzVsOVdWQWZSSEVv?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "한준호 장관 학력, 이번엔",
+      "keyword": "한준호 이번엔 ‘서울대 철",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xNE9RZDVWUEhzdlo1TDFic0JpQzc2elBXY01MV1Vna3AyekdGTWRSSTh2S3htQy1NZldKcERnSTNzWGhFWDJOWVByR2ZiWk9LWTdMTXVUcUtOZ9IBX0FVX3lxTE9WR1JBVzVMMTAwa2pjX0xSRzBpTTRNbUdDTEZRNmRWa0VMQ3ZNc0Zfd1VpRmlETU5EMmFZTzVpZVZkVW5yaFhqSkoybzBWanJMSk9Xa2RXVFZzei1adG1J?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZYkhoUUFZTm9kMGUySFozSHV3TXNDeExET3RENmlwYS1wODVRYnhmLVo1Q0drVWJGS2ZKZ2FCanAzRTFIVjRRTnRHcFVIUTUyUzhSNlJB?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "한준호 장관 학력, 이번엔 ‘서울대 철학과’?···행안부 “장관 프로필 수정 중 전임자 파일 노출” 해명",
+          "title": "한준호 이번엔 ‘서울대 철학과’?…행안부 “전임 장관 프로필 남은 것”",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xNE9RZDVWUEhzdlo1TDFic0JpQzc2elBXY01MV1Vna3AyekdGTWRSSTh2S3htQy1NZldKcERnSTNzWGhFWDJOWVByR2ZiWk9LWTdMTXVUcUtOZ9IBX0FVX3lxTE9WR1JBVzVMMTAwa2pjX0xSRzBpTTRNbUdDTEZRNmRWa0VMQ3ZNc0Zfd1VpRmlETU5EMmFZTzVpZVZkVW5yaFhqSkoybzBWanJMSk9Xa2RXVFZzei1adG1J?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZYkhoUUFZTm9kMGUySFozSHV3TXNDeExET3RENmlwYS1wODVRYnhmLVo1Q0drVWJGS2ZKZ2FCanAzRTFIVjRRTnRHcFVIUTUyUzhSNlJB?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "트럼프, 미국에 자동차 공",
+      "keyword": "신년 한파에 ‘전국이 꽁꽁",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjMEEyWUhFcEtXOTBQLW5iS0JtcDVTMEExLVFHdGoxSGVoRnh2UjhpaS02bkdhM1BMZFFhMjJHcTlsdTBuMm1aTS1XOEFyMmVRUlIweFJhelhqMkk?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZMjQ1WE1GSzFRZ1BjZmdnUGxhak9COGd2TnVaQS14ekRMbHlNbXdpdHF2enNFMHR1TmxWWllURlB2ZDhXUVBnTElWc1pMbjdvU3VOZ2VieXV4Z3M?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "트럼프, 미국에 자동차 공장 신·증설하는 기업에 ‘10% 우대 관세’",
+          "title": "신년 한파에 ‘전국이 꽁꽁’…서해안 대설특보",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjMEEyWUhFcEtXOTBQLW5iS0JtcDVTMEExLVFHdGoxSGVoRnh2UjhpaS02bkdhM1BMZFFhMjJHcTlsdTBuMm1aTS1XOEFyMmVRUlIweFJhelhqMkk?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ZMjQ1WE1GSzFRZ1BjZmdnUGxhak9COGd2TnVaQS14ekRMbHlNbXdpdHF2enNFMHR1TmxWWllURlB2ZDhXUVBnTElWc1pMbjdvU3VOZ2VieXV4Z3M?oc=5"
         }
       ]
     }
