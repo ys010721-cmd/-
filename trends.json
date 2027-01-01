@@ -1,9 +1,9 @@
 {
-  "updated_at": "2027-01-01 18:19:26",
+  "updated_at": "2027-01-01 19:10:28",
   "trends": [
     {
       "id": 1,
-      "keyword": "엄지성",
+      "keyword": "al-nassr vs al",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%97%84%EC%A7%80%EC%84%B1"
+          "url": "https://www.google.com/search?q=al-nassr%20vs%20al-hilal"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "엄지성",
+          "title": "al-nassr vs al-hilal",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%97%84%EC%A7%80%EC%84%B1"
+          "url": "https://www.google.com/search?q=al-nassr%20vs%20al-hilal"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "al-nassr vs al",
+      "keyword": "엄지성",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=al-nassr%20vs%20al-hilal"
+          "url": "https://www.google.com/search?q=%EC%97%84%EC%A7%80%EC%84%B1"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "al-nassr vs al-hilal",
+          "title": "엄지성",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=al-nassr%20vs%20al-hilal"
+          "url": "https://www.google.com/search?q=%EC%97%84%EC%A7%80%EC%84%B1"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "롯데하이마트",
+      "keyword": "종합병원",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%A1%AF%EB%8D%B0%ED%95%98%EC%9D%B4%EB%A7%88%ED%8A%B8"
+          "url": "https://www.google.com/search?q=%EC%A2%85%ED%95%A9%EB%B3%91%EC%9B%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "롯데하이마트",
+          "title": "종합병원",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%A1%AF%EB%8D%B0%ED%95%98%EC%9D%B4%EB%A7%88%ED%8A%B8"
+          "url": "https://www.google.com/search?q=%EC%A2%85%ED%95%A9%EB%B3%91%EC%9B%90"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "종합병원",
+      "keyword": "롯데하이마트",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,16 +88,16 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%A2%85%ED%95%A9%EB%B3%91%EC%9B%90"
+          "url": "https://www.google.com/search?q=%EB%A1%AF%EB%8D%B0%ED%95%98%EC%9D%B4%EB%A7%88%ED%8A%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "종합병원",
+          "title": "롯데하이마트",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%A2%85%ED%95%A9%EB%B3%91%EC%9B%90"
+          "url": "https://www.google.com/search?q=%EB%A1%AF%EB%8D%B0%ED%95%98%EC%9D%B4%EB%A7%88%ED%8A%B8"
         }
       ]
     },
@@ -153,7 +153,7 @@
     },
     {
       "id": 7,
-      "keyword": "브리스틀 시티 대 웨스트 ",
+      "keyword": "챔피언십",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%B8%8C%EB%A6%AC%EC%8A%A4%ED%8B%80%20%EC%8B%9C%ED%8B%B0%20%EB%8C%80%20%EC%9B%A8%EC%8A%A4%ED%8A%B8%20%ED%96%84"
+          "url": "https://www.google.com/search?q=%EC%B1%94%ED%94%BC%EC%96%B8%EC%8B%AD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "브리스틀 시티 대 웨스트 햄",
+          "title": "챔피언십",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%B8%8C%EB%A6%AC%EC%8A%A4%ED%8B%80%20%EC%8B%9C%ED%8B%B0%20%EB%8C%80%20%EC%9B%A8%EC%8A%A4%ED%8A%B8%20%ED%96%84"
+          "url": "https://www.google.com/search?q=%EC%B1%94%ED%94%BC%EC%96%B8%EC%8B%AD"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "네옴 sc 대 알아흘리 사",
+      "keyword": "브리스틀 시티 대 웨스트 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%84%A4%EC%98%B4%20sc%20%EB%8C%80%20%EC%95%8C%EC%95%84%ED%9D%98%EB%A6%AC%20%EC%82%AC%EC%9A%B0%EB%94%94"
+          "url": "https://www.google.com/search?q=%EB%B8%8C%EB%A6%AC%EC%8A%A4%ED%8B%80%20%EC%8B%9C%ED%8B%B0%20%EB%8C%80%20%EC%9B%A8%EC%8A%A4%ED%8A%B8%20%ED%96%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "네옴 sc 대 알아흘리 사우디",
+          "title": "브리스틀 시티 대 웨스트 햄",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%84%A4%EC%98%B4%20sc%20%EB%8C%80%20%EC%95%8C%EC%95%84%ED%9D%98%EB%A6%AC%20%EC%82%AC%EC%9A%B0%EB%94%94"
+          "url": "https://www.google.com/search?q=%EB%B8%8C%EB%A6%AC%EC%8A%A4%ED%8B%80%20%EC%8B%9C%ED%8B%B0%20%EB%8C%80%20%EC%9B%A8%EC%8A%A4%ED%8A%B8%20%ED%96%84"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "스완지 시티 대 찰턴",
+      "keyword": "네옴 sc 대 알아흘리 사",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%8A%A4%EC%99%84%EC%A7%80%20%EC%8B%9C%ED%8B%B0%20%EB%8C%80%20%EC%B0%B0%ED%84%B4"
+          "url": "https://www.google.com/search?q=%EB%84%A4%EC%98%B4%20sc%20%EB%8C%80%20%EC%95%8C%EC%95%84%ED%9D%98%EB%A6%AC%20%EC%82%AC%EC%9A%B0%EB%94%94"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "스완지 시티 대 찰턴",
+          "title": "네옴 sc 대 알아흘리 사우디",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%8A%A4%EC%99%84%EC%A7%80%20%EC%8B%9C%ED%8B%B0%20%EB%8C%80%20%EC%B0%B0%ED%84%B4"
+          "url": "https://www.google.com/search?q=%EB%84%A4%EC%98%B4%20sc%20%EB%8C%80%20%EC%95%8C%EC%95%84%ED%9D%98%EB%A6%AC%20%EC%82%AC%EC%9A%B0%EB%94%94"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "임세령",
+      "keyword": "스완지 시티 대 찰턴",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%9E%84%EC%84%B8%EB%A0%B9"
+          "url": "https://www.google.com/search?q=%EC%8A%A4%EC%99%84%EC%A7%80%20%EC%8B%9C%ED%8B%B0%20%EB%8C%80%20%EC%B0%B0%ED%84%B4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "임세령",
+          "title": "스완지 시티 대 찰턴",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%9E%84%EC%84%B8%EB%A0%B9"
+          "url": "https://www.google.com/search?q=%EC%8A%A4%EC%99%84%EC%A7%80%20%EC%8B%9C%ED%8B%B0%20%EB%8C%80%20%EC%B0%B0%ED%84%B4"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "내란 땐 16곳 그친 학생",
+      "keyword": "與 “대학생 아니라 국민과",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,16 +263,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ESGdSNUZtZFhzb1gxWkxyYzZNYXp4TjRCMkNVc2xJMHRRNWFRdVNLT29UNHUzaDJoQTVIdUJFcTNtck1TOHhDa0d5amxFd29jZGZKRkI0U0I5TDhSaDhIbEU1dU4zOE0yZ181M2RCNUdFZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1rY1dQdnBWSEQ0SG5mM3huZXBkOFNKUTJEdG1YQ0RPcTVlLXFNUHZ4dmxIYlNfbmhDSWpKUkNYVjgyWUI2OHVsa0NCZFhHSWpuczIzQmV3U1BMS2hGRzB3VGJuZmZHOWxYR0dyWm94ZkZISzVMQkdV0gFmQVVfeXFMTURwNGdMdHBoNkZCd05oMzVRSjBpbFdZZzRaaXdHVUduUVNzal9MTk9jenNUbzNVWjFwWjBNZE1HZnJOVHdoeXZLSHpMRFk1QnVYSEtSWnFoTXBjbUJtaTdjNEtFeXJB?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "내란 땐 16곳 그친 학생총회, 115곳 소집…무엇이 달라졌나",
+          "title": "與 “대학생 아니라 국민과 더많은 소통”… 탄핵 찬성 여론전 나서",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ESGdSNUZtZFhzb1gxWkxyYzZNYXp4TjRCMkNVc2xJMHRRNWFRdVNLT29UNHUzaDJoQTVIdUJFcTNtck1TOHhDa0d5amxFd29jZGZKRkI0U0I5TDhSaDhIbEU1dU4zOE0yZ181M2RCNUdFZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1rY1dQdnBWSEQ0SG5mM3huZXBkOFNKUTJEdG1YQ0RPcTVlLXFNUHZ4dmxIYlNfbmhDSWpKUkNYVjgyWUI2OHVsa0NCZFhHSWpuczIzQmV3U1BMS2hGRzB3VGJuZmZHOWxYR0dyWm94ZkZISzVMQkdV0gFmQVVfeXFMTURwNGdMdHBoNkZCd05oMzVRSjBpbFdZZzRaaXdHVUduUVNzal9MTk9jenNUbzNVWjFwWjBNZE1HZnJOVHdoeXZLSHpMRFk1QnVYSEtSWnFoTXBjbUJtaTdjNEtFeXJB?oc=5"
         }
       ]
     },
@@ -303,7 +303,7 @@
     },
     {
       "id": 13,
-      "keyword": "이란 “다음 주 파키스탄 ",
+      "keyword": "반도체 호황에 세금 100",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbk0tYjJTY2hMZGZwaDEyQXJfQkN3X0FVZ0NCN1JmcjBOUDNWUVRkRjF6bmI1a2RfR09lV214QVhZYXFWNFkwUF9CMzM1RklyRG51T1pySnVyU3Z4NmhGbWIwMm1mVFVZV1JuN2E4TkIyTW80T21iWEREb19BSHlhQWJ3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Vb3d1VFNPRV90bWJ4S1pNRm42MUU4djQtUnZDeWs2NnNrZVI4T213SmNBX2w5U0ZraUp6STkwV1ZDSWxpVmNJbkVpVkhDSjZyc2NGVTMtTjFEZw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "이란 “다음 주 파키스탄 등 중재국과 회담”…미-이란 협상 재개?",
+          "title": "반도체 호황에 세금 100조 더 걷히자…李, 5년 만에 꺼낸 카드",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbk0tYjJTY2hMZGZwaDEyQXJfQkN3X0FVZ0NCN1JmcjBOUDNWUVRkRjF6bmI1a2RfR09lV214QVhZYXFWNFkwUF9CMzM1RklyRG51T1pySnVyU3Z4NmhGbWIwMm1mVFVZV1JuN2E4TkIyTW80T21iWEREb19BSHlhQWJ3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Vb3d1VFNPRV90bWJ4S1pNRm42MUU4djQtUnZDeWs2NnNrZVI4T213SmNBX2w5U0ZraUp6STkwV1ZDSWxpVmNJbkVpVkhDSjZyc2NGVTMtTjFEZw?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "반도체 호황에 세금 100",
+      "keyword": "내란 땐 16곳 그친 학생",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Vb3d1VFNPRV90bWJ4S1pNRm42MUU4djQtUnZDeWs2NnNrZVI4T213SmNBX2w5U0ZraUp6STkwV1ZDSWxpVmNJbkVpVkhDSjZyc2NGVTMtTjFEZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ESGdSNUZtZFhzb1gxWkxyYzZNYXp4TjRCMkNVc2xJMHRRNWFRdVNLT29UNHUzaDJoQTVIdUJFcTNtck1TOHhDa0d5amxFd29jZGZKRkI0U0I5TDhSaDhIbEU1dU4zOE0yZ181M2RCNUdFZw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "반도체 호황에 세금 100조 더 걷히자…李, 5년 만에 꺼낸 카드",
+          "title": "내란 땐 16곳 그친 학생총회, 115곳 소집…무엇이 달라졌나",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Vb3d1VFNPRV90bWJ4S1pNRm42MUU4djQtUnZDeWs2NnNrZVI4T213SmNBX2w5U0ZraUp6STkwV1ZDSWxpVmNJbkVpVkhDSjZyc2NGVTMtTjFEZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ESGdSNUZtZFhzb1gxWkxyYzZNYXp4TjRCMkNVc2xJMHRRNWFRdVNLT29UNHUzaDJoQTVIdUJFcTNtck1TOHhDa0d5amxFd29jZGZKRkI0U0I5TDhSaDhIbEU1dU4zOE0yZ181M2RCNUdFZw?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "제주 해안 기름유출 방제 ",
+      "keyword": "레임덕 벼랑끝 트럼프, 새",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlZFJrUW5UdkRtdUVwRnhUa2o3djZVdDNsV3FVR2VqWFVOOEdvVWo1VWxST1k3N0YwQmJxSlBCdmdwNFEyb3dwaUJmSGZYbGNVbms5ZVdSdkkwQdIBX0FVX3lxTE9YSVl3TXhpV2RTbFo3RzRiYjByd05EN1dsNjAxOHBacVYtVW1jUFFMU0xtUUxtMzl3WXBzWmxpRFNoWDM5cHl1ekZEaVBUaFZ5akhiVUtNaDdxbmxBVTk4?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE41eTM2SENadEVmcEd6WmFDRDJaZGRKWk5lVy15T0l1YWRDY1JRWl84UEotTkRmS3J3b25aOEtlQTF6TmFTZWkzWkFzTVFoa2tCSkJ3NVdZakEySzBkT3BmYjJYTEwyR2pPTnNobDZuLXBhRWPSAWZBVV95cUxPNVVEOGtYYnBZX09UejZuRjJQeTE2aS1Tb0hMVUVEbXRmWGFwVTJfZTBxN3h0ZjdqYW9nc3ZlRjVUcnROdHFRMFRsX1dLZnFQb2pwWndya3llY0gyUlFyTXlocktBRFE?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "제주 해안 기름유출 방제 성산리까지 확대…제2보급센터 설치 추진",
+          "title": "레임덕 벼랑끝 트럼프, 새해부터 또 전쟁카드",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlZFJrUW5UdkRtdUVwRnhUa2o3djZVdDNsV3FVR2VqWFVOOEdvVWo1VWxST1k3N0YwQmJxSlBCdmdwNFEyb3dwaUJmSGZYbGNVbms5ZVdSdkkwQdIBX0FVX3lxTE9YSVl3TXhpV2RTbFo3RzRiYjByd05EN1dsNjAxOHBacVYtVW1jUFFMU0xtUUxtMzl3WXBzWmxpRFNoWDM5cHl1ekZEaVBUaFZ5akhiVUtNaDdxbmxBVTk4?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE41eTM2SENadEVmcEd6WmFDRDJaZGRKWk5lVy15T0l1YWRDY1JRWl84UEotTkRmS3J3b25aOEtlQTF6TmFTZWkzWkFzTVFoa2tCSkJ3NVdZakEySzBkT3BmYjJYTEwyR2pPTnNobDZuLXBhRWPSAWZBVV95cUxPNVVEOGtYYnBZX09UejZuRjJQeTE2aS1Tb0hMVUVEbXRmWGFwVTJfZTBxN3h0ZjdqYW9nc3ZlRjVUcnROdHFRMFRsX1dLZnFQb2pwWndya3llY0gyUlFyTXlocktBRFE?oc=5"
         }
       ]
     }
