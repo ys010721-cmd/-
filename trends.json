@@ -1,9 +1,9 @@
 {
-  "updated_at": "2027-01-01 03:43:40",
+  "updated_at": "2027-01-01 04:42:34",
   "trends": [
     {
       "id": 1,
-      "keyword": "lpga",
+      "keyword": "약사",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=lpga"
+          "url": "https://www.google.com/search?q=%EC%95%BD%EC%82%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "lpga",
+          "title": "약사",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=lpga"
+          "url": "https://www.google.com/search?q=%EC%95%BD%EC%82%AC"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "배현진",
+      "keyword": "드레이먼드 그린",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%B0%B0%ED%98%84%EC%A7%84"
+          "url": "https://www.google.com/search?q=%EB%93%9C%EB%A0%88%EC%9D%B4%EB%A8%BC%EB%93%9C%20%EA%B7%B8%EB%A6%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "배현진",
+          "title": "드레이먼드 그린",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%B0%B0%ED%98%84%EC%A7%84"
+          "url": "https://www.google.com/search?q=%EB%93%9C%EB%A0%88%EC%9D%B4%EB%A8%BC%EB%93%9C%20%EA%B7%B8%EB%A6%B0"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "발전",
+      "keyword": "자영업",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%B0%9C%EC%A0%84"
+          "url": "https://www.google.com/search?q=%EC%9E%90%EC%98%81%EC%97%85"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "발전",
+          "title": "자영업",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%B0%9C%EC%A0%84"
+          "url": "https://www.google.com/search?q=%EC%9E%90%EC%98%81%EC%97%85"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "장윤기",
+      "keyword": "노소영",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%9E%A5%EC%9C%A4%EA%B8%B0"
+          "url": "https://www.google.com/search?q=%EB%85%B8%EC%86%8C%EC%98%81"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "장윤기",
+          "title": "노소영",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%9E%A5%EC%9C%A4%EA%B8%B0"
+          "url": "https://www.google.com/search?q=%EB%85%B8%EC%86%8C%EC%98%81"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "해양 오염",
+      "keyword": "무역",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%ED%95%B4%EC%96%91%20%EC%98%A4%EC%97%BC"
+          "url": "https://www.google.com/search?q=%EB%AC%B4%EC%97%AD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "해양 오염",
+          "title": "무역",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%ED%95%B4%EC%96%91%20%EC%98%A4%EC%97%BC"
+          "url": "https://www.google.com/search?q=%EB%AC%B4%EC%97%AD"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "채널a",
+      "keyword": "джин юн",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%B1%84%EB%84%90a"
+          "url": "https://www.google.com/search?q=%D0%B4%D0%B6%D0%B8%D0%BD%20%D1%8E%D0%BD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "채널a",
+          "title": "джин юн",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%B1%84%EB%84%90a"
+          "url": "https://www.google.com/search?q=%D0%B4%D0%B6%D0%B8%D0%BD%20%D1%8E%D0%BD"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "조세",
+      "keyword": "한혜진",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%A1%B0%EC%84%B8"
+          "url": "https://www.google.com/search?q=%ED%95%9C%ED%98%9C%EC%A7%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "조세",
+          "title": "한혜진",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%A1%B0%EC%84%B8"
+          "url": "https://www.google.com/search?q=%ED%95%9C%ED%98%9C%EC%A7%84"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "김상환",
+      "keyword": "경북대학교 대구캠퍼스",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%83%81%ED%99%98"
+          "url": "https://www.google.com/search?q=%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90%20%EB%8C%80%EA%B5%AC%EC%BA%A0%ED%8D%BC%EC%8A%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "김상환",
+          "title": "경북대학교 대구캠퍼스",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%83%81%ED%99%98"
+          "url": "https://www.google.com/search?q=%EA%B2%BD%EB%B6%81%EB%8C%80%ED%95%99%EA%B5%90%20%EB%8C%80%EA%B5%AC%EC%BA%A0%ED%8D%BC%EC%8A%A4"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "여자 월드컵",
+      "keyword": "lpga",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%97%AC%EC%9E%90%20%EC%9B%94%EB%93%9C%EC%BB%B5"
+          "url": "https://www.google.com/search?q=lpga"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "여자 월드컵",
+          "title": "lpga",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%97%AC%EC%9E%90%20%EC%9B%94%EB%93%9C%EC%BB%B5"
+          "url": "https://www.google.com/search?q=lpga"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "대구신문",
+      "keyword": "배현진",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B5%AC%EC%8B%A0%EB%AC%B8"
+          "url": "https://www.google.com/search?q=%EB%B0%B0%ED%98%84%EC%A7%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "대구신문",
+          "title": "배현진",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B5%AC%EC%8B%A0%EB%AC%B8"
+          "url": "https://www.google.com/search?q=%EB%B0%B0%ED%98%84%EC%A7%84"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "李대통령, 새해 첫날 현충",
+      "keyword": "[포토] 이 대통령, 현충",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5nVS1xRlFEQWNYbjlwNGdfaWM0UzAzRk9WdXNHc2M2RWJvcUZKNkt4OHZNS05LNHFnNHIycnk0cVhoSzVGM2JtY1JwS1k5U0RUMzlJbGM0X084a1Bl?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1DVjdKQ1pJdnVGYWhLWXY4QWZ6Q3d5T2JSQWpsbVpTMWdPMW82VDFzazlkU2VsNEluWnpGNTZ1UWh4S2JBRFpjWmVjWXhOV0dmSy1ORzAyRDZsMmRRS2l3eWl3Z0lVUWFQWUVj?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "李대통령, 새해 첫날 현충원 참배…\"함께 행복한 나라, 함께 성장하는 대한민국\"",
+          "title": "[포토] 이 대통령, 현충원 참배…방명록엔 “함께 행복한 나라”",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5nVS1xRlFEQWNYbjlwNGdfaWM0UzAzRk9WdXNHc2M2RWJvcUZKNkt4OHZNS05LNHFnNHIycnk0cVhoSzVGM2JtY1JwS1k5U0RUMzlJbGM0X084a1Bl?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1DVjdKQ1pJdnVGYWhLWXY4QWZ6Q3d5T2JSQWpsbVpTMWdPMW82VDFzazlkU2VsNEluWnpGNTZ1UWh4S2JBRFpjWmVjWXhOV0dmSy1ORzAyRDZsMmRRS2l3eWl3Z0lVUWFQWUVj?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "김민석, 새해 첫날 “조희",
+      "keyword": "“조희대 탄핵소추 철회하라",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBEa1ZSMzV2OGdjZmZoSnJXdlBKR1ptU1R4bVY3RjUzU1pNVnQ5NTNjLVRrLUYxcV9zYnBPcW1UQVFtam41Vkh3QWdaRzlwVDlpbS1iaG4yc1F0V0lMNmZESTV3MFJYazc3X0EtOXpBSmwwVk5i?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13ZFNNblFQMWhMSXhOTGJJVE5lQ2k2YXcxalZiVVlqRVhoQ3p2M3oydnpqdVZLM0ZiYjJfN0hxdGNtQlBFRUpUMHBOS2VYZkduVDAtNXNvZWtGQdIBX0FVX3lxTE9mTUw5OEc3TDRaSnp1dDhGSVk1ellMN2pNRVhKU0FkRTlQTlVHWGJ0eV9GMWt5NFBsZmlRcDNXZEtoalpSN0w0TlRMOUhudGQzOWVLNGdOWVJxa3c2enlj?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "김민석, 새해 첫날 “조희대 탄핵으로 헌정질서 바로 세울 것”",
+          "title": "“조희대 탄핵소추 철회하라” 2차 총궐기 예고 대학생들 요구에···전용기 “헌재 결정으로 결론 내려져야”",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBEa1ZSMzV2OGdjZmZoSnJXdlBKR1ptU1R4bVY3RjUzU1pNVnQ5NTNjLVRrLUYxcV9zYnBPcW1UQVFtam41Vkh3QWdaRzlwVDlpbS1iaG4yc1F0V0lMNmZESTV3MFJYazc3X0EtOXpBSmwwVk5i?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13ZFNNblFQMWhMSXhOTGJJVE5lQ2k2YXcxalZiVVlqRVhoQ3p2M3oydnpqdVZLM0ZiYjJfN0hxdGNtQlBFRUpUMHBOS2VYZkduVDAtNXNvZWtGQdIBX0FVX3lxTE9mTUw5OEc3TDRaSnp1dDhGSVk1ellMN2pNRVhKU0FkRTlQTlVHWGJ0eV9GMWt5NFBsZmlRcDNXZEtoalpSN0w0TlRMOUhudGQzOWVLNGdOWVJxa3c2enlj?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "지방세기본법·지방세법 일몰",
+      "keyword": "김민석 새해 첫 행사에 친",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZa2lCMmxyTFlITzhrZnczSENTMU1FWTFhZ1VIV2VkRXFTREY0V0lxcFVpMThGWTJaVXBJSFhmZFVtbGlBNlBJMTBoc3FXV0h4Q2V1d25fX2dBd9IBX0FVX3lxTE11aW5TeDJLWHVZRGRWekJMd2tudThVWHN4bTVQTFFSQndzbDR3Q0tNR2tpbVBMeXU0ZWhQb0ZWS1ZSakhCZHhEckMxbWxHODUwM0Q4WWdsUG5fUnVVTkxz?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1VaV9YS20zV3lTODFYX1lySk9Pd0xTcXExeC1TbkhpU0huUXlHaUdQc3hzTFlRTVdJZzRHVDBZWWdOUl93SWtyZHBpbGY4WWxyNTdhZDlCTE4tWnRuN19HNjRaMmdzSmVWZThxa2Vod2VqLUgwSGtB0gFmQVVfeXFMTkp3ck1wZ2UtNTcyaTJUSlJ2WkRsZjZ6Y0hMZkwycEhvcnF2bUptSmJqZFF6MDVuVzVqRk4xd2xKZ0loZjF1V2Z5ZXdmMlY0SFFCcmFFaEZqRkVGbjBHMF9KUEh1Z2hR?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "지방세기본법·지방세법 일몰 4시간 앞두고 본회의 통과",
+          "title": "김민석 새해 첫 행사에 친청계 불참…金 “탄핵으로 헌정 세울 것”",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZa2lCMmxyTFlITzhrZnczSENTMU1FWTFhZ1VIV2VkRXFTREY0V0lxcFVpMThGWTJaVXBJSFhmZFVtbGlBNlBJMTBoc3FXV0h4Q2V1d25fX2dBd9IBX0FVX3lxTE11aW5TeDJLWHVZRGRWekJMd2tudThVWHN4bTVQTFFSQndzbDR3Q0tNR2tpbVBMeXU0ZWhQb0ZWS1ZSakhCZHhEckMxbWxHODUwM0Q4WWdsUG5fUnVVTkxz?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1VaV9YS20zV3lTODFYX1lySk9Pd0xTcXExeC1TbkhpU0huUXlHaUdQc3hzTFlRTVdJZzRHVDBZWWdOUl93SWtyZHBpbGY4WWxyNTdhZDlCTE4tWnRuN19HNjRaMmdzSmVWZThxa2Vod2VqLUgwSGtB0gFmQVVfeXFMTkp3ck1wZ2UtNTcyaTJUSlJ2WkRsZjZ6Y0hMZkwycEhvcnF2bUptSmJqZFF6MDVuVzVqRk4xd2xKZ0loZjF1V2Z5ZXdmMlY0SFFCcmFFaEZqRkVGbjBHMF9KUEh1Z2hR?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "'붉은 양의 해'가 왔다!",
+      "keyword": "새해 첫날 서울 영하 14",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBocENWVU5RemRVUUFvMy1NdmctQlctSDBkVTdEd1diRDRDV2lORklEUDg4TGcxVU1IYWQwRGF1bURqRXVJdEtWNWhnSWVQUjZqUVR6VVEwYkRCcjJOSHc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5KUUFEUzhsU2V1RUtmMU13S2U2aDBPckh1cjJUdzlTby1OMTVoRGd0N19mbW5OcXdiRlplUGxBc2Nmak5aR1JuTXNmazhZa2RkN0Z2NE1oZWtWZ3JPeTBoaDAxUnYxVHdsZWc1OXl1VnhEdw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "'붉은 양의 해'가 왔다!...한파에도 새해맞이 '북적'",
+          "title": "새해 첫날 서울 영하 14도 ‘꽁꽁’…서해안·제주에는 폭설",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBocENWVU5RemRVUUFvMy1NdmctQlctSDBkVTdEd1diRDRDV2lORklEUDg4TGcxVU1IYWQwRGF1bURqRXVJdEtWNWhnSWVQUjZqUVR6VVEwYkRCcjJOSHc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5KUUFEUzhsU2V1RUtmMU13S2U2aDBPckh1cjJUdzlTby1OMTVoRGd0N19mbW5OcXdiRlplUGxBc2Nmak5aR1JuTXNmazhZa2RkN0Z2NE1oZWtWZ3JPeTBoaDAxUnYxVHdsZWc1OXl1VnhEdw?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "“해돋이 보러 나갔다가 얼",
+      "keyword": "트럼프, 캐나다 車관세 3",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1XTDBfTTd6NTZTcWpISG5OZm1MOXN3VXZmb1JyeFVYWF9PR2dKM2M5bmxMUjQwRlBULUphTkQ5anVPUU5PUWtGRGZqanRHU0VHZDAyWA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTHRtQkE1V3hwdzNqS3JNWEhWbnZsZW5LXzdNdFNlc2VyU1R4VGxFNGNtSjNEY2hEVXNWR19kRlltX1VuYzZXZGRObDg4SzdsQUdvU24zSk45NXBQNmNRazc2TnBtOWcybTJzdlVxSUdFR18xaXE4M3RlVGQyaFAyZV9nTXA?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "“해돋이 보러 나갔다가 얼어붙겠네”…새해 첫날, 전국 영하권 강추위",
+          "title": "트럼프, 캐나다 車관세 35%로 인상… \"한국도 막대한 흑자국\"",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1XTDBfTTd6NTZTcWpISG5OZm1MOXN3VXZmb1JyeFVYWF9PR2dKM2M5bmxMUjQwRlBULUphTkQ5anVPUU5PUWtGRGZqanRHU0VHZDAyWA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTHRtQkE1V3hwdzNqS3JNWEhWbnZsZW5LXzdNdFNlc2VyU1R4VGxFNGNtSjNEY2hEVXNWR19kRlltX1VuYzZXZGRObDg4SzdsQUdvU24zSk45NXBQNmNRazc2TnBtOWcybTJzdlVxSUdFR18xaXE4M3RlVGQyaFAyZV9nTXA?oc=5"
         }
       ]
     }
