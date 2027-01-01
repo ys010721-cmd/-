@@ -1,9 +1,9 @@
 {
-  "updated_at": "2027-01-01 15:49:24",
+  "updated_at": "2027-01-01 16:31:10",
   "trends": [
     {
       "id": 1,
-      "keyword": "브리스틀 시티 대 웨스트 ",
+      "keyword": "챔피언십",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%B8%8C%EB%A6%AC%EC%8A%A4%ED%8B%80%20%EC%8B%9C%ED%8B%B0%20%EB%8C%80%20%EC%9B%A8%EC%8A%A4%ED%8A%B8%20%ED%96%84"
+          "url": "https://www.google.com/search?q=%EC%B1%94%ED%94%BC%EC%96%B8%EC%8B%AD"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "브리스틀 시티 대 웨스트 햄",
+          "title": "챔피언십",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%B8%8C%EB%A6%AC%EC%8A%A4%ED%8B%80%20%EC%8B%9C%ED%8B%B0%20%EB%8C%80%20%EC%9B%A8%EC%8A%A4%ED%8A%B8%20%ED%96%84"
+          "url": "https://www.google.com/search?q=%EC%B1%94%ED%94%BC%EC%96%B8%EC%8B%AD"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "네옴 sc 대 알아흘리 사",
+      "keyword": "브리스틀 시티 대 웨스트 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%84%A4%EC%98%B4%20sc%20%EB%8C%80%20%EC%95%8C%EC%95%84%ED%9D%98%EB%A6%AC%20%EC%82%AC%EC%9A%B0%EB%94%94"
+          "url": "https://www.google.com/search?q=%EB%B8%8C%EB%A6%AC%EC%8A%A4%ED%8B%80%20%EC%8B%9C%ED%8B%B0%20%EB%8C%80%20%EC%9B%A8%EC%8A%A4%ED%8A%B8%20%ED%96%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "네옴 sc 대 알아흘리 사우디",
+          "title": "브리스틀 시티 대 웨스트 햄",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%84%A4%EC%98%B4%20sc%20%EB%8C%80%20%EC%95%8C%EC%95%84%ED%9D%98%EB%A6%AC%20%EC%82%AC%EC%9A%B0%EB%94%94"
+          "url": "https://www.google.com/search?q=%EB%B8%8C%EB%A6%AC%EC%8A%A4%ED%8B%80%20%EC%8B%9C%ED%8B%B0%20%EB%8C%80%20%EC%9B%A8%EC%8A%A4%ED%8A%B8%20%ED%96%84"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "스완지 시티 대 찰턴",
+      "keyword": "네옴 sc 대 알아흘리 사",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%8A%A4%EC%99%84%EC%A7%80%20%EC%8B%9C%ED%8B%B0%20%EB%8C%80%20%EC%B0%B0%ED%84%B4"
+          "url": "https://www.google.com/search?q=%EB%84%A4%EC%98%B4%20sc%20%EB%8C%80%20%EC%95%8C%EC%95%84%ED%9D%98%EB%A6%AC%20%EC%82%AC%EC%9A%B0%EB%94%94"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "스완지 시티 대 찰턴",
+          "title": "네옴 sc 대 알아흘리 사우디",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%8A%A4%EC%99%84%EC%A7%80%20%EC%8B%9C%ED%8B%B0%20%EB%8C%80%20%EC%B0%B0%ED%84%B4"
+          "url": "https://www.google.com/search?q=%EB%84%A4%EC%98%B4%20sc%20%EB%8C%80%20%EC%95%8C%EC%95%84%ED%9D%98%EB%A6%AC%20%EC%82%AC%EC%9A%B0%EB%94%94"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "임세령",
+      "keyword": "스완지 시티 대 찰턴",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%9E%84%EC%84%B8%EB%A0%B9"
+          "url": "https://www.google.com/search?q=%EC%8A%A4%EC%99%84%EC%A7%80%20%EC%8B%9C%ED%8B%B0%20%EB%8C%80%20%EC%B0%B0%ED%84%B4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "임세령",
+          "title": "스완지 시티 대 찰턴",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%9E%84%EC%84%B8%EB%A0%B9"
+          "url": "https://www.google.com/search?q=%EC%8A%A4%EC%99%84%EC%A7%80%20%EC%8B%9C%ED%8B%B0%20%EB%8C%80%20%EC%B0%B0%ED%84%B4"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "굿파트너2",
+      "keyword": "임세령",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,16 +113,16 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B5%BF%ED%8C%8C%ED%8A%B8%EB%84%882"
+          "url": "https://www.google.com/search?q=%EC%9E%84%EC%84%B8%EB%A0%B9"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "굿파트너2",
+          "title": "임세령",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B5%BF%ED%8C%8C%ED%8A%B8%EB%84%882"
+          "url": "https://www.google.com/search?q=%EC%9E%84%EC%84%B8%EB%A0%B9"
         }
       ]
     },
@@ -278,7 +278,7 @@
     },
     {
       "id": 12,
-      "keyword": "내란 땐 16곳 그친 학생",
+      "keyword": "한준호 장관 학력, 이번엔",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,16 +288,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ESGdSNUZtZFhzb1gxWkxyYzZNYXp4TjRCMkNVc2xJMHRRNWFRdVNLT29UNHUzaDJoQTVIdUJFcTNtck1TOHhDa0d5amxFd29jZGZKRkI0U0I5TDhSaDhIbEU1dU4zOE0yZ181M2RCNUdFZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xNE9RZDVWUEhzdlo1TDFic0JpQzc2elBXY01MV1Vna3AyekdGTWRSSTh2S3htQy1NZldKcERnSTNzWGhFWDJOWVByR2ZiWk9LWTdMTXVUcUtOZ9IBX0FVX3lxTE9WR1JBVzVMMTAwa2pjX0xSRzBpTTRNbUdDTEZRNmRWa0VMQ3ZNc0Zfd1VpRmlETU5EMmFZTzVpZVZkVW5yaFhqSkoybzBWanJMSk9Xa2RXVFZzei1adG1J?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "내란 땐 16곳 그친 학생총회, 115곳 소집…무엇이 달라졌나",
+          "title": "한준호 장관 학력, 이번엔 ‘서울대 철학과’?···행안부 “장관 프로필 수정 중 전임자 파일 노출” 해명",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ESGdSNUZtZFhzb1gxWkxyYzZNYXp4TjRCMkNVc2xJMHRRNWFRdVNLT29UNHUzaDJoQTVIdUJFcTNtck1TOHhDa0d5amxFd29jZGZKRkI0U0I5TDhSaDhIbEU1dU4zOE0yZ181M2RCNUdFZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xNE9RZDVWUEhzdlo1TDFic0JpQzc2elBXY01MV1Vna3AyekdGTWRSSTh2S3htQy1NZldKcERnSTNzWGhFWDJOWVByR2ZiWk9LWTdMTXVUcUtOZ9IBX0FVX3lxTE9WR1JBVzVMMTAwa2pjX0xSRzBpTTRNbUdDTEZRNmRWa0VMQ3ZNc0Zfd1VpRmlETU5EMmFZTzVpZVZkVW5yaFhqSkoybzBWanJMSk9Xa2RXVFZzei1adG1J?oc=5"
         }
       ]
     },
@@ -328,7 +328,7 @@
     },
     {
       "id": 14,
-      "keyword": "한준호 장관 학력, 이번엔",
+      "keyword": "내란 땐 16곳 그친 학생",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xNE9RZDVWUEhzdlo1TDFic0JpQzc2elBXY01MV1Vna3AyekdGTWRSSTh2S3htQy1NZldKcERnSTNzWGhFWDJOWVByR2ZiWk9LWTdMTXVUcUtOZ9IBX0FVX3lxTE9WR1JBVzVMMTAwa2pjX0xSRzBpTTRNbUdDTEZRNmRWa0VMQ3ZNc0Zfd1VpRmlETU5EMmFZTzVpZVZkVW5yaFhqSkoybzBWanJMSk9Xa2RXVFZzei1adG1J?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ESGdSNUZtZFhzb1gxWkxyYzZNYXp4TjRCMkNVc2xJMHRRNWFRdVNLT29UNHUzaDJoQTVIdUJFcTNtck1TOHhDa0d5amxFd29jZGZKRkI0U0I5TDhSaDhIbEU1dU4zOE0yZ181M2RCNUdFZw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "한준호 장관 학력, 이번엔 ‘서울대 철학과’?···행안부 “장관 프로필 수정 중 전임자 파일 노출” 해명",
+          "title": "내란 땐 16곳 그친 학생총회, 115곳 소집…무엇이 달라졌나",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xNE9RZDVWUEhzdlo1TDFic0JpQzc2elBXY01MV1Vna3AyekdGTWRSSTh2S3htQy1NZldKcERnSTNzWGhFWDJOWVByR2ZiWk9LWTdMTXVUcUtOZ9IBX0FVX3lxTE9WR1JBVzVMMTAwa2pjX0xSRzBpTTRNbUdDTEZRNmRWa0VMQ3ZNc0Zfd1VpRmlETU5EMmFZTzVpZVZkVW5yaFhqSkoybzBWanJMSk9Xa2RXVFZzei1adG1J?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ESGdSNUZtZFhzb1gxWkxyYzZNYXp4TjRCMkNVc2xJMHRRNWFRdVNLT29UNHUzaDJoQTVIdUJFcTNtck1TOHhDa0d5amxFd29jZGZKRkI0U0I5TDhSaDhIbEU1dU4zOE0yZ181M2RCNUdFZw?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "제주 해안 기름유출 방제 ",
+      "keyword": "서울역에 진입하는 KTX와",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlZFJrUW5UdkRtdUVwRnhUa2o3djZVdDNsV3FVR2VqWFVOOEdvVWo1VWxST1k3N0YwQmJxSlBCdmdwNFEyb3dwaUJmSGZYbGNVbms5ZVdSdkkwQdIBX0FVX3lxTE9YSVl3TXhpV2RTbFo3RzRiYjByd05EN1dsNjAxOHBacVYtVW1jUFFMU0xtUUxtMzl3WXBzWmxpRFNoWDM5cHl1ekZEaVBUaFZ5akhiVUtNaDdxbmxBVTk4?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56Sl8wVlBwaWhMREF3MmN4QW45cTdST0JhNXZ1aUhQWGExMVlDZzAzWGNUX0syYk5BcDNUeGpSREtQOXhNS0pUclNrX2NvandWdVJZcVk4SWJUS0N0akljMnhyNzl2cXM?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "제주 해안 기름유출 방제 성산리까지 확대…제2보급센터 설치 추진",
+          "title": "서울역에 진입하는 KTX와 충돌…20대 남성 중상",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlZFJrUW5UdkRtdUVwRnhUa2o3djZVdDNsV3FVR2VqWFVOOEdvVWo1VWxST1k3N0YwQmJxSlBCdmdwNFEyb3dwaUJmSGZYbGNVbms5ZVdSdkkwQdIBX0FVX3lxTE9YSVl3TXhpV2RTbFo3RzRiYjByd05EN1dsNjAxOHBacVYtVW1jUFFMU0xtUUxtMzl3WXBzWmxpRFNoWDM5cHl1ekZEaVBUaFZ5akhiVUtNaDdxbmxBVTk4?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56Sl8wVlBwaWhMREF3MmN4QW45cTdST0JhNXZ1aUhQWGExMVlDZzAzWGNUX0syYk5BcDNUeGpSREtQOXhNS0pUclNrX2NvandWdVJZcVk4SWJUS0N0akljMnhyNzl2cXM?oc=5"
         }
       ]
     }
