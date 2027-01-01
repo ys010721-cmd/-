@@ -1,9 +1,9 @@
 {
-  "updated_at": "2027-01-01 12:27:51",
+  "updated_at": "2027-01-01 13:28:15",
   "trends": [
     {
       "id": 1,
-      "keyword": "김인석",
+      "keyword": "대한민국 행정안전부",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%9D%B8%EC%84%9D"
+          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20%ED%96%89%EC%A0%95%EC%95%88%EC%A0%84%EB%B6%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "김인석",
+          "title": "대한민국 행정안전부",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%9D%B8%EC%84%9D"
+          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20%ED%96%89%EC%A0%95%EC%95%88%EC%A0%84%EB%B6%80"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "폐수",
+      "keyword": "르노 그랑 콜레오스",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%ED%8F%90%EC%88%98"
+          "url": "https://www.google.com/search?q=%EB%A5%B4%EB%85%B8%20%EA%B7%B8%EB%9E%91%20%EC%BD%9C%EB%A0%88%EC%98%A4%EC%8A%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "폐수",
+          "title": "르노 그랑 콜레오스",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%ED%8F%90%EC%88%98"
+          "url": "https://www.google.com/search?q=%EB%A5%B4%EB%85%B8%20%EA%B7%B8%EB%9E%91%20%EC%BD%9C%EB%A0%88%EC%98%A4%EC%8A%A4"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "김정은",
+      "keyword": "김효주",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%A0%95%EC%9D%80"
+          "url": "https://www.google.com/search?q=%EA%B9%80%ED%9A%A8%EC%A3%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "김정은",
+          "title": "김효주",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%A0%95%EC%9D%80"
+          "url": "https://www.google.com/search?q=%EA%B9%80%ED%9A%A8%EC%A3%BC"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "전력",
+      "keyword": "김인석",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%A0%84%EB%A0%A5"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%9D%B8%EC%84%9D"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "전력",
+          "title": "김인석",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%A0%84%EB%A0%A5"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%9D%B8%EC%84%9D"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "송가인",
+      "keyword": "폐수",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%86%A1%EA%B0%80%EC%9D%B8"
+          "url": "https://www.google.com/search?q=%ED%8F%90%EC%88%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "송가인",
+          "title": "폐수",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%86%A1%EA%B0%80%EC%9D%B8"
+          "url": "https://www.google.com/search?q=%ED%8F%90%EC%88%98"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "음악회",
+      "keyword": "김정은",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%9D%8C%EC%95%85%ED%9A%8C"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%A0%95%EC%9D%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "음악회",
+          "title": "김정은",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%9D%8C%EC%95%85%ED%9A%8C"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%A0%95%EC%9D%80"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "최주환",
+      "keyword": "전력",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%B5%9C%EC%A3%BC%ED%99%98"
+          "url": "https://www.google.com/search?q=%EC%A0%84%EB%A0%A5"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "최주환",
+          "title": "전력",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%B5%9C%EC%A3%BC%ED%99%98"
+          "url": "https://www.google.com/search?q=%EC%A0%84%EB%A0%A5"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "이투데이",
+      "keyword": "송가인",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%ED%88%AC%EB%8D%B0%EC%9D%B4"
+          "url": "https://www.google.com/search?q=%EC%86%A1%EA%B0%80%EC%9D%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "이투데이",
+          "title": "송가인",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%ED%88%AC%EB%8D%B0%EC%9D%B4"
+          "url": "https://www.google.com/search?q=%EC%86%A1%EA%B0%80%EC%9D%B8"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "광주광역시",
+      "keyword": "음악회",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EA%B4%91%EC%A3%BC%EA%B4%91%EC%97%AD%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EC%9D%8C%EC%95%85%ED%9A%8C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "광주광역시",
+          "title": "음악회",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EA%B4%91%EC%A3%BC%EA%B4%91%EC%97%AD%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EC%9D%8C%EC%95%85%ED%9A%8C"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "레알 마드리드 cf",
+      "keyword": "최주환",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%A0%88%EC%95%8C%20%EB%A7%88%EB%93%9C%EB%A6%AC%EB%93%9C%20cf"
+          "url": "https://www.google.com/search?q=%EC%B5%9C%EC%A3%BC%ED%99%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "레알 마드리드 cf",
+          "title": "최주환",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%A0%88%EC%95%8C%20%EB%A7%88%EB%93%9C%EB%A6%AC%EB%93%9C%20cf"
+          "url": "https://www.google.com/search?q=%EC%B5%9C%EC%A3%BC%ED%99%98"
         }
       ]
     },
@@ -303,7 +303,7 @@
     },
     {
       "id": 13,
-      "keyword": "장동혁 \"징계소송, 대법까",
+      "keyword": "김장훈 “기름 닦으러 제주",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9LVFBMWldqQWZaRldHX05LUUxCa2VKdHhLdkpGcjJGOTk5ZTlTRDNibjFCSC01RVJwQkNiSHlKY2RkMnVrNk82bjVwa3ZfTTNDb3gwT0pfeDZyMEhGc3JKMk1aT1ZETWM?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Ld1JyQW52OEgyZV9UbmF5MjBGcHd6ZU5Ebk9zbkJtczE0Y0JEUkNSbGgzUHpoZjI3Tk1DTnZuNmhGM0VXVlIyUTNUc1FDSV9UcmFDYnhRdlNUX0lzTFpNaHZ1dnhCdlpMcmdVU2RELXoxQQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "장동혁 \"징계소송, 대법까지 갈 것…8월까지 임기 채울 것\"",
+          "title": "김장훈 “기름 닦으러 제주 갑시다! 점심 200인분 쏠게요”",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9LVFBMWldqQWZaRldHX05LUUxCa2VKdHhLdkpGcjJGOTk5ZTlTRDNibjFCSC01RVJwQkNiSHlKY2RkMnVrNk82bjVwa3ZfTTNDb3gwT0pfeDZyMEhGc3JKMk1aT1ZETWM?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Ld1JyQW52OEgyZV9UbmF5MjBGcHd6ZU5Ebk9zbkJtczE0Y0JEUkNSbGgzUHpoZjI3Tk1DTnZuNmhGM0VXVlIyUTNUc1FDSV9UcmFDYnhRdlNUX0lzTFpNaHZ1dnhCdlpMcmdVU2RELXoxQQ?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "김장훈 “기름 닦으러 제주",
+      "keyword": "‘세무냥이’, 여친·가족에",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Ld1JyQW52OEgyZV9UbmF5MjBGcHd6ZU5Ebk9zbkJtczE0Y0JEUkNSbGgzUHpoZjI3Tk1DTnZuNmhGM0VXVlIyUTNUc1FDSV9UcmFDYnhRdlNUX0lzTFpNaHZ1dnhCdlpMcmdVU2RELXoxQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzUldyWGV4SmhxLV9wU3Qyb2Zna1l3Wm5lWDZfNWtEVEM5dkR4NkpROHV0eUh5bFhHeGp6QnA2Ymc2VmNmVGdDVUh6amVoTW5qcDNtZUM4blRhUdIBX0FVX3lxTE5kTTZtLU9ZNmh5UVlVN0ZiTjd0TFJWSVZLbDl4RzVKejdoZWFFTVI0SjZTYk1qaVpNM0lQMms1NTFidFlUalV0akM4R252WkVsbjBFUFlPbUpBMXlwS1NB?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "김장훈 “기름 닦으러 제주 갑시다! 점심 200인분 쏠게요”",
+          "title": "‘세무냥이’, 여친·가족에게 구글·AI 계정 20여개 빌려 시험 부정행위 활용",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Ld1JyQW52OEgyZV9UbmF5MjBGcHd6ZU5Ebk9zbkJtczE0Y0JEUkNSbGgzUHpoZjI3Tk1DTnZuNmhGM0VXVlIyUTNUc1FDSV9UcmFDYnhRdlNUX0lzTFpNaHZ1dnhCdlpMcmdVU2RELXoxQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzUldyWGV4SmhxLV9wU3Qyb2Zna1l3Wm5lWDZfNWtEVEM5dkR4NkpROHV0eUh5bFhHeGp6QnA2Ymc2VmNmVGdDVUh6amVoTW5qcDNtZUM4blRhUdIBX0FVX3lxTE5kTTZtLU9ZNmh5UVlVN0ZiTjd0TFJWSVZLbDl4RzVKejdoZWFFTVI0SjZTYk1qaVpNM0lQMms1NTFidFlUalV0akM4R252WkVsbjBFUFlPbUpBMXlwS1NB?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "김민석 만난 문재인 “대학",
+      "keyword": "신년부터 吳·韓 겨냥한 장",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9pTXNjMGVWWkJTRURsVF9MN2cxZVZzWlFGR3ZEdXNFNkdSXzM1TlJjaVF5LVVCV0E3WUVhTHZzMWpNYjZUYVl5WlZQTW1JWXZ2aHcxX081aURKUnlyNjZGT0tPZ1ZWRkd1LWVsQUVDZl9PVUNI?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPLUliT05zYUV1QkJhcjhRZ2Nfbm5GSmRHVlRoMmRlVGxadHlXaWJ6OUpwZ3Y1RFRPVW1TOUZVeU5KdmQzLTVuY0JDd3VmZVFVUGNyTzF3dGtLMGI0TjR0Vkw3RkY1NkxZMk10WThneEdPT3RzYU9xa3d5bDZGb2dBbjg0ZzFqUQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "김민석 만난 문재인 “대학생 오도됐다 규정 말길”…당내 단결 당부",
+          "title": "신년부터 吳·韓 겨냥한 장동혁 \"반드시 재징계, 뭘 통합하나\"",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9pTXNjMGVWWkJTRURsVF9MN2cxZVZzWlFGR3ZEdXNFNkdSXzM1TlJjaVF5LVVCV0E3WUVhTHZzMWpNYjZUYVl5WlZQTW1JWXZ2aHcxX081aURKUnlyNjZGT0tPZ1ZWRkd1LWVsQUVDZl9PVUNI?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPLUliT05zYUV1QkJhcjhRZ2Nfbm5GSmRHVlRoMmRlVGxadHlXaWJ6OUpwZ3Y1RFRPVW1TOUZVeU5KdmQzLTVuY0JDd3VmZVFVUGNyTzF3dGtLMGI0TjR0Vkw3RkY1NkxZMk10WThneEdPT3RzYU9xa3d5bDZGb2dBbjg0ZzFqUQ?oc=5"
         }
       ]
     }
