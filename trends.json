@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 17:17:18",
+  "updated_at": "2027-01-01 17:49:51",
   "trends": [
     {
       "id": 1,
@@ -328,7 +328,7 @@
     },
     {
       "id": 14,
-      "keyword": "서울역에 진입하는 KTX와",
+      "keyword": "트럼프 “이란이 말썽”, ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56Sl8wVlBwaWhMREF3MmN4QW45cTdST0JhNXZ1aUhQWGExMVlDZzAzWGNUX0syYk5BcDNUeGpSREtQOXhNS0pUclNrX2NvandWdVJZcVk4SWJUS0N0akljMnhyNzl2cXM?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xalJBeGI3Tlk0TUNoTEtweXNlejNzb0h1UV93Q1VIU2FhYjdYZkZwRklReUNGaWt2eUJoTk9pcEFmeVY5M3p0SXRlOWs0dTh3Qkk4di1USkFkSnhLMkVUcWpQTXRHdjYwMjFpRUNyc3YxOEk?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "서울역에 진입하는 KTX와 충돌…20대 남성 중상",
+          "title": "트럼프 “이란이 말썽”, 이스라엘 전투기 중무장…전운 고조",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56Sl8wVlBwaWhMREF3MmN4QW45cTdST0JhNXZ1aUhQWGExMVlDZzAzWGNUX0syYk5BcDNUeGpSREtQOXhNS0pUclNrX2NvandWdVJZcVk4SWJUS0N0akljMnhyNzl2cXM?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xalJBeGI3Tlk0TUNoTEtweXNlejNzb0h1UV93Q1VIU2FhYjdYZkZwRklReUNGaWt2eUJoTk9pcEFmeVY5M3p0SXRlOWs0dTh3Qkk4di1USkFkSnhLMkVUcWpQTXRHdjYwMjFpRUNyc3YxOEk?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "트럼프 “이란이 말썽”, ",
+      "keyword": "김민석 새해 첫 행사에 친",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xalJBeGI3Tlk0TUNoTEtweXNlejNzb0h1UV93Q1VIU2FhYjdYZkZwRklReUNGaWt2eUJoTk9pcEFmeVY5M3p0SXRlOWs0dTh3Qkk4di1USkFkSnhLMkVUcWpQTXRHdjYwMjFpRUNyc3YxOEk?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1VaV9YS20zV3lTODFYX1lySk9Pd0xTcXExeC1TbkhpU0huUXlHaUdQc3hzTFlRTVdJZzRHVDBZWWdOUl93SWtyZHBpbGY4WWxyNTdhZDlCTE4tWnRuN19HNjRaMmdzSmVWZThxa2Vod2VqLUgwSGtB?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "트럼프 “이란이 말썽”, 이스라엘 전투기 중무장…전운 고조",
+          "title": "김민석 새해 첫 행사에 친청계 불참…金 “탄핵으로 헌정 세울 것”",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xalJBeGI3Tlk0TUNoTEtweXNlejNzb0h1UV93Q1VIU2FhYjdYZkZwRklReUNGaWt2eUJoTk9pcEFmeVY5M3p0SXRlOWs0dTh3Qkk4di1USkFkSnhLMkVUcWpQTXRHdjYwMjFpRUNyc3YxOEk?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1VaV9YS20zV3lTODFYX1lySk9Pd0xTcXExeC1TbkhpU0huUXlHaUdQc3hzTFlRTVdJZzRHVDBZWWdOUl93SWtyZHBpbGY4WWxyNTdhZDlCTE4tWnRuN19HNjRaMmdzSmVWZThxa2Vod2VqLUgwSGtB?oc=5"
         }
       ]
     }
