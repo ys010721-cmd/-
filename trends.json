@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-31 23:36:59",
+  "updated_at": "2027-01-01 00:08:49",
   "trends": [
     {
       "id": 1,
-      "keyword": "유현조",
+      "keyword": "강성형",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%9C%A0%ED%98%84%EC%A1%B0"
+          "url": "https://www.google.com/search?q=%EA%B0%95%EC%84%B1%ED%98%95"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "유현조",
+          "title": "강성형",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%9C%A0%ED%98%84%EC%A1%B0"
+          "url": "https://www.google.com/search?q=%EA%B0%95%EC%84%B1%ED%98%95"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "나스닥 100",
+      "keyword": "새해 첫날 인사",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%82%98%EC%8A%A4%EB%8B%A5%20100"
+          "url": "https://www.google.com/search?q=%EC%83%88%ED%95%B4%20%EC%B2%AB%EB%82%A0%20%EC%9D%B8%EC%82%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "나스닥 100",
+          "title": "새해 첫날 인사",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%82%98%EC%8A%A4%EB%8B%A5%20100"
+          "url": "https://www.google.com/search?q=%EC%83%88%ED%95%B4%20%EC%B2%AB%EB%82%A0%20%EC%9D%B8%EC%82%AC"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "노현정",
+      "keyword": "공연",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%85%B8%ED%98%84%EC%A0%95"
+          "url": "https://www.google.com/search?q=%EA%B3%B5%EC%97%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "노현정",
+          "title": "공연",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%85%B8%ED%98%84%EC%A0%95"
+          "url": "https://www.google.com/search?q=%EA%B3%B5%EC%97%B0"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "이경실",
+      "keyword": "오산시",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EA%B2%BD%EC%8B%A4"
+          "url": "https://www.google.com/search?q=%EC%98%A4%EC%82%B0%EC%8B%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "이경실",
+          "title": "오산시",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EA%B2%BD%EC%8B%A4"
+          "url": "https://www.google.com/search?q=%EC%98%A4%EC%82%B0%EC%8B%9C"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "골프",
+      "keyword": "s&p 500",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B3%A8%ED%94%84"
+          "url": "https://www.google.com/search?q=s%26p%20500"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "골프",
+          "title": "s&p 500",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EA%B3%A8%ED%94%84"
+          "url": "https://www.google.com/search?q=s%26p%20500"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "한강 벨트",
+      "keyword": "유현조",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B0%95%20%EB%B2%A8%ED%8A%B8"
+          "url": "https://www.google.com/search?q=%EC%9C%A0%ED%98%84%EC%A1%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "한강 벨트",
+          "title": "유현조",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B0%95%20%EB%B2%A8%ED%8A%B8"
+          "url": "https://www.google.com/search?q=%EC%9C%A0%ED%98%84%EC%A1%B0"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "사직야구장",
+      "keyword": "나스닥 100",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%82%AC%EC%A7%81%EC%95%BC%EA%B5%AC%EC%9E%A5"
+          "url": "https://www.google.com/search?q=%EB%82%98%EC%8A%A4%EB%8B%A5%20100"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "사직야구장",
+          "title": "나스닥 100",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%82%AC%EC%A7%81%EC%95%BC%EA%B5%AC%EC%9E%A5"
+          "url": "https://www.google.com/search?q=%EB%82%98%EC%8A%A4%EB%8B%A5%20100"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "추경호",
+      "keyword": "노현정",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%B6%94%EA%B2%BD%ED%98%B8"
+          "url": "https://www.google.com/search?q=%EB%85%B8%ED%98%84%EC%A0%95"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "추경호",
+          "title": "노현정",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%B6%94%EA%B2%BD%ED%98%B8"
+          "url": "https://www.google.com/search?q=%EB%85%B8%ED%98%84%EC%A0%95"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "원자력 잠수함",
+      "keyword": "이경실",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%9B%90%EC%9E%90%EB%A0%A5%20%EC%9E%A0%EC%88%98%ED%95%A8"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EA%B2%BD%EC%8B%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "원자력 잠수함",
+          "title": "이경실",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%9B%90%EC%9E%90%EB%A0%A5%20%EC%9E%A0%EC%88%98%ED%95%A8"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%EA%B2%BD%EC%8B%A4"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "국가유공자",
+      "keyword": "골프",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EA%B5%AD%EA%B0%80%EC%9C%A0%EA%B3%B5%EC%9E%90"
+          "url": "https://www.google.com/search?q=%EA%B3%A8%ED%94%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "국가유공자",
+          "title": "골프",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EA%B5%AD%EA%B0%80%EC%9C%A0%EA%B3%B5%EC%9E%90"
+          "url": "https://www.google.com/search?q=%EA%B3%A8%ED%94%84"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "이 대통령 “새해 양극화 ",
+      "keyword": "이 대통령 신년사...\"2",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDOU4zQVNHYVd0TTFsT2NTUXhkcEh2Ui1fRHVLdjdzNGJ5NGdUOFlFSm5MSnpyX0JFSUVZeElqeVdJcWxrdDI5RFl1d1g4ZzR1a3hsdHRsQkZsOTg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LZHliUXJLS3VVZWhYT2hSemtPXzh5N2NOR2l1cmJhRzRWRWNNSkRTeUI1aEZ3Y1lFWF9QR3ZMcHZqQ2tTdmMxMTVBZ01MdjFDZ3ZnS3Z5enZ0dlhSZ2c?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "이 대통령 “새해 양극화 해소로 민생 역전…비정상의 정상화”",
+          "title": "이 대통령 신년사...\"2027년은 민생 역전의 시간\"",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDOU4zQVNHYVd0TTFsT2NTUXhkcEh2Ui1fRHVLdjdzNGJ5NGdUOFlFSm5MSnpyX0JFSUVZeElqeVdJcWxrdDI5RFl1d1g4ZzR1a3hsdHRsQkZsOTg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5LZHliUXJLS3VVZWhYT2hSemtPXzh5N2NOR2l1cmJhRzRWRWNNSkRTeUI1aEZ3Y1lFWF9QR3ZMcHZqQ2tTdmMxMTVBZ01MdjFDZ3ZnS3Z5enZ0dlhSZ2c?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "'평화와 활력' 전시로 푼",
+      "keyword": "‘치킨게임’ 여야, 4시간",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9lcndSZG5WeVU0b2QtcVEwd1dsbFBOQ0xSZnpyMkE0V0VBcDNnd25DdjdiOXNOLTBBU204M1Q5bHFsQWgzeThTcU03WmRZbm94cG5KWmdicTVIMUk5QkE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5SQ3VXM3lIRU1wN3Y1dlpFMTVLS3ZSV2hZUWVjN3ZxbWxUNXBCRHB6cXFmT3daRVVuci1pcWNuOHZSUVExSmNCR1cyYm41MEstWllZLWJMU1RRUVdDRFZ4c01JWHVSeERsYVh3WldHbFVxM25JbEpr0gFmQVVfeXFMTmMxYmd2QS1sQ05tbHB3bG5wUDdWREYtaDJJM3BycTIzVDYtZFBNRkFxLVEzQnJnTlc1T2dGUmxnMHJUMzRYcHh3Vm1HdlE2QnpwdW94VUd4MU5nSWhZWXVqTUZTbnNn?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "'평화와 활력' 전시로 푼 정미년 '붉은 양'의 해",
+          "title": "‘치킨게임’ 여야, 4시간 남기고…5개 법안 일몰 면해",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9lcndSZG5WeVU0b2QtcVEwd1dsbFBOQ0xSZnpyMkE0V0VBcDNnd25DdjdiOXNOLTBBU204M1Q5bHFsQWgzeThTcU03WmRZbm94cG5KWmdicTVIMUk5QkE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5SQ3VXM3lIRU1wN3Y1dlpFMTVLS3ZSV2hZUWVjN3ZxbWxUNXBCRHB6cXFmT3daRVVuci1pcWNuOHZSUVExSmNCR1cyYm41MEstWllZLWJMU1RRUVdDRFZ4c01JWHVSeERsYVh3WldHbFVxM25JbEpr0gFmQVVfeXFMTmMxYmd2QS1sQ05tbHB3bG5wUDdWREYtaDJJM3BycTIzVDYtZFBNRkFxLVEzQnJnTlc1T2dGUmxnMHJUMzRYcHh3Vm1HdlE2QnpwdW94VUd4MU5nSWhZWXVqTUZTbnNn?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "‘치킨게임’ 여야, 4시간",
+      "keyword": "'평화와 활력' 전시로 푼",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,16 +313,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5SQ3VXM3lIRU1wN3Y1dlpFMTVLS3ZSV2hZUWVjN3ZxbWxUNXBCRHB6cXFmT3daRVVuci1pcWNuOHZSUVExSmNCR1cyYm41MEstWllZLWJMU1RRUVdDRFZ4c01JWHVSeERsYVh3WldHbFVxM25JbEpr0gFmQVVfeXFMTmMxYmd2QS1sQ05tbHB3bG5wUDdWREYtaDJJM3BycTIzVDYtZFBNRkFxLVEzQnJnTlc1T2dGUmxnMHJUMzRYcHh3Vm1HdlE2QnpwdW94VUd4MU5nSWhZWXVqTUZTbnNn?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9lcndSZG5WeVU0b2QtcVEwd1dsbFBOQ0xSZnpyMkE0V0VBcDNnd25DdjdiOXNOLTBBU204M1Q5bHFsQWgzeThTcU03WmRZbm94cG5KWmdicTVIMUk5QkE?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "‘치킨게임’ 여야, 4시간 남기고…5개 법안 일몰 면해",
+          "title": "'평화와 활력' 전시로 푼 정미년 '붉은 양'의 해",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5SQ3VXM3lIRU1wN3Y1dlpFMTVLS3ZSV2hZUWVjN3ZxbWxUNXBCRHB6cXFmT3daRVVuci1pcWNuOHZSUVExSmNCR1cyYm41MEstWllZLWJMU1RRUVdDRFZ4c01JWHVSeERsYVh3WldHbFVxM25JbEpr0gFmQVVfeXFMTmMxYmd2QS1sQ05tbHB3bG5wUDdWREYtaDJJM3BycTIzVDYtZFBNRkFxLVEzQnJnTlc1T2dGUmxnMHJUMzRYcHh3Vm1HdlE2QnpwdW94VUd4MU5nSWhZWXVqTUZTbnNn?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9lcndSZG5WeVU0b2QtcVEwd1dsbFBOQ0xSZnpyMkE0V0VBcDNnd25DdjdiOXNOLTBBU204M1Q5bHFsQWgzeThTcU03WmRZbm94cG5KWmdicTVIMUk5QkE?oc=5"
         }
       ]
     },
@@ -353,7 +353,7 @@
     },
     {
       "id": 15,
-      "keyword": "트럼프 “쿠바 드론, 마러",
+      "keyword": "새해 내 생활을 바꿀 정책",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRURXeVk2ZlUzaEJLdFJpTmpuXzA5MHlIay14MnJzU0JPQ0pnenFfaC1ibTlvdkZRcm1Gb2tGdlhWcS13bjVQOEJ6eHZYY3pyVnFUT3FRMEYxTktGS2hSNlNlWXRqLXJPd0VObFlXLTVfekxqeTFOOE81TDJ1TnFzVWpR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRGE4ZXUyY2YzTkxMbkNkY1p6UHAtcXhJNXRSWlNqdTYtaGhpbHVtQk1ZQ0V0czFSdGlIcGpXSEpGQ1VXaWV4U3F1c25sajRfWUxTR2VZZFAtTDlQOE5zUEFNN2ctY2xLaHF1WDZfZWFXN2tBYWZWVmN4eXdOeFo1MURMSUNreEN1cF8yNQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "트럼프 “쿠바 드론, 마러라고 별장에 닿을 수 있다는 첩보 받아”",
+          "title": "새해 내 생활을 바꿀 정책 350건…일자리부터 결혼·육아·노후까지 - 정책뉴스 | 뉴스",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRURXeVk2ZlUzaEJLdFJpTmpuXzA5MHlIay14MnJzU0JPQ0pnenFfaC1ibTlvdkZRcm1Gb2tGdlhWcS13bjVQOEJ6eHZYY3pyVnFUT3FRMEYxTktGS2hSNlNlWXRqLXJPd0VObFlXLTVfekxqeTFOOE81TDJ1TnFzVWpR?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRGE4ZXUyY2YzTkxMbkNkY1p6UHAtcXhJNXRSWlNqdTYtaGhpbHVtQk1ZQ0V0czFSdGlIcGpXSEpGQ1VXaWV4U3F1c25sajRfWUxTR2VZZFAtTDlQOE5zUEFNN2ctY2xLaHF1WDZfZWFXN2tBYWZWVmN4eXdOeFo1MURMSUNreEN1cF8yNQ?oc=5"
         }
       ]
     }
