@@ -1,9 +1,9 @@
 {
-  "updated_at": "2027-01-01 11:10:08",
+  "updated_at": "2027-01-01 11:47:34",
   "trends": [
     {
       "id": 1,
-      "keyword": "음악회",
+      "keyword": "송가인",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%9D%8C%EC%95%85%ED%9A%8C"
+          "url": "https://www.google.com/search?q=%EC%86%A1%EA%B0%80%EC%9D%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "음악회",
+          "title": "송가인",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%9D%8C%EC%95%85%ED%9A%8C"
+          "url": "https://www.google.com/search?q=%EC%86%A1%EA%B0%80%EC%9D%B8"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "최주환",
+      "keyword": "음악회",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%B5%9C%EC%A3%BC%ED%99%98"
+          "url": "https://www.google.com/search?q=%EC%9D%8C%EC%95%85%ED%9A%8C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "최주환",
+          "title": "음악회",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%B5%9C%EC%A3%BC%ED%99%98"
+          "url": "https://www.google.com/search?q=%EC%9D%8C%EC%95%85%ED%9A%8C"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "이투데이",
+      "keyword": "최주환",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%ED%88%AC%EB%8D%B0%EC%9D%B4"
+          "url": "https://www.google.com/search?q=%EC%B5%9C%EC%A3%BC%ED%99%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "이투데이",
+          "title": "최주환",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%ED%88%AC%EB%8D%B0%EC%9D%B4"
+          "url": "https://www.google.com/search?q=%EC%B5%9C%EC%A3%BC%ED%99%98"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "광주광역시",
+      "keyword": "이투데이",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EA%B4%91%EC%A3%BC%EA%B4%91%EC%97%AD%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%ED%88%AC%EB%8D%B0%EC%9D%B4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "광주광역시",
+          "title": "이투데이",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EA%B4%91%EC%A3%BC%EA%B4%91%EC%97%AD%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EC%9D%B4%ED%88%AC%EB%8D%B0%EC%9D%B4"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "레알 마드리드 cf",
+      "keyword": "광주광역시",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%A0%88%EC%95%8C%20%EB%A7%88%EB%93%9C%EB%A6%AC%EB%93%9C%20cf"
+          "url": "https://www.google.com/search?q=%EA%B4%91%EC%A3%BC%EA%B4%91%EC%97%AD%EC%8B%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "레알 마드리드 cf",
+          "title": "광주광역시",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%A0%88%EC%95%8C%20%EB%A7%88%EB%93%9C%EB%A6%AC%EB%93%9C%20cf"
+          "url": "https://www.google.com/search?q=%EA%B4%91%EC%A3%BC%EA%B4%91%EC%97%AD%EC%8B%9C"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "아버지",
+      "keyword": "레알 마드리드 cf",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%95%84%EB%B2%84%EC%A7%80"
+          "url": "https://www.google.com/search?q=%EB%A0%88%EC%95%8C%20%EB%A7%88%EB%93%9C%EB%A6%AC%EB%93%9C%20cf"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "아버지",
+          "title": "레알 마드리드 cf",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%95%84%EB%B2%84%EC%A7%80"
+          "url": "https://www.google.com/search?q=%EB%A0%88%EC%95%8C%20%EB%A7%88%EB%93%9C%EB%A6%AC%EB%93%9C%20cf"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "대한민국의 국회의장",
+      "keyword": "아버지",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%9D%98%20%EA%B5%AD%ED%9A%8C%EC%9D%98%EC%9E%A5"
+          "url": "https://www.google.com/search?q=%EC%95%84%EB%B2%84%EC%A7%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "대한민국의 국회의장",
+          "title": "아버지",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%9D%98%20%EA%B5%AD%ED%9A%8C%EC%9D%98%EC%9E%A5"
+          "url": "https://www.google.com/search?q=%EC%95%84%EB%B2%84%EC%A7%80"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "장동혁",
+      "keyword": "대한민국의 국회의장",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%9E%A5%EB%8F%99%ED%98%81"
+          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%9D%98%20%EA%B5%AD%ED%9A%8C%EC%9D%98%EC%9E%A5"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "장동혁",
+          "title": "대한민국의 국회의장",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%9E%A5%EB%8F%99%ED%98%81"
+          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EC%9D%98%20%EA%B5%AD%ED%9A%8C%EC%9D%98%EC%9E%A5"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "김밥",
+      "keyword": "장동혁",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EB%B0%A5"
+          "url": "https://www.google.com/search?q=%EC%9E%A5%EB%8F%99%ED%98%81"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "김밥",
+          "title": "장동혁",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EB%B0%A5"
+          "url": "https://www.google.com/search?q=%EC%9E%A5%EB%8F%99%ED%98%81"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "대동모빌리티",
+      "keyword": "lg디스플레이",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%EB%8F%99%EB%AA%A8%EB%B9%8C%EB%A6%AC%ED%8B%B0"
+          "url": "https://www.google.com/search?q=lg%EB%94%94%EC%8A%A4%ED%94%8C%EB%A0%88%EC%9D%B4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "대동모빌리티",
+          "title": "lg디스플레이",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%EB%8F%99%EB%AA%A8%EB%B9%8C%EB%A6%AC%ED%8B%B0"
+          "url": "https://www.google.com/search?q=lg%EB%94%94%EC%8A%A4%ED%94%8C%EB%A0%88%EC%9D%B4"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "내란 땐 16곳 그친 학생",
+      "keyword": "계엄 땐 16곳 그친 ‘학",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -270,7 +270,7 @@
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "내란 땐 16곳 그친 학생총회, 115곳 소집…무엇이 달라졌나",
+          "title": "계엄 땐 16곳 그친 ‘학생총회’, 115곳 소집…무엇이 달라졌나",
           "meta": "네이버·뉴스 1위",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ESGdSNUZtZFhzb1gxWkxyYzZNYXp4TjRCMkNVc2xJMHRRNWFRdVNLT29UNHUzaDJoQTVIdUJFcTNtck1TOHhDa0d5amxFd29jZGZKRkI0U0I5TDhSaDhIbEU1dU4zOE0yZ181M2RCNUdFZw?oc=5"
         }
@@ -278,7 +278,7 @@
     },
     {
       "id": 12,
-      "keyword": "한준호 장관 학력, 이번엔",
+      "keyword": "장동혁, 새해 첫날 “임기",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,16 +288,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xNE9RZDVWUEhzdlo1TDFic0JpQzc2elBXY01MV1Vna3AyekdGTWRSSTh2S3htQy1NZldKcERnSTNzWGhFWDJOWVByR2ZiWk9LWTdMTXVUcUtOZ9IBX0FVX3lxTE9WR1JBVzVMMTAwa2pjX0xSRzBpTTRNbUdDTEZRNmRWa0VMQ3ZNc0Zfd1VpRmlETU5EMmFZTzVpZVZkVW5yaFhqSkoybzBWanJMSk9Xa2RXVFZzei1adG1J?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKZHF0VjdRWU9fZ2NDbWE1Qi1admRaMUxkektzQm9qb3BnR0Z4M2NNcWpNelkxcXMzZi1TVjQ4VlpQdDJudFRPc3pOQkNrd3VOd3Q1ODVHSkluUdIBX0FVX3lxTE5hc1hzYjBySmpiS1dYcGFUY1c1N0NnNW1mRjRCTUxFOTFNWGozQTFVRXVjRE5CTUxnbFM5VW9CUVV4cThwbTZhS3B1TFUzZmM3Njg1UWc5Q3M0SG1yRlhn?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "한준호 장관 학력, 이번엔 ‘서울대 철학과’?···행안부 “장관 프로필 수정 중 전임자 파일 노출” 해명",
+          "title": "장동혁, 새해 첫날 “임기 반드시 채우고 한동훈·배현진 징계 대응”···비대위론 일축",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xNE9RZDVWUEhzdlo1TDFic0JpQzc2elBXY01MV1Vna3AyekdGTWRSSTh2S3htQy1NZldKcERnSTNzWGhFWDJOWVByR2ZiWk9LWTdMTXVUcUtOZ9IBX0FVX3lxTE9WR1JBVzVMMTAwa2pjX0xSRzBpTTRNbUdDTEZRNmRWa0VMQ3ZNc0Zfd1VpRmlETU5EMmFZTzVpZVZkVW5yaFhqSkoybzBWanJMSk9Xa2RXVFZzei1adG1J?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKZHF0VjdRWU9fZ2NDbWE1Qi1admRaMUxkektzQm9qb3BnR0Z4M2NNcWpNelkxcXMzZi1TVjQ4VlpQdDJudFRPc3pOQkNrd3VOd3Q1ODVHSkluUdIBX0FVX3lxTE5hc1hzYjBySmpiS1dYcGFUY1c1N0NnNW1mRjRCTUxFOTFNWGozQTFVRXVjRE5CTUxnbFM5VW9CUVV4cThwbTZhS3B1TFUzZmM3Njg1UWc5Q3M0SG1yRlhn?oc=5"
         }
       ]
     },
@@ -328,7 +328,7 @@
     },
     {
       "id": 14,
-      "keyword": "윤상현 \"국민의힘, '계엄",
+      "keyword": "한준호 장관 학력, 이번엔",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5yMV9qRmg2ck1aNVdQaGwxdmRJMXFLRHRRUG1mSVh3Nlo0ZDNscl9aa2dRTUhzdzQ5Q0JJVlN5Mno0WVZiUnVjZ2E4bjNwbmdvSi1KaUhUVFpHVnZzUzVnVEdoTTBRd2Znd2Q5Q1lmbktHTkswczJ0LUx30gF6QVVfeXFMT3F6NHJTeVMwVDhlR0tSMm5fQUV3anBJRENacDIxTkp6djgyeUJmbUp5eXhWVFhPQldSUzdKeHFGc0sydmxvaHh5dzllc09YMFd6Q3M4bklEclgteUd4N241b1lzVzJCZmwzRlZqbUFQUllLUUpNVjRWR1E?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xNE9RZDVWUEhzdlo1TDFic0JpQzc2elBXY01MV1Vna3AyekdGTWRSSTh2S3htQy1NZldKcERnSTNzWGhFWDJOWVByR2ZiWk9LWTdMTXVUcUtOZ9IBX0FVX3lxTE9WR1JBVzVMMTAwa2pjX0xSRzBpTTRNbUdDTEZRNmRWa0VMQ3ZNc0Zfd1VpRmlETU5EMmFZTzVpZVZkVW5yaFhqSkoybzBWanJMSk9Xa2RXVFZzei1adG1J?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "윤상현 \"국민의힘, '계엄 사과' 청년 요구에 분명히 답해야\"",
+          "title": "한준호 장관 학력, 이번엔 ‘서울대 철학과’?···행안부 “장관 프로필 수정 중 전임자 파일 노출” 해명",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5yMV9qRmg2ck1aNVdQaGwxdmRJMXFLRHRRUG1mSVh3Nlo0ZDNscl9aa2dRTUhzdzQ5Q0JJVlN5Mno0WVZiUnVjZ2E4bjNwbmdvSi1KaUhUVFpHVnZzUzVnVEdoTTBRd2Znd2Q5Q1lmbktHTkswczJ0LUx30gF6QVVfeXFMT3F6NHJTeVMwVDhlR0tSMm5fQUV3anBJRENacDIxTkp6djgyeUJmbUp5eXhWVFhPQldSUzdKeHFGc0sydmxvaHh5dzllc09YMFd6Q3M4bklEclgteUd4N241b1lzVzJCZmwzRlZqbUFQUllLUUpNVjRWR1E?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xNE9RZDVWUEhzdlo1TDFic0JpQzc2elBXY01MV1Vna3AyekdGTWRSSTh2S3htQy1NZldKcERnSTNzWGhFWDJOWVByR2ZiWk9LWTdMTXVUcUtOZ9IBX0FVX3lxTE9WR1JBVzVMMTAwa2pjX0xSRzBpTTRNbUdDTEZRNmRWa0VMQ3ZNc0Zfd1VpRmlETU5EMmFZTzVpZVZkVW5yaFhqSkoybzBWanJMSk9Xa2RXVFZzei1adG1J?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "트럼프 “카스트로 일가 쿠",
+      "keyword": "서울대 구글 메일도 뚫렸다",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5oSnFtT2lfNEhWYWVVelRCV1R6MUN4bk1yWUtsSmVfbUVKeS1fLWJmUXl3QzlNdWxxODRBN291UUZ3VWZKcW1Kc21PdjBCcGJpSktabzIzelNWdkF1bnowcFp2LXRVYUtYQzNSbzd1aw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSbnpyUGhibzJkWllwQ0hMbnFOTVg1N1gxME9KX25XNURzLVltTUNyRFFjM2dWUUZsUHpnX3BwNWlQOElZSmVadTQ2TzhaT1FlNEF0QlVXTGdIYVUyZl9GbG9IQl96SEtZemE0?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "트럼프 “카스트로 일가 쿠바 떠날 것…모든 선택지 열려 있어”",
+          "title": "서울대 구글 메일도 뚫렸다... 유지보수 업체 침해로 전체 사용자 목록 유출",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5oSnFtT2lfNEhWYWVVelRCV1R6MUN4bk1yWUtsSmVfbUVKeS1fLWJmUXl3QzlNdWxxODRBN291UUZ3VWZKcW1Kc21PdjBCcGJpSktabzIzelNWdkF1bnowcFp2LXRVYUtYQzNSbzd1aw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSbnpyUGhibzJkWllwQ0hMbnFOTVg1N1gxME9KX25XNURzLVltTUNyRFFjM2dWUUZsUHpnX3BwNWlQOElZSmVadTQ2TzhaT1FlNEF0QlVXTGdIYVUyZl9GbG9IQl96SEtZemE0?oc=5"
         }
       ]
     }
