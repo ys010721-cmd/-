@@ -1,9 +1,9 @@
 {
-  "updated_at": "2027-01-01 02:55:24",
+  "updated_at": "2027-01-01 03:43:40",
   "trends": [
     {
       "id": 1,
-      "keyword": "김상환",
+      "keyword": "lpga",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%83%81%ED%99%98"
+          "url": "https://www.google.com/search?q=lpga"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "김상환",
+          "title": "lpga",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%83%81%ED%99%98"
+          "url": "https://www.google.com/search?q=lpga"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "여자 월드컵",
+      "keyword": "배현진",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%97%AC%EC%9E%90%20%EC%9B%94%EB%93%9C%EC%BB%B5"
+          "url": "https://www.google.com/search?q=%EB%B0%B0%ED%98%84%EC%A7%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "여자 월드컵",
+          "title": "배현진",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%97%AC%EC%9E%90%20%EC%9B%94%EB%93%9C%EC%BB%B5"
+          "url": "https://www.google.com/search?q=%EB%B0%B0%ED%98%84%EC%A7%84"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "대구신문",
+      "keyword": "발전",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B5%AC%EC%8B%A0%EB%AC%B8"
+          "url": "https://www.google.com/search?q=%EB%B0%9C%EC%A0%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "대구신문",
+          "title": "발전",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B5%AC%EC%8B%A0%EB%AC%B8"
+          "url": "https://www.google.com/search?q=%EB%B0%9C%EC%A0%84"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "용인반도체클러스터",
+      "keyword": "장윤기",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%9A%A9%EC%9D%B8%EB%B0%98%EB%8F%84%EC%B2%B4%ED%81%B4%EB%9F%AC%EC%8A%A4%ED%84%B0"
+          "url": "https://www.google.com/search?q=%EC%9E%A5%EC%9C%A4%EA%B8%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "용인반도체클러스터",
+          "title": "장윤기",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%9A%A9%EC%9D%B8%EB%B0%98%EB%8F%84%EC%B2%B4%ED%81%B4%EB%9F%AC%EC%8A%A4%ED%84%B0"
+          "url": "https://www.google.com/search?q=%EC%9E%A5%EC%9C%A4%EA%B8%B0"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "신춘문예",
+      "keyword": "해양 오염",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%8B%A0%EC%B6%98%EB%AC%B8%EC%98%88"
+          "url": "https://www.google.com/search?q=%ED%95%B4%EC%96%91%20%EC%98%A4%EC%97%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "신춘문예",
+          "title": "해양 오염",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%8B%A0%EC%B6%98%EB%AC%B8%EC%98%88"
+          "url": "https://www.google.com/search?q=%ED%95%B4%EC%96%91%20%EC%98%A4%EC%97%BC"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "뉴올리언스 대 la 레이커",
+      "keyword": "채널a",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%89%B4%EC%98%AC%EB%A6%AC%EC%96%B8%EC%8A%A4%20%EB%8C%80%20la%20%EB%A0%88%EC%9D%B4%EC%BB%A4%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EC%B1%84%EB%84%90a"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "뉴올리언스 대 la 레이커스",
+          "title": "채널a",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%89%B4%EC%98%AC%EB%A6%AC%EC%96%B8%EC%8A%A4%20%EB%8C%80%20la%20%EB%A0%88%EC%9D%B4%EC%BB%A4%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EC%B1%84%EB%84%90a"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "어벤져 스 둠스 데이",
+      "keyword": "조세",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%96%B4%EB%B2%A4%EC%A0%B8%20%EC%8A%A4%20%EB%91%A0%EC%8A%A4%20%EB%8D%B0%EC%9D%B4"
+          "url": "https://www.google.com/search?q=%EC%A1%B0%EC%84%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "어벤져 스 둠스 데이",
+          "title": "조세",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%96%B4%EB%B2%A4%EC%A0%B8%20%EC%8A%A4%20%EB%91%A0%EC%8A%A4%20%EB%8D%B0%EC%9D%B4"
+          "url": "https://www.google.com/search?q=%EC%A1%B0%EC%84%B8"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "인천국제공항",
+      "keyword": "김상환",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%9D%B8%EC%B2%9C%EA%B5%AD%EC%A0%9C%EA%B3%B5%ED%95%AD"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%83%81%ED%99%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "인천국제공항",
+          "title": "김상환",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%9D%B8%EC%B2%9C%EA%B5%AD%EC%A0%9C%EA%B3%B5%ED%95%AD"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%83%81%ED%99%98"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "김준수",
+      "keyword": "여자 월드컵",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%A4%80%EC%88%98"
+          "url": "https://www.google.com/search?q=%EC%97%AC%EC%9E%90%20%EC%9B%94%EB%93%9C%EC%BB%B5"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "김준수",
+          "title": "여자 월드컵",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%A4%80%EC%88%98"
+          "url": "https://www.google.com/search?q=%EC%97%AC%EC%9E%90%20%EC%9B%94%EB%93%9C%EC%BB%B5"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "올림픽선수기자촌아파트",
+      "keyword": "대구신문",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%98%AC%EB%A6%BC%ED%94%BD%EC%84%A0%EC%88%98%EA%B8%B0%EC%9E%90%EC%B4%8C%EC%95%84%ED%8C%8C%ED%8A%B8"
+          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B5%AC%EC%8B%A0%EB%AC%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "올림픽선수기자촌아파트",
+          "title": "대구신문",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%98%AC%EB%A6%BC%ED%94%BD%EC%84%A0%EC%88%98%EA%B8%B0%EC%9E%90%EC%B4%8C%EC%95%84%ED%8C%8C%ED%8A%B8"
+          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B5%AC%EC%8B%A0%EB%AC%B8"
         }
       ]
     },
@@ -303,7 +303,7 @@
     },
     {
       "id": 13,
-      "keyword": "[포토] 붉은 양의 해 밝",
+      "keyword": "지방세기본법·지방세법 일몰",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5UdEM0blFORzY3ZnRRQW9rQktnS3k4SHdZWDZpUEtsaEt1NzJIX21rT29LUzQ0dURjMktkbTlweGpoYkNleW5qNnJJUWFrNnN5UWdrZUFCWkhLNUJxM0FCQkFTTVJlWkg1S29wUEt0eUVyUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZa2lCMmxyTFlITzhrZnczSENTMU1FWTFhZ1VIV2VkRXFTREY0V0lxcFVpMThGWTJaVXBJSFhmZFVtbGlBNlBJMTBoc3FXV0h4Q2V1d25fX2dBd9IBX0FVX3lxTE11aW5TeDJLWHVZRGRWekJMd2tudThVWHN4bTVQTFFSQndzbDR3Q0tNR2tpbVBMeXU0ZWhQb0ZWS1ZSakhCZHhEckMxbWxHODUwM0Q4WWdsUG5fUnVVTkxz?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "[포토] 붉은 양의 해 밝았다…“새해엔 이웃과 온기 나누길”",
+          "title": "지방세기본법·지방세법 일몰 4시간 앞두고 본회의 통과",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5UdEM0blFORzY3ZnRRQW9rQktnS3k4SHdZWDZpUEtsaEt1NzJIX21rT29LUzQ0dURjMktkbTlweGpoYkNleW5qNnJJUWFrNnN5UWdrZUFCWkhLNUJxM0FCQkFTTVJlWkg1S29wUEt0eUVyUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZa2lCMmxyTFlITzhrZnczSENTMU1FWTFhZ1VIV2VkRXFTREY0V0lxcFVpMThGWTJaVXBJSFhmZFVtbGlBNlBJMTBoc3FXV0h4Q2V1d25fX2dBd9IBX0FVX3lxTE11aW5TeDJLWHVZRGRWekJMd2tudThVWHN4bTVQTFFSQndzbDR3Q0tNR2tpbVBMeXU0ZWhQb0ZWS1ZSakhCZHhEckMxbWxHODUwM0Q4WWdsUG5fUnVVTkxz?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "‘치킨게임’ 여야, 4시간",
+      "keyword": "'붉은 양의 해'가 왔다!",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5SQ3VXM3lIRU1wN3Y1dlpFMTVLS3ZSV2hZUWVjN3ZxbWxUNXBCRHB6cXFmT3daRVVuci1pcWNuOHZSUVExSmNCR1cyYm41MEstWllZLWJMU1RRUVdDRFZ4c01JWHVSeERsYVh3WldHbFVxM25JbEpr0gFmQVVfeXFMTmMxYmd2QS1sQ05tbHB3bG5wUDdWREYtaDJJM3BycTIzVDYtZFBNRkFxLVEzQnJnTlc1T2dGUmxnMHJUMzRYcHh3Vm1HdlE2QnpwdW94VUd4MU5nSWhZWXVqTUZTbnNn?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBocENWVU5RemRVUUFvMy1NdmctQlctSDBkVTdEd1diRDRDV2lORklEUDg4TGcxVU1IYWQwRGF1bURqRXVJdEtWNWhnSWVQUjZqUVR6VVEwYkRCcjJOSHc?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "‘치킨게임’ 여야, 4시간 남기고…5개 법안 일몰 면해",
+          "title": "'붉은 양의 해'가 왔다!...한파에도 새해맞이 '북적'",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5SQ3VXM3lIRU1wN3Y1dlpFMTVLS3ZSV2hZUWVjN3ZxbWxUNXBCRHB6cXFmT3daRVVuci1pcWNuOHZSUVExSmNCR1cyYm41MEstWllZLWJMU1RRUVdDRFZ4c01JWHVSeERsYVh3WldHbFVxM25JbEpr0gFmQVVfeXFMTmMxYmd2QS1sQ05tbHB3bG5wUDdWREYtaDJJM3BycTIzVDYtZFBNRkFxLVEzQnJnTlc1T2dGUmxnMHJUMzRYcHh3Vm1HdlE2QnpwdW94VUd4MU5nSWhZWXVqTUZTbnNn?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBocENWVU5RemRVUUFvMy1NdmctQlctSDBkVTdEd1diRDRDV2lORklEUDg4TGcxVU1IYWQwRGF1bURqRXVJdEtWNWhnSWVQUjZqUVR6VVEwYkRCcjJOSHc?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "\"3,2,1 새해 소원 이",
+      "keyword": "“해돋이 보러 나갔다가 얼",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZ2FoSERFNmZrVzBzdlhyenlYb0hjNzZfS2FPdWV2bUNBN3h6VHcxb2hpZ01yUHlkRkxQZXZMc0xBeGJSQXpBNm9PRzdBWnl3WEdjNTBDY3hQRElZWmJGd3gzOTByYlEtQUdOUXdoeURxUTlPbXl2OWZLT19WeTl1QUx3bElxWURXamZDQUx3SFM?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1XTDBfTTd6NTZTcWpISG5OZm1MOXN3VXZmb1JyeFVYWF9PR2dKM2M5bmxMUjQwRlBULUphTkQ5anVPUU5PUWtGRGZqanRHU0VHZDAyWA?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "\"3,2,1 새해 소원 이루리!\" 영하 15도 뚫고 광화문에 1만명",
+          "title": "“해돋이 보러 나갔다가 얼어붙겠네”…새해 첫날, 전국 영하권 강추위",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZ2FoSERFNmZrVzBzdlhyenlYb0hjNzZfS2FPdWV2bUNBN3h6VHcxb2hpZ01yUHlkRkxQZXZMc0xBeGJSQXpBNm9PRzdBWnl3WEdjNTBDY3hQRElZWmJGd3gzOTByYlEtQUdOUXdoeURxUTlPbXl2OWZLT19WeTl1QUx3bElxWURXamZDQUx3SFM?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1XTDBfTTd6NTZTcWpISG5OZm1MOXN3VXZmb1JyeFVYWF9PR2dKM2M5bmxMUjQwRlBULUphTkQ5anVPUU5PUWtGRGZqanRHU0VHZDAyWA?oc=5"
         }
       ]
     }
