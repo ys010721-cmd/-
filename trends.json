@@ -1,9 +1,9 @@
 {
-  "updated_at": "2027-01-01 14:18:42",
+  "updated_at": "2027-01-01 15:05:26",
   "trends": [
     {
       "id": 1,
-      "keyword": "도심",
+      "keyword": "임세령",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%8F%84%EC%8B%AC"
+          "url": "https://www.google.com/search?q=%EC%9E%84%EC%84%B8%EB%A0%B9"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "도심",
+          "title": "임세령",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%8F%84%EC%8B%AC"
+          "url": "https://www.google.com/search?q=%EC%9E%84%EC%84%B8%EB%A0%B9"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "현금",
+      "keyword": "굿파트너2",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%ED%98%84%EA%B8%88"
+          "url": "https://www.google.com/search?q=%EA%B5%BF%ED%8C%8C%ED%8A%B8%EB%84%882"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "현금",
+          "title": "굿파트너2",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%ED%98%84%EA%B8%88"
+          "url": "https://www.google.com/search?q=%EA%B5%BF%ED%8C%8C%ED%8A%B8%EB%84%882"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "김신영",
+      "keyword": "도심",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%8B%A0%EC%98%81"
+          "url": "https://www.google.com/search?q=%EB%8F%84%EC%8B%AC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "김신영",
+          "title": "도심",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%8B%A0%EC%98%81"
+          "url": "https://www.google.com/search?q=%EB%8F%84%EC%8B%AC"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "ai 데이터 센터",
+      "keyword": "현금",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=ai%20%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EC%84%BC%ED%84%B0"
+          "url": "https://www.google.com/search?q=%ED%98%84%EA%B8%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "ai 데이터 센터",
+          "title": "현금",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=ai%20%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EC%84%BC%ED%84%B0"
+          "url": "https://www.google.com/search?q=%ED%98%84%EA%B8%88"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "대한민국 행정안전부",
+      "keyword": "김신영",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20%ED%96%89%EC%A0%95%EC%95%88%EC%A0%84%EB%B6%80"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%8B%A0%EC%98%81"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "대한민국 행정안전부",
+          "title": "김신영",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20%ED%96%89%EC%A0%95%EC%95%88%EC%A0%84%EB%B6%80"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%8B%A0%EC%98%81"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "르노 그랑 콜레오스",
+      "keyword": "ai 데이터 센터",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%A5%B4%EB%85%B8%20%EA%B7%B8%EB%9E%91%20%EC%BD%9C%EB%A0%88%EC%98%A4%EC%8A%A4"
+          "url": "https://www.google.com/search?q=ai%20%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EC%84%BC%ED%84%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "르노 그랑 콜레오스",
+          "title": "ai 데이터 센터",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%A5%B4%EB%85%B8%20%EA%B7%B8%EB%9E%91%20%EC%BD%9C%EB%A0%88%EC%98%A4%EC%8A%A4"
+          "url": "https://www.google.com/search?q=ai%20%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EC%84%BC%ED%84%B0"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "김효주",
+      "keyword": "대한민국 행정안전부",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%ED%9A%A8%EC%A3%BC"
+          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20%ED%96%89%EC%A0%95%EC%95%88%EC%A0%84%EB%B6%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "김효주",
+          "title": "대한민국 행정안전부",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%ED%9A%A8%EC%A3%BC"
+          "url": "https://www.google.com/search?q=%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%20%ED%96%89%EC%A0%95%EC%95%88%EC%A0%84%EB%B6%80"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "김인석",
+      "keyword": "르노 그랑 콜레오스",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%9D%B8%EC%84%9D"
+          "url": "https://www.google.com/search?q=%EB%A5%B4%EB%85%B8%20%EA%B7%B8%EB%9E%91%20%EC%BD%9C%EB%A0%88%EC%98%A4%EC%8A%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "김인석",
+          "title": "르노 그랑 콜레오스",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%9D%B8%EC%84%9D"
+          "url": "https://www.google.com/search?q=%EB%A5%B4%EB%85%B8%20%EA%B7%B8%EB%9E%91%20%EC%BD%9C%EB%A0%88%EC%98%A4%EC%8A%A4"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "폐수",
+      "keyword": "김효주",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%ED%8F%90%EC%88%98"
+          "url": "https://www.google.com/search?q=%EA%B9%80%ED%9A%A8%EC%A3%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "폐수",
+          "title": "김효주",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%ED%8F%90%EC%88%98"
+          "url": "https://www.google.com/search?q=%EA%B9%80%ED%9A%A8%EC%A3%BC"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "김정은",
+      "keyword": "김인석",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%A0%95%EC%9D%80"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%9D%B8%EC%84%9D"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "김정은",
+          "title": "김인석",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EA%B9%80%EC%A0%95%EC%9D%80"
+          "url": "https://www.google.com/search?q=%EA%B9%80%EC%9D%B8%EC%84%9D"
         }
       ]
     },
@@ -303,7 +303,7 @@
     },
     {
       "id": 13,
-      "keyword": "제주 해안 기름유출 방제 ",
+      "keyword": "김장훈 “기름 닦으러 제주",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,16 +313,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlZFJrUW5UdkRtdUVwRnhUa2o3djZVdDNsV3FVR2VqWFVOOEdvVWo1VWxST1k3N0YwQmJxSlBCdmdwNFEyb3dwaUJmSGZYbGNVbms5ZVdSdkkwQdIBX0FVX3lxTE9YSVl3TXhpV2RTbFo3RzRiYjByd05EN1dsNjAxOHBacVYtVW1jUFFMU0xtUUxtMzl3WXBzWmxpRFNoWDM5cHl1ekZEaVBUaFZ5akhiVUtNaDdxbmxBVTk4?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Ld1JyQW52OEgyZV9UbmF5MjBGcHd6ZU5Ebk9zbkJtczE0Y0JEUkNSbGgzUHpoZjI3Tk1DTnZuNmhGM0VXVlIyUTNUc1FDSV9UcmFDYnhRdlNUX0lzTFpNaHZ1dnhCdlpMcmdVU2RELXoxQQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "제주 해안 기름유출 방제 성산리까지 확대…제2보급센터 설치 추진",
+          "title": "김장훈 “기름 닦으러 제주 갑시다! 점심 200인분 쏠게요”",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlZFJrUW5UdkRtdUVwRnhUa2o3djZVdDNsV3FVR2VqWFVOOEdvVWo1VWxST1k3N0YwQmJxSlBCdmdwNFEyb3dwaUJmSGZYbGNVbms5ZVdSdkkwQdIBX0FVX3lxTE9YSVl3TXhpV2RTbFo3RzRiYjByd05EN1dsNjAxOHBacVYtVW1jUFFMU0xtUUxtMzl3WXBzWmxpRFNoWDM5cHl1ekZEaVBUaFZ5akhiVUtNaDdxbmxBVTk4?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Ld1JyQW52OEgyZV9UbmF5MjBGcHd6ZU5Ebk9zbkJtczE0Y0JEUkNSbGgzUHpoZjI3Tk1DTnZuNmhGM0VXVlIyUTNUc1FDSV9UcmFDYnhRdlNUX0lzTFpNaHZ1dnhCdlpMcmdVU2RELXoxQQ?oc=5"
         }
       ]
     },
@@ -353,7 +353,7 @@
     },
     {
       "id": 15,
-      "keyword": "‘세무냥이’, 여친·가족에",
+      "keyword": "[속보] 새해 첫날 서울역",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzUldyWGV4SmhxLV9wU3Qyb2Zna1l3Wm5lWDZfNWtEVEM5dkR4NkpROHV0eUh5bFhHeGp6QnA2Ymc2VmNmVGdDVUh6amVoTW5qcDNtZUM4blRhUdIBX0FVX3lxTE5kTTZtLU9ZNmh5UVlVN0ZiTjd0TFJWSVZLbDl4RzVKejdoZWFFTVI0SjZTYk1qaVpNM0lQMms1NTFidFlUalV0akM4R252WkVsbjBFUFlPbUpBMXlwS1NB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBmcWNqZVhIakhLRkZRUmdwNEFEUkMtWk1ITWJPbktLWVFwSDkwWW5MZElxcW1qbmp3MXIzX09JOEx3WWcwa3dIbTRBM1VOZXpmOGVTeTVDYzBlbVlZdEVKZEZB?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "‘세무냥이’, 여친·가족에게 구글·AI 계정 20여개 빌려 시험 부정행위 활용",
+          "title": "[속보] 새해 첫날 서울역 진입하던 KTX, 선로 무단 진입자와 충돌",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzUldyWGV4SmhxLV9wU3Qyb2Zna1l3Wm5lWDZfNWtEVEM5dkR4NkpROHV0eUh5bFhHeGp6QnA2Ymc2VmNmVGdDVUh6amVoTW5qcDNtZUM4blRhUdIBX0FVX3lxTE5kTTZtLU9ZNmh5UVlVN0ZiTjd0TFJWSVZLbDl4RzVKejdoZWFFTVI0SjZTYk1qaVpNM0lQMms1NTFidFlUalV0akM4R252WkVsbjBFUFlPbUpBMXlwS1NB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBmcWNqZVhIakhLRkZRUmdwNEFEUkMtWk1ITWJPbktLWVFwSDkwWW5MZElxcW1qbmp3MXIzX09JOEx3WWcwa3dIbTRBM1VOZXpmOGVTeTVDYzBlbVlZdEVKZEZB?oc=5"
         }
       ]
     }
