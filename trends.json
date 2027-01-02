@@ -1,9 +1,9 @@
 {
-  "updated_at": "2027-01-02 11:15:53",
+  "updated_at": "2027-01-02 11:45:48",
   "trends": [
     {
       "id": 1,
-      "keyword": "별이 빛나는 밤",
+      "keyword": "가처분",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%B3%84%EC%9D%B4%20%EB%B9%9B%EB%82%98%EB%8A%94%20%EB%B0%A4"
+          "url": "https://www.google.com/search?q=%EA%B0%80%EC%B2%98%EB%B6%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "별이 빛나는 밤",
+          "title": "가처분",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%B3%84%EC%9D%B4%20%EB%B9%9B%EB%82%98%EB%8A%94%20%EB%B0%A4"
+          "url": "https://www.google.com/search?q=%EA%B0%80%EC%B2%98%EB%B6%84"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "보험",
+      "keyword": "별이 빛나는 밤",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%B3%B4%ED%97%98"
+          "url": "https://www.google.com/search?q=%EB%B3%84%EC%9D%B4%20%EB%B9%9B%EB%82%98%EB%8A%94%20%EB%B0%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "보험",
+          "title": "별이 빛나는 밤",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EB%B3%B4%ED%97%98"
+          "url": "https://www.google.com/search?q=%EB%B3%84%EC%9D%B4%20%EB%B9%9B%EB%82%98%EB%8A%94%20%EB%B0%A4"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "부산광역시",
+      "keyword": "보험",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%B6%80%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EB%B3%B4%ED%97%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "부산광역시",
+          "title": "보험",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EB%B6%80%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EB%B3%B4%ED%97%98"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "한동훈",
+      "keyword": "부산광역시",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EB%8F%99%ED%9B%88"
+          "url": "https://www.google.com/search?q=%EB%B6%80%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "한동훈",
+          "title": "부산광역시",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EB%8F%99%ED%9B%88"
+          "url": "https://www.google.com/search?q=%EB%B6%80%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "채종협",
+      "keyword": "한동훈",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%B1%84%EC%A2%85%ED%98%91"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EB%8F%99%ED%9B%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "채종협",
+          "title": "한동훈",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%EC%B1%84%EC%A2%85%ED%98%91"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EB%8F%99%ED%9B%88"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "무역수지",
+      "keyword": "채종협",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%AC%B4%EC%97%AD%EC%88%98%EC%A7%80"
+          "url": "https://www.google.com/search?q=%EC%B1%84%EC%A2%85%ED%98%91"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "무역수지",
+          "title": "채종협",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%AC%B4%EC%97%AD%EC%88%98%EC%A7%80"
+          "url": "https://www.google.com/search?q=%EC%B1%84%EC%A2%85%ED%98%91"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "ตรวจหวย",
+      "keyword": "무역수지",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%E0%B8%95%E0%B8%A3%E0%B8%A7%E0%B8%88%E0%B8%AB%E0%B8%A7%E0%B8%A2"
+          "url": "https://www.google.com/search?q=%EB%AC%B4%EC%97%AD%EC%88%98%EC%A7%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "ตรวจหวย",
+          "title": "무역수지",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%E0%B8%95%E0%B8%A3%E0%B8%A7%E0%B8%88%E0%B8%AB%E0%B8%A7%E0%B8%A2"
+          "url": "https://www.google.com/search?q=%EB%AC%B4%EC%97%AD%EC%88%98%EC%A7%80"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "정동원",
+      "keyword": "ตรวจหวย",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%A0%95%EB%8F%99%EC%9B%90"
+          "url": "https://www.google.com/search?q=%E0%B8%95%E0%B8%A3%E0%B8%A7%E0%B8%88%E0%B8%AB%E0%B8%A7%E0%B8%A2"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "정동원",
+          "title": "ตรวจหวย",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%A0%95%EB%8F%99%EC%9B%90"
+          "url": "https://www.google.com/search?q=%E0%B8%95%E0%B8%A3%E0%B8%A7%E0%B8%88%E0%B8%AB%E0%B8%A7%E0%B8%A2"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "영종도",
+      "keyword": "정동원",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%98%81%EC%A2%85%EB%8F%84"
+          "url": "https://www.google.com/search?q=%EC%A0%95%EB%8F%99%EC%9B%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "영종도",
+          "title": "정동원",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%98%81%EC%A2%85%EB%8F%84"
+          "url": "https://www.google.com/search?q=%EC%A0%95%EB%8F%99%EC%9B%90"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "ces",
+      "keyword": "영종도",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=ces"
+          "url": "https://www.google.com/search?q=%EC%98%81%EC%A2%85%EB%8F%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "ces",
+          "title": "영종도",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=ces"
+          "url": "https://www.google.com/search?q=%EC%98%81%EC%A2%85%EB%8F%84"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "정부 “중동 상황 다시 엄",
+      "keyword": "트럼프, 참모 등 만류에도",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA0UkJiMk1uSHNFajNKV3RNdFFFSVM5QnZSWElOdk4wRVV1eGM3ckdBdHphOTBLMDNiQnV1OWZvb2RTdG9mdEVUNmlyYkpKNDZ3N09yM19BakVJY1hLaThYQ2I4RklRN3luSGZrN0dwbjlEdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9uN3FsYnREd1hvZUlxZDRxMzRZWWgtZ0NHZl9RNGRhazVZaWlyU0IzdVB5VG5rVFZfTm5GQ0RmQ2x1cEhPMHlPN3I1c0ZVMkdrVkQwR3pXekhydXhRRllKQjdUMUIzVDNWd1NNUjFXSQ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "정부 “중동 상황 다시 엄중…유가·금융시장 경계, 필요시 모든 조치”",
+          "title": "트럼프, 참모 등 만류에도 이란 공습 강행…지난 달 이스라엘과 비밀 합의",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA0UkJiMk1uSHNFajNKV3RNdFFFSVM5QnZSWElOdk4wRVV1eGM3ckdBdHphOTBLMDNiQnV1OWZvb2RTdG9mdEVUNmlyYkpKNDZ3N09yM19BakVJY1hLaThYQ2I4RklRN3luSGZrN0dwbjlEdw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9uN3FsYnREd1hvZUlxZDRxMzRZWWgtZ0NHZl9RNGRhazVZaWlyU0IzdVB5VG5rVFZfTm5GQ0RmQ2x1cEhPMHlPN3I1c0ZVMkdrVkQwR3pXekhydXhRRllKQjdUMUIzVDNWd1NNUjFXSQ?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "이란 혁명수비대 “페르시아",
+      "keyword": "이란 \"미국과 동맹국 경제",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,16 +288,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xbDJJUTRqQzJHaUFPU3MzSkVhRFlUWjNCS1pWQVYxYTBSVUNCcV80NUROa3VBUkpzX254bUNBTzVYQkJQdXJOV2pHTGVVUjRSNG9iai1vVW9HZ9IBX0FVX3lxTFAyMnEyQllxRHQ2aFNWWUdRWnBBWHhtZThISWd4S3JncTNVSHFKU3I4ZkpPeVFxOHB1cUNXQnlsV3pHenZNTkpLd2JOZlgxM1pPMkUxbVI5M0EyQ052TEY4?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaMGFfdks0MXFWaEhrVmkzcmJUUWZUM3FMTlZUdGF5U1JYX0lkQUhBblFna0IzYmFLQ3FqMlNTQ2JVT1IyY2xXUTB5cjRXbF9xc2tzdzlwX1JzN00yV0dfMEZoa1RwdUU?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "이란 혁명수비대 “페르시아만·오만해 유조선 접안 전면 금지”[미, 이란 공습 재개]",
+          "title": "이란 \"미국과 동맹국 경제 마비시킬 것\"",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xbDJJUTRqQzJHaUFPU3MzSkVhRFlUWjNCS1pWQVYxYTBSVUNCcV80NUROa3VBUkpzX254bUNBTzVYQkJQdXJOV2pHTGVVUjRSNG9iai1vVW9HZ9IBX0FVX3lxTFAyMnEyQllxRHQ2aFNWWUdRWnBBWHhtZThISWd4S3JncTNVSHFKU3I4ZkpPeVFxOHB1cUNXQnlsV3pHenZNTkpLd2JOZlgxM1pPMkUxbVI5M0EyQ052TEY4?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaMGFfdks0MXFWaEhrVmkzcmJUUWZUM3FMTlZUdGF5U1JYX0lkQUhBblFna0IzYmFLQ3FqMlNTQ2JVT1IyY2xXUTB5cjRXbF9xc2tzdzlwX1JzN00yV0dfMEZoa1RwdUU?oc=5"
         }
       ]
     },
@@ -328,7 +328,7 @@
     },
     {
       "id": 14,
-      "keyword": "한준호, 새해 첫 행보로 ",
+      "keyword": "한준호 행안장관, 제주도 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5JeDFJLW1UX0s5MjNaRWlBTndtQXQ1dTdmWFFKUWthUXdWeGVxdXRISTZXQTdNUlVMX0plWnNuQ1pzeC1SRWRiMkpIV2lqTDJzaUF3d1lSa1h0WGs?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1kRTNibEhZMEJCRGRnN2QtRlh1WFhTWGl4eEx6SVBESDNJM3BSSEwxZGk0S3kzcnIyOXBGX2wtMGZ0LU1sNUpuT1BwQnFnamZIZ0w3bjF1M2FDanU4SHNBWUZvQ0VRb1d5QThySjk4M2JiMExPbkctb9IBeEFVX3lxTFB2VGlKVnFTeFhCaGR2VUZ6NjY1OXYwUWUxRzVBbDVpMWFENzM3MzZzRVF6OFh1VzFweWlPbzVMWXNRd2R5SER6V3p6b2xnWkpELWsweHd3R3d4em1sa2V4RVduZjRoUExadnFZZC1sSkxfRXBKRml5Yw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "한준호, 새해 첫 행보로 제주 기름유출 피해 현장 긴급 방문",
+          "title": "한준호 행안장관, 제주도 찾아 기름 유출 복구 상황 점검",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5JeDFJLW1UX0s5MjNaRWlBTndtQXQ1dTdmWFFKUWthUXdWeGVxdXRISTZXQTdNUlVMX0plWnNuQ1pzeC1SRWRiMkpIV2lqTDJzaUF3d1lSa1h0WGs?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1kRTNibEhZMEJCRGRnN2QtRlh1WFhTWGl4eEx6SVBESDNJM3BSSEwxZGk0S3kzcnIyOXBGX2wtMGZ0LU1sNUpuT1BwQnFnamZIZ0w3bjF1M2FDanU4SHNBWUZvQ0VRb1d5QThySjk4M2JiMExPbkctb9IBeEFVX3lxTFB2VGlKVnFTeFhCaGR2VUZ6NjY1OXYwUWUxRzVBbDVpMWFENzM3MzZzRVF6OFh1VzFweWlPbzVMWXNRd2R5SER6V3p6b2xnWkpELWsweHd3R3d4em1sa2V4RVduZjRoUExadnFZZC1sSkxfRXBKRml5Yw?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "강한 바람에 얼어붙은 새해",
+      "keyword": "탄핵소추단, 조희대 측 가",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ycU94VUNnOEFYOU90OEhJY3MwWlAtMlJ0NmJBNnpRLWN0M09fRnJFaWRuU2JwMnpvYTI4bG1xaVM2NUJuQWZpXzFmVTA4TjJMNGNBNDFSVHpENl9nLWxNbTg2T2dNbFA1ZTREbEIySENVQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlNk1ibVZXTWVfamozSVV0cE93YW5uWUlZLVllRlRQVmRTaU43bl9LYnpVNk0tVGtpcUxCRDlZNHJjRGFjSVVZQlJ2UE5vOGFTejlNV1BzcTN2QdIBX0FVX3lxTE83Z2UxXzZBUFdNcmhuR0tCSU5MYkRaTlJzTThRSC1IdmdmUmJlQm9BNUsyY1BxOW1ZN0xqa1pKM2tNWFF3YXozTW9tdzdfWU9tWmpZVWJJVkdnWE1GQlln?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "강한 바람에 얼어붙은 새해 연휴…오늘 밤사이 전국 빙판길·살얼음 비상",
+          "title": "탄핵소추단, 조희대 측 가처분 검토에 “노골적 시간 끌기…파면 가능성만 커질 것”",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ycU94VUNnOEFYOU90OEhJY3MwWlAtMlJ0NmJBNnpRLWN0M09fRnJFaWRuU2JwMnpvYTI4bG1xaVM2NUJuQWZpXzFmVTA4TjJMNGNBNDFSVHpENl9nLWxNbTg2T2dNbFA1ZTREbEIySENVQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlNk1ibVZXTWVfamozSVV0cE93YW5uWUlZLVllRlRQVmRTaU43bl9LYnpVNk0tVGtpcUxCRDlZNHJjRGFjSVVZQlJ2UE5vOGFTejlNV1BzcTN2QdIBX0FVX3lxTE83Z2UxXzZBUFdNcmhuR0tCSU5MYkRaTlJzTThRSC1IdmdmUmJlQm9BNUsyY1BxOW1ZN0xqa1pKM2tNWFF3YXozTW9tdzdfWU9tWmpZVWJJVkdnWE1GQlln?oc=5"
         }
       ]
     }
