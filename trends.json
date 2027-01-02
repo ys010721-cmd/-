@@ -1,9 +1,9 @@
 {
-  "updated_at": "2027-01-02 05:11:14",
+  "updated_at": "2027-01-02 05:53:18",
   "trends": [
     {
       "id": 1,
-      "keyword": "한화솔루션",
+      "keyword": "대구 한국가스공사 대 수원",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%ED%99%94%EC%86%94%EB%A3%A8%EC%85%98"
+          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B5%AC%20%ED%95%9C%EA%B5%AD%EA%B0%80%EC%8A%A4%EA%B3%B5%EC%82%AC%20%EB%8C%80%20%EC%88%98%EC%9B%90%20kt"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "한화솔루션",
+          "title": "대구 한국가스공사 대 수원 kt",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%ED%99%94%EC%86%94%EB%A3%A8%EC%85%98"
+          "url": "https://www.google.com/search?q=%EB%8C%80%EA%B5%AC%20%ED%95%9C%EA%B5%AD%EA%B0%80%EC%8A%A4%EA%B3%B5%EC%82%AC%20%EB%8C%80%20%EC%88%98%EC%9B%90%20kt"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "청년",
+      "keyword": "고양 소노 대 부산 kcc",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%B2%AD%EB%85%84"
+          "url": "https://www.google.com/search?q=%EA%B3%A0%EC%96%91%20%EC%86%8C%EB%85%B8%20%EB%8C%80%20%EB%B6%80%EC%82%B0%20kcc"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "청년",
+          "title": "고양 소노 대 부산 kcc",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%EC%B2%AD%EB%85%84"
+          "url": "https://www.google.com/search?q=%EA%B3%A0%EC%96%91%20%EC%86%8C%EB%85%B8%20%EB%8C%80%20%EB%B6%80%EC%82%B0%20kcc"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "최정훈",
+      "keyword": "한화솔루션",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%B5%9C%EC%A0%95%ED%9B%88"
+          "url": "https://www.google.com/search?q=%ED%95%9C%ED%99%94%EC%86%94%EB%A3%A8%EC%85%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "최정훈",
+          "title": "한화솔루션",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%B5%9C%EC%A0%95%ED%9B%88"
+          "url": "https://www.google.com/search?q=%ED%95%9C%ED%99%94%EC%86%94%EB%A3%A8%EC%85%98"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "정전",
+      "keyword": "청년",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%A0%95%EC%A0%84"
+          "url": "https://www.google.com/search?q=%EC%B2%AD%EB%85%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "정전",
+          "title": "청년",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%A0%95%EC%A0%84"
+          "url": "https://www.google.com/search?q=%EC%B2%AD%EB%85%84"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "moab",
+      "keyword": "최정훈",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=moab"
+          "url": "https://www.google.com/search?q=%EC%B5%9C%EC%A0%95%ED%9B%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "moab",
+          "title": "최정훈",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=moab"
+          "url": "https://www.google.com/search?q=%EC%B5%9C%EC%A0%95%ED%9B%88"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "국채",
+      "keyword": "정전",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EA%B5%AD%EC%B1%84"
+          "url": "https://www.google.com/search?q=%EC%A0%95%EC%A0%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "국채",
+          "title": "정전",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EA%B5%AD%EC%B1%84"
+          "url": "https://www.google.com/search?q=%EC%A0%95%EC%A0%84"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "불",
+      "keyword": "moab",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%B6%88"
+          "url": "https://www.google.com/search?q=moab"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "불",
+          "title": "moab",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%B6%88"
+          "url": "https://www.google.com/search?q=moab"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "자산",
+      "keyword": "국채",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%9E%90%EC%82%B0"
+          "url": "https://www.google.com/search?q=%EA%B5%AD%EC%B1%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "자산",
+          "title": "국채",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EC%9E%90%EC%82%B0"
+          "url": "https://www.google.com/search?q=%EA%B5%AD%EC%B1%84"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "이수정",
+      "keyword": "불",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%88%98%EC%A0%95"
+          "url": "https://www.google.com/search?q=%EB%B6%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "이수정",
+          "title": "불",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%9D%B4%EC%88%98%EC%A0%95"
+          "url": "https://www.google.com/search?q=%EB%B6%88"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "강성연",
+      "keyword": "자산",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,22 +238,22 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EA%B0%95%EC%84%B1%EC%97%B0"
+          "url": "https://www.google.com/search?q=%EC%9E%90%EC%82%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "강성연",
+          "title": "자산",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EA%B0%95%EC%84%B1%EC%97%B0"
+          "url": "https://www.google.com/search?q=%EC%9E%90%EC%82%B0"
         }
       ]
     },
     {
       "id": 11,
-      "keyword": "미국 의원∙당국자들, 미∙",
+      "keyword": "‘모든 폭탄의 어머니’ 투",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -263,22 +263,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5pSUU3ckZVS2xGLUtKc2o0cEFiU1VlU19HeFg0amJPeHJHRWRWX3FpTkI1R0R1ZlQ3LWo5aU5QME5nQU53bU44Zm8wWVhkamZl0gFTQVVfeXFMTWpBc2tPWXNyQWIxTGRWVWg3TEowRjd3ZEV5NUdlYmViaU16SlFkaXZKQVozMlB6cHN2czN2OVU4YWxDV1VNeXd5OGRSODVpNW9PSzQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdXdBMlROMkprV1lQSlluNy1ieVhmRnlHamhWZFBUQWxHZm1mV2RuSWV1cmV6dzl1SmJsYk5ScU5nbHZ4ZjJfV01ySV9UMHFhelUzOGtIZF9YM0d4aTdMR0ZTeFdrdGoxekxDbzJvVndmazRpcW9FTmhZVi1yNXVWdjRR?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 1위",
-          "title": "미국 의원∙당국자들, 미∙이스라엘의 대이란 합동 공습 재개에 반응",
+          "title": "‘모든 폭탄의 어머니’ 투하…미국·이스라엘, 이란 공습 장면 공개 [포토]",
           "meta": "네이버·뉴스 1위",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5pSUU3ckZVS2xGLUtKc2o0cEFiU1VlU19HeFg0amJPeHJHRWRWX3FpTkI1R0R1ZlQ3LWo5aU5QME5nQU53bU44Zm8wWVhkamZl0gFTQVVfeXFMTWpBc2tPWXNyQWIxTGRWVWg3TEowRjd3ZEV5NUdlYmViaU16SlFkaXZKQVozMlB6cHN2czN2OVU4YWxDV1VNeXd5OGRSODVpNW9PSzQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQdXdBMlROMkprV1lQSlluNy1ieVhmRnlHamhWZFBUQWxHZm1mV2RuSWV1cmV6dzl1SmJsYk5ScU5nbHZ4ZjJfV01ySV9UMHFhelUzOGtIZF9YM0d4aTdMR0ZTeFdrdGoxekxDbzJvVndmazRpcW9FTmhZVi1yNXVWdjRR?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "쿠바 “공중드론 30대, ",
+      "keyword": "트럼프, 쿠바 지상군 투입",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,22 +288,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1hY1N1eGh0WnlKdXBxWkFGWUVfNHhCUUtzaEw5UWRpUzlNWFRudHFkLXN4dTB6T3RfMUdhdmpyNDJYSUdoeUwyNklfeGJhRnFOeGRzSEFvSFloNjFRNXo2UTZKWlNwNjZGQTVPWWVpMA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JQmxqMzlwM0xHR25BUFNUYWJpSWFIdjluSl9Vcl82TnYxOXdheDZJSkU4TGhFU2IwNVUxZkhBMlIzMURjR1VncE01UndEOVlRYWVDZzJHN1lSMkdkcHhMQjNkQjltQklvWTJiRXllTm9iZmdJNEHSAXhBVV95cUxQaHpTYW0xVzdmbWpqS1NmckJwb1RRTkFBM0REQmZtN0s5bm9DQnRzNTNJS29aSEk3cDI5aHJQdmhpcU1nd2R5elR6eEcwQlBxc1NaLXJkc2t3XzhzbmRvVDlfVmJNR3BsdTVHUTkxU1J6UTlYTngxT1Y?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "쿠바 “공중드론 30대, 숯불난로 4000개”…미 공습 생산시설 공개",
+          "title": "트럼프, 쿠바 지상군 투입 “모든 선택지 열려 있어”…“카스트로 일가 떠날 것”",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1hY1N1eGh0WnlKdXBxWkFGWUVfNHhCUUtzaEw5UWRpUzlNWFRudHFkLXN4dTB6T3RfMUdhdmpyNDJYSUdoeUwyNklfeGJhRnFOeGRzSEFvSFloNjFRNXo2UTZKWlNwNjZGQTVPWWVpMA?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JQmxqMzlwM0xHR25BUFNUYWJpSWFIdjluSl9Vcl82TnYxOXdheDZJSkU4TGhFU2IwNVUxZkhBMlIzMURjR1VncE01UndEOVlRYWVDZzJHN1lSMkdkcHhMQjNkQjltQklvWTJiRXllTm9iZmdJNEHSAXhBVV95cUxQaHpTYW0xVzdmbWpqS1NmckJwb1RRTkFBM0REQmZtN0s5bm9DQnRzNTNJS29aSEk3cDI5aHJQdmhpcU1nd2R5elR6eEcwQlBxc1NaLXJkc2t3XzhzbmRvVDlfVmJNR3BsdTVHUTkxU1J6UTlYTngxT1Y?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "민주당 의회 출범 이틀 앞",
+      "keyword": "새해 첫 주말 강추위…전라",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,16 +313,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0tZW1jelZfcDVKY3ZVQ05IWlZMbDk5VHBYeWhpU0VlSTBPaERXWmFlU2lLaUxndXg4NzV0V085M2s0cHlGQmtOMFNJa1d5RXZLZ3NVaWw0UXhhbm9YNjFuNzFtYjFiNW1RZkZzNWpxaw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZ281R3kzeWxVVTV6Wjhic3pBNTc4bF9WUkJuc1VIVHRPSVFVYmp3a0xmZ1pSdmowVWZXbEp1RlVfdTZpYndHZjBpdnVjVUd1SlRaYVo5S2JHRy1UaW9OVG5YUDNaMkRYc0U3ODhtTlhpOHh5c09kWmxtbG5ncXJUZ05fNVItV0ptMjhObmNEb3lCdG0wUjdZ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "민주당 의회 출범 이틀 앞…트럼프는 왜 협상 대신 공습 택했나",
+          "title": "새해 첫 주말 강추위…전라권 폭설, 서울 아침 영하 10도",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0tZW1jelZfcDVKY3ZVQ05IWlZMbDk5VHBYeWhpU0VlSTBPaERXWmFlU2lLaUxndXg4NzV0V085M2s0cHlGQmtOMFNJa1d5RXZLZ3NVaWw0UXhhbm9YNjFuNzFtYjFiNW1RZkZzNWpxaw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZ281R3kzeWxVVTV6Wjhic3pBNTc4bF9WUkJuc1VIVHRPSVFVYmp3a0xmZ1pSdmowVWZXbEp1RlVfdTZpYndHZjBpdnVjVUd1SlRaYVo5S2JHRy1UaW9OVG5YUDNaMkRYc0U3ODhtTlhpOHh5c09kWmxtbG5ncXJUZ05fNVItV0ptMjhObmNEb3lCdG0wUjdZ?oc=5"
         }
       ]
     },
@@ -353,7 +353,7 @@
     },
     {
       "id": 15,
-      "keyword": "새해 첫 주말 강추위…전라",
+      "keyword": "이 대통령 신년사에 ‘양극",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZ281R3kzeWxVVTV6Wjhic3pBNTc4bF9WUkJuc1VIVHRPSVFVYmp3a0xmZ1pSdmowVWZXbEp1RlVfdTZpYndHZjBpdnVjVUd1SlRaYVo5S2JHRy1UaW9OVG5YUDNaMkRYc0U3ODhtTlhpOHh5c09kWmxtbG5ncXJUZ05fNVItV0ptMjhObmNEb3lCdG0wUjdZ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE94RVJ2SWdtOGpRUmtmOHQ2SUpsUnVYZUw1dmRrZnZGR3d5U1liZ0I1OFU0QW5MelBFSklJbGNTUjlDYkljM0JMazh1UUdfbkJaaDg0NlN0ZUgzSFJrX1lpd19sTFBiT2o3RC0wU1VDSzVxSWZ4?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "새해 첫 주말 강추위…전라권 폭설, 서울 아침 영하 10도",
+          "title": "이 대통령 신년사에 ‘양극화’ 9번…집권 3년 차, 국정 동력 회복할까",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZ281R3kzeWxVVTV6Wjhic3pBNTc4bF9WUkJuc1VIVHRPSVFVYmp3a0xmZ1pSdmowVWZXbEp1RlVfdTZpYndHZjBpdnVjVUd1SlRaYVo5S2JHRy1UaW9OVG5YUDNaMkRYc0U3ODhtTlhpOHh5c09kWmxtbG5ncXJUZ05fNVItV0ptMjhObmNEb3lCdG0wUjdZ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE94RVJ2SWdtOGpRUmtmOHQ2SUpsUnVYZUw1dmRrZnZGR3d5U1liZ0I1OFU0QW5MelBFSklJbGNTUjlDYkljM0JMazh1UUdfbkJaaDg0NlN0ZUgzSFJrX1lpd19sTFBiT2o3RC0wU1VDSzVxSWZ4?oc=5"
         }
       ]
     }
