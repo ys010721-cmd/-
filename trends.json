@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02 09:00:25",
+  "updated_at": "2027-01-02 09:32:04",
   "trends": [
     {
       "id": 1,
@@ -253,126 +253,126 @@
     },
     {
       "id": 11,
-      "keyword": "í´í¼ë´ì´ì",
+      "keyword": "정부 “1월 원유·나프타 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "x": 67
+        "naver": 67
       },
       "badges": [
         {
-          "site": "x",
-          "label": "X 트렌드 1위",
-          "url": "https://x.com/search?q=%C3%AD%C2%95%C2%B4%C3%AD%C2%94%C2%BC%C3%AB%C2%89%C2%B4%C3%AC%C2%9D%C2%B4%C3%AC%C2%96%C2%B4"
+          "site": "naver",
+          "label": "네이버·뉴스 1위",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1XWkFLT3dBTml0YkNZbldzTDdEaXpKY2R3Q0tOR0FUT0VrVGRSRE1hYi11Y204dU5Edm9zM1MwS2N1NDhNa0VvQzBuQ3prcGpOcDN6QmR6SjdBUDZGX200eXk3ZEdOMlFLSWc?oc=5"
         }
       ],
       "posts": [
         {
-          "site": "x",
-          "board": "X 트렌드 1위",
-          "title": "í´í¼ë´ì´ì´",
-          "meta": "X 트렌드 1위",
-          "url": "https://x.com/search?q=%C3%AD%C2%95%C2%B4%C3%AD%C2%94%C2%BC%C3%AB%C2%89%C2%B4%C3%AC%C2%9D%C2%B4%C3%AC%C2%96%C2%B4"
+          "site": "naver",
+          "board": "네이버·뉴스 1위",
+          "title": "정부 “1월 원유·나프타 물량 확보…유가 급등하면 최고가격 재도입 검토”",
+          "meta": "네이버·뉴스 1위",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1XWkFLT3dBTml0YkNZbldzTDdEaXpKY2R3Q0tOR0FUT0VrVGRSRE1hYi11Y204dU5Edm9zM1MwS2N1NDhNa0VvQzBuQ3prcGpOcDN6QmR6SjdBUDZGX200eXk3ZEdOMlFLSWc?oc=5"
         }
       ]
     },
     {
       "id": 12,
-      "keyword": "ìí´ ì²«ë",
+      "keyword": "트럼프, 쿠바 지상군 투입",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "x": 64
+        "naver": 64
       },
       "badges": [
         {
-          "site": "x",
-          "label": "X 트렌드 2위",
-          "url": "https://x.com/search?q=%C3%AC%C2%83%C2%88%C3%AD%C2%95%C2%B4%20%C3%AC%C2%B2%C2%AB%C3%AB%C2%82"
+          "site": "naver",
+          "label": "네이버·뉴스 2위",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JQmxqMzlwM0xHR25BUFNUYWJpSWFIdjluSl9Vcl82TnYxOXdheDZJSkU4TGhFU2IwNVUxZkhBMlIzMURjR1VncE01UndEOVlRYWVDZzJHN1lSMkdkcHhMQjNkQjltQklvWTJiRXllTm9iZmdJNEHSAXhBVV95cUxQaHpTYW0xVzdmbWpqS1NmckJwb1RRTkFBM0REQmZtN0s5bm9DQnRzNTNJS29aSEk3cDI5aHJQdmhpcU1nd2R5elR6eEcwQlBxc1NaLXJkc2t3XzhzbmRvVDlfVmJNR3BsdTVHUTkxU1J6UTlYTngxT1Y?oc=5"
         }
       ],
       "posts": [
         {
-          "site": "x",
-          "board": "X 트렌드 2위",
-          "title": "ìí´ ì²«ë",
-          "meta": "X 트렌드 2위",
-          "url": "https://x.com/search?q=%C3%AC%C2%83%C2%88%C3%AD%C2%95%C2%B4%20%C3%AC%C2%B2%C2%AB%C3%AB%C2%82"
+          "site": "naver",
+          "board": "네이버·뉴스 2위",
+          "title": "트럼프, 쿠바 지상군 투입 “모든 선택지 열려 있어”…“카스트로 일가 떠날 것”",
+          "meta": "네이버·뉴스 2위",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JQmxqMzlwM0xHR25BUFNUYWJpSWFIdjluSl9Vcl82TnYxOXdheDZJSkU4TGhFU2IwNVUxZkhBMlIzMURjR1VncE01UndEOVlRYWVDZzJHN1lSMkdkcHhMQjNkQjltQklvWTJiRXllTm9iZmdJNEHSAXhBVV95cUxQaHpTYW0xVzdmbWpqS1NmckJwb1RRTkFBM0REQmZtN0s5bm9DQnRzNTNJS29aSEk3cDI5aHJQdmhpcU1nd2R5elR6eEcwQlBxc1NaLXJkc2t3XzhzbmRvVDlfVmJNR3BsdTVHUTkxU1J6UTlYTngxT1Y?oc=5"
         }
       ]
     },
     {
       "id": 13,
-      "keyword": "ìí´ ê¸°ë",
+      "keyword": "새해 첫 주말 강추위에 서",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "x": 61
+        "naver": 61
       },
       "badges": [
         {
-          "site": "x",
-          "label": "X 트렌드 3위",
-          "url": "https://x.com/search?q=%C3%AC%C2%83%C2%88%C3%AD%C2%95%C2%B4%20%C3%AA%C2%B8%C2%B0%C3%AB%C2%85%C2%90"
+          "site": "naver",
+          "label": "네이버·뉴스 3위",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5obkRBblJCSWp0Q3VWNU1ueGVzLVdGcF9vTi1HenF4QjdWTi1vYWZ6VzlzX3VScmdINTB5amJYM0twWGdJM3VRSXFwUzRXNGc2WlZ3bFRueDBKZ9IBX0FVX3lxTE1HLW9KRDM0REhLZ1pCRDVYWUZ4R19vVkoxNWxtaHFZV3V6eXJKUW5qT28xM3YyZkJZUzlvOUUzeEhoR1VGb3RKUUhzeE5BQVc1S1cxQkhsQUhzUFRDY2E4?oc=5"
         }
       ],
       "posts": [
         {
-          "site": "x",
-          "board": "X 트렌드 3위",
-          "title": "ìí´ ê¸°ë",
-          "meta": "X 트렌드 3위",
-          "url": "https://x.com/search?q=%C3%AC%C2%83%C2%88%C3%AD%C2%95%C2%B4%20%C3%AA%C2%B8%C2%B0%C3%AB%C2%85%C2%90"
+          "site": "naver",
+          "board": "네이버·뉴스 3위",
+          "title": "새해 첫 주말 강추위에 서해안 많은 눈…일요일 밤 수도권 최대 7㎝",
+          "meta": "네이버·뉴스 3위",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5obkRBblJCSWp0Q3VWNU1ueGVzLVdGcF9vTi1HenF4QjdWTi1vYWZ6VzlzX3VScmdINTB5amJYM0twWGdJM3VRSXFwUzRXNGc2WlZ3bFRueDBKZ9IBX0FVX3lxTE1HLW9KRDM0REhLZ1pCRDVYWUZ4R19vVkoxNWxtaHFZV3V6eXJKUW5qT28xM3YyZkJZUzlvOUUzeEhoR1VGb3RKUUhzeE5BQVc1S1cxQkhsQUhzUFRDY2E4?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "Happy New Year",
+      "keyword": "한준호, 새해 첫 행보로 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "x": 58
+        "naver": 58
       },
       "badges": [
         {
-          "site": "x",
-          "label": "X 트렌드 4위",
-          "url": "https://x.com/search?q=Happy%20New%20Year"
+          "site": "naver",
+          "label": "네이버·뉴스 4위",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5JeDFJLW1UX0s5MjNaRWlBTndtQXQ1dTdmWFFKUWthUXdWeGVxdXRISTZXQTdNUlVMX0plWnNuQ1pzeC1SRWRiMkpIV2lqTDJzaUF3d1lSa1h0WGs?oc=5"
         }
       ],
       "posts": [
         {
-          "site": "x",
-          "board": "X 트렌드 4위",
-          "title": "Happy New Year",
-          "meta": "X 트렌드 4위",
-          "url": "https://x.com/search?q=Happy%20New%20Year"
+          "site": "naver",
+          "board": "네이버·뉴스 4위",
+          "title": "한준호, 새해 첫 행보로 제주 기름유출 피해 현장 긴급 방문",
+          "meta": "네이버·뉴스 4위",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5JeDFJLW1UX0s5MjNaRWlBTndtQXQ1dTdmWFFKUWthUXdWeGVxdXRISTZXQTdNUlVMX0plWnNuQ1pzeC1SRWRiMkpIV2lqTDJzaUF3d1lSa1h0WGs?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "ëª¨ë ìí´",
+      "keyword": "국회 소추단 \"조희대 측,",
       "category": "실시간",
       "status": "hot",
       "scores": {
-        "x": 55
+        "naver": 55
       },
       "badges": [
         {
-          "site": "x",
-          "label": "X 트렌드 5위",
-          "url": "https://x.com/search?q=%C3%AB%C2%AA%C2%A8%C3%AB%C2%91%C2%90%20%C3%AC%C2%83%C2%88%C3%AD%C2%95%C2%B4"
+          "site": "naver",
+          "label": "네이버·뉴스 5위",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5WSGROTnpWd0tnUVM4WHQxVnZaN25MODNUR1FxU0ltOFNGXzh5MnFFUkFwSWU1OTBBNmNTT3dMdWc3NkJZMXZackFUOURpbHc5LXlvODZUVU82WW4wd0lqbTF5Ri1VcVJsM2dieVJVLWdxbS1wcktmR1pR0gF6QVVfeXFMTUZCemtEbVZXUmVrVEFwRjdmSmRxelY0YlM4VG5xcUhxX01DZmptcTh1Q0hVclA0Z0tlQllrUXZOWHRMVWNmbmpyRjRLbWRpbENSNFlGVUNUdlZCbGN6b3NzeUVZSGdKdGt0Vmc0M2hzYVhPQWo3dmtLTmc?oc=5"
         }
       ],
       "posts": [
         {
-          "site": "x",
-          "board": "X 트렌드 5위",
-          "title": "ëª¨ë ìí´",
-          "meta": "X 트렌드 5위",
-          "url": "https://x.com/search?q=%C3%AB%C2%AA%C2%A8%C3%AB%C2%91%C2%90%20%C3%AC%C2%83%C2%88%C3%AD%C2%95%C2%B4"
+          "site": "naver",
+          "board": "네이버·뉴스 5위",
+          "title": "국회 소추단 \"조희대 측, 가처분 만지작‥파면 가능성만 높일 것\"",
+          "meta": "네이버·뉴스 5위",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5WSGROTnpWd0tnUVM4WHQxVnZaN25MODNUR1FxU0ltOFNGXzh5MnFFUkFwSWU1OTBBNmNTT3dMdWc3NkJZMXZackFUOURpbHc5LXlvODZUVU82WW4wd0lqbTF5Ri1VcVJsM2dieVJVLWdxbS1wcktmR1pR0gF6QVVfeXFMTUZCemtEbVZXUmVrVEFwRjdmSmRxelY0YlM4VG5xcUhxX01DZmptcTh1Q0hVclA0Z0tlQllrUXZOWHRMVWNmbmpyRjRLbWRpbENSNFlGVUNUdlZCbGN6b3NzeUVZSGdKdGt0Vmc0M2hzYVhPQWo3dmtLTmc?oc=5"
         }
       ]
     }
