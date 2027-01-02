@@ -1,9 +1,9 @@
 {
-  "updated_at": "2027-01-02 02:12:24",
+  "updated_at": "2027-01-02 02:58:10",
   "trends": [
     {
       "id": 1,
-      "keyword": "의료",
+      "keyword": "부사관",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%9D%98%EB%A3%8C"
+          "url": "https://www.google.com/search?q=%EB%B6%80%EC%82%AC%EA%B4%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "의료",
+          "title": "부사관",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%9D%98%EB%A3%8C"
+          "url": "https://www.google.com/search?q=%EB%B6%80%EC%82%AC%EA%B4%80"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "한국대학신문",
+      "keyword": "비트코인",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EB%8C%80%ED%95%99%EC%8B%A0%EB%AC%B8"
+          "url": "https://www.google.com/search?q=%EB%B9%84%ED%8A%B8%EC%BD%94%EC%9D%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "한국대학신문",
+          "title": "비트코인",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%EB%8C%80%ED%95%99%EC%8B%A0%EB%AC%B8"
+          "url": "https://www.google.com/search?q=%EB%B9%84%ED%8A%B8%EC%BD%94%EC%9D%B8"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "위대한",
+      "keyword": "추경호",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%9C%84%EB%8C%80%ED%95%9C"
+          "url": "https://www.google.com/search?q=%EC%B6%94%EA%B2%BD%ED%98%B8"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "위대한",
+          "title": "추경호",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%9C%84%EB%8C%80%ED%95%9C"
+          "url": "https://www.google.com/search?q=%EC%B6%94%EA%B2%BD%ED%98%B8"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "오천읍",
+      "keyword": "송미령",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%98%A4%EC%B2%9C%EC%9D%8D"
+          "url": "https://www.google.com/search?q=%EC%86%A1%EB%AF%B8%EB%A0%B9"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "오천읍",
+          "title": "송미령",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EC%98%A4%EC%B2%9C%EC%9D%8D"
+          "url": "https://www.google.com/search?q=%EC%86%A1%EB%AF%B8%EB%A0%B9"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "한국항공우주산업",
+      "keyword": "강원도민일보",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%ED%95%AD%EA%B3%B5%EC%9A%B0%EC%A3%BC%EC%82%B0%EC%97%85"
+          "url": "https://www.google.com/search?q=%EA%B0%95%EC%9B%90%EB%8F%84%EB%AF%BC%EC%9D%BC%EB%B3%B4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "한국항공우주산업",
+          "title": "강원도민일보",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EA%B5%AD%ED%95%AD%EA%B3%B5%EC%9A%B0%EC%A3%BC%EC%82%B0%EC%97%85"
+          "url": "https://www.google.com/search?q=%EA%B0%95%EC%9B%90%EB%8F%84%EB%AF%BC%EC%9D%BC%EB%B3%B4"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "동아일보",
+      "keyword": "익산시",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%8F%99%EC%95%84%EC%9D%BC%EB%B3%B4"
+          "url": "https://www.google.com/search?q=%EC%9D%B5%EC%82%B0%EC%8B%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "동아일보",
+          "title": "익산시",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EB%8F%99%EC%95%84%EC%9D%BC%EB%B3%B4"
+          "url": "https://www.google.com/search?q=%EC%9D%B5%EC%82%B0%EC%8B%9C"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "농협은행",
+      "keyword": "밀워키 대 필라데피아",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%86%8D%ED%98%91%EC%9D%80%ED%96%89"
+          "url": "https://www.google.com/search?q=%EB%B0%80%EC%9B%8C%ED%82%A4%20%EB%8C%80%20%ED%95%84%EB%9D%BC%EB%8D%B0%ED%94%BC%EC%95%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "농협은행",
+          "title": "밀워키 대 필라데피아",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EB%86%8D%ED%98%91%EC%9D%80%ED%96%89"
+          "url": "https://www.google.com/search?q=%EB%B0%80%EC%9B%8C%ED%82%A4%20%EB%8C%80%20%ED%95%84%EB%9D%BC%EB%8D%B0%ED%94%BC%EC%95%84"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "비발디 파크",
+      "keyword": "군수산업",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%B9%84%EB%B0%9C%EB%94%94%20%ED%8C%8C%ED%81%AC"
+          "url": "https://www.google.com/search?q=%EA%B5%B0%EC%88%98%EC%82%B0%EC%97%85"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "비발디 파크",
+          "title": "군수산업",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=%EB%B9%84%EB%B0%9C%EB%94%94%20%ED%8C%8C%ED%81%AC"
+          "url": "https://www.google.com/search?q=%EA%B5%B0%EC%88%98%EC%82%B0%EC%97%85"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "우주소녀",
+      "keyword": "공명",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%9A%B0%EC%A3%BC%EC%86%8C%EB%85%80"
+          "url": "https://www.google.com/search?q=%EA%B3%B5%EB%AA%85"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "우주소녀",
+          "title": "공명",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%9A%B0%EC%A3%BC%EC%86%8C%EB%85%80"
+          "url": "https://www.google.com/search?q=%EA%B3%B5%EB%AA%85"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "드레스",
+      "keyword": "iran",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%93%9C%EB%A0%88%EC%8A%A4"
+          "url": "https://www.google.com/search?q=iran"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "드레스",
+          "title": "iran",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%93%9C%EB%A0%88%EC%8A%A4"
+          "url": "https://www.google.com/search?q=iran"
         }
       ]
     },
@@ -303,7 +303,7 @@
     },
     {
       "id": 13,
-      "keyword": "與 “대학생 아니라 국민과",
+      "keyword": "민주당 의회 출범 이틀 앞",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -313,22 +313,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1rY1dQdnBWSEQ0SG5mM3huZXBkOFNKUTJEdG1YQ0RPcTVlLXFNUHZ4dmxIYlNfbmhDSWpKUkNYVjgyWUI2OHVsa0NCZFhHSWpuczIzQmV3U1BMS2hGRzB3VGJuZmZHOWxYR0dyWm94ZkZISzVMQkdV0gFmQVVfeXFMTURwNGdMdHBoNkZCd05oMzVRSjBpbFdZZzRaaXdHVUduUVNzal9MTk9jenNUbzNVWjFwWjBNZE1HZnJOVHdoeXZLSHpMRFk1QnVYSEtSWnFoTXBjbUJtaTdjNEtFeXJB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0tZW1jelZfcDVKY3ZVQ05IWlZMbDk5VHBYeWhpU0VlSTBPaERXWmFlU2lLaUxndXg4NzV0V085M2s0cHlGQmtOMFNJa1d5RXZLZ3NVaWw0UXhhbm9YNjFuNzFtYjFiNW1RZkZzNWpxaw?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 3위",
-          "title": "與 “대학생 아니라 국민과 더많은 소통”… 탄핵 찬성 여론전 나서",
+          "title": "민주당 의회 출범 이틀 앞…트럼프는 왜 협상 대신 공습 택했나",
           "meta": "네이버·뉴스 3위",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1rY1dQdnBWSEQ0SG5mM3huZXBkOFNKUTJEdG1YQ0RPcTVlLXFNUHZ4dmxIYlNfbmhDSWpKUkNYVjgyWUI2OHVsa0NCZFhHSWpuczIzQmV3U1BMS2hGRzB3VGJuZmZHOWxYR0dyWm94ZkZISzVMQkdV0gFmQVVfeXFMTURwNGdMdHBoNkZCd05oMzVRSjBpbFdZZzRaaXdHVUduUVNzal9MTk9jenNUbzNVWjFwWjBNZE1HZnJOVHdoeXZLSHpMRFk1QnVYSEtSWnFoTXBjbUJtaTdjNEtFeXJB?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0tZW1jelZfcDVKY3ZVQ05IWlZMbDk5VHBYeWhpU0VlSTBPaERXWmFlU2lLaUxndXg4NzV0V085M2s0cHlGQmtOMFNJa1d5RXZLZ3NVaWw0UXhhbm9YNjFuNzFtYjFiNW1RZkZzNWpxaw?oc=5"
         }
       ]
     },
     {
       "id": 14,
-      "keyword": "쿠바, 폭격된 ‘드론 시설",
+      "keyword": "새해 첫 주말 강추위…전라",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -338,22 +338,22 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Rb0JEZWZfN2N1MV9TVVpZX21yTkYybWZSZzJWRS1peFJZa1ZfbTdMSms0WmxvQnByYklKMmVvb0xSeUUtX0k0d2VTbmJqMUtkcU5Nc2Z3eFJxQmc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZ281R3kzeWxVVTV6Wjhic3pBNTc4bF9WUkJuc1VIVHRPSVFVYmp3a0xmZ1pSdmowVWZXbEp1RlVfdTZpYndHZjBpdnVjVUd1SlRaYVo5S2JHRy1UaW9OVG5YUDNaMkRYc0U3ODhtTlhpOHh5c09kWmxtbG5ncXJUZ05fNVItV0ptMjhObmNEb3lCdG0wUjdZ?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 4위",
-          "title": "쿠바, 폭격된 ‘드론 시설’ 첫 공개…미 “쿠바, 중국 의존해 드론 개발”",
+          "title": "새해 첫 주말 강추위…전라권 폭설, 서울 아침 영하 10도",
           "meta": "네이버·뉴스 4위",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Rb0JEZWZfN2N1MV9TVVpZX21yTkYybWZSZzJWRS1peFJZa1ZfbTdMSms0WmxvQnByYklKMmVvb0xSeUUtX0k0d2VTbmJqMUtkcU5Nc2Z3eFJxQmc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZ281R3kzeWxVVTV6Wjhic3pBNTc4bF9WUkJuc1VIVHRPSVFVYmp3a0xmZ1pSdmowVWZXbEp1RlVfdTZpYndHZjBpdnVjVUd1SlRaYVo5S2JHRy1UaW9OVG5YUDNaMkRYc0U3ODhtTlhpOHh5c09kWmxtbG5ncXJUZ05fNVItV0ptMjhObmNEb3lCdG0wUjdZ?oc=5"
         }
       ]
     },
     {
       "id": 15,
-      "keyword": "새해 첫 주말 강추위…전라",
+      "keyword": "與 “대학생 아니라 국민과",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZ281R3kzeWxVVTV6Wjhic3pBNTc4bF9WUkJuc1VIVHRPSVFVYmp3a0xmZ1pSdmowVWZXbEp1RlVfdTZpYndHZjBpdnVjVUd1SlRaYVo5S2JHRy1UaW9OVG5YUDNaMkRYc0U3ODhtTlhpOHh5c09kWmxtbG5ncXJUZ05fNVItV0ptMjhObmNEb3lCdG0wUjdZ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1rY1dQdnBWSEQ0SG5mM3huZXBkOFNKUTJEdG1YQ0RPcTVlLXFNUHZ4dmxIYlNfbmhDSWpKUkNYVjgyWUI2OHVsa0NCZFhHSWpuczIzQmV3U1BMS2hGRzB3VGJuZmZHOWxYR0dyWm94ZkZISzVMQkdV0gFmQVVfeXFMTURwNGdMdHBoNkZCd05oMzVRSjBpbFdZZzRaaXdHVUduUVNzal9MTk9jenNUbzNVWjFwWjBNZE1HZnJOVHdoeXZLSHpMRFk1QnVYSEtSWnFoTXBjbUJtaTdjNEtFeXJB?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "새해 첫 주말 강추위…전라권 폭설, 서울 아침 영하 10도",
+          "title": "與 “대학생 아니라 국민과 더많은 소통”… 탄핵 찬성 여론전 나서",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZ281R3kzeWxVVTV6Wjhic3pBNTc4bF9WUkJuc1VIVHRPSVFVYmp3a0xmZ1pSdmowVWZXbEp1RlVfdTZpYndHZjBpdnVjVUd1SlRaYVo5S2JHRy1UaW9OVG5YUDNaMkRYc0U3ODhtTlhpOHh5c09kWmxtbG5ncXJUZ05fNVItV0ptMjhObmNEb3lCdG0wUjdZ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1rY1dQdnBWSEQ0SG5mM3huZXBkOFNKUTJEdG1YQ0RPcTVlLXFNUHZ4dmxIYlNfbmhDSWpKUkNYVjgyWUI2OHVsa0NCZFhHSWpuczIzQmV3U1BMS2hGRzB3VGJuZmZHOWxYR0dyWm94ZkZISzVMQkdV0gFmQVVfeXFMTURwNGdMdHBoNkZCd05oMzVRSjBpbFdZZzRaaXdHVUduUVNzal9MTk9jenNUbzNVWjFwWjBNZE1HZnJOVHdoeXZLSHpMRFk1QnVYSEtSWnFoTXBjbUJtaTdjNEtFeXJB?oc=5"
         }
       ]
     }
