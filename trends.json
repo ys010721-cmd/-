@@ -1,9 +1,9 @@
 {
-  "updated_at": "2027-01-02 10:47:23",
+  "updated_at": "2027-01-02 11:15:53",
   "trends": [
     {
       "id": 1,
-      "keyword": "부산광역시",
+      "keyword": "별이 빛나는 밤",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%B6%80%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EB%B3%84%EC%9D%B4%20%EB%B9%9B%EB%82%98%EB%8A%94%20%EB%B0%A4"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "부산광역시",
+          "title": "별이 빛나는 밤",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EB%B6%80%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C"
+          "url": "https://www.google.com/search?q=%EB%B3%84%EC%9D%B4%20%EB%B9%9B%EB%82%98%EB%8A%94%20%EB%B0%A4"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "한동훈",
+      "keyword": "보험",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EB%8F%99%ED%9B%88"
+          "url": "https://www.google.com/search?q=%EB%B3%B4%ED%97%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "한동훈",
+          "title": "보험",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=%ED%95%9C%EB%8F%99%ED%9B%88"
+          "url": "https://www.google.com/search?q=%EB%B3%B4%ED%97%98"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "채종협",
+      "keyword": "부산광역시",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%B1%84%EC%A2%85%ED%98%91"
+          "url": "https://www.google.com/search?q=%EB%B6%80%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "채종협",
+          "title": "부산광역시",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=%EC%B1%84%EC%A2%85%ED%98%91"
+          "url": "https://www.google.com/search?q=%EB%B6%80%EC%82%B0%EA%B4%91%EC%97%AD%EC%8B%9C"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "무역수지",
+      "keyword": "한동훈",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%AC%B4%EC%97%AD%EC%88%98%EC%A7%80"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EB%8F%99%ED%9B%88"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "무역수지",
+          "title": "한동훈",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EB%AC%B4%EC%97%AD%EC%88%98%EC%A7%80"
+          "url": "https://www.google.com/search?q=%ED%95%9C%EB%8F%99%ED%9B%88"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "ตรวจหวย",
+      "keyword": "채종협",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%E0%B8%95%E0%B8%A3%E0%B8%A7%E0%B8%88%E0%B8%AB%E0%B8%A7%E0%B8%A2"
+          "url": "https://www.google.com/search?q=%EC%B1%84%EC%A2%85%ED%98%91"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "ตรวจหวย",
+          "title": "채종협",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=%E0%B8%95%E0%B8%A3%E0%B8%A7%E0%B8%88%E0%B8%AB%E0%B8%A7%E0%B8%A2"
+          "url": "https://www.google.com/search?q=%EC%B1%84%EC%A2%85%ED%98%91"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "정동원",
+      "keyword": "무역수지",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%A0%95%EB%8F%99%EC%9B%90"
+          "url": "https://www.google.com/search?q=%EB%AC%B4%EC%97%AD%EC%88%98%EC%A7%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "정동원",
+          "title": "무역수지",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%A0%95%EB%8F%99%EC%9B%90"
+          "url": "https://www.google.com/search?q=%EB%AC%B4%EC%97%AD%EC%88%98%EC%A7%80"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "영종도",
+      "keyword": "ตรวจหวย",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%98%81%EC%A2%85%EB%8F%84"
+          "url": "https://www.google.com/search?q=%E0%B8%95%E0%B8%A3%E0%B8%A7%E0%B8%88%E0%B8%AB%E0%B8%A7%E0%B8%A2"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "영종도",
+          "title": "ตรวจหวย",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%98%81%EC%A2%85%EB%8F%84"
+          "url": "https://www.google.com/search?q=%E0%B8%95%E0%B8%A3%E0%B8%A7%E0%B8%88%E0%B8%AB%E0%B8%A7%E0%B8%A2"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "ces",
+      "keyword": "정동원",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=ces"
+          "url": "https://www.google.com/search?q=%EC%A0%95%EB%8F%99%EC%9B%90"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "ces",
+          "title": "정동원",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=ces"
+          "url": "https://www.google.com/search?q=%EC%A0%95%EB%8F%99%EC%9B%90"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "10월 1일",
+      "keyword": "영종도",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=10%EC%9B%94%201%EC%9D%BC"
+          "url": "https://www.google.com/search?q=%EC%98%81%EC%A2%85%EB%8F%84"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "10월 1일",
+          "title": "영종도",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=10%EC%9B%94%201%EC%9D%BC"
+          "url": "https://www.google.com/search?q=%EC%98%81%EC%A2%85%EB%8F%84"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "주식",
+      "keyword": "ces",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%A3%BC%EC%8B%9D"
+          "url": "https://www.google.com/search?q=ces"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "주식",
+          "title": "ces",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EC%A3%BC%EC%8B%9D"
+          "url": "https://www.google.com/search?q=ces"
         }
       ]
     },
