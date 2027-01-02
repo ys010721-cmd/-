@@ -1,9 +1,9 @@
 {
-  "updated_at": "2027-01-02 17:27:21",
+  "updated_at": "2027-01-02 17:55:48",
   "trends": [
     {
       "id": 1,
-      "keyword": "세리에 a",
+      "keyword": "리버풀",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -13,22 +13,22 @@
         {
           "site": "google",
           "label": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%84%B8%EB%A6%AC%EC%97%90%20a"
+          "url": "https://www.google.com/search?q=%EB%A6%AC%EB%B2%84%ED%92%80"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 1위",
-          "title": "세리에 a",
+          "title": "리버풀",
           "meta": "구글 실시간 1위",
-          "url": "https://www.google.com/search?q=%EC%84%B8%EB%A6%AC%EC%97%90%20a"
+          "url": "https://www.google.com/search?q=%EB%A6%AC%EB%B2%84%ED%92%80"
         }
       ]
     },
     {
       "id": 2,
-      "keyword": "thứ hạng của b",
+      "keyword": "세리에 a",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -38,22 +38,22 @@
         {
           "site": "google",
           "label": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=th%E1%BB%A9%20h%E1%BA%A1ng%20c%E1%BB%A7a%20brighton%20g%E1%BA%B7p%20man%20utd"
+          "url": "https://www.google.com/search?q=%EC%84%B8%EB%A6%AC%EC%97%90%20a"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 2위",
-          "title": "thứ hạng của brighton gặp man utd",
+          "title": "세리에 a",
           "meta": "구글 실시간 2위",
-          "url": "https://www.google.com/search?q=th%E1%BB%A9%20h%E1%BA%A1ng%20c%E1%BB%A7a%20brighton%20g%E1%BA%B7p%20man%20utd"
+          "url": "https://www.google.com/search?q=%EC%84%B8%EB%A6%AC%EC%97%90%20a"
         }
       ]
     },
     {
       "id": 3,
-      "keyword": "liverpool vs c",
+      "keyword": "thứ hạng của b",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -63,22 +63,22 @@
         {
           "site": "google",
           "label": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=liverpool%20vs%20coventry"
+          "url": "https://www.google.com/search?q=th%E1%BB%A9%20h%E1%BA%A1ng%20c%E1%BB%A7a%20brighton%20g%E1%BA%B7p%20man%20utd"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 3위",
-          "title": "liverpool vs coventry",
+          "title": "thứ hạng của brighton gặp man utd",
           "meta": "구글 실시간 3위",
-          "url": "https://www.google.com/search?q=liverpool%20vs%20coventry"
+          "url": "https://www.google.com/search?q=th%E1%BB%A9%20h%E1%BA%A1ng%20c%E1%BB%A7a%20brighton%20g%E1%BA%B7p%20man%20utd"
         }
       ]
     },
     {
       "id": 4,
-      "keyword": "가오슝",
+      "keyword": "liverpool vs c",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -88,22 +88,22 @@
         {
           "site": "google",
           "label": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EA%B0%80%EC%98%A4%EC%8A%9D"
+          "url": "https://www.google.com/search?q=liverpool%20vs%20coventry"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 4위",
-          "title": "가오슝",
+          "title": "liverpool vs coventry",
           "meta": "구글 실시간 4위",
-          "url": "https://www.google.com/search?q=%EA%B0%80%EC%98%A4%EC%8A%9D"
+          "url": "https://www.google.com/search?q=liverpool%20vs%20coventry"
         }
       ]
     },
     {
       "id": 5,
-      "keyword": "arsenal vs ips",
+      "keyword": "가오슝",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -113,22 +113,22 @@
         {
           "site": "google",
           "label": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=arsenal%20vs%20ipswich%20town"
+          "url": "https://www.google.com/search?q=%EA%B0%80%EC%98%A4%EC%8A%9D"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 5위",
-          "title": "arsenal vs ipswich town",
+          "title": "가오슝",
           "meta": "구글 실시간 5위",
-          "url": "https://www.google.com/search?q=arsenal%20vs%20ipswich%20town"
+          "url": "https://www.google.com/search?q=%EA%B0%80%EC%98%A4%EC%8A%9D"
         }
       ]
     },
     {
       "id": 6,
-      "keyword": "선덜랜드 대 헐 시티",
+      "keyword": "arsenal vs ips",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -138,22 +138,22 @@
         {
           "site": "google",
           "label": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%84%A0%EB%8D%9C%EB%9E%9C%EB%93%9C%20%EB%8C%80%20%ED%97%90%20%EC%8B%9C%ED%8B%B0"
+          "url": "https://www.google.com/search?q=arsenal%20vs%20ipswich%20town"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 6위",
-          "title": "선덜랜드 대 헐 시티",
+          "title": "arsenal vs ipswich town",
           "meta": "구글 실시간 6위",
-          "url": "https://www.google.com/search?q=%EC%84%A0%EB%8D%9C%EB%9E%9C%EB%93%9C%20%EB%8C%80%20%ED%97%90%20%EC%8B%9C%ED%8B%B0"
+          "url": "https://www.google.com/search?q=arsenal%20vs%20ipswich%20town"
         }
       ]
     },
     {
       "id": 7,
-      "keyword": "아야세 하루카 결혼",
+      "keyword": "선덜랜드 대 헐 시티",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -163,22 +163,22 @@
         {
           "site": "google",
           "label": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%95%84%EC%95%BC%EC%84%B8%20%ED%95%98%EB%A3%A8%EC%B9%B4%20%EA%B2%B0%ED%98%BC"
+          "url": "https://www.google.com/search?q=%EC%84%A0%EB%8D%9C%EB%9E%9C%EB%93%9C%20%EB%8C%80%20%ED%97%90%20%EC%8B%9C%ED%8B%B0"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 7위",
-          "title": "아야세 하루카 결혼",
+          "title": "선덜랜드 대 헐 시티",
           "meta": "구글 실시간 7위",
-          "url": "https://www.google.com/search?q=%EC%95%84%EC%95%BC%EC%84%B8%20%ED%95%98%EB%A3%A8%EC%B9%B4%20%EA%B2%B0%ED%98%BC"
+          "url": "https://www.google.com/search?q=%EC%84%A0%EB%8D%9C%EB%9E%9C%EB%93%9C%20%EB%8C%80%20%ED%97%90%20%EC%8B%9C%ED%8B%B0"
         }
       ]
     },
     {
       "id": 8,
-      "keyword": "fotmob",
+      "keyword": "아야세 하루카 결혼",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -188,22 +188,22 @@
         {
           "site": "google",
           "label": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=fotmob"
+          "url": "https://www.google.com/search?q=%EC%95%84%EC%95%BC%EC%84%B8%20%ED%95%98%EB%A3%A8%EC%B9%B4%20%EA%B2%B0%ED%98%BC"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 8위",
-          "title": "fotmob",
+          "title": "아야세 하루카 결혼",
           "meta": "구글 실시간 8위",
-          "url": "https://www.google.com/search?q=fotmob"
+          "url": "https://www.google.com/search?q=%EC%95%84%EC%95%BC%EC%84%B8%20%ED%95%98%EB%A3%A8%EC%B9%B4%20%EA%B2%B0%ED%98%BC"
         }
       ]
     },
     {
       "id": 9,
-      "keyword": "아스널 대 입스위치",
+      "keyword": "fotmob",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -213,22 +213,22 @@
         {
           "site": "google",
           "label": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%95%84%EC%8A%A4%EB%84%90%20%EB%8C%80%20%EC%9E%85%EC%8A%A4%EC%9C%84%EC%B9%98"
+          "url": "https://www.google.com/search?q=fotmob"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 9위",
-          "title": "아스널 대 입스위치",
+          "title": "fotmob",
           "meta": "구글 실시간 9위",
-          "url": "https://www.google.com/search?q=%EC%95%84%EC%8A%A4%EB%84%90%20%EB%8C%80%20%EC%9E%85%EC%8A%A4%EC%9C%84%EC%B9%98"
+          "url": "https://www.google.com/search?q=fotmob"
         }
       ]
     },
     {
       "id": 10,
-      "keyword": "브렌트퍼드 대 크리스털 팰",
+      "keyword": "아스널 대 입스위치",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -238,16 +238,16 @@
         {
           "site": "google",
           "label": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%B8%8C%EB%A0%8C%ED%8A%B8%ED%8D%BC%EB%93%9C%20%EB%8C%80%20%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%84%B8%20%ED%8C%B0%EB%A6%AC%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EC%95%84%EC%8A%A4%EB%84%90%20%EB%8C%80%20%EC%9E%85%EC%8A%A4%EC%9C%84%EC%B9%98"
         }
       ],
       "posts": [
         {
           "site": "google",
           "board": "구글 실시간 10위",
-          "title": "브렌트퍼드 대 크리스털 팰리스",
+          "title": "아스널 대 입스위치",
           "meta": "구글 실시간 10위",
-          "url": "https://www.google.com/search?q=%EB%B8%8C%EB%A0%8C%ED%8A%B8%ED%8D%BC%EB%93%9C%20%EB%8C%80%20%ED%81%AC%EB%A6%AC%EC%8A%A4%ED%84%B8%20%ED%8C%B0%EB%A6%AC%EC%8A%A4"
+          "url": "https://www.google.com/search?q=%EC%95%84%EC%8A%A4%EB%84%90%20%EB%8C%80%20%EC%9E%85%EC%8A%A4%EC%9C%84%EC%B9%98"
         }
       ]
     },
@@ -278,7 +278,7 @@
     },
     {
       "id": 12,
-      "keyword": "이란 \"유조선 들어오면 공",
+      "keyword": "이란 혁명수비대 \"UAE·",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -288,16 +288,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZm9pbHFKaDdxTjVaMzd6OXNGeE5EYVdYUmwwcGRYUk1DRE8zSEQyZ1dEUl9MNUNwZVUtWWpSeFlFZGpXVDYteGxsTFQ3Ty1oZFhhUF9taHpUTG1qRXUwbmhha29qeGFHRWx4d2NxMm5vSUUzZmNLYUJDQU11ZFA5dFAzMmx1aEJDUzNESnA1b1BaeFY2WGs5WVRoeU1sUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TTjZLdTJieERiVlU0TXZIcmZJOGxYRDk1TGp1WkpCcU1Cazl1dEh2YVJTVUdtVDdtcS1hUVczS1FxSFlYOEpWcE9VM2VfZk1HZGV6RzZNUUJPOEtx?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 2위",
-          "title": "이란 \"유조선 들어오면 공격\"... 호르무즈 봉쇄, 피의 보복 예고",
+          "title": "이란 혁명수비대 \"UAE·사우디 석유시설 공격 개시\"...이라크 원유수출 차질",
           "meta": "네이버·뉴스 2위",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZm9pbHFKaDdxTjVaMzd6OXNGeE5EYVdYUmwwcGRYUk1DRE8zSEQyZ1dEUl9MNUNwZVUtWWpSeFlFZGpXVDYteGxsTFQ3Ty1oZFhhUF9taHpUTG1qRXUwbmhha29qeGFHRWx4d2NxMm5vSUUzZmNLYUJDQU11ZFA5dFAzMmx1aEJDUzNESnA1b1BaeFY2WGs5WVRoeU1sUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TTjZLdTJieERiVlU0TXZIcmZJOGxYRDk1TGp1WkpCcU1Cazl1dEh2YVJTVUdtVDdtcS1hUVczS1FxSFlYOEpWcE9VM2VfZk1HZGV6RzZNUUJPOEtx?oc=5"
         }
       ]
     },
@@ -353,7 +353,7 @@
     },
     {
       "id": 15,
-      "keyword": "‘청해부대 확대’ 나흘 만",
+      "keyword": "고려대, 해킹으로 교직원 ",
       "category": "실시간",
       "status": "hot",
       "scores": {
@@ -363,16 +363,16 @@
         {
           "site": "naver",
           "label": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLUzdmRFZHZHBudm5WUU9BOVA0bU83LWlWV2xzV3NabmdrTWIxYVZBMGRQM0Z0cVJxaGcweTBpMTlWNXl1NkdzRThXQzVETkZWelByUzROOWhKd9IBX0FVX3lxTE96S0NuRFlzbEkzM09lYW9JU3BDcF9JWjRKdDBnX2g0eURDcTRVUnVYV29FbHl6SHRocnlsSnBDWElTeDNNbGZDTmxQZ1RNWklnNVljYk5ENkxnSXEyeGZF?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmZk5GZG9TU3o2V2c3ZDBRWlpQdUhfbmZwUGtuMlQycnJkX2lFeFVnbDh1RWE4R1BpZ1JxZXFFNlBuVU5pb0xheUFWZzlSU1N3eHluMlJlUWNyc3V4Z2FHbkEtUnF2WXM?oc=5"
         }
       ],
       "posts": [
         {
           "site": "naver",
           "board": "네이버·뉴스 5위",
-          "title": "‘청해부대 확대’ 나흘 만에 호르무즈 포성…혁신당 “임무 보류”에 민주당 “우리 상선 보호”",
+          "title": "고려대, 해킹으로 교직원 개인정보 유출…주민번호·계좌번호까지",
           "meta": "네이버·뉴스 5위",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLUzdmRFZHZHBudm5WUU9BOVA0bU83LWlWV2xzV3NabmdrTWIxYVZBMGRQM0Z0cVJxaGcweTBpMTlWNXl1NkdzRThXQzVETkZWelByUzROOWhKd9IBX0FVX3lxTE96S0NuRFlzbEkzM09lYW9JU3BDcF9JWjRKdDBnX2g0eURDcTRVUnVYV29FbHl6SHRocnlsSnBDWElTeDNNbGZDTmxQZ1RNWklnNVljYk5ENkxnSXEyeGZF?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmZk5GZG9TU3o2V2c3ZDBRWlpQdUhfbmZwUGtuMlQycnJkX2lFeFVnbDh1RWE4R1BpZ1JxZXFFNlBuVU5pb0xheUFWZzlSU1N3eHluMlJlUWNyc3V4Z2FHbkEtUnF2WXM?oc=5"
         }
       ]
     }
